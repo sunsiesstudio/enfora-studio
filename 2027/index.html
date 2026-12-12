@@ -81,36 +81,22 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 
 <!-- 2. TWICE -->
 <style>
-.twice{position:relative;height:320vh;background:var(--cream)}
-.twice .st{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:var(--s7);padding:var(--s7) var(--pad) var(--s5);max-width:calc(1200px + 2*var(--pad));margin:0 auto}
-.twice .txts{position:relative;min-height:260px}
-.twice .tx{position:absolute;inset:0 0 auto;opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
-.twice .tx.on{opacity:1;transform:none}
-.twice .tx .lbl{color:var(--taupe);margin-bottom:var(--s2)}
-.twice h2{font-size:clamp(44px,5.6vw,88px)}
-.twice .pics{position:relative;height:min(70vh,640px)}
-.twice .pics figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.2s ease;overflow:hidden}
-.twice .pics figure.on{opacity:1}
-.twice .pics img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease}
-.twice .pics figure.on img{transform:none}
-.twice .pics figure:first-child{border-radius:999px 999px 0 0}
-.prog{display:flex;gap:8px;margin-top:28px;position:absolute;left:0;bottom:-60px}
-.prog i{width:26px;height:2px;background:rgba(104,30,48,.2)}.prog i.on{background:var(--wine)}
-@media(max-width:820px){.twice .st{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-content:center;gap:var(--s4);padding-top:var(--s7)}.twice .pics{height:46vh;order:-1}.twice .txts{min-height:200px}.prog{bottom:-30px}}
-.rm .twice{height:auto}.rm .twice .st{position:relative;height:auto;display:block}.rm .twice .tx,.rm .twice .pics figure{position:relative;opacity:1;transform:none;margin-bottom:30px}.rm .twice .pics{height:auto}.rm .twice .pics img{aspect-ratio:4/3}.rm .prog{display:none}
+.twice{position:relative;z-index:2;background:var(--cream);padding:var(--sec) 0}
+.twice .wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s7);align-items:center}
+.twice h2{font-size:clamp(38px,4.4vw,68px);margin-top:var(--s2)}
+.twice .pair{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:var(--s3);align-items:end}
+.twice figure{margin:0}.twice figure div{overflow:hidden}
+.twice .p1 div{aspect-ratio:3/4}.twice .p2 div{aspect-ratio:3/2}
+.twice figure img{width:100%;height:100%;object-fit:cover}
+.twice figcaption{margin-top:var(--s2);font:400 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+@media(max-width:860px){.twice .wrap{grid-template-columns:1fr;gap:var(--s5)}.twice .pair{gap:var(--s2)}}
 </style>
 <section class="twice" id="twice" aria-label="Every place lives twice">
- <div class="st">
-  <div class="txts">
-   <div class="tx on"><div class="lbl" data-k="t0l">The place</div><h2 data-k="t0">Every extraordinary place <em>lives twice.</em></h2></div>
-   <div class="tx"><div class="lbl" data-k="t1l">In person</div><h2 data-k="t1">Once in stone, <em>light and silence.</em></h2></div>
-   <div class="tx"><div class="lbl" data-k="t2l">On screen</div><h2 data-k="t2">And once on a screen, <em>where most guests meet it first.</em></h2></div>
-   <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-  </div>
-  <div class="pics">
-   <figure class="on"><img src="../img/alley.jpg" alt="Stone alley with bougainvillea leading to a blue door" loading="lazy"></figure>
-   <figure><img src="../img/bench-sea.jpg" alt="Stone bench with linen cushions looking over a cove" loading="lazy"></figure>
-   <figure><img src="../img/svc-web.jpg" alt="The same kind of place shown as a website on a desktop screen and a phone" loading="lazy"></figure>
+ <div class="wrap">
+  <div class="rv"><span class="lbl" data-k="t0l">The idea</span><h2 data-k="tw">Every extraordinary place lives twice: <em>once when guests arrive, and once on the screen where they find it first.</em></h2></div>
+  <div class="pair rv">
+   <figure class="p1"><div><img src="../img/alley.jpg" alt="Stone alley with bougainvillea leading to a blue door" loading="lazy"></div><figcaption data-k="twa">In person</figcaption></figure>
+   <figure class="p2"><div><img src="../img/svc-web.jpg" alt="Sol de Mar website on a desktop screen and a phone" loading="lazy"></div><figcaption data-k="twb">On screen</figcaption></figure>
   </div>
  </div>
 </section>
@@ -227,7 +213,8 @@ al:'<li><span>i</span>Percepción de marca</li><li><span>ii</span>Web y visibili
 fN:'Nombre',fE:'Email',fP:'Tu establecimiento',fW:'Web',fT:'Tipo de lugar',ty1:'Hotel boutique',ty2:'Villa o alojamiento exclusivo',ty3:'Espacio para bodas',ty4:'Spa, wellness o retiro',ty5:'Otro',fErr:'Añade tu nombre y un email válido.',fS:'Solicitar mi auditoría',fF:'Sin compromiso. Respondemos personalmente en pocos días laborables.',fOk:'Gracias. Esta página es una vista previa, así que tu solicitud todavía no se ha enviado.',
 ft:'Enfora Studio · Un estudio independiente de marca y experiencias digitales para lugares extraordinarios.',fh2:'Visita el estudio'};
 const els=[...document.querySelectorAll('[data-k]')],EN={};els.forEach(e=>EN[e.dataset.k]??=e.innerHTML);
-const CA={"skip": "Anar a la sol·licitud d'auditoria", "topCta": "Sol·licita la teva auditoria", "h1": "Una nova temporada <em>t'espera.</em>", "o1": "Entra al <em>2027.</em>", "o1p": "Tota temporada comença igual: amb una porta, un llindar i la sensació d'arribar a un lloc nou.", "cue": "Llisca per obrir", "t0l": "El lloc", "t0": "Tot lloc extraordinari <em>viu dues vegades.</em>", "t1l": "En persona", "t1": "Una vegada en la pedra, <em>la llum i el silenci.</em>", "t2l": "En pantalla", "t2": "I una altra en una pantalla, <em>on la majoria d'hostes el coneixen primer.</em>", "fl": "El que fem", "fh": "De la primera impressió <em>fins al moment de l'arribada.</em>", "fp": "Cinc moments en què un hoste decideix què sent per un lloc. Els dissenyem tots, perquè expliquin una sola història.", "s1": "Descobrir", "s1l": "Web i visibilitat", "s1p": "Que et trobin i t'entenguin: els hostes, els cercadors i els assistents d'IA.", "s2": "Desitjar", "s2l": "Marca i relat", "s2p": "Una identitat que fa que el lloc se senti tan singular en pantalla com en persona.", "s3": "Reservar", "s3l": "Reserva directa", "s3p": "Un recorregut de reserva que no trenca l'encant i que manté més reserves amb tu.", "s4": "Anticipar", "s4l": "Abans d'arribar", "s4p": "Invitacions, emails i guies que converteixen l'espera en part de l'estada.", "s5": "Arribar", "s5l": "Al lloc", "s5p": "Papereria, senyalística i amenities que tanquen el cercle a l'habitació.", "pl": "Projecte conceptual", "ph": "Hem construït un hotel <em>perquè el sentis.</em>", "pp": "Sol de Mar és un hotel boutique fictici que hem dissenyat de principi a fi: marca, web, una reserva directa simulada i la invitació que rep cada hoste en reservar. No és un client real.", "pa": "Visita Sol de Mar", "ah": "Fes del 2027 la temporada <em>que els teus hostes recordin.</em>", "ap": "Sol·licita la teva auditoria gratuïta d'experiència digital. Mirem el teu lloc com ho faria un hoste, des de la primera cerca fins al moment de l'arribada, i t'enviem una revisió breu i personal amb el primer que milloraríem.", "al": "<li><span>i</span>Percepció de marca</li><li><span>ii</span>Web i visibilitat</li><li><span>iii</span>Recorregut de reserva directa</li><li><span>iv</span>Comunicació abans de l'arribada</li>", "fN": "Nom", "fE": "Email", "fP": "El teu establiment", "fW": "Web", "fT": "Tipus de lloc", "ty1": "Hotel boutique", "ty2": "Vila o allotjament exclusiu", "ty3": "Espai per a casaments", "ty4": "Spa, wellness o retir", "ty5": "Un altre", "fErr": "Afegeix el teu nom i un email vàlid.", "fS": "Sol·licitar la meva auditoria", "fF": "Sense compromís. Responem personalment en pocs dies laborables.", "fOk": "Gràcies. Aquesta pàgina és una vista prèvia, així que la teva sol·licitud encara no s'ha enviat.", "ft": "Enfora Studio · Un estudi independent de marca i experiències digitals per a llocs extraordinaris.", "fh2": "Visita l'estudi"};
+Object.assign(ES,{"tw": "Todo lugar extraordinario vive dos veces: <em>una cuando el huésped llega, y otra en la pantalla donde lo encuentra primero.</em>", "twa": "En persona", "twb": "En pantalla", "t0l": "La idea"});
+const CA={"tw": "Tot lloc extraordinari viu dues vegades: <em>una quan l'hoste hi arriba, i una altra a la pantalla on el troba primer.</em>", "twa": "En persona", "twb": "En pantalla", "t0l": "La idea","skip": "Anar a la sol·licitud d'auditoria", "topCta": "Sol·licita la teva auditoria", "h1": "Una nova temporada <em>t'espera.</em>", "o1": "Entra al <em>2027.</em>", "o1p": "Tota temporada comença igual: amb una porta, un llindar i la sensació d'arribar a un lloc nou.", "cue": "Llisca per obrir", "t0l": "El lloc", "t0": "Tot lloc extraordinari <em>viu dues vegades.</em>", "t1l": "En persona", "t1": "Una vegada en la pedra, <em>la llum i el silenci.</em>", "t2l": "En pantalla", "t2": "I una altra en una pantalla, <em>on la majoria d'hostes el coneixen primer.</em>", "fl": "El que fem", "fh": "De la primera impressió <em>fins al moment de l'arribada.</em>", "fp": "Cinc moments en què un hoste decideix què sent per un lloc. Els dissenyem tots, perquè expliquin una sola història.", "s1": "Descobrir", "s1l": "Web i visibilitat", "s1p": "Que et trobin i t'entenguin: els hostes, els cercadors i els assistents d'IA.", "s2": "Desitjar", "s2l": "Marca i relat", "s2p": "Una identitat que fa que el lloc se senti tan singular en pantalla com en persona.", "s3": "Reservar", "s3l": "Reserva directa", "s3p": "Un recorregut de reserva que no trenca l'encant i que manté més reserves amb tu.", "s4": "Anticipar", "s4l": "Abans d'arribar", "s4p": "Invitacions, emails i guies que converteixen l'espera en part de l'estada.", "s5": "Arribar", "s5l": "Al lloc", "s5p": "Papereria, senyalística i amenities que tanquen el cercle a l'habitació.", "pl": "Projecte conceptual", "ph": "Hem construït un hotel <em>perquè el sentis.</em>", "pp": "Sol de Mar és un hotel boutique fictici que hem dissenyat de principi a fi: marca, web, una reserva directa simulada i la invitació que rep cada hoste en reservar. No és un client real.", "pa": "Visita Sol de Mar", "ah": "Fes del 2027 la temporada <em>que els teus hostes recordin.</em>", "ap": "Sol·licita la teva auditoria gratuïta d'experiència digital. Mirem el teu lloc com ho faria un hoste, des de la primera cerca fins al moment de l'arribada, i t'enviem una revisió breu i personal amb el primer que milloraríem.", "al": "<li><span>i</span>Percepció de marca</li><li><span>ii</span>Web i visibilitat</li><li><span>iii</span>Recorregut de reserva directa</li><li><span>iv</span>Comunicació abans de l'arribada</li>", "fN": "Nom", "fE": "Email", "fP": "El teu establiment", "fW": "Web", "fT": "Tipus de lloc", "ty1": "Hotel boutique", "ty2": "Vila o allotjament exclusiu", "ty3": "Espai per a casaments", "ty4": "Spa, wellness o retir", "ty5": "Un altre", "fErr": "Afegeix el teu nom i un email vàlid.", "fS": "Sol·licitar la meva auditoria", "fF": "Sense compromís. Responem personalment en pocs dies laborables.", "fOk": "Gràcies. Aquesta pàgina és una vista prèvia, així que la teva sol·licitud encara no s'ha enviat.", "ft": "Enfora Studio · Un estudi independent de marca i experiències digitals per a llocs extraordinaris.", "fh2": "Visita l'estudi"};
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.title=l==='es'?'Una nueva temporada te espera · Enfora Studio 2027':'A new season awaits · Enfora Studio 2027';
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('enfora-lang',l)}catch(_){}}
@@ -247,8 +234,10 @@ function frame(){
  const r=door.getBoundingClientRect(),tot=Math.max(1,door.offsetHeight-vh);
  const p=RM?1:clamp(-r.top/tot);
  const o=clamp(p/.42),e=ease(clamp((p-.42)/.45));
- const aw=Math.min(vw*.8,Math.max(220,vw*.3)),ah=Math.min(vh*.56,aw*1.45);
- const x0=(vw-aw)/2,t0=vh-ah-Math.max(46,vh*.09),b0=vh-t0-ah;
+ const tt=document.querySelector('.door .ttl'),tb=tt?tt.offsetTop+tt.offsetHeight:vh*.3;
+ const aw=vw<700?vw*.72:Math.min(vw*.8,Math.max(220,vw*.3)),t0=tb+Math.max(32,vh*.05),ah=Math.max(160,Math.min(vh-t0-90,aw*(vw<700?1.6:1.45)));
+ const x0=(vw-aw)/2,b0=vh-t0-ah;
+ const cu=document.querySelector('.door .cue');if(cu){cu.style.top=(t0+ah+18)+'px';cu.style.bottom='auto'}
  dst.setProperty('--o',(RM?1:ease(o)).toFixed(3));dst.setProperty('--e',e.toFixed(3));
  dst.setProperty('--x',(x0*(1-e)).toFixed(1));dst.setProperty('--t',(t0*(1-e)).toFixed(1));dst.setProperty('--b',(b0*(1-e)).toFixed(1));dst.setProperty('--r',((aw/2)*(1-e)).toFixed(1));
  dst.setProperty('--x0',x0.toFixed(1));dst.setProperty('--t0',t0.toFixed(1));dst.setProperty('--b0',b0.toFixed(1));dst.setProperty('--r0',(aw/2).toFixed(1));
