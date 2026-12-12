@@ -594,7 +594,7 @@ function setLang(l){
 }
 document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',()=>setLang(x.dataset.lang)));
 
-const dlg=$('dlg');dlg.addEventListener('close',()=>renderXA());
+const dlg=$('dlg');if(location.hash==='#book')setTimeout(()=>openBook(0),400);dlg.addEventListener('close',()=>renderXA());
 function openBook(step=0){st.step=step;render();if(!dlg.open)dlg.showModal()}
 document.addEventListener('click',e=>{
  const bk=e.target.closest('[data-book]');if(bk){openBook(0)}

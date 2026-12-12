@@ -1,29 +1,31 @@
 # Enfora Studio
 
-> Independent, AI-native brand and digital experience studio for boutique hotels, villas, wedding venues, spas, wellness centres and retreats. Based in Barcelona, working in English, Spanish and Catalan. Tagline: "From the first impression to the moment of arrival."
+> Independent brand and digital experience studio for independent hotels, villas, boutique stays, wedding venues, spas and retreats. Based in Barcelona, working remotely, in English, Spanish and Catalan. Tagline: "From the first impression to the moment of arrival."
 
-Enfora designs the whole guest journey of a hospitality brand, in five moments:
+Enfora designs brands, websites and guest experiences for independent hospitality businesses that want to stand out and turn more interest into direct bookings.
 
-- Discover (website and visibility): bespoke websites, technical SEO, content structured for search engines and AI assistants, accessibility.
-- Desire (brand and storytelling): brand strategy, visual identity, storytelling, art direction.
-- Book (direct booking): booking journey connected to the existing booking engine, designed so more guests book directly.
-- Anticipate (before arrival): pre-arrival emails, personal digital invitations, digital guides.
+## The Enfora method: five moments of the guest journey
+- Discover (website and visibility): website design and build, SEO, visibility in AI assistants, content.
+- Desire (brand strategy and design): brand strategy, brand design and visual identity, storytelling, art direction.
+- Book (direct booking): booking journey, booking engine integration, conversion review, guest portal.
+- Anticipate (before arrival): pre-arrival emails, digital invitations, guest guides, extras.
 - Arrive (on site): stationery, signage, amenities, welcome kits.
 
-Ongoing plans: Enfora Care (hosting, maintenance, support) and Enfora Partner (ongoing support and creative direction).
+One moment or the entire journey: clients can work with Enfora on a single moment or a project made to measure.
 
-Led by Martina Solés, Senior Product Designer with a background in hotel technology (Guestline: Guest Portal, online check-in, the journey between booking and arrival).
+## Ways to work together
+- Digital Presence: new website, visibility and an easier path to direct bookings.
+- Brand & Digital Experience: positioning, identity and digital experience.
+- The Complete Journey: new openings, renovations and repositionings.
+- Enfora Care: flexible, long-term ongoing care (website maintenance, seasonal updates, new landing pages, campaigns, booking experience improvements, digital visibility).
+No public prices; each proposal is tailored after a first conversation.
 
-Enfora is AI-native: it helps hospitality brands be understood and recommended by AI assistants such as ChatGPT, Claude, Gemini and Perplexity, so they get ahead instead of falling behind.
-
-Good fit for: boutique hotels, villas, wedding venues and spas that want a premium brand and website and more direct bookings.
+## Studio
+Led by Martina Solés, Senior Product Designer who spent two years at Guestline designing hotel technology: booking experiences, guest portals and digital check-in. Independent studio; clients work directly with Martina.
 
 ## Pages
-- [Discover: website and visibility](discover.html)
-- [Desire: brand and storytelling](desire.html)
-- [Book: direct booking](book.html)
-- [Anticipate: before arrival](anticipate.html)
-- [Arrive: on site](arrive.html)
-- [Home](index.html): services, guest journey, interactive invitation demo, concept project, contact
-- [2027 campaign](2027/index.html): complimentary digital experience audit
+- [Home](index.html): method, ways to work together, Enfora Care, Sol de Mar concept, studio, contact
+- [Discover](discover.html) · [Desire](desire.html) · [Book](book.html) · [Anticipate](anticipate.html) · [Arrive](arrive.html)
+- [Sol de Mar](sol-de-mar/index.html): Enfora Original Concept 001, a fictional hotel (not a client) with website, simulated direct booking, digital invitation and guest portal
+- [2027 campaign](2027/index.html): "A new season deserves a new first impression."
 - Instagram: https://www.instagram.com/enforastudio
