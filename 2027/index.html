@@ -117,14 +117,23 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 .panel .n{position:absolute;bottom:var(--s4);right:var(--pad);z-index:1;font:400 13px var(--sans);letter-spacing:.2em;opacity:.8}
 @media(max-width:760px){.panel .in{grid-template-columns:1fr;gap:var(--s3)}}
 .rm .panel{position:relative}
+#five{--hd:72px;--tb:52px;background:#1d0d10}
+#five .panel{top:calc(var(--hd) + var(--i)*var(--tb));height:calc(100vh - var(--hd) - var(--i)*var(--tb));min-height:0}
+#five .panel .in{padding-top:calc(var(--tb) + var(--s5))}
+.tab{position:absolute;left:0;right:0;top:0;height:var(--tb);z-index:3;display:flex;align-items:center;gap:var(--s3);padding:0 var(--pad);background:rgba(29,13,16,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:0;border-top:1px solid rgba(245,233,218,.14);color:var(--cream);font:italic 400 24px/1 var(--serif);text-align:left;cursor:pointer}
+.tab .tn{font:400 11px var(--sans);font-style:normal;letter-spacing:.2em;color:var(--blush);min-width:28px}
+.tab:hover{background:rgba(74,20,34,.92)}
+@media(max-width:760px){#five{--hd:64px;--tb:46px}.tab{font-size:21px}#five .panel h3{font-size:clamp(56px,16vw,96px)}}
+.rm #five .panel{top:auto;height:auto;min-height:100vh}
+
 </style>
 <section aria-label="Five moments" id="five">
  <div class="five-in"><div class="lbl" data-k="fl">What we do</div><h2 data-k="fh">From the first impression <em>to the moment of arrival.</em></h2><p data-k="fp">Five moments where a guest decides how they feel about a place. We design all of them, so they tell one story.</p></div>
- <div class="panel"><img src="../img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"><span class="n">I / V</span><div class="in"><h3 data-k="s1">Discover</h3><div><div class="lbl" data-k="s1l">Website &amp; visibility</div><p data-k="s1p">Be found and be understood, by guests, by search engines and by AI assistants.</p></div></div></div>
- <div class="panel"><img src="../img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"><span class="n">II / V</span><div class="in"><h3 data-k="s2">Desire</h3><div><div class="lbl" data-k="s2l">Brand &amp; storytelling</div><p data-k="s2p">An identity that makes the place feel as singular online as it is in person.</p></div></div></div>
- <div class="panel"><img src="../img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"><span class="n">III / V</span><div class="in"><h3 data-k="s3">Book</h3><div><div class="lbl" data-k="s3l">Direct booking</div><p data-k="s3p">A booking journey that keeps the spell unbroken, and keeps more bookings with you.</p></div></div></div>
- <div class="panel"><img src="../img/bench-sea.jpg" alt="Cream envelopes sealed with burgundy wax" loading="lazy"><span class="n">IV / V</span><div class="in"><h3 data-k="s4">Anticipate</h3><div><div class="lbl" data-k="s4l">Before arrival</div><p data-k="s4p">Invitations, emails and guides that turn the wait into part of the stay.</p></div></div></div>
- <div class="panel"><img src="../img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"><span class="n">V / V</span><div class="in"><h3 data-k="s5">Arrive</h3><div><div class="lbl" data-k="s5l">On site</div><p data-k="s5p">Stationery, signage and amenities that close the circle in the room.</p></div></div></div>
+ <div class="panel" style="--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><img src="../img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"><span class="n">I / V</span><div class="in"><h3 data-k="s1">Discover</h3><div><div class="lbl" data-k="s1l">Website &amp; visibility</div><p data-k="s1p">Be found and be understood, by guests, by search engines and by AI assistants.</p></div></div></div>
+ <div class="panel" style="--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><img src="../img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"><span class="n">II / V</span><div class="in"><h3 data-k="s2">Desire</h3><div><div class="lbl" data-k="s2l">Brand &amp; storytelling</div><p data-k="s2p">An identity that makes the place feel as singular online as it is in person.</p></div></div></div>
+ <div class="panel" style="--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><img src="../img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"><span class="n">III / V</span><div class="in"><h3 data-k="s3">Book</h3><div><div class="lbl" data-k="s3l">Direct booking</div><p data-k="s3p">A booking journey that keeps the spell unbroken, and keeps more bookings with you.</p></div></div></div>
+ <div class="panel" style="--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><img src="../img/bench-sea.jpg" alt="Cream envelopes sealed with burgundy wax" loading="lazy"><span class="n">IV / V</span><div class="in"><h3 data-k="s4">Anticipate</h3><div><div class="lbl" data-k="s4l">Before arrival</div><p data-k="s4p">Invitations, emails and guides that turn the wait into part of the stay.</p></div></div></div>
+ <div class="panel" style="--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><img src="../img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"><span class="n">V / V</span><div class="in"><h3 data-k="s5">Arrive</h3><div><div class="lbl" data-k="s5l">On site</div><p data-k="s5p">Stationery, signage and amenities that close the circle in the room.</p></div></div></div>
 </section>
 
 <!-- 4. PROOF -->
@@ -245,7 +254,7 @@ function frame(){
  if(!RM){const r2=twice.getBoundingClientRect(),t2=Math.max(1,twice.offsetHeight-vh);const q=clamp(-r2.top/t2);const i=Math.min(2,Math.floor(q*3));
   if(i!==last){last=i;txs.forEach((x,k)=>x.classList.toggle('on',k===i));figs.forEach((x,k)=>x.classList.toggle('on',k===i));pr.forEach((x,k)=>x.classList.toggle('on',k<=i))}}
  // header colour over dark areas
- const darkDoor=e>.5&&r.bottom>60;const five=document.getElementById('five').getBoundingClientRect();const inPanels=five.top+innerHeight*0<60&&five.bottom>60&&document.querySelector('.panel').getBoundingClientRect().top<60;
+ const darkDoor=e>.5&&r.bottom>60;const five=document.getElementById('five').getBoundingClientRect();const inPanels=five.top+innerHeight*0<60&&five.bottom>60&&document.querySelector('.panel').getBoundingClientRect().top<130;
  const au=document.getElementById('audit').getBoundingClientRect();const inAudit=au.top<60&&au.bottom>60;
  top.classList.toggle('dark',darkDoor||inPanels||inAudit);
 }
@@ -257,5 +266,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
  f.querySelector('button').hidden=true;document.getElementById('thanks').hidden=false;document.getElementById('thanks').focus?.()});
 }
 </script>
+<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>x.style.position='relative');const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>x.style.position='');scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
 </body>
 </html>
