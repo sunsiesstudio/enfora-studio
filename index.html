@@ -207,6 +207,8 @@ footer .lang{color:var(--cream);margin-left:-8px}
  #five .panel .gl{font-size:20px;margin-bottom:var(--s2)}
  #five .panel p{font-size:13px}}
 #five .tab>span{opacity:0;transition:opacity .4s}#five .panel.past .tab>span{opacity:1}#five .panel:not(.past) .tab{pointer-events:none}.rm #five .panel{top:auto;height:auto;min-height:100vh}
+#five .cap{height:calc(100vh - var(--hd) - 5*var(--tb))}#five~.inv{margin-top:calc(-100vh + 340px)!important}@media(max-width:860px){#five~.inv{margin-top:calc(-100vh + 300px)!important}}.rm #five~.inv{margin-top:0!important}.rm #five .cap{display:none}
+
 
 </style>
 <section aria-label="Services" id="five">
@@ -215,6 +217,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
  <div class="panel lt" style="--bg:#EFB7AE;--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh tall"><img src="img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
  <div class="panel dk" style="--bg:#681E30;--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="img/bench-sea.jpg" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
  <div class="panel lt" style="--bg:#EEE9A8;--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
+ <div class="cap" aria-hidden="true"></div>
 </section>
 
 <!-- 5. INVITATION DEMO -->
@@ -427,6 +430,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
 </script>
 <script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('.panel').forEach(p=>io.observe(p))})()</script>
 <script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
-<script>(()=>{const ps=[...document.querySelectorAll('#five .panel')];if(!ps.length)return;const upd=()=>ps.forEach((p,i)=>{const n=ps[i+1];p.classList.toggle('past',!!n&&n.getBoundingClientRect().top<p.getBoundingClientRect().top+p.offsetHeight*.55)});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
+<script>(()=>{const ps=[...document.querySelectorAll('#five .panel')];if(!ps.length)return;const upd=()=>ps.forEach((p,i)=>{const n=ps[i+1]||p.parentElement.querySelector('.cap');p.classList.toggle('past',!!n&&n.getBoundingClientRect().top<p.getBoundingClientRect().top+p.offsetHeight*.55)});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
 </body>
 </html>
