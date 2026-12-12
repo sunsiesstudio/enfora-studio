@@ -134,6 +134,11 @@ html,body{overflow:hidden!important;height:100%!important}
 .hint.gone{opacity:0;pointer-events:none;animation:none}
 html:not(.opened) .pgr,html:not(.opened) .hint{display:none}
 @keyframes hn{50%{transform:translateX(6px)}}
+
+.etap.btn{animation:none;opacity:1;background:var(--paper);color:var(--wine);padding:13px 26px;border-radius:999px;font-size:11px;letter-spacing:.24em;text-shadow:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+.etap{font-size:11px!important;padding:8px 0}
+#pages>.pg .in>*{opacity:1;transform:none}
+#pages>.pg:not(.on) .in>*{opacity:.001;transform:translateY(10px)}
 </style></head><body>
 <div class="env" id="env" role="button" tabindex="0" aria-label="Open the invitation"><div class="eto" id="eto"></div><div class="eb"><div class="ecard" id="ecard"></div><div class="eflap"></div><div class="eseal" id="eseal"></div></div><div class="etap" id="etap"></div></div>
 <div class="st" id="st">
@@ -210,14 +215,13 @@ function mark(k){const P=P_();cur=k;P[k]&&P[k].classList.add('on');
  [...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===k));$('pv').disabled=k===0;$('nx').disabled=k===P.length-1;if(k>0)$('hint').classList.add('gone')}
 function show(){if(!opened)return;const P=P_();if(io)io.disconnect();
  $('dots').innerHTML=P.map(()=>'<i></i>').join('');$('hint').textContent=({en:'Swipe',es:'Desliza',ca:'Llisca'})[lang]+' →';
- io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)mark(P.indexOf(e.target))}),{root:$('pages'),threshold:.6});
- P.forEach(p=>io.observe(p));mark(cur)}
+ const pg=$('pages');pg.onscroll=()=>{const k=Math.round(pg.scrollLeft/Math.max(1,pg.clientWidth));if(k!==cur)mark(k)};mark(Math.round(pg.scrollLeft/Math.max(1,pg.clientWidth)))}
 $('pv').onclick=e=>{e.stopPropagation();go2(cur-1)};$('nx').onclick=e=>{e.stopPropagation();go2(cur+1)};
 addEventListener('keydown',e=>{if(!opened)return;if(e.key==='ArrowRight')go2(cur+1);if(e.key==='ArrowLeft')go2(cur-1)});
 function stop(){}
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)auto=false;
 const envEl=document.getElementById('env');{const sv=document.querySelector('.wm svg');if(sv)document.getElementById('eseal').appendChild(sv.cloneNode(true))}
-let stage=0;function openEnv(){if(stage===0){stage=1;envEl.classList.add('open');$('etap').style.opacity=0;setTimeout(()=>{$('etap').textContent=({en:'Tap to enter',es:'Toca para entrar',ca:'Toca per entrar'})[lang];$('etap').style.opacity=''},1800);return}
+let stage=0;function openEnv(){if(stage===0){stage=1;envEl.classList.add('open');$('etap').style.opacity=0;setTimeout(()=>{$('etap').textContent=({en:'Enter',es:'Entrar',ca:'Entrar'})[lang]+' →';$('etap').classList.add('btn');$('etap').style.opacity=''},1800);return}
  if(stage===1){stage=2;opened=true;envEl.classList.add('gone');document.documentElement.classList.add('opened');show()}}
 envEl.addEventListener('click',openEnv);envEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnv()}});
 function go(){lang=(Q&&Q.l)||({'#es':'es','#ca':'ca'})[location.hash]||'en';document.documentElement.lang=lang;build()}
