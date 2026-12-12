@@ -245,6 +245,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
 <style>
 .split{display:block;background:var(--butter)}.split>.side{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto}
 @media(min-width:900px){.st-side{display:grid!important;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:var(--s7);align-content:start}.st-side>*:not(.me){grid-column:2}.st-side .me{grid-column:1;grid-row:1/span 5;width:100%;margin:0}}
+@media(max-width:899px){.st-side .me{order:3;margin:var(--s5) 0 0}.st-side .aq{order:4}}
 .aq{margin:var(--s5) 0 0;padding:0 0 0 var(--s3);border-left:2px solid var(--wine);max-width:44ch}.aq p{font:italic 400 clamp(24px,2.4vw,32px)/1.25 var(--serif);color:var(--wine);margin:0}.aq p em{font-style:normal}.aq small{display:block;margin-top:var(--s2);font-size:12.5px;line-height:1.6;color:#5b5230}
 .split>.side{position:relative;display:flex;flex-direction:column;padding:var(--sec) var(--pad) var(--s7)}
 @media(max-width:900px){.split{grid-template-columns:1fr}}

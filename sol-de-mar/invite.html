@@ -139,6 +139,14 @@ html:not(.opened) .pgr,html:not(.opened) .hint{display:none}
 .etap{font-size:11px!important;padding:8px 0}
 #pages>.pg .in>*{opacity:1;transform:none}
 #pages>.pg:not(.on) .in>*{opacity:.001;transform:translateY(10px)}
+
+/* story look */
+.bars{display:flex!important;top:46px!important;z-index:6!important}
+.top{top:62px!important}
+.pgr,.hint{display:none!important}
+#pages>.pg.pp:not(.pn){padding-top:112px}
+html:not(.opened) .bars{display:none!important}
+.bars.dk i{background:rgba(122,28,36,.18)}
 </style></head><body>
 <div class="env" id="env" role="button" tabindex="0" aria-label="Open the invitation"><div class="eto" id="eto"></div><div class="eb"><div class="ecard" id="ecard"></div><div class="eflap"></div><div class="eseal" id="eseal"></div></div><div class="etap" id="etap"></div></div>
 <div class="st" id="st">
@@ -210,12 +218,15 @@ let cdT=null;function tickCd(){clearInterval(cdT);const run=()=>{const el=docume
 let io=null,cur=0;
 function P_(){return [...$('pages').children]}
 function go2(k){const P=P_();k=Math.max(0,Math.min(P.length-1,k));$('pages').scrollTo({left:k*$('pages').clientWidth,behavior:'smooth'})}
-function mark(k){const P=P_();cur=k;P[k]&&P[k].classList.add('on');
- const dk=P[k]&&P[k].classList.contains('pp')&&!P[k].classList.contains('pn');$('top').classList.toggle('dk',!!dk);$('pgr').classList.toggle('dk',!!dk);
+const DUR=8500;let st2=null;
+function bars(k){const B=[...$('bars').children];B.forEach((b,j)=>{b.className=j<k?'done':'';b.style.removeProperty('--d')});if(!B[k])return;void B[k].offsetWidth;clearTimeout(st2);const last=k===B.length-1;B[k].style.setProperty('--d',DUR+'ms');B[k].className='now';if(!last)st2=setTimeout(()=>go2(k+1),DUR)}
+function mark(k){const P=P_();cur=k;P[k]&&P[k].classList.add('on');bars(k);
+ const dk=P[k]&&P[k].classList.contains('pp')&&!P[k].classList.contains('pn');$('top').classList.toggle('dk',!!dk);$('pgr').classList.toggle('dk',!!dk);$('bars').classList.toggle('dk',!!dk);
  [...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===k));$('pv').disabled=k===0;$('nx').disabled=k===P.length-1;if(k>0)$('hint').classList.add('gone')}
 function show(){if(!opened)return;const P=P_();if(io)io.disconnect();
- $('dots').innerHTML=P.map(()=>'<i></i>').join('');$('hint').textContent=({en:'Swipe',es:'Desliza',ca:'Llisca'})[lang]+' →';
+ $('dots').innerHTML=P.map(()=>'<i></i>').join('');$('bars').innerHTML=P.map(()=>'<i><b></b></i>').join('');cur=-1;$('hint').textContent=({en:'Swipe',es:'Desliza',ca:'Llisca'})[lang]+' →';
  const pg=$('pages');pg.onscroll=()=>{const k=Math.round(pg.scrollLeft/Math.max(1,pg.clientWidth));if(k!==cur)mark(k)};mark(Math.round(pg.scrollLeft/Math.max(1,pg.clientWidth)))}
+$('pages').addEventListener('click',e=>{if(!opened||e.target.closest('button,a'))return;const x=e.clientX/innerWidth;x<.33?go2(cur-1):go2(cur+1)});
 $('pv').onclick=e=>{e.stopPropagation();go2(cur-1)};$('nx').onclick=e=>{e.stopPropagation();go2(cur+1)};
 addEventListener('keydown',e=>{if(!opened)return;if(e.key==='ArrowRight')go2(cur+1);if(e.key==='ArrowLeft')go2(cur-1)});
 function stop(){}
