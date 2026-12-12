@@ -203,9 +203,10 @@ footer .lang{color:var(--cream);margin-left:-8px}
  .tab{font-size:21px}
  #five .panel h3{font-size:clamp(48px,13vw,68px)}
  #five .sh,#five .sh.wide,#five .sh.wide.r43,#five .sh.tall{width:100%;height:auto;flex:1 1 auto;min-height:120px;max-height:none;aspect-ratio:auto}
+ #five .sh.wide{flex:0 0 auto;aspect-ratio:3/2}#five .sh.wide.r43{aspect-ratio:4/3}
  #five .panel .gl{font-size:20px;margin-bottom:var(--s2)}
  #five .panel p{font-size:13px}}
-.rm #five .panel{top:auto;height:auto;min-height:100vh}
+#five .tab>span{opacity:0;transition:opacity .4s}#five .panel.past .tab>span{opacity:1}#five .panel:not(.past) .tab{pointer-events:none}.rm #five .panel{top:auto;height:auto;min-height:100vh}
 
 </style>
 <section aria-label="Services" id="five">
@@ -426,5 +427,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
 </script>
 <script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('.panel').forEach(p=>io.observe(p))})()</script>
 <script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
+<script>(()=>{const ps=[...document.querySelectorAll('#five .panel')];if(!ps.length)return;const upd=()=>ps.forEach((p,i)=>{const n=ps[i+1];p.classList.toggle('past',!!n&&n.getBoundingClientRect().top<p.getBoundingClientRect().top+p.offsetHeight*.55)});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
 </body>
 </html>
