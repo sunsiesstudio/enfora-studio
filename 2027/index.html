@@ -27,7 +27,7 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 
 <style>
 .top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;height:80px;padding:0 var(--pad);color:var(--wine);transition:color .5s}
-.top.dark{color:var(--cream)}
+.top.dark{color:var(--cream)}.top.solid{background:var(--cream);transition:color .5s,background .3s}
 .top img{height:38px;width:auto}
 .top .lg-c{display:none}.top.dark .lg-w{display:none}.top.dark .lg-c{display:block}
 .top .r{display:flex;align-items:center;gap:var(--s3)}
@@ -109,33 +109,58 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 .five-in .lbl{color:var(--taupe);margin-bottom:var(--s2)}
 .five-in h2{font-size:clamp(38px,5vw,74px)}
 .five-in p{margin:var(--s3) auto 0;max-width:46ch;font-size:20px;line-height:1.5}
-.panel{position:sticky;top:0;height:100vh;min-height:560px;overflow:hidden;color:var(--cream);display:flex;align-items:flex-start;box-shadow:0 -30px 60px -30px rgba(0,0,0,.5)}
-.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,8,10,.78),rgba(20,8,10,.35) 38%,rgba(20,8,10,0) 65%)}
-.panel .in{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:calc(80px + var(--s6)) var(--pad) 0;max-width:calc(1200px + 2*var(--pad));display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--s6);align-items:start}
-.panel h3{color:var(--cream);font-size:clamp(72px,12vw,184px);font-style:italic;line-height:.85}
-.panel .lbl{color:var(--blush);margin-bottom:var(--s2)}
-.panel p{margin:0;font-size:clamp(16px,1.4vw,19px);max-width:36ch}
-.panel .n{position:absolute;bottom:var(--s4);right:var(--pad);z-index:1;font:400 13px var(--sans);letter-spacing:.2em;opacity:.8}
-@media(max-width:760px){.panel .in{grid-template-columns:1fr;gap:var(--s3)}}
-.rm .panel{position:relative}
-#five{--hd:72px;--tb:52px;background:#1d0d10}
-#five .panel{top:calc(var(--hd) + var(--i)*var(--tb));height:calc(100vh - var(--hd) - var(--i)*var(--tb));min-height:0}
-#five .panel .in{padding-top:calc(var(--tb) + var(--s5))}
-.tab{position:absolute;left:0;right:0;top:0;height:var(--tb);z-index:3;display:flex;align-items:center;gap:var(--s3);padding:0 var(--pad);background:rgba(29,13,16,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:0;border-top:1px solid rgba(245,233,218,.14);color:var(--cream);font:italic 400 24px/1 var(--serif);text-align:left;cursor:pointer}
-.tab .tn{font:400 11px var(--sans);font-style:normal;letter-spacing:.2em;color:var(--blush);min-width:28px}
-.tab:hover{background:rgba(74,20,34,.92)}
-@media(max-width:760px){#five{--hd:64px;--tb:46px}.tab{font-size:21px}#five .panel h3{font-size:clamp(56px,16vw,96px)}}
+.panel{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;background:var(--bg);color:var(--wine);box-shadow:0 -30px 60px -30px rgba(0,0,0,.35)}
+.panel.dk{color:var(--cream)}
+.pg{height:100%;max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:calc(80px + var(--s5)) var(--pad) var(--s6);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-rows:1fr auto;column-gap:var(--s6);align-items:center}
+.panel h3{grid-column:1/3;grid-row:1;z-index:2;align-self:start;margin-top:4vh;color:inherit;font-size:clamp(76px,12.5vw,200px);font-style:italic;line-height:.85;letter-spacing:-.03em;pointer-events:none}
+.sh{grid-column:2;grid-row:1/3;margin:0;height:min(64vh,640px);aspect-ratio:3/4;overflow:hidden;position:relative}
+.sh img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.panel.in .sh img{transform:none}
+.sh.wide{height:auto;width:min(44vw,640px);aspect-ratio:3/2}.sh.wide.r43{aspect-ratio:4/3;width:min(40vw,560px)}.sh.tall{height:min(62vh,600px);aspect-ratio:1199/1312}
+.ptx{grid-column:3;grid-row:2;align-self:end;max-width:36ch}
+.panel .gl{font:400 clamp(24px,2.2vw,32px)/1.15 var(--serif);margin-bottom:var(--s4);max-width:none}.panel .gl em{color:inherit;opacity:.8}
+.panel .lbl{color:inherit;opacity:.75}
+.panel .pl{color:inherit;margin-top:var(--s3)}
+.panel p{color:inherit;font-size:14px}.panel.dk p{color:rgba(245,233,218,.92)}
+.panel .inc{margin-top:var(--s3);font-size:var(--t-small);opacity:.72}
+.panel .n{position:absolute;left:var(--pad);bottom:var(--s5);font:400 12px var(--sans);letter-spacing:.2em;opacity:.7}
+@media(max-width:860px){.panel{position:relative;height:auto;min-height:0}
+ .pg{display:flex;flex-direction:column;align-items:flex-start;padding:112px var(--pad) var(--s8);gap:var(--s4)}
+ .panel h3{margin:0;font-size:clamp(56px,16vw,84px)}.panel .inc{display:none}
+ .sh,.sh.wide,.sh.wide.r43,.sh.tall{height:auto;width:100%;align-self:stretch;margin:0}.sh.circle{width:100%}
+ .ptx{align-self:stretch}.panel .n{bottom:var(--s4)}}
+.rm .panel{position:relative}.rm .sh img{transform:none}#five{--hd:80px;--tb:52px}
+#five .panel{top:calc(var(--hd) + var(--i)*var(--tb));height:calc(100vh - var(--hd) - var(--i)*var(--tb));min-height:0;box-shadow:0 -1px 0 rgba(0,0,0,.08)}
+#five .pg{padding-top:calc(var(--tb) + var(--s4));padding-bottom:var(--s5)}
+#five .panel h3{margin-top:0}
+#five .sh.wide{width:auto;height:min(calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5)),calc(44vw*2/3))}
+#five .sh.wide.r43{height:min(calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5)),calc(40vw*3/4))}
+#five .sh.tall{height:calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5))}
+.tab{position:absolute;left:0;right:0;top:0;height:var(--tb);z-index:3;display:flex;align-items:center;gap:var(--s3);padding:0 var(--pad);background:var(--bg);border:0;border-top:1px solid rgba(0,0,0,.12);color:inherit;font:italic 400 24px/1 var(--serif);text-align:left;cursor:pointer}
+.panel.dk .tab{border-top-color:rgba(245,233,218,.14)}
+.tab .tn{font:400 11px var(--sans);font-style:normal;letter-spacing:.2em;opacity:.7;min-width:28px}
+#five .panel .n{display:none}
+@media(max-width:860px){#five{--hd:80px;--tb:44px}
+ #five .panel{position:sticky}
+ #five .pg{padding:calc(var(--tb) + var(--s3)) var(--pad) var(--s4);gap:var(--s3);height:100%}
+ .tab{font-size:21px}
+ #five .panel h3{font-size:clamp(48px,13vw,68px)}
+ #five .sh,#five .sh.wide,#five .sh.wide.r43,#five .sh.tall{width:100%;height:auto;flex:1 1 auto;min-height:120px;max-height:none;aspect-ratio:auto}
+ #five .sh.wide{flex:0 0 auto;aspect-ratio:3/2}#five .sh.wide.r43{aspect-ratio:4/3}
+ #five .panel .gl{font-size:20px;margin-bottom:var(--s2)}
+ #five .panel p{font-size:13px}}
 #five .tab>span{opacity:0;transition:opacity .4s}#five .panel.past .tab>span{opacity:1}#five .panel:not(.past) .tab{pointer-events:none}.rm #five .panel{top:auto;height:auto;min-height:100vh}
+#five{background:var(--cream)}
+.link{display:inline-flex;align-items:center;gap:var(--s2);min-height:48px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:inherit}.link::after{content:"";width:32px;height:1px;background:currentColor;transition:width .4s}.link:hover::after{width:48px}
 
 </style>
 <section aria-label="Five moments" id="five">
  <div class="five-in"><div class="lbl" data-k="fl">What we do</div><h2 data-k="fh">From the first impression <em>to the moment of arrival.</em></h2><p data-k="fp">Five moments where a guest decides how they feel about a place. We design all of them, so they tell one story.</p></div>
- <div class="panel" style="--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><img src="../img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"><span class="n">I / V</span><div class="in"><h3 data-k="s1">Discover</h3><div><div class="lbl" data-k="s1l">Website &amp; visibility</div><p data-k="s1p">Be found and be understood, by guests, by search engines and by AI assistants.</p></div></div></div>
- <div class="panel" style="--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><img src="../img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"><span class="n">II / V</span><div class="in"><h3 data-k="s2">Desire</h3><div><div class="lbl" data-k="s2l">Brand &amp; storytelling</div><p data-k="s2p">An identity that makes the place feel as singular online as it is in person.</p></div></div></div>
- <div class="panel" style="--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><img src="../img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"><span class="n">III / V</span><div class="in"><h3 data-k="s3">Book</h3><div><div class="lbl" data-k="s3l">Direct booking</div><p data-k="s3p">A booking journey that keeps the spell unbroken, and keeps more bookings with you.</p></div></div></div>
- <div class="panel" style="--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><img src="../img/bench-sea.jpg" alt="Cream envelopes sealed with burgundy wax" loading="lazy"><span class="n">IV / V</span><div class="in"><h3 data-k="s4">Anticipate</h3><div><div class="lbl" data-k="s4l">Before arrival</div><p data-k="s4p">Invitations, emails and guides that turn the wait into part of the stay.</p></div></div></div>
- <div class="panel" style="--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><img src="../img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"><span class="n">V / V</span><div class="in"><h3 data-k="s5">Arrive</h3><div><div class="lbl" data-k="s5l">On site</div><p data-k="s5p">Stationery, signage and amenities that close the circle in the room.</p></div></div></div>
+ <div class="panel dk" style="--bg:#4A1422;--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><div class="pg"><h3 data-k="s1">Discover</h3><figure class="sh wide"><img src="../img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g1">A guest asks where to stay, <em>and finds you.</em></p><span class="lbl" data-k="s1l">Website &amp; visibility</span><p data-k="s1p">Websites designed and built for each place, structured so guests, search engines and AI assistants understand it.</p><a class="link pl" href="../discover.html" data-k="sx1">More about Discover</a></div></div><span class="n">I / V</span></div>
+ <div class="panel dk" style="--bg:#C4663C;--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><div class="pg"><h3 data-k="s2">Desire</h3><figure class="sh wide"><img src="../img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g2">They see you, <em>and want to be there.</em></p><span class="lbl" data-k="s2l">Brand &amp; storytelling</span><p data-k="s2p">Strategy, identity and art direction that show what makes the place singular.</p><a class="link pl" href="../desire.html" data-k="sx2">More about Desire</a></div></div><span class="n">II / V</span></div>
+ <div class="panel lt" style="--bg:#EFB7AE;--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh tall"><img src="../img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="../book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
+ <div class="panel dk" style="--bg:#681E30;--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="../img/bench-sea.jpg" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="../anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
+ <div class="panel lt" style="--bg:#EEE9A8;--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="../img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="../arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
 </section>
 
 <!-- 4. PROOF -->
@@ -226,6 +251,7 @@ ft:'Enfora Studio · Un estudio independiente de marca y experiencias digitales 
 const els=[...document.querySelectorAll('[data-k]')],EN={};els.forEach(e=>EN[e.dataset.k]??=e.innerHTML);
 Object.assign(ES,{"tw": "Todo lugar extraordinario vive dos veces: <em>una cuando el huésped llega, y otra en la pantalla donde lo encuentra primero.</em>", "twa": "En persona", "twb": "En pantalla", "t0l": "La idea"});
 const CA={"tw": "Tot lloc extraordinari viu dues vegades: <em>una quan l'hoste hi arriba, i una altra a la pantalla on el troba primer.</em>", "twa": "En persona", "twb": "En pantalla", "t0l": "La idea","skip": "Anar a la sol·licitud d'auditoria", "topCta": "Sol·licita la teva auditoria", "h1": "Una nova temporada <em>t'espera.</em>", "o1": "Entra al <em>2027.</em>", "o1p": "Tota temporada comença igual: amb una porta, un llindar i la sensació d'arribar a un lloc nou.", "cue": "Llisca per obrir", "t0l": "El lloc", "t0": "Tot lloc extraordinari <em>viu dues vegades.</em>", "t1l": "En persona", "t1": "Una vegada en la pedra, <em>la llum i el silenci.</em>", "t2l": "En pantalla", "t2": "I una altra en una pantalla, <em>on la majoria d'hostes el coneixen primer.</em>", "fl": "El que fem", "fh": "De la primera impressió <em>fins al moment de l'arribada.</em>", "fp": "Cinc moments en què un hoste decideix què sent per un lloc. Els dissenyem tots, perquè expliquin una sola història.", "s1": "Descobrir", "s1l": "Web i visibilitat", "s1p": "Que et trobin i t'entenguin: els hostes, els cercadors i els assistents d'IA.", "s2": "Desitjar", "s2l": "Marca i relat", "s2p": "Una identitat que fa que el lloc se senti tan singular en pantalla com en persona.", "s3": "Reservar", "s3l": "Reserva directa", "s3p": "Un recorregut de reserva que no trenca l'encant i que manté més reserves amb tu.", "s4": "Anticipar", "s4l": "Abans d'arribar", "s4p": "Invitacions, emails i guies que converteixen l'espera en part de l'estada.", "s5": "Arribar", "s5l": "Al lloc", "s5p": "Papereria, senyalística i amenities que tanquen el cercle a l'habitació.", "pl": "Projecte conceptual", "ph": "Hem construït un hotel <em>perquè el sentis.</em>", "pp": "Sol de Mar és un hotel boutique fictici que hem dissenyat de principi a fi: marca, web, una reserva directa simulada i la invitació que rep cada hoste en reservar. No és un client real.", "pa": "Visita Sol de Mar", "ah": "Fes del 2027 la temporada <em>que els teus hostes recordin.</em>", "ap": "Sol·licita la teva auditoria gratuïta d'experiència digital. Mirem el teu lloc com ho faria un hoste, des de la primera cerca fins al moment de l'arribada, i t'enviem una revisió breu i personal amb el primer que milloraríem.", "al": "<li><span>i</span>Percepció de marca</li><li><span>ii</span>Web i visibilitat</li><li><span>iii</span>Recorregut de reserva directa</li><li><span>iv</span>Comunicació abans de l'arribada</li>", "fN": "Nom", "fE": "Email", "fP": "El teu establiment", "fW": "Web", "fT": "Tipus de lloc", "ty1": "Hotel boutique", "ty2": "Vila o allotjament exclusiu", "ty3": "Espai per a casaments", "ty4": "Spa, wellness o retir", "ty5": "Un altre", "fErr": "Afegeix el teu nom i un email vàlid.", "fS": "Sol·licitar la meva auditoria", "fF": "Sense compromís. Responem personalment en pocs dies laborables.", "fOk": "Gràcies. Aquesta pàgina és una vista prèvia, així que la teva sol·licitud encara no s'ha enviat.", "ft": "Enfora Studio · Un estudi independent de marca i experiències digitals per a llocs extraordinaris.", "fh2": "Visita l'estudi"};
+Object.assign(ES,{"g1": "Un huésped busca dónde alojarse, <em>y te encuentra.</em>", "g2": "Te ve, <em>y quiere estar ahí.</em>", "g3": "Reserva, <em>directamente contigo.</em>", "g4": "Cuenta <em>los días.</em>", "g5": "Llega, <em>y te reconoce.</em>", "s1": "Descubrir", "s1l": "Web y visibilidad", "s1p": "Webs diseñadas y desarrolladas para cada lugar, estructuradas para que huéspedes, buscadores y asistentes de IA las entiendan.", "s2": "Desear", "s2l": "Marca y relato", "s2p": "Estrategia, identidad y dirección de arte que muestran lo que hace singular al lugar.", "s3": "Reservar", "s3l": "Reserva directa", "s3p": "Una experiencia de reserva que mantiene la marca hasta el último clic, conectada a tu motor de reservas.", "s4": "Anticipar", "s4l": "Antes de llegar", "s4p": "Emails, invitaciones personales y guías digitales que convierten una confirmación en ilusión.", "s5": "Llegar", "s5l": "En el lugar", "s5p": "Papelería, señalética y amenities que continúan la misma historia en la habitación.", "sx1": "Más sobre Descubrir", "sx2": "Más sobre Desear", "sx3": "Más sobre Reservar", "sx4": "Más sobre Anticipar", "sx5": "Más sobre Llegar"});Object.assign(CA,{"g1": "Un hoste busca on allotjar-se, <em>i et troba.</em>", "g2": "Et veu, <em>i hi vol ser.</em>", "g3": "Reserva, <em>directament amb tu.</em>", "g4": "Compta <em>els dies.</em>", "g5": "Arriba, <em>i et reconeix.</em>", "s1": "Descobrir", "s1l": "Web i visibilitat", "s1p": "Webs dissenyades i desenvolupades per a cada lloc, estructurades perquè hostes, cercadors i assistents d'IA les entenguin.", "s2": "Desitjar", "s2l": "Marca i relat", "s2p": "Estratègia, identitat i direcció d'art que mostren el que fa singular el lloc.", "s3": "Reservar", "s3l": "Reserva directa", "s3p": "Una experiència de reserva que manté la marca fins a l'últim clic, connectada al teu motor de reserves.", "s4": "Anticipar", "s4l": "Abans d'arribar", "s4p": "Emails, invitacions personals i guies digitals que converteixen una confirmació en il·lusió.", "s5": "Arribar", "s5l": "Al lloc", "s5p": "Papereria, senyalística i amenities que continuen la mateixa història a l'habitació.", "sx1": "Més sobre Descobrir", "sx2": "Més sobre Desitjar", "sx3": "Més sobre Reservar", "sx4": "Més sobre Anticipar", "sx5": "Més sobre Arribar"});
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.title=l==='es'?'Una nueva temporada te espera · Enfora Studio 2027':'A new season awaits · Enfora Studio 2027';
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('enfora-lang',l)}catch(_){}}
@@ -258,7 +284,7 @@ function frame(){
  // header colour over dark areas
  const darkDoor=e>.5&&r.bottom>60;const five=document.getElementById('five').getBoundingClientRect();const inPanels=five.top+innerHeight*0<60&&five.bottom>60&&document.querySelector('.panel').getBoundingClientRect().top<130;
  const au=document.getElementById('audit').getBoundingClientRect();const inAudit=au.top<60&&au.bottom>60;
- top.classList.toggle('dark',darkDoor||inPanels||inAudit);
+ top.classList.toggle('dark',darkDoor||inAudit);top.classList.toggle('solid',inPanels&&!darkDoor);
 }
 let raf=0;const req=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;frame()})};
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);frame();
@@ -270,5 +296,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
 </script>
 <script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
 <script>(()=>{const ps=[...document.querySelectorAll('#five .panel')];if(!ps.length)return;const upd=()=>ps.forEach((p,i)=>{const n=ps[i+1];p.classList.toggle('past',!!n&&n.getBoundingClientRect().top<p.getBoundingClientRect().top+p.offsetHeight*.55)});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
+<script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('#five .panel').forEach(p=>io.observe(p))})()</script>
 </body>
 </html>
