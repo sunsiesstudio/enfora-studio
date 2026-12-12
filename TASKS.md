@@ -99,14 +99,16 @@ Sin correos en frío ni contactos automáticos. Contacto personal y con algo de 
 
 | ID | Tarea | Prio | Estado | Resp. | Depende | Tiempo | Fecha | Hecho cuando |
 |---|---|---|---|---|---|---|---|---|
-| CRM-01 | Crear el CRM en Notion (privado) con los campos acordados y las etapas: oportunidad visual, prospecto cualificado, en conversación, propuesta, cliente, descartado | P1 | Pendiente | Claude | | 1 | 15 dic | Base de datos creada y probada con 1 ficha |
-| CRM-02 | Plantilla de diagnóstico de experiencia digital (los cinco momentos) | P1 | Pendiente | Ambos | | 2 | 18 dic | Plantilla en Notion con 3-4 mejoras concretas por lugar |
+| CRM-01 | Crear el CRM en Notion (privado) con los campos acordados y las etapas: oportunidad visual, prospecto cualificado, en conversación, propuesta, cliente, descartado | P1 | Hecho | Claude | | 1 | 15 dic | Base de datos creada y probada con 1 ficha |
+| CRM-02 | Plantilla de diagnóstico de experiencia digital (los cinco momentos) | P1 | Hecho | Ambos | | 2 | 18 dic | Plantilla en Notion con 3-4 mejoras concretas por lugar |
 | CRM-03 | Investigar 30-40 establecimientos en Costa Brava y Empordà (experiencia física extraordinaria, presencia digital mejorable) | P1 | Pendiente | Ambos | CRM-01 | 6 | 15 ene | 30+ fichas completas en el CRM |
 | CRM-04 | Elegir los 10 mejores prospectos cualificados | P1 | Pendiente | Martina | CRM-03 | 1 | 16 ene | 10 fichas en "prospecto cualificado" |
 | CRM-05 | Análisis personalizados en vídeo (Loom o similar, 3-5 min) | P1 | Pendiente | Martina | CRM-02, CRM-04 | 5 | 6 feb | 10 vídeos grabados y enviados de forma personal |
 | CRM-06 | Conversaciones comerciales | P1 | Pendiente | Martina | CRM-05 | continuo | 12 mar | 15 conversaciones registradas en el CRM |
 | CRM-07 | Propuestas a quien tenga interés real | P1 | Pendiente | Ambos | NEG-03, CRM-06 | continuo | 12 mar | Propuestas enviadas y registradas |
 | CRM-08 | Ampliar a Baleares | P3 | Futuro | Ambos | CRM-03 | | | Tras validar en Costa Brava y Empordà |
+| CRM-09 | Plantilla de propuesta comercial (página privada + PDF) | P1 | Hecho | Claude | | 2 | 12 dic | Plantilla con ejemplo Sol de Mar, fuera del repo público |
+| CRM-10 | Área de cliente propia (client.enforastudio.com): estado del proyecto, facturas, mensajes | P3 | Futuro | Ambos | 20 lugares contactados, dominio | | | No empezar hasta haber contactado al menos a 20 clientes potenciales. Construirlo con un cliente real |
 
 ## 7. Redes
 
