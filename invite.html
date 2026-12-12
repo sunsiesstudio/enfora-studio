@@ -58,16 +58,16 @@ p{margin:0 0 10px;max-width:30ch}
 .pg button,.pg a{position:relative;z-index:4}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.pg .in>*{opacity:1;transform:none}}
 
-.env{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,rgba(28,14,12,.5),rgba(28,14,12,.3) 40%,rgba(28,14,12,.78) 70%),url(img/wedding-sunset.jpg) center/cover #3a1e1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:var(--paper);cursor:pointer;transition:opacity .8s ease 1.1s,visibility 0s 1.9s;-webkit-tap-highlight-color:transparent}
-.env.open{opacity:0;visibility:hidden}
+.env{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,rgba(28,14,12,.5),rgba(28,14,12,.3) 40%,rgba(28,14,12,.78) 70%),url(img/wedding-sunset.jpg) center/cover #3a1e1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:var(--paper);cursor:pointer;transition:opacity 1s ease,visibility 0s 1s;-webkit-tap-highlight-color:transparent}
+.env.gone{opacity:0;visibility:hidden}
 .eto{text-shadow:0 2px 18px rgba(0,0,0,.45);font:italic 300 28px/1.2 var(--cg);text-align:center;padding:0 24px}
-.etap{text-shadow:0 1px 10px rgba(0,0,0,.6);font:500 10px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;animation:ep 2.2s ease-in-out infinite}
+.etap{transition:opacity .5s;text-shadow:0 1px 10px rgba(0,0,0,.6);font:500 10px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;animation:ep 2.2s ease-in-out infinite}
 @keyframes ep{50%{opacity:.4}}
 .eb{position:relative;width:min(76vw,300px);aspect-ratio:3/2;background:#EFE5D3;perspective:900px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
 .eb::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(to top right,#E8DCC6 50%,transparent 50.4%) left/50.2% 100% no-repeat,linear-gradient(to top left,#E8DCC6 50%,transparent 50.4%) right/50.2% 100% no-repeat}
-.ecard{position:absolute;left:7%;right:7%;top:8%;bottom:6%;z-index:2;background:var(--paper);display:grid;place-items:center;font:italic 300 18px var(--cg);color:var(--wine);transition:transform 1s cubic-bezier(.2,.7,.2,1) .45s}
+.ecard{position:absolute;left:7%;right:7%;top:8%;bottom:6%;z-index:2;background:var(--paper);display:grid;place-items:center;font:italic 300 18px var(--cg);color:var(--wine);transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .8s,opacity .3s .7s}
 .env.open .ecard{transform:translateY(-62%)}.env:not(.open) .ecard{opacity:0}
-.eflap{position:absolute;left:0;right:0;top:0;height:60%;z-index:4;background:#E0D0B5;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .7s ease,z-index 0s .35s}
+.eflap{position:absolute;left:0;right:0;top:0;height:60%;z-index:4;background:#E0D0B5;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform 1s ease,z-index 0s .5s}
 .env.open .eflap{transform:rotateX(180deg);z-index:1}
 .eseal{position:absolute;left:50%;top:60%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;z-index:5;background:radial-gradient(circle at 35% 30%,#9a2c35,#6a141c);box-shadow:0 0 0 4px rgba(122,28,36,.28),0 8px 14px rgba(0,0,0,.35);display:grid;place-items:center;color:#EBC9B6;transition:transform .4s ease,opacity .4s ease}
 .eseal svg{width:32px;height:32px;fill:currentColor}
@@ -105,6 +105,15 @@ html:not(.opened),html:not(.opened) body{overflow:hidden!important;height:100%!i
 .ecard i{font:500 7.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-style:normal}
 .ecard em{font:italic 300 19px/1.1 var(--cg);color:var(--sea)}
 .ecard small{font:500 8px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-top:4px}
+
+.pg{overflow:hidden}html,body{overflow-x:hidden!important;max-width:100%}
+/* note as notepaper */
+.pg.pn{min-height:100vh;min-height:100svh;padding:72px 22px 48px!important;justify-content:center}
+.pn .nimg{position:absolute!important;inset:0;margin:0!important;height:auto!important;z-index:0}
+.pn .nimg::after{content:"";position:absolute;inset:0;background:rgba(40,22,16,.28)}
+.pn>.bt{position:relative;z-index:1;margin:0!important;background:#FBF6EC;background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(36,71,90,.13) 31px 32px);background-position:0 54px;padding:26px 22px 22px 30px;box-shadow:0 24px 50px -18px rgba(0,0,0,.55),0 2px 0 rgba(0,0,0,.04);transform:rotate(-1.4deg);border-left:1px solid rgba(122,28,36,.25)}
+.pn>.bt::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:22px;margin-left:-35px;background:rgba(236,224,200,.85);transform:rotate(2deg);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.pn .it{font-size:20px;line-height:32px;margin:0}.pn .k{margin-bottom:22px}.pn .sig{line-height:1.2;margin-top:12px}
 </style></head><body>
 <div class="env" id="env" role="button" tabindex="0" aria-label="Open the invitation"><div class="eto" id="eto"></div><div class="eb"><div class="ecard" id="ecard"></div><div class="eflap"></div><div class="eseal" id="eseal"></div></div><div class="etap" id="etap"></div></div>
 <div class="st" id="st">
@@ -178,7 +187,8 @@ function show(){if(!opened)return;const P=[...$('pages').children];if(io)io.disc
 function stop(){}
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)auto=false;
 const envEl=document.getElementById('env');{const sv=document.querySelector('.wm svg');if(sv)document.getElementById('eseal').appendChild(sv.cloneNode(true))}
-function openEnv(){if(opened)return;opened=true;envEl.classList.add('open');setTimeout(()=>{document.documentElement.classList.add('opened');show()},1300)}
+let stage=0;function openEnv(){if(stage===0){stage=1;envEl.classList.add('open');$('etap').style.opacity=0;setTimeout(()=>{$('etap').textContent=({en:'Tap to enter',es:'Toca para entrar',ca:'Toca per entrar'})[lang];$('etap').style.opacity=''},1800);return}
+ if(stage===1){stage=2;opened=true;envEl.classList.add('gone');document.documentElement.classList.add('opened');show()}}
 envEl.addEventListener('click',openEnv);envEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnv()}});
 function go(){lang=(Q&&Q.l)||({'#es':'es','#ca':'ca'})[location.hash]||'en';document.documentElement.lang=lang;build()}
 addEventListener('hashchange',go);go();
