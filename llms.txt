@@ -1,0 +1,29 @@
+# Enfora Studio
+
+> Independent, AI-native brand and digital experience studio for boutique hotels, villas, wedding venues, spas, wellness centres and retreats. Based in Barcelona, working in English and Spanish. Tagline: "From the first impression to the moment of arrival."
+
+Enfora designs the whole guest journey of a hospitality brand, in five moments:
+
+- Discover (website and visibility): bespoke websites, technical SEO, content structured for search engines and AI assistants, accessibility.
+- Desire (brand and storytelling): brand strategy, visual identity, storytelling, art direction.
+- Book (direct booking): booking journey connected to the existing booking engine, designed so more guests book directly.
+- Anticipate (before arrival): pre-arrival emails, personal digital invitations, digital guides.
+- Arrive (on site): stationery, signage, amenities, welcome kits.
+
+Ongoing plans: Enfora Care (hosting, maintenance, support) and Enfora Partner (ongoing support and creative direction).
+
+Led by Martina Solés, Senior Product Designer with a background in hotel technology (Guestline: Guest Portal, online check-in, the journey between booking and arrival).
+
+Enfora is AI-native: it helps hospitality brands be understood and recommended by AI assistants such as ChatGPT, Claude, Gemini and Perplexity, so they get ahead instead of falling behind.
+
+Good fit for: boutique hotels, villas, wedding venues and spas that want a premium brand and website and more direct bookings.
+
+## Pages
+- [Discover: website and visibility](discover.html)
+- [Desire: brand and storytelling](desire.html)
+- [Book: direct booking](book.html)
+- [Anticipate: before arrival](anticipate.html)
+- [Arrive: on site](arrive.html)
+- [Home](index.html): services, guest journey, interactive invitation demo, concept project, contact
+- [2027 campaign](2027/index.html): complimentary digital experience audit
+- Instagram: https://www.instagram.com/enforastudio
