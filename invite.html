@@ -79,7 +79,13 @@ es:{to:'Para Laura y Marc',hi:'Laura y Marc,<br><em>el mar os espera.</em>',days
  suiteK:'Vuestra suite',suite:'Suite de los Arcos',suiteP:'Vistas al mar, terraza propia y desayuno hasta las 11:30.',
  daysK:'Vuestros días',dd:[['Día 1','Llegada a partir de las 15:00. Cava en la terraza mientras subimos las maletas.','<b>19:00</b> · Ritual de spa para dos'],['Día 2','Una mañana lenta y un baño en la cala.',''],['Día 3','Desayuno hasta las 11:30 y salida cuando estéis listos.','']],
  moreK:'Hacedlo vuestro',more:[['sail','Velero al atardecer para dos','18:30 · 180 €'],['dinner-sunset','Cena bajo los pinos','21:00 · 160 €']],add:'Añadir',added:'Solicitado',
- endK:'Cómo llegar',endH:'Hasta <em>muy pronto.</em>',endP:'A noventa minutos de Barcelona. Podemos enviaros un coche.',cal:'Añadir al calendario',calOk:'Guardado solo en esta vista previa.'}};
+ endK:'Cómo llegar',endH:'Hasta <em>muy pronto.</em>',endP:'A noventa minutos de Barcelona. Podemos enviaros un coche.',cal:'Añadir al calendario',calOk:'Guardado solo en esta vista previa.'},
+ca:{to:'Per a la Laura i en Marc',hi:'Laura i Marc,<br><em>el mar us espera.</em>',days:'dies per arribar',arr:'Arribada',dep:'Sortida',
+ noteK:'Una nota de la casa',note:["Us hem guardat la Suite dels Arcs, la primera on arriba la llum.","El lli està planxat i la cala tranquil·la en aquesta època. Aquí teniu tot el que necessiteu per a aquells dies."],host:'Clara Puig, la vostra amfitriona',
+ suiteK:'La vostra suite',suite:'Suite dels Arcs',suiteP:'Vistes al mar, terrassa pròpia i esmorzar fins a les 11:30.',
+ daysK:'Els vostres dies',dd:[['Dia 1',"Arribada a partir de les 15:00. Cava a la terrassa mentre us pugem les maletes.",'<b>19:00</b> · Ritual de spa per a dos'],['Dia 2','Un matí lent i un bany a la cala.',''],['Dia 3',"Esmorzar fins a les 11:30 i sortida quan estigueu a punt.",'']],
+ moreK:'Feu-lo vostre',more:[['sail','Veler a la posta de sol per a dos','18:30 · 180 €'],['dinner-sunset','Sopar sota els pins','21:00 · 160 €']],add:'Afegir',added:'Sol·licitat',
+ endK:'Com arribar-hi',endH:'Fins <em>ben aviat.</em>',endP:'A noranta minuts de Barcelona. Us podem enviar un cotxe.',cal:'Afegir al calendari',calOk:'Desat només en aquesta vista prèvia.'}};
 const D=[5200,5200,4600,5200,5600,6000,6500];
 let lang='en',i=0,timer=null,auto=true;
 const Q=(()=>{try{return JSON.parse(new URLSearchParams(location.search).get('d')||'null')}catch(e){return null}})();
@@ -89,11 +95,11 @@ if(Q&&Q.in&&Q.out){arr=pd(Q.in);dep=pd(Q.out)}
 const today=new Date();today.setHours(0,0,0,0);const left=Math.max(0,Math.round((arr-today)/864e5));
 const nights=Math.max(1,Math.round((dep-arr)/864e5));
 function build(){
- const t={...T[lang]},es=lang==='es',L=es?'es-ES':'en-GB',f=d=>d.toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'});
+ const t={...T[lang]},es=lang!=='en',L=lang==='ca'?'ca-ES':es?'es-ES':'en-GB',f=d=>d.toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'});
  let suiteImg='suite-arches',more=t.more.map(([a,b,c])=>[a,b,c]);
  const nDays=Math.min(nights,3)+1;
- let dd=Array.from({length:nDays},(_,k)=>{const src=k===0?t.dd[0]:(k===nDays-1?t.dd[2]:t.dd[1]);return [(es?'Día ':'Day ')+(k+1),src[1],k===0&&!Q?src[2]:'']});
- if(Q){const n=Q.n||'Laura';t.to=(es?'Para ':'For ')+n;t.hi=n+',<br><em>'+(es?'el mar os espera.':'the sea is waiting.')+'</em>';
+ let dd=Array.from({length:nDays},(_,k)=>{const src=k===0?t.dd[0]:(k===nDays-1?t.dd[2]:t.dd[1]);return [({en:'Day ',es:'Día ',ca:'Dia '})[lang]+(k+1),src[1],k===0&&!Q?src[2]:'']});
+ if(Q){const n=Q.n||'Laura';t.to=({en:'For ',es:'Para ',ca:'Per a '})[lang]+n;t.hi=n+',<br><em>'+({en:'the sea is waiting.',es:'el mar os espera.',ca:'el mar us espera.'})[lang]+'</em>';
   if(Q.s)t.suite=Q.s;if(Q.sd)t.suiteP=Q.sd;if(Q.si)suiteImg=Q.si;if(Q.more)more=Q.more;
   (Q.xs||[]).forEach((x,k)=>{const d=nDays>2?1:0;dd[d][2]+=(dd[d][2]?'<br>':'')+'<b>'+x[1]+'</b> · '+x[0]});}
  const pages=[
@@ -123,7 +129,7 @@ function stop(){auto=false;clearTimeout(timer);const B=[...$('bars').children];i
 $('next').onclick=()=>{stop();show(i+1)};$('prev').onclick=()=>{stop();show(i-1)};
 addEventListener('keydown',e=>{if(e.key==='ArrowRight'){stop();show(i+1)}if(e.key==='ArrowLeft'){stop();show(i-1)}});
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)auto=false;
-function go(){lang=(Q&&Q.l)||(location.hash==='#es'?'es':'en');document.documentElement.lang=lang;build()}
+function go(){lang=(Q&&Q.l)||({'#es':'es','#ca':'ca'})[location.hash]||'en';document.documentElement.lang=lang;build()}
 addEventListener('hashchange',go);go();
 }
 </script></body></html>
