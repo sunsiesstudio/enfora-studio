@@ -10,3 +10,11 @@ Website of Enfora Studio, an independent brand and digital experience studio for
 - `llms.txt`, `robots.txt`: readable by AI assistants
 
 Static site, no build step. Works on GitHub Pages.
+
+## Planificación
+
+- [TASKS.md](TASKS.md): tareas, estado y responsables
+- [ROADMAP.md](ROADMAP.md): sprints de los primeros 90 días
+- [DECISIONS.md](DECISIONS.md): decisiones ya tomadas
+
+Los documentos internos (precios, business plan, CRM) están en Notion, no en este repo.

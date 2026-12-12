@@ -1,0 +1,39 @@
+# Enfora Studio · Decisiones
+
+Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, márgenes, colaboraciones privadas) está en Notion.
+
+## Posicionamiento y servicios
+
+- **12 dic 2026** · Enfora es "an independent brand and digital experience studio for extraordinary places". Tagline: "From the first impression to the moment of arrival."
+- **12 dic 2026** · Los servicios se organizan en cinco momentos del huésped: Discover, Desire, Book, Anticipate y Arrive, más Enfora Care y Enfora Partner. Sustituyen a Bespoke Websites, Digital Experiences y Website Care, y a los universos STAY, UNWIND y CELEBRATE.
+- **12 dic 2026** · Para quién: hoteles boutique, villas, spas y espacios de boda. Empezamos por Costa Brava y Empordà; Baleares más adelante.
+- **12 dic 2026** · AI-native, pero sin ponerlo de titular: se menciona en Discover y en la visibilidad en asistentes de IA.
+- **12 dic 2026** · La experiencia en el motor de reservas y el Guest Portal de Guestline es la ventaja principal en Book y Anticipate.
+- **12 dic 2026** · Portal del huésped dentro de la web del hotel como parte de Anticipate. Integración con PMS caso por caso. No construimos PMS ni plataforma propia por ahora.
+- **12 dic 2026** · Los precios no aparecen en la web.
+
+## Diseño
+
+- **12 dic 2026** · Tipografía: Instrument Serif para títulos y DM Mono para texto y etiquetas.
+- **12 dic 2026** · Paleta: vino, granate profundo, crema, rosa empolvado, rosa viejo, mantequilla y terracota.
+- **12 dic 2026** · Fotos siempre rectas: sin arcos, círculos ni formas.
+- **12 dic 2026** · Poco texto y mucho aire. Cada servicio se explica a fondo en su propia página.
+- **12 dic 2026** · La invitación es tipo historia (avanza sola y se toca para pasar). Descartado el sobre con sello.
+- **12 dic 2026** · Sin la sección Stay / Unwind / Celebrate en la home: no aporta al cliente.
+- **12 dic 2026** · Web en inglés, castellano y catalán.
+
+## Portfolio
+
+- **12 dic 2026** · Sol de Mar es el proyecto conceptual principal y siempre se identifica como concepto.
+- **12 dic 2026** · Demos de spa y bodas solo después de las primeras reuniones, y en versión de una página.
+
+## Captación
+
+- **12 dic 2026** · Nada de correos en frío ni contactos automáticos. Contacto personal, con un análisis en vídeo como primer gesto.
+- **12 dic 2026** · Instagram 2 posts por semana y LinkedIn 1 por semana desde el perfil personal. Sin Pinterest, TikTok, publicidad ni blog en esta fase.
+- **12 dic 2026** · Objetivo 2027: 30.000 € de facturación. Es un objetivo, no una previsión.
+
+## Técnica
+
+- **12 dic 2026** · Web estática en GitHub Pages (repo `sunsiesstudio/enfora-studio`) hasta tener dominio y clientes.
+- **12 dic 2026** · El repo es público: los documentos internos viven en Notion.
