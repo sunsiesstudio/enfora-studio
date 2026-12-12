@@ -138,7 +138,7 @@ html:not(.opened) .pgr,html:not(.opened) .hint{display:none}
 .etap.btn{animation:none;opacity:1;background:var(--paper);color:var(--wine);padding:13px 26px;border-radius:999px;font-size:11px;letter-spacing:.24em;text-shadow:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
 .etap{font-size:11px!important;padding:8px 0}
 #pages>.pg .in>*{opacity:1;transform:none}
-#pages>.pg:not(.on) .in>*{opacity:.001;transform:translateY(10px)}
+
 
 /* story look */
 .bars{display:flex!important;top:46px!important;z-index:6!important}
@@ -219,7 +219,7 @@ let io=null,cur=0;
 function P_(){return [...$('pages').children]}
 function go2(k){const P=P_();k=Math.max(0,Math.min(P.length-1,k));$('pages').scrollTo({left:k*$('pages').clientWidth,behavior:'smooth'})}
 const DUR=8500;let st2=null;
-function bars(k){const B=[...$('bars').children];B.forEach((b,j)=>{b.className=j<k?'done':'';b.style.removeProperty('--d')});if(!B[k])return;void B[k].offsetWidth;clearTimeout(st2);const last=k===B.length-1;B[k].style.setProperty('--d',DUR+'ms');B[k].className='now';if(!last)st2=setTimeout(()=>go2(k+1),DUR)}
+function bars(k){const B=[...$('bars').children];B.forEach((b,j)=>{b.className=j<=k?'done':'';b.style.removeProperty('--d')})}
 function mark(k){const P=P_();cur=k;P[k]&&P[k].classList.add('on');bars(k);
  const dk=P[k]&&P[k].classList.contains('pp')&&!P[k].classList.contains('pn');$('top').classList.toggle('dk',!!dk);$('pgr').classList.toggle('dk',!!dk);$('bars').classList.toggle('dk',!!dk);
  [...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===k));$('pv').disabled=k===0;$('nx').disabled=k===P.length-1;if(k>0)$('hint').classList.add('gone')}
