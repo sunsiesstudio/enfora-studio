@@ -186,14 +186,34 @@ footer .lang{color:var(--cream);margin-left:-8px}
  .panel h3{margin:0;font-size:clamp(56px,16vw,84px)}.panel .inc{display:none}
  .sh,.sh.wide,.sh.wide.r43,.sh.tall{height:auto;width:100%;align-self:stretch;margin:0}.sh.circle{width:100%}
  .ptx{align-self:stretch}.panel .n{bottom:var(--s4)}}
-.rm .panel{position:relative}.rm .sh img{transform:none}
+.rm .panel{position:relative}.rm .sh img{transform:none}#five{--hd:80px;--tb:52px}
+#five .panel{top:calc(var(--hd) + var(--i)*var(--tb));height:calc(100vh - var(--hd) - var(--i)*var(--tb));min-height:0;box-shadow:0 -1px 0 rgba(0,0,0,.08)}
+#five .pg{padding-top:calc(var(--tb) + var(--s4));padding-bottom:var(--s5)}
+#five .panel h3{margin-top:0}
+#five .sh.wide{width:auto;height:min(calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5)),calc(44vw*2/3))}
+#five .sh.wide.r43{height:min(calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5)),calc(40vw*3/4))}
+#five .sh.tall{height:calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5))}
+.tab{position:absolute;left:0;right:0;top:0;height:var(--tb);z-index:3;display:flex;align-items:center;gap:var(--s3);padding:0 var(--pad);background:var(--bg);border:0;border-top:1px solid rgba(0,0,0,.12);color:inherit;font:italic 400 24px/1 var(--serif);text-align:left;cursor:pointer}
+.panel.dk .tab{border-top-color:rgba(245,233,218,.14)}
+.tab .tn{font:400 11px var(--sans);font-style:normal;letter-spacing:.2em;opacity:.7;min-width:28px}
+#five .panel .n{display:none}
+@media(max-width:860px){#five{--hd:80px;--tb:44px}
+ #five .panel{position:sticky}
+ #five .pg{padding:calc(var(--tb) + var(--s3)) var(--pad) var(--s4);gap:var(--s3);height:100%}
+ .tab{font-size:21px}
+ #five .panel h3{font-size:clamp(48px,13vw,68px)}
+ #five .sh,#five .sh.wide,#five .sh.wide.r43,#five .sh.tall{width:100%;height:auto;flex:1 1 auto;min-height:120px;max-height:none;aspect-ratio:auto}
+ #five .panel .gl{font-size:20px;margin-bottom:var(--s2)}
+ #five .panel p{font-size:13px}}
+.rm #five .panel{top:auto;height:auto;min-height:100vh}
+
 </style>
-<section aria-label="Services">
- <div class="panel dk" style="--bg:#4A1422"><div class="pg"><h3 data-k="s1">Discover</h3><figure class="sh wide"><img src="img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g1">A guest asks where to stay, <em>and finds you.</em></p><span class="lbl" data-k="s1l">Website &amp; visibility</span><p data-k="s1p">Websites designed and built for each place, structured so guests, search engines and AI assistants understand it.</p><a class="link pl" href="discover.html" data-k="sx1">More about Discover</a></div></div><span class="n">I / V</span></div>
- <div class="panel dk" style="--bg:#C4663C"><div class="pg"><h3 data-k="s2">Desire</h3><figure class="sh wide"><img src="img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g2">They see you, <em>and want to be there.</em></p><span class="lbl" data-k="s2l">Brand &amp; storytelling</span><p data-k="s2p">Strategy, identity and art direction that show what makes the place singular.</p><a class="link pl" href="desire.html" data-k="sx2">More about Desire</a></div></div><span class="n">II / V</span></div>
- <div class="panel lt" style="--bg:#EFB7AE"><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh tall"><img src="img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
- <div class="panel dk" style="--bg:#681E30"><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="img/bench-sea.jpg" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
- <div class="panel lt" style="--bg:#EEE9A8"><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
+<section aria-label="Services" id="five">
+ <div class="panel dk" style="--bg:#4A1422;--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><div class="pg"><h3 data-k="s1">Discover</h3><figure class="sh wide"><img src="img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g1">A guest asks where to stay, <em>and finds you.</em></p><span class="lbl" data-k="s1l">Website &amp; visibility</span><p data-k="s1p">Websites designed and built for each place, structured so guests, search engines and AI assistants understand it.</p><a class="link pl" href="discover.html" data-k="sx1">More about Discover</a></div></div><span class="n">I / V</span></div>
+ <div class="panel dk" style="--bg:#C4663C;--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><div class="pg"><h3 data-k="s2">Desire</h3><figure class="sh wide"><img src="img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g2">They see you, <em>and want to be there.</em></p><span class="lbl" data-k="s2l">Brand &amp; storytelling</span><p data-k="s2p">Strategy, identity and art direction that show what makes the place singular.</p><a class="link pl" href="desire.html" data-k="sx2">More about Desire</a></div></div><span class="n">II / V</span></div>
+ <div class="panel lt" style="--bg:#EFB7AE;--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh tall"><img src="img/svc-phone.jpg" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
+ <div class="panel dk" style="--bg:#681E30;--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="img/bench-sea.jpg" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
+ <div class="panel lt" style="--bg:#EEE9A8;--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
 </section>
 
 <!-- 5. INVITATION DEMO -->
@@ -268,7 +288,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
    <p class="lead" data-k="aLead">Enfora is led by Martina Solés, Senior Product Designer with a background in hotel technology.</p>
    <p data-k="aP1">At Guestline she worked on the hotel booking engine and the Guest Portal: the guest experience between booking and arrival.</p>
   </div>
-  <div class="care"><div><b>Enfora Care</b><p data-k="c1">Hosting, maintenance and support.</p></div><div><b>Enfora Partner</b><p data-k="c2">Creative direction all year round.</p></div></div>
+  
  </div>
  <div class="st-wine"><div class="clover rv"><img src="img/suite-arches.jpg" alt="Suite with stone arches and a burgundy armchair" loading="lazy"></div><p data-k="aq">How a place should feel, and how it sells.</p></div>
 </section>
@@ -404,5 +424,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
 }
 </script>
 <script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('.panel').forEach(p=>io.observe(p))})()</script>
+<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
 </body>
 </html>

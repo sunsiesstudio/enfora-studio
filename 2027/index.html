@@ -266,6 +266,6 @@ f.addEventListener('submit',ev=>{ev.preventDefault();const n=f.elements.n,em=f.e
  f.querySelector('button').hidden=true;document.getElementById('thanks').hidden=false;document.getElementById('thanks').focus?.()});
 }
 </script>
-<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>x.style.position='relative');const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>x.style.position='');scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
+<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
 </body>
 </html>
