@@ -21,7 +21,7 @@ One moment or the entire journey: clients can work with Enfora on a single momen
 No public prices; each proposal is tailored after a first conversation.
 
 ## Studio
-Led by Martina Solés, Senior Product Designer who spent a few years at Guestline designing hotel technology: booking experiences, guest portals and digital check-in. Independent studio; clients work directly with Martina.
+Led by Martina Solés, Senior Product Designer who spent a few years at Guestline (now part of Access Hospitality, The Access Group) designing hotel technology: booking experiences, guest portals and digital check-in. Independent studio; clients work directly with Martina.
 
 ## Pages
 - [Home](index.html): method, ways to work together, Enfora Care, Sol de Mar concept, studio, contact
