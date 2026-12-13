@@ -14,7 +14,7 @@ CAT = {"geo": ("GEO", "GEO", "GEO"), "ai": ("AI", "IA", "IA"), "brand": ("Brand"
        "trends": ("Trends", "Tendencias", "Tendències"), "booking": ("Booking", "Reserva", "Reserva"),
        "weddings": ("Weddings", "Bodas", "Casaments"), "spas": ("Spas", "Spas", "Spas"), "villas": ("Villas", "Villas", "Viles"),
        "arrival": ("Arrival", "Llegada", "Arribada"), "pre-arrival": ("Before arrival", "Antes de llegar", "Abans d'arribar"),
-       "accessibility": ("Accessibility", "Accesibilidad", "Accessibilitat"), "season": ("Season", "Temporada", "Temporada")}
+       "case": ("Case study", "Caso de estudio", "Cas d'estudi"), "accessibility": ("Accessibility", "Accesibilidad", "Accessibilitat"), "season": ("Season", "Temporada", "Temporada")}
 MON = {"en": "January February March April May June July August September October November December".split(),
        "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
        "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()}
@@ -90,6 +90,21 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body figure.in figcaption{margin-top:12px;font:400 12px/1.5 var(--sans);color:var(--taupe)}
 @media(min-width:900px){.body figure.in{margin:3.2em -96px}.body figure.in figcaption{padding-left:96px}}
 @media(max-width:899px){.body figure.in{margin:2.4em calc(-1*var(--pad))}.body figure.in figcaption{padding:0 var(--pad)}}
+.body figure.in>a{display:block;text-decoration:none;color:inherit}
+.body figure.in figcaption a{color:var(--wine);text-underline-offset:4px;white-space:nowrap}
+.body .stage{position:relative;display:flex;justify-content:center;align-items:center;gap:clamp(10px,2.4vw,24px);padding:clamp(28px,5vw,56px) clamp(16px,4vw,48px);background:var(--ph) center/cover no-repeat;overflow:hidden}
+.body .stage::before{content:"";position:absolute;inset:0;background:rgba(30,14,10,.28)}
+.body .stage img{position:relative;aspect-ratio:auto!important;box-shadow:0 26px 44px -18px rgba(20,8,6,.7)}
+.body .stage.phs img{width:min(30%,190px)!important;aspect-ratio:780/1688!important;object-fit:cover;object-position:top;border:3px solid #1d1a18;border-radius:16px}
+.body .stage.win img{width:88%!important;border-radius:6px}
+.body figure.in>a:hover .stage img{transform:translateY(-3px)}.body .stage img{transition:transform .4s}
+.body .pal{display:grid;grid-template-columns:repeat(6,1fr);margin:2em 0}
+.body .pal div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font:400 11px/1.4 var(--sans)}
+.body .pal b{display:block;font:400 18px/1.1 var(--serif);color:inherit;font-weight:400}
+@media(max-width:600px){.body .pal{grid-template-columns:repeat(3,1fr)}.body .pal div{min-height:110px}}
+.body .go-row{display:flex;flex-wrap:wrap;gap:12px;margin:1em 0 2em}
+.body .go-row a{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid var(--wine);border-radius:999px;font:400 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--wine)}
+.body .go-row a::after{content:" →";margin-left:8px}
 .more{background:#EFE1CF;padding:var(--sec) 0}.more>.wrap>.lbl{margin-bottom:48px}
 .more .grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:48px}.more .grid .card:first-child{display:block;grid-column:auto}.more .grid .card:first-child figure{aspect-ratio:4/3;margin:0 0 24px}.more .grid .card:first-child h2,.more .card h2{font-size:clamp(26px,2.2vw,32px)}
 .all{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
