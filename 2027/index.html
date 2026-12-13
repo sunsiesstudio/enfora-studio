@@ -323,5 +323,17 @@ enforaForm(document.getElementById('form'),{t:()=>({en:EN,es:ES,ca:CA})[document
 <script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('#five .panel').forEach(p=>io.observe(p))})()</script>
 
 <style>.link:not(.pl){min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;gap:10px;transition:background .3s,color .3s}.link:not(.pl)::after{content:"→";width:auto!important;height:auto;background:none;font-size:14px}.link:not(.pl):hover{background:var(--wine);color:var(--cream);border-color:var(--wine)}.ex .link:not(.pl){margin-top:4px}</style>
+<style>
+/* mobile: panels in normal flow, full-width mockups, nothing cut */
+html{overflow-x:hidden}
+@media(max-width:860px){
+ #five .panel{position:relative!important;top:auto!important;height:auto!important;min-height:0!important}
+ #five .tab{display:none!important}
+ #five .pg{height:auto!important;padding:var(--s6) var(--pad)!important;gap:var(--s3)!important}
+ #five .cap{display:none!important}
+ #five~.ways,#five~.proof{margin-top:0!important}
+ #five .sh.wide,#five .sh.wide.r43{display:block!important;width:100%!important;max-width:none!important}
+}
+</style>
 </body>
 </html>

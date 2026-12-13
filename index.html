@@ -285,9 +285,9 @@ footer .lang{color:var(--cream);margin-left:-8px}
  <div class="care2" id="care">
   <div class="wrap">
    <div class="rv"><span class="lbl">Enfora Care</span><h3 data-k="crh">Ongoing care <em>for places that never stand still.</em></h3></div>
-   <div class="rv"><p data-k="crp">Once your website is live, we stay with you month after month. We make sure everything keeps working, and we keep it up to date with you through the year.</p>
-    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="cr1">Technical maintenance and security</li><li data-k="cr2">Seasonal changes: photos, rates, texts</li><li data-k="cr3">New pages when you need them</li><li data-k="cr4">Campaigns: weddings, holidays, special occasions</li><li data-k="cr8">UX/UI follow-up and UX research: we look at how guests really use your website and improve it so it converts more and frustrates less</li><li data-k="cr5">Improvements to direct booking</li><li data-k="cr6">Staying visible on Google and in AI assistants</li><li data-k="cr7">Articles for your blog, written for you, if you’d like</li></ul>
-    <a class="btn" href="#contact" data-k="crc">Let’s talk about your next chapter</a></div>
+   <div class="rv"><p data-k="crp">Once your website is live, we stay with you all year: it keeps working, keeps improving and keeps converting.</p>
+    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="q0">Maintenance and security</li><li data-k="q1">Seasonal changes</li><li data-k="q2">New pages and campaigns</li><li data-k="q3">UX research and conversion</li><li data-k="q4">SEO and GEO, kept up to date</li><li data-k="q5">Articles for your blog</li></ul>
+    <a class="btn" href="#contact" data-k="crc">Let’s talk</a></div>
   </div>
  </div>
 </section>
@@ -499,6 +499,10 @@ Object.assign(EN,{"wyp": "Every project arrives at a different moment. Everythin
 
 Object.assign(EN,{"cr8": "UX/UI follow-up and UX research: we look at how guests really use your website and improve it so it converts more and frustrates less"});Object.assign(ES,{"cr8": "Seguimiento de UX/UI y UX research: analizamos cómo usan tu web los huéspedes y la mejoramos para que convierta más y sin frustraciones"});Object.assign(CA,{"cr8": "Seguiment d'UX/UI i UX research: analitzem com fan servir la teva web els hostes i la millorem perquè converteixi més i sense frustracions"});
 
+Object.assign(EN,{"q0": "Maintenance and security", "q1": "Seasonal changes", "q2": "New pages and campaigns", "q3": "UX research and conversion", "q4": "SEO and GEO, kept up to date", "q5": "Articles for your blog", "crp": "Once your website is live, we stay with you all year: it keeps working, keeps improving and keeps converting.", "crh": "Ongoing care, <em>season after season.</em>"});Object.assign(ES,{"q0": "Mantenimiento y seguridad", "q1": "Cambios de temporada", "q2": "Páginas y campañas nuevas", "q3": "UX research y conversión", "q4": "SEO y GEO al día", "q5": "Artículos para tu blog", "crp": "Cuando tu web ya está publicada, seguimos a tu lado todo el año: que funcione, que mejore y que convierta.", "crh": "Cuidado continuo, <em>temporada tras temporada.</em>"});Object.assign(CA,{"q0": "Manteniment i seguretat", "q1": "Canvis de temporada", "q2": "Pàgines i campanyes noves", "q3": "UX research i conversió", "q4": "SEO i GEO al dia", "q5": "Articles per al teu blog", "crp": "Quan la teva web ja està publicada, seguim al teu costat tot l'any: que funcioni, que millori i que converteixi.", "crh": "Cura contínua, <em>temporada rere temporada.</em>"});
+
+Object.assign(EN,{"crc": "Let’s talk"});Object.assign(ES,{"crc": "Hablemos"});Object.assign(CA,{"crc": "Parlem-ne"});
+
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  if(invf)invf.src='invite.html'+(l==='en'?'':'#'+l);try{localStorage.setItem('enfora-lang',l)}catch(_){}}
@@ -542,5 +546,17 @@ enforaForm(document.getElementById('form'),{t:()=>({en:EN,es:ES,ca:CA})[document
 
 <style>@media(max-width:860px){.jt{scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-padding-inline:var(--pad)}.jt li{flex:0 0 80%;scroll-snap-align:start;scroll-snap-stop:always}.jt li:last-child{margin-right:var(--pad)}.js .jt .rv{opacity:1!important;transform:none!important;transition:none}.jdots{display:flex;gap:8px;justify-content:center;padding:var(--s2) 0 0}.jdots i{width:6px;height:6px;border-radius:50%;background:var(--wine);opacity:.2;transition:opacity .3s,width .3s}.jdots i.on{opacity:.8;width:18px;border-radius:3px}}@media(min-width:861px){.jdots{display:none}}</style>
 <script>(()=>{const t=document.querySelector('.jt');if(!t)return;const n=t.children.length,d=document.createElement('div');d.className='jdots';d.setAttribute('aria-hidden','true');d.innerHTML='<i></i>'.repeat(n);t.after(d);const upd=()=>{const w=t.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);let k=Math.round(t.scrollLeft/w);if(t.scrollLeft+t.clientWidth>=t.scrollWidth-4)k=n-1;[...d.children].forEach((e,j)=>e.classList.toggle('on',j===k))};t.addEventListener('scroll',upd,{passive:true});upd()})();</script>
+<style>
+/* mobile: panels in normal flow, full-width mockups, nothing cut */
+html{overflow-x:hidden}
+@media(max-width:860px){
+ #five .panel{position:relative!important;top:auto!important;height:auto!important;min-height:0!important}
+ #five .tab{display:none!important}
+ #five .pg{height:auto!important;padding:var(--s6) var(--pad)!important;gap:var(--s3)!important}
+ #five .cap{display:none!important}
+ #five~.ways,#five~.proof{margin-top:0!important}
+ #five .sh.wide,#five .sh.wide.r43{display:block!important;width:100%!important;max-width:none!important}
+}
+</style>
 </body>
 </html>
