@@ -5,7 +5,7 @@
 Enfora designs brands, websites and guest experiences for independent hospitality businesses that want to stand out and turn more interest into direct bookings.
 
 ## The Enfora method: five moments of the guest journey
-- Discover (website and visibility): website design and build, SEO, visibility in AI assistants, content.
+- Discover (website and visibility): website design and build, SEO, GEO (visibility in AI assistants), content.
 - Desire (brand strategy and design): brand strategy, brand design and visual identity, storytelling, art direction.
 - Book (direct booking): booking journey, booking engine integration, conversion review, guest portal.
 - Anticipate (before arrival): pre-arrival emails, digital invitations, guest guides, extras.
