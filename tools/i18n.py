@@ -150,6 +150,8 @@ def finish(html, rel, lang):
     html = re.sub(r'<style id="ef-css">.*?</style>\n?', "", html, flags=re.S)
     html = html.replace("</head>", FOOTER_CSS + "\n</head>", 1)
     html = css_links(html)
+    # solid header: the translucent blur showed smudges of the photos underneath
+    html = re.sub(r"color-mix\(in srgb,(var\(--[a-z]+\)) \d+%,transparent\);backdrop-filter:blur\(\d+px\);-webkit-backdrop-filter:blur\(\d+px\)", r"\1", html)
     html = re.sub(r'<html lang="[a-z-]+"', f'<html lang="{lang}"', html, count=1)
     html = re.sub(r'<script id="i18n-init">.*?</script>\n?', "", html, flags=re.S)
     html = re.sub(r"(<meta charset=\"utf-8\">)", r"\1" + "\n" + init_script(rel, lang).replace("\\", "\\\\"), html, count=1)
