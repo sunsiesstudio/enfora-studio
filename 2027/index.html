@@ -20,12 +20,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm')</script>
 <style>
-:root{color-scheme:light;--cream:#F5E9DA;--hero:#F2E8DE;--wine:#681E30;--deep:#4A1422;--taupe:#8C7B72;--ink:#2E1F1A;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--blush:#EFB7AE;--rose:#B5585E;--pad:clamp(24px,6vw,96px);--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;--sec:clamp(96px,12vw,176px)}
+:root{color-scheme:light;--cream:#F5E9DA;--hero:#F2E8DE;--wine:#681E30;--deep:#4A1422;--taupe:#6F625A;--ink:#2E1F1A;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--blush:#EFB7AE;--rose:#9C4450;--pad:clamp(24px,6vw,96px);--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;--sec:clamp(96px,12vw,176px)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--cream);color:var(--ink);font:300 15px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;line-height:.98;margin:0;color:var(--wine);text-wrap:balance}
 em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.audit h2 em{color:var(--blush)}p{margin:0 0 1em;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
-.lbl{font:400 11px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.lbl{font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 :focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--wine);color:var(--cream);padding:10px 14px;z-index:99}.skip:focus{left:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -83,7 +83,7 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 <section class="door" id="door" aria-label="A new season awaits">
  <div class="st" id="doorSt">
   <div class="ttl"><div class="lbl">Enfora Studio · 2027</div><h1 data-k="h1">A new season deserves <em>a new first impression.</em></h1></div>
-  <div class="way"><img src="../img/house-sunset.jpg" alt="Stone house with bougainvillea and a pool at sunset" fetchpriority="high"></div>
+  <div class="way"><img src="../img/house-sunset.webp" alt="Stone house with bougainvillea and a pool at sunset" fetchpriority="high"></div>
   <div class="leaves" aria-hidden="true"><div class="leaf l"><i></i></div><div class="leaf r"><i></i></div></div>
   <div class="over"><h2 data-k="o1">Make 2027 the year your digital presence <em>finally feels like your place.</em></h2><p data-k="o1p">For hotels, villas, spas and wedding venues. You focus on the festive season; we prepare what your guests will see in 2027.</p></div>
   <div class="cue lbl" data-k="cue">Scroll to open</div>
@@ -99,15 +99,15 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 .twice figure{margin:0}.twice figure div{overflow:hidden}
 .twice .p1 div,.twice .p2 div{aspect-ratio:4/5}
 .twice figure img{width:100%;height:100%;object-fit:cover}
-.twice figcaption{margin-top:var(--s2);font:400 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+.twice figcaption{margin-top:var(--s2);font:400 12px  var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
 @media(max-width:860px){.twice .wrap{grid-template-columns:1fr;gap:var(--s5)}.twice .pair{gap:var(--s2)}}
 </style>
 <section class="twice" id="twice" aria-label="Every place lives twice">
  <div class="wrap">
   <div class="rv"><span class="lbl" data-k="t0l">The idea</span><h2 data-k="tw">Every extraordinary place lives twice: <em>once when guests arrive, and once on the screen where they find it first.</em></h2></div>
   <div class="pair rv">
-   <figure class="p1"><div><img src="../img/alley.jpg" alt="Stone alley with bougainvillea leading to a blue door" loading="lazy"></div></figure>
-   <figure class="p2"><div><img src="../img/svc-phone.jpg" alt="Booking a stay on a phone" loading="lazy"></div></figure>
+   <figure class="p1"><div><img src="../img/alley.webp" alt="Stone alley with bougainvillea leading to a blue door" loading="lazy"></div></figure>
+   <figure class="p2"><div><img src="../img/svc-phone.webp" alt="Booking a stay on a phone" loading="lazy"></div></figure>
   </div>
  </div>
 </section>
@@ -147,7 +147,7 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 #five .sh.tall{height:calc(100vh - var(--hd) - 5*var(--tb) - 2*var(--s5))}
 .tab{position:absolute;left:0;right:0;top:0;height:var(--tb);z-index:3;display:flex;align-items:center;gap:var(--s3);padding:0 var(--pad);background:var(--bg);border:0;border-top:1px solid rgba(0,0,0,.12);color:inherit;font:italic 400 24px/1 var(--serif);text-align:left;cursor:pointer}
 .panel.dk .tab{border-top-color:rgba(245,233,218,.14)}
-.tab .tn{font:400 11px var(--sans);font-style:normal;letter-spacing:.2em;opacity:.7;min-width:28px}
+.tab .tn{font:400 12px  var(--sans);font-style:normal;letter-spacing:.2em;opacity:.7;min-width:28px}
 #five .panel .n{display:none}
 @media(max-width:860px){#five{--hd:80px;--tb:44px}
  #five .panel{position:sticky}
@@ -168,11 +168,11 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 <style>@media(max-width:860px){#five .sh.wide{width:min(100%,calc(36vh*1.5))!important;aspect-ratio:3/2!important;height:auto!important;max-height:none!important}#five .sh.wide.r43{width:min(100%,calc(36vh*4/3))!important;aspect-ratio:4/3!important}}@media(max-width:860px) and (max-height:760px){#five .sh.wide{width:min(100%,calc(23vh*1.5))!important}#five .sh.wide.r43{width:min(100%,calc(23vh*4/3))!important}}@media(max-width:860px) and (max-height:700px){#five .sh.wide{width:min(100%,calc(19vh*1.5))!important}#five .sh.wide.r43{width:min(100%,calc(19vh*4/3))!important}}@media(max-width:860px) and (max-height:620px){#five .sh.wide{display:none!important}}</style>
 <section aria-label="Five moments" id="five">
  <div class="five-in"><div class="lbl" data-k="fl">What we do</div><h2 data-k="fh">From the first impression <em>to the moment of arrival.</em></h2><p data-k="fp">Five moments where a guest decides. Start with one or with all of them. We work remotely and take very little of your time, even in high season.</p></div>
- <div class="panel dk" style="--bg:#4A1422;--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><div class="pg"><h3 data-k="s1">Discover</h3><figure class="sh wide"><img src="../img/svc-web.jpg" alt="Hotel website on a desktop screen and a phone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g1">A guest asks where to stay, <em>and finds you.</em></p><span class="lbl" data-k="s1l">Website &amp; visibility</span><p data-k="s1p">Websites designed and built for each place, structured so guests, search engines and AI assistants understand it.</p><a class="link pl" href="../discover.html" data-k="sx1">More about Discover</a></div></div><span class="n">I / V</span></div>
- <div class="panel dk" style="--bg:#C4663C;--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><div class="pg"><h3 data-k="s2">Desire</h3><figure class="sh wide"><img src="../img/svc-brand.jpg" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g2">They see you, <em>and want to be there.</em></p><span class="lbl" data-k="s2l">Brand strategy &amp; design</span><p data-k="s2p">Brand strategy and brand design: positioning, visual identity, storytelling and art direction that show what makes the place singular.</p><a class="link pl" href="../desire.html" data-k="sx2">More about Desire</a></div></div><span class="n">II / V</span></div>
- <div class="panel lt" style="--bg:#EFB7AE;--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh wide"><img style="object-position:50% 48%" src="../img/svc-phone-wide.jpg" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="../book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
- <div class="panel dk" style="--bg:#681E30;--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="../img/bench-sea.jpg" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="../anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
- <div class="panel lt" style="--bg:#EEE9A8;--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="../img/svc-experience.jpg" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="../arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
+ <div class="panel dk" style="--bg:#4A1422;--i:0"><button type="button" class="tab" aria-label="Discover"><span class="tn">I</span><span data-k="s1">Discover</span></button><div class="pg"><h3 data-k="s1">Discover</h3><figure class="sh wide"><img src="../img/svc-web.webp" alt="Hotel website on a desktop screen and a phone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g1">A guest asks where to stay, <em>and finds you.</em></p><span class="lbl" data-k="s1l">Website &amp; visibility</span><p data-k="s1p">Websites designed and built for each place, structured so guests, search engines and AI assistants understand it.</p><a class="link pl" href="../discover.html" data-k="sx1">More about Discover</a></div></div><span class="n">I / V</span></div>
+ <div class="panel dk" style="--bg:#A84F2C;--i:1"><button type="button" class="tab" aria-label="Desire"><span class="tn">II</span><span data-k="s2">Desire</span></button><div class="pg"><h3 data-k="s2">Desire</h3><figure class="sh wide"><img src="../img/svc-brand.webp" alt="Stationery, colour swatches and typography for a hotel identity" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g2">They see you, <em>and want to be there.</em></p><span class="lbl" data-k="s2l">Brand strategy &amp; design</span><p data-k="s2p">Brand strategy and brand design: positioning, visual identity, storytelling and art direction that show what makes the place singular.</p><a class="link pl" href="../desire.html" data-k="sx2">More about Desire</a></div></div><span class="n">II / V</span></div>
+ <div class="panel lt" style="--bg:#EFB7AE;--i:2"><button type="button" class="tab" aria-label="Book"><span class="tn">III</span><span data-k="s3">Book</span></button><div class="pg"><h3 data-k="s3">Book</h3><figure class="sh wide"><img style="object-position:50% 48%" src="../img/svc-phone-wide.webp" alt="Booking page on a phone resting on stone" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g3">They book, <em>directly with you.</em></p><span class="lbl" data-k="s3l">Direct booking</span><p data-k="s3p">A booking experience that keeps the brand to the last click, connected to your booking engine.</p><a class="link pl" href="../book.html" data-k="sx3">More about Book</a></div></div><span class="n">III / V</span></div>
+ <div class="panel dk" style="--bg:#681E30;--i:3"><button type="button" class="tab" aria-label="Anticipate"><span class="tn">IV</span><span data-k="s4">Anticipate</span></button><div class="pg"><h3 data-k="s4">Anticipate</h3><figure class="sh wide r43"><img src="../img/bench-sea.webp" alt="Stone bench with cushions on a terrace facing the sea" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g4">They count <em>the days.</em></p><span class="lbl" data-k="s4l">Before arrival</span><p data-k="s4p">Emails, personal invitations and digital guides that turn a confirmation into anticipation.</p><a class="link pl" href="../anticipate.html" data-k="sx4">More about Anticipate</a></div></div><span class="n">IV / V</span></div>
+ <div class="panel lt" style="--bg:#EEE9A8;--i:4"><button type="button" class="tab" aria-label="Arrive"><span class="tn">V</span><span data-k="s5">Arrive</span></button><div class="pg"><h3 data-k="s5">Arrive</h3><figure class="sh wide"><img src="../img/svc-experience.webp" alt="Welcome book, sealed envelope, key card and amenities with matching design" loading="lazy"></figure><div class="ptx"><p class="gl" data-k="g5">They arrive, <em>and recognise you.</em></p><span class="lbl" data-k="s5l">On site</span><p data-k="s5p">Stationery, signage and amenities that continue the same story in the room.</p><a class="link pl" href="../arrive.html" data-k="sx5">More about Arrive</a></div></div><span class="n">V / V</span></div>
  <div class="cap" aria-hidden="true"></div>
 </section>
 
@@ -181,7 +181,7 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 .proof{position:relative;z-index:2;background:var(--cream);padding:var(--sec) var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s7);align-items:center;max-width:calc(1200px + 2*var(--pad));margin:0 auto}
 .proof .lbl{color:var(--taupe);margin-bottom:var(--s2)}
 .proof h2{font-size:clamp(36px,4.6vw,68px);margin-bottom:var(--s3)}
-.proof a.ln{display:inline-flex;align-items:center;gap:12px;color:var(--wine);font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;min-height:48px;margin-top:var(--s3)}
+.proof a.ln{display:inline-flex;align-items:center;gap:12px;color:var(--wine);font:500 12px  var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;min-height:48px;margin-top:var(--s3)}
 .proof a.ln::after{content:"";width:34px;height:1px;background:currentColor;transition:width .4s}.proof a.ln:hover::after{width:54px}
 .proof .note{font-size:13px;color:var(--taupe)}
 .devs{position:relative;aspect-ratio:16/11}
@@ -194,7 +194,7 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 </style>
 <section class="proof" aria-label="A concept project">
  <div><div class="lbl" data-k="pl">Enfora Original Concept — 001</div><h2 data-k="ph">We built a hotel <em>so you can feel it.</em></h2><p data-k="pp">Sol de Mar is a fictional boutique hotel we designed end to end: brand, website, a simulated direct booking and the invitation every guest receives after booking. It is not a real client.</p><a class="ln" href="../sol-de-mar/index.html" data-k="pa">Visit Sol de Mar</a></div>
- <div class="devs" aria-hidden="true"><div class="br"><i></i><img src="../img/sdm-desk.jpg" alt="" loading="lazy"></div><div class="ph"><img src="../img/sdm-mob.jpg" alt="" loading="lazy"></div></div>
+ <div class="devs" aria-hidden="true"><div class="br"><i></i><img src="../img/sdm-desk.webp" alt="" loading="lazy"></div><div class="ph"><img src="../img/sdm-mob.webp" alt="" loading="lazy"></div></div>
 </section>
 
 <!-- 5. AUDIT -->
@@ -205,15 +205,15 @@ em{font-style:italic}h1 em,h2 em{color:var(--rose)}.panel h3 em,.door .over em,.
 .audit .lead{font-size:20px;line-height:1.5;margin:var(--s4) 0 var(--s4);color:rgba(245,233,218,.92);max-width:44ch}
 .audit ul{list-style:none;margin:0;padding:0;display:grid;gap:0;max-width:440px}
 .audit li{border-top:1px solid rgba(245,233,218,.25);padding:var(--s2) 0;font-size:16px;display:flex;gap:var(--s2)}
-.audit li span{font:italic 400 15px var(--serif);opacity:.7;width:22px;flex:none;padding-top:2px}.audit li b{display:block;font-weight:400}.audit li small{display:block;font-size:13.5px;line-height:1.5;opacity:.75;margin-top:2px}.audit .alh{display:block;font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--blush);margin-bottom:var(--s2)}
+.audit li span{font:italic 400 15px var(--serif);opacity:.7;width:22px;flex:none;padding-top:2px}.audit li b{display:block;font-weight:400}.audit li small{display:block;font-size:13.5px;line-height:1.5;opacity:.75;margin-top:2px}.audit .alh{display:block;font:500 12px  var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--blush);margin-bottom:var(--s2)}
 .audit form{display:grid;gap:var(--s3);align-content:start}
 .audit .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s3)}
-.audit label{display:grid;gap:var(--s1);font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.audit label{display:grid;gap:var(--s1);font:500 12px  var(--sans);letter-spacing:.18em;text-transform:uppercase}
 .audit input,.audit select{font:300 16px var(--sans);color:var(--cream);background:transparent;border:0;border-bottom:1px solid rgba(245,233,218,.5);padding:var(--s1) 0;min-height:48px;border-radius:0;letter-spacing:0;text-transform:none}
 .audit select{-webkit-appearance:none;appearance:none;padding-right:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23F5E9DA' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 4px center}.audit select option{color:var(--ink)}
 .audit input:focus,.audit select:focus{outline:none;border-bottom-color:var(--cream)}
 .audit :focus-visible{outline-color:var(--cream)}
-.audit button{justify-self:start;min-height:52px;padding:0 var(--s5);border-radius:999px;background:var(--blush);color:var(--deep);border:0;font:500 11.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.audit button{justify-self:start;min-height:52px;padding:0 var(--s5);border-radius:999px;background:var(--blush);color:var(--deep);border:0;font:500 12px  var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
 .audit button:hover{background:#fff}
 .audit .fine{font-size:12.5px;opacity:.75;margin:0}
 .audit .err{font-size:14px;color:#FFD9CF;margin:0}

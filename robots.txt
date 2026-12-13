@@ -12,3 +12,5 @@ User-agent: PerplexityBot
 Allow: /
 User-agent: Google-Extended
 Allow: /
+
+Sitemap: https://sunsiesstudio.github.io/enfora-studio/sitemap.xml

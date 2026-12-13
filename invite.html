@@ -18,7 +18,7 @@ img{display:block}
 .pg .in>*{opacity:0;transform:translateY(12px)}
 .pg.on .in>*{opacity:1;transform:none;transition:opacity 1s ease,transform 1s ease}
 .pg.on .in>*:nth-child(2){transition-delay:.15s}.pg.on .in>*:nth-child(3){transition-delay:.3s}.pg.on .in>*:nth-child(4){transition-delay:.45s}
-.k{font:500 10px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;margin-bottom:14px}
+.k{font:500 11px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;margin-bottom:14px}
 h1,h2{font:300 44px/1.02 var(--cg);margin:0 0 14px;letter-spacing:-.01em}h1 em,h2 em{font-style:italic}
 h2{font-size:36px}
 p{margin:0 0 10px;max-width:30ch}
@@ -43,13 +43,13 @@ p{margin:0 0 10px;max-width:30ch}
 .tl{list-style:none;margin:8px 0 0;padding:0}
 .tl li{display:grid;grid-template-columns:58px 1fr;gap:12px;padding:12px 0;border-top:1px solid rgba(122,28,36,.15);font-size:13px;line-height:1.5}
 .tl li:last-child{border-bottom:1px solid rgba(122,28,36,.15)}
-.tl .d{font:italic 400 18px/1.1 var(--cg);color:var(--wine)}.tl .d small{display:block;font:400 9.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+.tl .d{font:italic 400 18px/1.1 var(--cg);color:var(--wine)}.tl .d small{display:block;font:400 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:3px}
 .tl b{font-weight:500;color:var(--sea)}
 .xs{display:grid;gap:10px;margin-top:8px}
 .xc{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center}
 .xc img{width:72px;height:72px;object-fit:cover}
 .xc b{display:block;font:400 18px/1.15 var(--cg);color:var(--sea)}.xc small{font-size:11px;color:var(--mute)}
-.xc button,.cal{min-height:36px;padding:0 14px;border:1px solid var(--wine);background:none;color:var(--wine);font:500 9.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:999px}
+.xc button,.cal{min-height:36px;padding:0 14px;border:1px solid var(--wine);background:none;color:var(--wine);font:500 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:999px}
 .xc button[aria-pressed=true],.cal{background:var(--wine);color:var(--paper)}
 .cal{margin-top:16px;align-self:flex-start;border-color:var(--paper);background:var(--paper);color:var(--wine)}
 .ok{font-size:11px;opacity:.8;margin-top:8px;min-height:1em}
@@ -58,10 +58,10 @@ p{margin:0 0 10px;max-width:30ch}
 .pg button,.pg a{position:relative;z-index:4}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.pg .in>*{opacity:1;transform:none}}
 
-.env{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,rgba(28,14,12,.5),rgba(28,14,12,.3) 40%,rgba(28,14,12,.78) 70%),url(img/wedding-sunset.jpg) center/cover #3a1e1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:var(--paper);cursor:pointer;transition:opacity 1s ease,visibility 0s 1s;-webkit-tap-highlight-color:transparent}
+.env{position:fixed;inset:0;z-index:20;background:linear-gradient(180deg,rgba(28,14,12,.5),rgba(28,14,12,.3) 40%,rgba(28,14,12,.78) 70%),url(img/wedding-sunset.webp) center/cover #3a1e1a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:var(--paper);cursor:pointer;transition:opacity 1s ease,visibility 0s 1s;-webkit-tap-highlight-color:transparent}
 .env.gone{opacity:0;visibility:hidden}
 .eto{text-shadow:0 2px 18px rgba(0,0,0,.45);font:italic 300 28px/1.2 var(--cg);text-align:center;padding:0 24px}
-.etap{transition:opacity .5s;text-shadow:0 1px 10px rgba(0,0,0,.6);font:500 10px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;animation:ep 2.2s ease-in-out infinite}
+.etap{transition:opacity .5s;text-shadow:0 1px 10px rgba(0,0,0,.6);font:500 11px var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.85;animation:ep 2.2s ease-in-out infinite}
 @keyframes ep{50%{opacity:.4}}
 .eb{position:relative;width:min(76vw,300px);aspect-ratio:3/2;background:#EFE5D3;perspective:900px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
 .eb::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(to top right,#E8DCC6 50%,transparent 50.4%) left/50.2% 100% no-repeat,linear-gradient(to top left,#E8DCC6 50%,transparent 50.4%) right/50.2% 100% no-repeat}
@@ -73,7 +73,7 @@ p{margin:0 0 10px;max-width:30ch}
 .eseal svg{width:32px;height:32px;fill:currentColor}
 .env.open .eseal{transform:scale(.6);opacity:0}
 
-.cdn{display:flex;gap:18px;margin:6px 0 14px}.cdn div{display:flex;flex-direction:column}.cdn b{font:300 72px/.9 var(--cg);letter-spacing:-.02em}.cdn small{font:500 9.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8;margin-top:6px}
+.cdn{display:flex;gap:18px;margin:6px 0 14px}.cdn div{display:flex;flex-direction:column}.cdn b{font:300 72px/.9 var(--cg);letter-spacing:-.02em}.cdn small{font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.8;margin-top:6px}
 .pn{padding-top:0}.pn .nimg{margin:0 -28px;height:40%;overflow:hidden;flex:none}.pn .nimg img{width:100%;height:100%;object-fit:cover}.pn>.bt{margin:22px 0 auto}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.tags span{border:1px solid rgba(246,239,227,.55);border-radius:999px;padding:4px 10px;font-size:10.5px;letter-spacing:.06em}
 .col{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:min(52vh,420px);margin-top:6px}.col figure{margin:0;position:relative;overflow:hidden}.col .c1{grid-row:1/3}.col img{width:100%;height:100%;object-fit:cover}
@@ -81,7 +81,7 @@ p{margin:0 0 10px;max-width:30ch}
 .tli li{grid-template-columns:64px 1fr!important;align-items:start}.tli img{width:64px;height:64px;object-fit:cover}.tli .d{margin-bottom:3px}.tli .d small{display:inline!important;margin-left:6px}
 .xb2{display:grid;gap:14px;margin-top:6px}.xcard img{width:100%;aspect-ratio:16/8;object-fit:cover}.xr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:8px}
 .xr b{display:block;font:400 19px/1.15 var(--cg);color:var(--sea)}.xr small{font-size:11px;color:var(--mute)}
-.xr>div{flex:1;min-width:0}.xr button{width:122px;text-align:center;min-height:36px;padding:0 10px;border:1px solid var(--wine);background:none;color:var(--wine);font:500 9.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:999px;flex:none}.xr button[aria-pressed=true]{background:var(--wine);color:var(--paper)}
+.xr>div{flex:1;min-width:0}.xr button{width:122px;text-align:center;min-height:36px;padding:0 10px;border:1px solid var(--wine);background:none;color:var(--wine);font:500 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:999px;flex:none}.xr button[aria-pressed=true]{background:var(--wine);color:var(--paper)}
 
 /* scroll format */
 html,body{overflow:visible!important;height:auto!important}
@@ -102,9 +102,9 @@ html:not(.opened),html:not(.opened) body{overflow:hidden!important;height:100%!i
 .ecard{display:flex!important;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:12px;gap:2px;text-align:center;font:400 13px var(--sans)!important}
 .ecard .csun svg{width:20px;height:20px;fill:var(--wine)}
 .ecard b{font:400 14px 'Cinzel Decorative',var(--cg);letter-spacing:.06em;color:var(--wine);margin-bottom:6px}
-.ecard i{font:500 7.5px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-style:normal}
+.ecard i{font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-style:normal}
 .ecard em{font:italic 300 19px/1.1 var(--cg);color:var(--sea)}
-.ecard small{font:500 8px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-top:4px}
+.ecard small{font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-top:4px}
 
 .pg{overflow:hidden}html,body{overflow-x:hidden!important;max-width:100%}
 /* note as notepaper */
@@ -130,7 +130,7 @@ html,body{overflow:hidden!important;height:100%!important}
 .dots{display:flex;gap:6px}.dots i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.35;transition:opacity .3s,width .3s}.dots i.on{opacity:1;width:18px;border-radius:3px}
 .pa{width:36px;height:36px;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font:300 20px/1 var(--cg);cursor:pointer;display:grid;place-items:center;padding:0 0 2px}
 .pa:disabled{opacity:.25;cursor:default}
-.hint{position:absolute;right:24px;bottom:66px;z-index:5;font:500 9.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--paper);animation:hn 1.8s ease-in-out infinite;transition:opacity .4s}
+.hint{position:absolute;right:24px;bottom:66px;z-index:5;font:500 11px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--paper);animation:hn 1.8s ease-in-out infinite;transition:opacity .4s}
 .hint.gone{opacity:0;pointer-events:none;animation:none}
 html:not(.opened) .pgr,html:not(.opened) .hint{display:none}
 @keyframes hn{50%{transform:translateX(6px)}}
@@ -199,14 +199,14 @@ function build(){
   (Q.xs||[]).forEach((x,k)=>{const d=nDays>2?1:0;dd[d][2]+=(dd[d][2]?'<br>':'')+'<b>'+x[1]+'</b> · '+x[0]});}
  const x=X[lang],L2=L;
  const pages=[
- `<section class="pg ph cover"><img src="img/house-sunset.jpg" alt=""><div class="bt in"><div class="k">${t.to}</div><h1>${t.hi}</h1><div class="dl"><div><small>${t.arr}</small>${f(arr)} · 15:00</div><div><small>${t.dep}</small>${f(dep)} · 12:00</div></div></div></section>`,
- `<section class="pg ph"><img src="img/bench-sea.jpg" alt=""><div class="bt in"><div class="k">${t.days}</div><div class="cdn" id="cdn"><div><b>${left}</b><small>${x.cdU[0]}</small></div><div><b>--</b><small>${x.cdU[1]}</small></div><div><b>--</b><small>${x.cdU[2]}</small></div></div><p class="it">${x.cdP}</p></div></section>`,
- `<section class="pg pp pn"><figure class="nimg"><img src="img/card-table.jpg" alt=""></figure><div class="bt in"><div class="k">${t.noteK}</div>${t.note.map(y=>`<p class="it" style="color:var(--ink)">${y}</p>`).join('')}<div class="sig">Clara</div><p style="font-size:12px;color:var(--mute)">${t.host}</p></div></section>`,
- `<section class="pg ph"><img src="img/${suiteImg}.jpg" alt=""><div class="bt in"><div class="k">${t.suiteK}</div><h2>${t.suite}</h2><p>${t.suiteP}</p><div class="tags">${x.suiteTag.map(y=>`<span>${y}</span>`).join('')}</div></div></section>`,
- `<section class="pg pp"><div class="bt in"><div class="k">${x.houseK}</div><h2>${x.houseH}</h2><div class="col"><figure class="c1"><img src="img/${x.house[0][0]}.jpg" alt=""><figcaption>${x.house[0][1]}</figcaption></figure><figure><img src="img/${x.house[1][0]}.jpg" alt=""><figcaption>${x.house[1][1]}</figcaption></figure><figure><img src="img/${x.house[2][0]}.jpg" alt=""><figcaption>${x.house[2][1]}</figcaption></figure></div></div></section>`,
- `<section class="pg pp"><div class="bt in"><div class="k">${t.daysK}</div><ol class="tl tli">${dd.map(([d,a,b],k)=>{const y=new Date(arr);y.setDate(y.getDate()+k);return `<li><img src="img/${DIMG[Math.min(k,DIMG.length-1)]}.jpg" alt=""><div><div class="d">${d} <small>${y.toLocaleDateString(L,{weekday:'short',day:'numeric'})}</small></div>${a}${b?'<br>'+b:''}</div></li>`}).join('')}</ol></div></section>`,
- more.length?`<section class="pg pp"><div class="bt in"><div class="k">${t.moreK}</div><div class="xb2">${more.map(([im,n,sx])=>`<div class="xcard"><img src="img/${im}.jpg" alt=""><div class="xr"><div><b>${n}</b><small>${sx}</small></div><button type="button" aria-pressed="false">${t.add}</button></div></div>`).join('')}</div></div></section>`:'',
- `<section class="pg ph"><img src="img/dinner-sunset.jpg" alt=""><div class="bt in">${t.endK?`<div class="k">${t.endK}</div>`:""}<h2>${t.endH}</h2><p>${t.endP}</p><button type="button" class="cal" id="cal">${t.cal}</button><div class="ok" id="ok"></div></div></section>`];
+ `<section class="pg ph cover"><img src="img/house-sunset.webp" alt=""><div class="bt in"><div class="k">${t.to}</div><h1>${t.hi}</h1><div class="dl"><div><small>${t.arr}</small>${f(arr)} · 15:00</div><div><small>${t.dep}</small>${f(dep)} · 12:00</div></div></div></section>`,
+ `<section class="pg ph"><img src="img/bench-sea.webp" alt=""><div class="bt in"><div class="k">${t.days}</div><div class="cdn" id="cdn"><div><b>${left}</b><small>${x.cdU[0]}</small></div><div><b>--</b><small>${x.cdU[1]}</small></div><div><b>--</b><small>${x.cdU[2]}</small></div></div><p class="it">${x.cdP}</p></div></section>`,
+ `<section class="pg pp pn"><figure class="nimg"><img src="img/card-table.webp" alt=""></figure><div class="bt in"><div class="k">${t.noteK}</div>${t.note.map(y=>`<p class="it" style="color:var(--ink)">${y}</p>`).join('')}<div class="sig">Clara</div><p style="font-size:12px;color:var(--mute)">${t.host}</p></div></section>`,
+ `<section class="pg ph"><img src="img/${suiteImg}.webp" alt=""><div class="bt in"><div class="k">${t.suiteK}</div><h2>${t.suite}</h2><p>${t.suiteP}</p><div class="tags">${x.suiteTag.map(y=>`<span>${y}</span>`).join('')}</div></div></section>`,
+ `<section class="pg pp"><div class="bt in"><div class="k">${x.houseK}</div><h2>${x.houseH}</h2><div class="col"><figure class="c1"><img src="img/${x.house[0][0]}.webp" alt=""><figcaption>${x.house[0][1]}</figcaption></figure><figure><img src="img/${x.house[1][0]}.webp" alt=""><figcaption>${x.house[1][1]}</figcaption></figure><figure><img src="img/${x.house[2][0]}.webp" alt=""><figcaption>${x.house[2][1]}</figcaption></figure></div></div></section>`,
+ `<section class="pg pp"><div class="bt in"><div class="k">${t.daysK}</div><ol class="tl tli">${dd.map(([d,a,b],k)=>{const y=new Date(arr);y.setDate(y.getDate()+k);return `<li><img src="img/${DIMG[Math.min(k,DIMG.length-1)]}.webp" alt=""><div><div class="d">${d} <small>${y.toLocaleDateString(L,{weekday:'short',day:'numeric'})}</small></div>${a}${b?'<br>'+b:''}</div></li>`}).join('')}</ol></div></section>`,
+ more.length?`<section class="pg pp"><div class="bt in"><div class="k">${t.moreK}</div><div class="xb2">${more.map(([im,n,sx])=>`<div class="xcard"><img src="img/${im}.webp" alt=""><div class="xr"><div><b>${n}</b><small>${sx}</small></div><button type="button" aria-pressed="false">${t.add}</button></div></div>`).join('')}</div></div></section>`:'',
+ `<section class="pg ph"><img src="img/dinner-sunset.webp" alt=""><div class="bt in">${t.endK?`<div class="k">${t.endK}</div>`:""}<h2>${t.endH}</h2><p>${t.endP}</p><button type="button" class="cal" id="cal">${t.cal}</button><div class="ok" id="ok"></div></div></section>`];
  $('eto').textContent=t.to;$('ecard').innerHTML=`<span class="csun"></span><b>Sol de Mar</b><i>${({en:'An invitation for',es:'Una invitación para',ca:'Una invitació per a'})[lang]}</i><em>${t.to.replace(/^(For|Para|Per a) /,'')}</em><small>${arr.toLocaleDateString(L,{day:'numeric',month:'short'})} – ${dep.toLocaleDateString(L,{day:'numeric',month:'short'})}</small>`;{const sv=document.querySelector('.wm svg');if(sv)$('ecard').querySelector('.csun').appendChild(sv.cloneNode(true))}$('etap').textContent=({en:'Tap the seal',es:'Toca el sello',ca:'Toca el segell'})[lang];$('env').setAttribute('aria-label',({en:'Open the invitation',es:'Abrir la invitación',ca:'Obrir la invitació'})[lang]);
  const PG=pages.filter(Boolean);$('pages').innerHTML=PG.join('');$('who').textContent='';
  $('bars').innerHTML=PG.map(()=>'<i><b></b></i>').join('');
@@ -252,4 +252,5 @@ addEventListener('hashchange',go);go();
 .ecard{transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .45s,opacity .35s .4s!important}
 .env{transition:opacity .45s ease,visibility 0s .45s!important}
 </style>
+<style>.ecard i{letter-spacing:.14em!important}.ecard small{letter-spacing:.1em!important}</style>
 </body></html>

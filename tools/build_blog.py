@@ -45,13 +45,13 @@ def multi(fn, tag="span", cls=""):
     c = f' class="{cls}"' if cls else ""
     return "".join(f'<{tag}{c} data-l="{l}"' + ("" if l == "en" else " hidden") + f'>{fn(l)}</{tag}>' for l in L)
 
-CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#B5585E;--taupe:#8C7B72;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
+CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#9C4450;--taupe:#6F625A;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--cream);color:var(--ink);font:300 15px/1.8 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;color:var(--wine);text-wrap:balance}
 em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
 .wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
-.lbl{display:block;font:400 11px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+.lbl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.top img{height:34px;width:auto}
@@ -132,7 +132,7 @@ def card(p):
         t = p[l]
         return (f'<span class="meta"><span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span></span>'
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
-    return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"]}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
+    return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
 def main():
     posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
@@ -162,7 +162,7 @@ def main():
         s += '<main><article><header class="ah"><div class="wrap">'
         s += multi(lambda l: f'<span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span>', "div", "meta")
         s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
-        s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"]}" alt="" fetchpriority="high"></figure>'
+        s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
         s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
         others = [q for q in posts if q is not p][:3]
         if others:

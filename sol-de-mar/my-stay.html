@@ -93,7 +93,7 @@ const pd=x=>{const[a,b,c]=x.split('-').map(Number);return new Date(a,b-1,c)};
 let B=null;try{B=JSON.parse(localStorage.getItem('sdm-booking'))}catch(e){}
 if(!B||!B.in){const a=new Date();a.setDate(a.getDate()+24);const o=new Date(a);o.setDate(o.getDate()+3);B={in:iso(a),out:iso(o),g:2,suite:'arch',xps:['spa'],name:'Laura',name2:'Marc'}}
 const S={...B,xps:new Set(B.xps||[]),status:'ok',checked:false};
-let lang=(()=>{try{return localStorage.getItem('soldemar-lang')||B.lang||'en'}catch(e){return 'en'}})();
+let lang=(()=>{try{return (localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang'))||B.lang||'en'}catch(e){return 'en'}})();
 const eur=n=>new Intl.NumberFormat(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
 const fd=(x,o)=>pd(x).toLocaleDateString(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),o||{weekday:'short',day:'numeric',month:'short'});
 const nm=()=>{const a=(S.name||'Laura').trim(),b=(S.name2||'').trim();return b?(lang==='es'?`${a} y ${b}`:lang==='ca'?`${a} i ${b}`:`${a} & ${b}`):a};
@@ -113,7 +113,7 @@ function draw(){
   <div class="row"><div><label for="fi">${t.arr}</label><input type="date" id="fi" value="${S.in}"></div><div><label for="fo">${t.dep}</label><input type="date" id="fo" value="${S.out}"></div><div><label for="fg">${t.gu}</label><select id="fg">${[1,2,3,4].map(n=>`<option${n==S.g?' selected':''}>${n}</option>`).join('')}</select></div></div>
   <div class="acts"><button class="btn" type="button" id="sv">${t.save}</button><span class="msg" id="svm" role="status"></span></div></section>
  <section class="card" aria-labelledby="h2b"><h2 id="h2b">${t.b2}</h2><p>${t.b2p}</p>
-  ${XP.map(x=>{const o=OPEN.has(x.id);return `<div class="xp"><img src="img/${x.img}.jpg" alt=""><div><b>${x[lang]}</b><small>${x.t?x.t+' · ':''}${eur(x.p)}</small><button type="button" class="mi" data-i="${x.id}" aria-expanded="${o}">${o?MI[lang][1]:MI[lang][0]}</button></div><button type="button" data-x="${x.id}" aria-pressed="${S.xps.has(x.id)}">${S.xps.has(x.id)?t.added:t.add}</button>${o?`<div class="xd"><p>${x.d[lang]}</p><ul>${x.f[lang].map(f=>`<li>${f}</li>`).join('')}</ul></div>`:''}</div>`}).join('')}</section>
+  ${XP.map(x=>{const o=OPEN.has(x.id);return `<div class="xp"><img src="img/${x.img}.webp" alt=""><div><b>${x[lang]}</b><small>${x.t?x.t+' · ':''}${eur(x.p)}</small><button type="button" class="mi" data-i="${x.id}" aria-expanded="${o}">${o?MI[lang][1]:MI[lang][0]}</button></div><button type="button" data-x="${x.id}" aria-pressed="${S.xps.has(x.id)}">${S.xps.has(x.id)?t.added:t.add}</button>${o?`<div class="xd"><p>${x.d[lang]}</p><ul>${x.f[lang].map(f=>`<li>${f}</li>`).join('')}</ul></div>`:''}</div>`}).join('')}</section>
  <section class="card" aria-labelledby="h3b"><h2 id="h3b">${t.b3}</h2>${S.checked?`<div class="done">✓ ${t.chkd}</div>`:`<p>${t.b3p}</p>
   <div class="row" style="grid-template-columns:1fr 1fr"><div><label for="cn">${({es:'Nombre completo',ca:'Nom complet'})[lang]||'Full name'}</label><input id="cn" value="${esc(S.name||'')}" autocomplete="name"></div><div><label for="ce">${t.eta}</label><select id="ce">${['15:00','16:00','17:00','18:00','19:00','20:00+'].map(h=>`<option>${h}</option>`).join('')}</select></div></div>
   <div style="margin-top:14px"><label for="cr">${t.req}</label><textarea id="cr" placeholder="${t.reqPh}"></textarea></div>
@@ -121,7 +121,7 @@ function draw(){
  <section class="card" aria-labelledby="h4b"><h2 id="h4b">${t.b4}</h2><div class="pol">${canFree?t.pol(free.toLocaleDateString(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),{day:'numeric',month:'long'})):t.polX}</div>
   <button class="btn g" type="button" id="cx">${t.cx}</button></section>
  </div>
- <aside class="side"><div class="ph"><img src="img/${su.img}.jpg" alt=""></div><div class="sum"><h2 style="font-size:24px">${t.sum}</h2>
+ <aside class="side"><div class="ph"><img src="img/${su.img}.webp" alt=""></div><div class="sum"><h2 style="font-size:24px">${t.sum}</h2>
   <div><span>${fd(S.in)} → ${fd(S.out)}</span><span>${t.nights(nights())}</span></div>
   <div><span>${su[lang]}</span><span>${eur(su.p*nights())}</span></div>
   ${XP.filter(x=>S.xps.has(x.id)).map(x=>`<div><span>${x[lang]}</span><span>${eur(x.p)}</span></div>`).join('')}
@@ -154,4 +154,5 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 input:focus,select:focus,textarea:focus{outline:none!important;border-color:var(--terra)!important;box-shadow:0 0 0 3px rgba(122,31,36,.12)}
 label{margin-bottom:8px}
 </style>
+<style>label{font-size:12px!important}:root{--mute:#6E6158}.xp .mi{min-height:44px!important;display:inline-flex!important;align-items:center}</style>
 </body></html>
