@@ -572,7 +572,7 @@ function renderSuites(){
  $('sgrid').innerHTML=SUITES.map(s=>`<article class="suite"><figure><img src="img/${s.img}.jpg" alt="" loading="lazy"></figure><div class="row"><h3>${s[lang][0]}</h3><span>${({es:'desde',ca:'des de'})[lang]||'from'} ${eur(s.price)} ${T[lang].per}</span></div><p>${s[lang][1]}</p><button type="button" data-suite="${s.id}">${({es:'Reservar esta suite',ca:'Reservar aquesta suite'})[lang]||'Reserve this suite'}</button></article>`).join('');
 }
 
-const XL={en:{info:'More info',less:'Less info',add:'Add to my stay',added:'Added to my stay',fr:'from'},es:{info:'Más info',less:'Menos info',add:'Añadir a mi estancia',added:'Añadido a tu estancia',fr:'desde'},ca:{info:'Més info',less:'Menys info',add:'Afegir a la meva estada',added:'Afegit a la teva estada',fr:'des de'}};
+const XL={en:{info:'More info',less:'Less info',add:'Add when booking',added:'In your booking',fr:'from'},es:{info:'Más info',less:'Menos info',add:'Añadir al reservar',added:'En tu reserva',fr:'desde'},ca:{info:'Més info',less:'Menys info',add:'Afegir en reservar',added:'A la teva reserva',fr:'des de'}};
 const xOpen=new Set();
 function renderXA(){
  const L=XL[lang];
@@ -582,7 +582,7 @@ function renderXA(){
   const on=st.xps.has(x.id),op=xOpen.has(x.id),mid='xm-'+x.id+'-'+(el.tagName==='LI'?'s':'e');
   el.insertAdjacentHTML('beforeend',`<div class="xm" id="${mid}" ${op?'':'hidden'}><p>${x.d[lang]}</p><ul>${x.f[lang].map(f=>`<li>${f}</li>`).join('')}</ul><p class="xpr">${eur(x.price)}${x.time?' · '+x.time:''}</p></div><div class="xa"><button type="button" class="xi" aria-expanded="${op}" aria-controls="${mid}">${op?L.less:L.info}</button><button type="button" class="xb" aria-pressed="${on}">${on?'✓ '+L.added:L.add+' · '+eur(x.price)}</button></div>`);
   el.querySelector(':scope>.xa .xi').onclick=()=>{op?xOpen.delete(x.id):xOpen.add(x.id);renderXA()};
-  el.querySelector(':scope>.xa .xb').onclick=()=>{if(on){st.xps.delete(x.id);renderXA()}else{st.xps.add(x.id);renderXA();openBook(2)}};
+  el.querySelector(':scope>.xa .xb').onclick=()=>{if(on){st.xps.delete(x.id);renderXA()}else{st.xps.add(x.id);renderXA();openBook(0)}};
  });
 }
 function setLang(l){
@@ -737,5 +737,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
  .rituals .xa button{width:100%;padding:0 10px!important;min-height:44px;font-size:10px!important;letter-spacing:.14em!important}
 }
 </style>
+<style>button[data-suite]{border-radius:999px!important}</style>
 </body>
 </html>
