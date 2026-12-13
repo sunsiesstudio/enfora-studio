@@ -45,7 +45,7 @@ def multi(fn, tag="span", cls=""):
     c = f' class="{cls}"' if cls else ""
     return "".join(f'<{tag}{c} data-l="{l}"' + ("" if l == "en" else " hidden") + f'>{fn(l)}</{tag}>' for l in L)
 
-CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#9C4450;--taupe:#6F625A;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
+CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#A64C54;--taupe:#6F625A;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--cream);color:var(--ink);font:300 15px/1.8 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;color:var(--wine);text-wrap:balance}
