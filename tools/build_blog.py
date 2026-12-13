@@ -5,9 +5,13 @@ from blog/posts/*.json. Run from the repo root: python3 tools/build_blog.py
 Post JSON: {slug, date (YYYY-MM-DD), cat, img (file in img/), read (minutes), order (optional, same-day sort),
             en|es|ca: {title, dek, body (HTML: p, h2, ul/li, b, a)}}
 """
-import json, glob, os, html, datetime
+import json, glob, os, html, datetime, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from seo import SITE_URL
+from i18n import relocate, finish, path_for, url_path
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://sunsiesstudio.github.io/enfora-studio/"
+BASE = SITE_URL
+CUR = "en"  # language being rendered
 L = ["en", "es", "ca"]
 CAT = {"geo": ("GEO", "GEO", "GEO"), "ai": ("AI", "IA", "IA"), "brand": ("Brand", "Marca", "Marca"),
        "studio": ("Studio", "Estudio", "Estudi"), "ux": ("UX/UI", "UX/UI", "UX/UI"),
@@ -43,7 +47,7 @@ def fdate(d, l):
 def multi(fn, tag="span", cls=""):
     """Same content in 3 languages; only the active one shows."""
     c = f' class="{cls}"' if cls else ""
-    return "".join(f'<{tag}{c} data-l="{l}"' + ("" if l == "en" else " hidden") + f'>{fn(l)}</{tag}>' for l in L)
+    return f'<{tag}{c}>{fn(CUR)}</{tag}>'
 
 CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#A64C54;--taupe:#6F625A;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
@@ -116,16 +120,16 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 @media(max-width:860px){
  .top .wrap{gap:12px}.top nav{position:fixed;left:0;right:0;top:80px;padding:10px var(--pad) 12px;gap:20px;overflow-x:auto;scrollbar-width:none;background:var(--cream);border-bottom:1px solid var(--line)}.top nav::-webkit-scrollbar{display:none}
  .lang{margin-left:auto}.jh{padding:168px 0 48px}.jh h1{margin:12px 0 20px}.ah{padding-top:172px}
- .grid,.more .grid{grid-template-columns:1fr;gap:56px}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
+ .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
  .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}
 }"""
 
-def head(title, desc, url, img, extra=""):
+def head(title, desc, url, img, extra="", date=None):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/{img}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article">{f'<meta property="article:published_time" content="{date}">' if date else ""}<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Enfora Journal" href="{BASE}blog/feed.xml">
 <link rel="icon" href="../img/sello.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -137,15 +141,10 @@ def header(cur):
     return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
 <nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../sol-de-mar/index.html">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
 {LANGBTN}</div></header>"""
-FOOT = f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
+def foot():
+    return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
 <footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
-<script>
-function setLang(l){{document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{{localStorage.setItem('enfora-lang',l);localStorage.setItem('soldemar-lang',l);localStorage.setItem('enfora-lang',l)}}catch(_){{}}}}
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-let sv=null;try{{sv=localStorage.getItem('enfora-lang')}}catch(_){{}}
-if(!sv){{const n=(navigator.language||'en').slice(0,2);if(n==='es'||n==='ca')sv=n}}
-if(sv==='es'||sv==='ca')setLang(sv);
-</script></body></html>"""
+</body></html>"""
 
 def card(p):
     def inner(l):
@@ -154,45 +153,54 @@ def card(p):
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
     return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
+def write(rel, html_en_paths, lang):
+    """html is written with paths relative to blog/; move it into es/ or ca/ when needed."""
+    h = html_en_paths if lang == "en" else relocate(html_en_paths, rel)
+    h = finish(h, rel, lang)
+    out = os.path.join(ROOT, path_for(rel, lang))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(h)
+
 def main():
+    global CUR
     posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
     today = datetime.date.today().isoformat()
     posts = [p for p in posts if p["date"] <= today]  # future-dated posts wait for their day
     posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
-    out = os.path.join(ROOT, "blog")
-    # index
-    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Enfora Journal", "url": BASE + "blog/",
-          "publisher": {"@type": "Organization", "name": "Enfora Studio"},
-          "blogPost": [{"@type": "BlogPosting", "headline": p["en"]["title"], "url": BASE + f"blog/{p['slug']}.html", "datePublished": p["date"]} for p in posts]}
-    s = head("Journal · Enfora Studio", "Notes on design, brand and guests for boutique hotels, villas, spas and wedding venues.", BASE + "blog/", posts[0]["img"] if posts else "wedding-sunset.jpg",
-             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
-    s += header(True)
-    s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
-    s += '<section><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section></main>"
-    s += FOOT
-    open(os.path.join(out, "index.html"), "w").write(s)
-    # posts
-    for i, p in enumerate(posts):
-        e = p["en"]; url = BASE + f"blog/{p['slug']}.html"
-        ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": e["title"], "description": e["dek"],
-              "datePublished": p["date"], "image": BASE + "img/" + p["img"], "url": url, "inLanguage": ["en", "es", "ca"],
-              "author": {"@type": "Organization", "name": "Enfora Studio"}, "publisher": {"@type": "Organization", "name": "Enfora Studio"}}
-        s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
-        s += header(False)
-        s += '<main><article><header class="ah"><div class="wrap">'
-        s += multi(lambda l: f'<span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span>', "div", "meta")
-        s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
-        s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
-        s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
-        others = [q for q in posts if q is not p][:3]
-        if others:
-            s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
-        s += "</main>" + FOOT
-        open(os.path.join(out, p["slug"] + ".html"), "w").write(s)
-    # feed
+    for lang in L:
+        CUR = lang
+        # index
+        url = BASE + url_path("blog/index.html", lang)
+        s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
+        s += header(True)
+        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
+        s += '<section><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section></main>"
+        s += foot()
+        write("blog/index.html", s, lang)
+        # posts
+        for p in posts:
+            e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
+            s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"])
+            s += header(False)
+            s += '<main><article><header class="ah"><div class="wrap">'
+            s += multi(lambda l: f'<span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span>', "div", "meta")
+            s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
+            s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
+            s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
+            others = [q for q in posts if q is not p][:3]
+            if others:
+                s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
+            s += "</main>" + foot()
+            write(rel, s, lang)
+    CUR = "en"
+    # feed (English)
     items = "".join(f"<item><title>{html.escape(p['en']['title'])}</title><link>{BASE}blog/{p['slug']}.html</link><guid>{BASE}blog/{p['slug']}.html</guid><pubDate>{datetime.datetime.fromisoformat(p['date']).strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate><description>{html.escape(p['en']['dek'])}</description></item>" for p in posts)
-    open(os.path.join(out, "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
-    print(f"built {len(posts)} posts")
+    open(os.path.join(ROOT, "blog", "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
+    print(f"blog: {len(posts)} posts × {len(L)} languages")
+
+UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept.",
+            "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar.",
+            "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."}
 
 def _seo():
     import sys
@@ -201,5 +209,6 @@ def _seo():
     seo.run()
 
 if __name__ == "__main__":
-    main()
-    _seo()
+    # full build: blog, language versions of the main pages, then SEO
+    import build
+    build.run()

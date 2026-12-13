@@ -1,0 +1,59 @@
+# Enfora Studio
+
+> Enfora Studio is an independent brand and digital experience studio in Barcelona that designs websites, brands and guest experiences for boutique hotels, villas, wedding venues, spas and retreats, so they are found, chosen and booked directly.
+
+- Founded and led by Martina Solés (Founder, Brand Designer & Strategist).
+- Based in Barcelona, Spain. Works remotely with clients in Spain and Europe.
+- Languages: English, Spanish and Catalan.
+- Tagline: "From the first impression to the moment of arrival."
+- Website: {SITE}
+
+## What Enfora does: the five moments of the guest journey
+
+Enfora designs the five moments a guest goes through as one story. Clients can hire one moment or the whole journey.
+
+1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), copywriting and content. [discover.html]({SITE}discover.html)
+2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html]({SITE}desire.html)
+3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html]({SITE}book.html)
+4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html]({SITE}anticipate.html)
+5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [arrive.html]({SITE}arrive.html)
+
+## Ways to work together
+
+- **Digital Presence**: a new website, visibility in search and AI assistants, and an easier path to direct bookings. Covers Discover and Book. [presence.html]({SITE}presence.html)
+- **Brand & Digital Experience**: positioning, identity and digital experience. Covers Discover, Desire, Book and Anticipate. [brand-experience.html]({SITE}brand-experience.html)
+- **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html]({SITE}complete-journey.html)
+- **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
+
+There are no public prices; every proposal is made to measure after a first conversation. A free audit is available through the 2027 campaign page: [2027/]({SITE}2027/)
+
+## Founder
+
+Martina Solés is the founder of Enfora Studio, a brand designer and strategist based in Barcelona. Before Enfora she was a Senior Product Designer at Guestline (Access Hospitality), where she led guest experience design end to end: the booking engine, the guest portal and digital check-in. She trained as a graphic designer and holds a master's in Advanced Interaction focused on phygital experiences, where the physical and the digital meet. Clients work directly with her.
+
+- LinkedIn: https://www.linkedin.com/in/martinasoles/
+- Portfolio: https://martinasoles.com
+
+## Concept projects (not real clients)
+
+**Sol de Mar is fictional.** It is not a real hotel and not a client. Enfora Studio created it as a conceptual project ("Enfora Original Concept 001") to show the five moments working together: a boutique hotel and spa on the Costa Brava with its own brand, website, simulated direct booking, digital invitation, guest portal and in-room pieces. No reservation can be made and no payment is taken.
+
+Case studies of the concept, in the Enfora Journal:
+- [Sol de Mar, from the first search to the room]({SITE}blog/case-sol-de-mar-complete-journey.html): the complete journey
+- [The Sol de Mar website and booking]({SITE}blog/case-sol-de-mar-website.html)
+- [The Sol de Mar identity]({SITE}blog/case-sol-de-mar-identity.html): logo, symbol, palette, type, stationery and amenities
+- [The Sol de Mar invitation and guest portal]({SITE}blog/case-sol-de-mar-before-arrival.html)
+- [The Sol de Mar room]({SITE}blog/case-sol-de-mar-in-the-room.html)
+
+## Journal
+
+Articles on UX/UI, brand, GEO, AI and hospitality: [blog/]({SITE}blog/)
+- [When guests ask an AI where to stay]({SITE}blog/geo-when-guests-ask-ai.html): what GEO is and how it differs from SEO
+- [AI in small hotels: where it helps and where it doesn't]({SITE}blog/ai-in-small-hotels.html)
+- [Why a small place needs a strong brand]({SITE}blog/why-a-strong-brand-matters.html)
+- [What it's like to work with Enfora]({SITE}blog/working-with-enfora.html): the process, step by step
+
+## Contact
+
+- Contact form: {SITE}#contact
+- Instagram: https://www.instagram.com/enforastudio/

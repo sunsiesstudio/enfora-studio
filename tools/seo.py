@@ -11,7 +11,9 @@ Run from the repo root after any content change: python3 tools/seo.py
 
 When the own domain is live, change SITE_URL here and re-run.
 """
-import glob, json, os, re
+import glob, json, os, re, sys, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from i18n import localized, url_path, path_for
 
 SITE_URL = "https://sunsiesstudio.github.io/enfora-studio/"
 
@@ -90,16 +92,27 @@ def meta(html, name):
     m = re.search(rf'<meta name="{name}" content="([^"]*)"', html)
     return m.group(1) if m else ""
 
+def prop(html, name):
+    m = re.search(rf'<meta property="{name}" content="([^"]*)"', html)
+    return m.group(1) if m else None
+
 def title(html):
     m = re.search(r"<title>(.*?)</title>", html, re.S)
     return m.group(1).strip() if m else ""
 
+def split(rel):
+    for l in ("es", "ca"):
+        if rel.startswith(l + "/"):
+            return l, rel[len(l) + 1:]
+    return "en", rel
+
 def page_nodes(rel, html):
-    url = SITE_URL + ("" if rel == "index.html" else rel.replace("index.html", ""))
+    lang, rel = split(rel)
+    url = SITE_URL + url_path(rel, lang)
     old = old_nodes(html)
     base = [org(), founder(), website()]
     page = {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title(html),
-            "description": meta(html, "description"), "isPartOf": {"@id": WEBSITE}, "inLanguage": "en"}
+            "description": meta(html, "description"), "isPartOf": {"@id": WEBSITE}, "inLanguage": lang}
     name = rel.rsplit("/", 1)[-1].replace(".html", "")
     if rel == "index.html":
         page["about"] = {"@id": ORG}; page["mentions"] = {"@id": SITE_URL + "#sol-de-mar"}
@@ -115,7 +128,7 @@ def page_nodes(rel, html):
         return nodes
     if "/" not in rel and name in [m[0] for m in MOMENTS] + [w[0] for w in WAYS]:
         sv = find(old, "Service") or {}
-        svc = {"@type": "Service", "@id": f"{SITE_URL}{name}.html#service", "url": f"{SITE_URL}{name}.html",
+        svc = {"@type": "Service", "@id": url + "#service", "url": url, "inLanguage": lang,
                "name": sv.get("name") or title(html).split(" · ")[0], "description": sv.get("description") or meta(html, "description"),
                "serviceType": sv.get("name") or title(html).split(" · ")[0], "provider": {"@id": ORG},
                "areaServed": ["Spain", "Europe"], "availableLanguage": LANGS, "audience": {"@type": "BusinessAudience",
@@ -129,14 +142,15 @@ def page_nodes(rel, html):
     if rel == "blog/index.html":
         return base + [{"@type": "Blog", "@id": url + "#blog", "url": url, "name": "Enfora Journal",
                         "description": meta(html, "description"), "publisher": {"@id": ORG}, "author": {"@id": FOUNDER},
-                        "isPartOf": {"@id": WEBSITE}, "inLanguage": LANGS}]
+                        "isPartOf": {"@id": WEBSITE}, "inLanguage": lang}]
     if rel.startswith("blog/"):
         bp = find(old, "BlogPosting", "Article") or {}
         post = {"@type": "BlogPosting", "@id": url + "#article", "url": url, "mainEntityOfPage": url,
                 "headline": bp.get("headline") or title(html).split(" · ")[0], "description": bp.get("description") or meta(html, "description"),
-                "datePublished": bp.get("datePublished"), "dateModified": bp.get("dateModified") or bp.get("datePublished"),
-                "image": bp.get("image"), "inLanguage": LANGS,
-                "author": {"@id": FOUNDER}, "publisher": {"@id": ORG}, "isPartOf": {"@id": SITE_URL + "blog/#blog"}}
+                "datePublished": bp.get("datePublished") or prop(html, "article:published_time"),
+                "image": bp.get("image") or prop(html, "og:image"), "inLanguage": lang,
+                "author": {"@id": FOUNDER}, "publisher": {"@id": ORG}, "isPartOf": {"@id": SITE_URL + url_path("blog/index.html", lang) + "#blog"}}
+        post["dateModified"] = bp.get("dateModified") or post["datePublished"]
         nodes = base + [post]
         if "case-sol-de-mar" in rel:
             post["about"] = {"@id": SITE_URL + "#sol-de-mar"}
@@ -201,19 +215,80 @@ def set_meta_tag(html, attr, key, val):
     pat = re.compile(rf'<meta {attr}="{re.escape(key)}" content="[^"]*">')
     return pat.sub(tag, html, count=1) if pat.search(html) else html.replace("</title>", "</title>\n" + tag, 1)
 
+META_ES = {
+ "index.html": ("Enfora Studio · Diseño web y branding para hoteles boutique",
+   "Estudio en Barcelona que diseña webs, marcas y experiencias del huésped para hoteles boutique, villas, spas y espacios de boda, para que reserven directo."),
+ "discover.html": ("Diseño web para hoteles, SEO y GEO · Enfora Studio",
+   "Webs para hoteles boutique, villas y spas que los huéspedes y los asistentes de IA encuentran y entienden: diseño, desarrollo, SEO, GEO y contenido."),
+ "desire.html": ("Branding e identidad visual para hoteles · Enfora Studio",
+   "Estrategia de marca e identidad visual para hoteles boutique, villas y spas: lo que hace único tu lugar, convertido en una voz y una imagen."),
+ "book.html": ("Diseño de reserva directa para hoteles · Enfora Studio",
+   "Recorridos de reserva que hacen que reservar directo sea tan fácil como en una OTA, conectados a tu motor. Menos comisiones y huéspedes propios."),
+ "anticipate.html": ("Experiencia del huésped antes de llegar · Enfora Studio",
+   "Invitaciones digitales, emails previos y un portal del huésped que convierten las semanas antes de llegar en ilusión, extras y check-in online."),
+ "arrive.html": ("Papelería, señalética y amenities de hotel · Enfora Studio",
+   "Tarjetas de bienvenida, fundas de llave, señalética y amenities para que la habitación continúe la historia que empezó en tu web."),
+ "presence.html": ("Web nueva para hotel y reservas directas · Enfora Studio",
+   "Presencia digital: una web nueva para tu hotel, villa o spa, visibilidad en Google y en asistentes de IA, y un camino más fácil a la reserva directa."),
+ "brand-experience.html": ("Marca y experiencia digital para hoteles · Enfora Studio",
+   "Marca y experiencia digital: posicionamiento, identidad, web, reserva y mensajes antes de llegar para hoteles que han cambiado o se reposicionan."),
+ "complete-journey.html": ("Diseño del viaje del huésped para aperturas · Enfora Studio",
+   "El viaje completo: marca, web, reserva, antes de llegar y piezas en la habitación como una sola historia, para aperturas, reformas y reposicionamientos."),
+ "blog/index.html": ("Journal: diseño, marca e IA para hoteles · Enfora Studio",
+   "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar."),
+ "2027/index.html": ("Una nueva temporada merece una nueva primera impresión · Enfora 2027",
+   "Enfora Studio ayuda a hoteles independientes, villas y lugares singulares a preparar su presencia digital para 2027. Pide una auditoría gratuita."),
+}
+META_CA = {
+ "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
+   "Estudi a Barcelona que dissenya webs, marques i experiències de l'hoste per a hotels boutique, viles, spas i espais de casament, perquè reservin directe."),
+ "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",
+   "Webs per a hotels boutique, viles i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
+ "desire.html": ("Branding i identitat visual per a hotels · Enfora Studio",
+   "Estratègia de marca i identitat visual per a hotels boutique, viles i spas: el que fa únic el teu lloc, convertit en una veu i una imatge."),
+ "book.html": ("Disseny de reserva directa per a hotels · Enfora Studio",
+   "Recorreguts de reserva que fan que reservar directe sigui tan fàcil com en una OTA, connectats al teu motor. Menys comissions i hostes propis."),
+ "anticipate.html": ("Experiència de l'hoste abans d'arribar · Enfora Studio",
+   "Invitacions digitals, correus previs i un portal de l'hoste que converteixen les setmanes abans d'arribar en il·lusió, extres i check-in en línia."),
+ "arrive.html": ("Papereria, senyalètica i amenities d'hotel · Enfora Studio",
+   "Targetes de benvinguda, fundes de clau, senyalètica i amenities perquè l'habitació continuï la història que va començar a la teva web."),
+ "presence.html": ("Web nova per a hotel i reserves directes · Enfora Studio",
+   "Presència digital: una web nova per al teu hotel, vila o spa, visibilitat a Google i en assistents d'IA, i un camí més fàcil a la reserva directa."),
+ "brand-experience.html": ("Marca i experiència digital per a hotels · Enfora Studio",
+   "Marca i experiència digital: posicionament, identitat, web, reserva i missatges abans d'arribar per a hotels que han canviat o es reposicionen."),
+ "complete-journey.html": ("Disseny del viatge de l'hoste per a obertures · Enfora Studio",
+   "El viatge complet: marca, web, reserva, abans d'arribar i peces a l'habitació com una sola història, per a obertures, reformes i reposicionaments."),
+ "blog/index.html": ("Journal: disseny, marca i IA per a hotels · Enfora Studio",
+   "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
+ "2027/index.html": ("Una nova temporada mereix una nova primera impressió · Enfora 2027",
+   "Enfora Studio ajuda hotels independents, viles i llocs singulars a preparar la seva presència digital per al 2027. Demana una auditoria gratuïta."),
+}
+META = {"en": PAGE_META, "es": META_ES, "ca": META_CA}
+LOCALE = {"en": "en_GB", "es": "es_ES", "ca": "ca_ES"}
+ALT_RE = re.compile(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?')
+
 def head_meta(rel, html):
-    if rel not in PAGE_META:
+    lang, base = split(rel)
+    loc = localized()
+    if base not in loc:
         return html
-    t, d = PAGE_META[rel]
-    url = SITE_URL + ("" if rel == "index.html" else rel.replace("index.html", ""))
-    html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1, flags=re.S)
-    html = set_meta_tag(html, "name", "description", d)
+    url = SITE_URL + url_path(base, lang)
+    if base in META[lang]:
+        t, d = META[lang][base]
+        html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1, flags=re.S)
+        html = set_meta_tag(html, "name", "description", d)
+        img = SITE_URL + "img/" + OG_IMG.get(base, "wedding-sunset.jpg")
+        for k, v in [("og:type", "website"), ("og:site_name", "Enfora Studio"), ("og:title", t), ("og:description", d), ("og:image", img)]:
+            html = set_meta_tag(html, "property", k, v)
+    html = set_meta_tag(html, "property", "og:url", url)
+    html = set_meta_tag(html, "property", "og:locale", LOCALE[lang])
+    html = set_meta_tag(html, "name", "twitter:card", "summary_large_image")
     can = f'<link rel="canonical" href="{url}">'
     html = re.sub(r'<link rel="canonical" href="[^"]*">', can, html, count=1) if 'rel="canonical"' in html else html.replace("</title>", "</title>\n" + can, 1)
-    img = SITE_URL + "img/" + OG_IMG.get(rel, "wedding-sunset.jpg")
-    for k, v in [("og:type", "website"), ("og:site_name", "Enfora Studio"), ("og:title", t), ("og:description", d), ("og:url", url), ("og:image", img)]:
-        html = set_meta_tag(html, "property", k, v)
-    html = set_meta_tag(html, "name", "twitter:card", "summary_large_image")
+    html = ALT_RE.sub("", html)
+    alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE_URL + url_path(base, l)}">\n' for l in ("en", "es", "ca"))
+    alts += f'<link rel="alternate" hreflang="x-default" href="{SITE_URL + url_path(base, "en")}">\n'
+    html = html.replace(can, can + "\n" + alts.rstrip("\n"), 1)
     return html
 
 ALT = {
@@ -239,6 +314,7 @@ ALT = {
  "mk-sun-wine": "Sol de Mar sun symbol on terracotta (concept brand)",
  "mk-portal-w": "Sol de Mar guest portal on desktop (concept project)",
  "mk-room": "Welcome card and key sleeve waiting in the room (Sol de Mar concept)",
+ "mk-room-w": "Welcome card and key sleeve for the room, shown over a suite (Sol de Mar concept)",
  "mk-arr-m": "In-room welcome card shown on a phone (Sol de Mar concept)",
  "envelopes": "Envelopes sealed with burgundy wax on a wooden table",
  "blog-ia-desk": "Hotel front desk with a tablet and a brass bell",
@@ -328,10 +404,42 @@ def images(rel, html):
         html = html.replace("</head>", "<style>img{height:auto}</style>\n</head>", 1)
     return html
 
+def sitemap():
+    today = datetime.date.today().isoformat()
+    rows = []
+    for base in localized():
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE_URL + url_path(base, l)}"/>' for l in ("en", "es", "ca"))
+        alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL + url_path(base, "en")}"/>'
+        for l in ("en", "es", "ca"):
+            rows.append(f"<url><loc>{SITE_URL + url_path(base, l)}</loc><lastmod>{today}</lastmod>{alts}</url>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(xml)
+    return len(rows)
+
+ROBOTS = """User-agent: *
+Allow: /
+
+# AI crawlers welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: {SITE}sitemap.xml
+"""
+
 def run():
-    pages = sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "blog", "*.html"))
-                   + glob.glob(os.path.join(ROOT, "2027", "*.html")) + glob.glob(os.path.join(ROOT, "sol-de-mar", "*.html")))
-    for p in pages:
+    pages = []
+    for d in ("", "blog", "2027", "sol-de-mar", "es", "es/blog", "es/2027", "ca", "ca/blog", "ca/2027"):
+        pages += glob.glob(os.path.join(ROOT, d, "*.html"))
+    for p in sorted(pages):
         rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
         html = open(p, encoding="utf-8").read()
         if rel in DEMO:
@@ -344,12 +452,12 @@ def run():
             html = LD_RE.sub("", html)
             html = html.replace("</head>", tag + "</head>", 1)
         open(p, "w", encoding="utf-8").write(html)
-    # sitemap: drop the noindexed demo
-    sm = os.path.join(ROOT, "sitemap.xml")
-    s = open(sm, encoding="utf-8").read()
-    s = re.sub(r"<url><loc>[^<]*sol-de-mar/[^<]*</loc>.*?</url>\n?", "", s)
-    open(sm, "w", encoding="utf-8").write(s)
-    print(f"seo: {len(pages)} pages")
+    n = sitemap()
+    open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(ROBOTS.replace("{SITE}", SITE_URL))
+    tpl = os.path.join(ROOT, "tools", "llms.template.md")
+    if os.path.exists(tpl):
+        open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write(open(tpl, encoding="utf-8").read().replace("{SITE}", SITE_URL))
+    print(f"seo: {len(pages)} pages, sitemap {n} URLs")
 
 if __name__ == "__main__":
     run()
