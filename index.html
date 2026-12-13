@@ -552,8 +552,30 @@ enforaForm(document.getElementById('form'),{t:()=>({en:EN,es:ES,ca:CA})[document
 <style>@media(max-width:860px){.jt{scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-padding-inline:var(--pad)}.jt li{flex:0 0 80%;scroll-snap-align:start;scroll-snap-stop:always}.jt li:last-child{margin-right:var(--pad)}.js .jt .rv{opacity:1!important;transform:none!important;transition:none}.jdots{display:flex;gap:8px;justify-content:center;padding:var(--s2) 0 0}.jdots i{width:6px;height:6px;border-radius:50%;background:var(--wine);opacity:.2;transition:opacity .3s,width .3s}.jdots i.on{opacity:.8;width:18px;border-radius:3px}}@media(min-width:861px){.jdots{display:none}}</style>
 <script>(()=>{const t=document.querySelector('.jt');if(!t)return;const n=t.children.length,d=document.createElement('div');d.className='jdots';d.setAttribute('aria-hidden','true');d.innerHTML='<i></i>'.repeat(n);t.after(d);const upd=()=>{const w=t.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);let k=Math.round(t.scrollLeft/w);if(t.scrollLeft+t.clientWidth>=t.scrollWidth-4)k=n-1;[...d.children].forEach((e,j)=>e.classList.toggle('on',j===k))};t.addEventListener('scroll',upd,{passive:true});upd()})();</script>
 <style>
-/* no horizontal shift; clip (not hidden) so sticky panels keep working */
+/* no horizontal shift; clip (not hidden) so sticky elements keep working */
 html{overflow-x:clip}
+/* mobile: panels at natural height with big mockups; finished panels fold into a tab stack at the top */
+.stk{display:none}
+@media(max-width:860px){
+ #five .panel{position:relative!important;top:auto!important;height:auto!important;min-height:0!important}
+ #five .panel>.tab{display:none!important}
+ #five .pg{height:auto!important;padding:var(--s6) var(--pad)!important;gap:var(--s3)!important}
+ #five .cap{display:none!important}
+ #five~.ways,#five~.proof{margin-top:0!important}
+ #five .sh,#five .sh.wide,#five .sh.wide.r43{display:block!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important}
+ #five .sh.tall{width:100%!important;height:auto!important}
+ #five .stk{display:block;position:sticky;top:var(--hd);height:0;width:100%;z-index:6}
+ #five .stk .tab{position:relative;width:100%;box-sizing:border-box;height:var(--tb);max-height:0;overflow:hidden;border-top-width:0;transition:max-height .45s cubic-bezier(.2,.7,.2,1),border-top-width .45s;color:var(--wine)}
+ #five .stk .tab.dk{color:var(--cream)}
+ #five .stk .tab.on{max-height:var(--tb);border-top-width:1px}
+ #five .stk .tab>span{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.stk .tab{transition:none}}
 </style>
+<script>(()=>{const f=document.getElementById('five');if(!f)return;const ps=[...f.querySelectorAll('.panel')];const st=document.createElement('div');st.className='stk';st.setAttribute('aria-label','Moments');
+const ts=ps.map((p,i)=>{const t=p.querySelector('.tab').cloneNode(true);t.style.background=getComputedStyle(p).getPropertyValue('--bg');if(p.classList.contains('dk'))t.classList.add('dk');t.addEventListener('click',()=>{const hd=parseFloat(getComputedStyle(f).getPropertyValue('--hd'))||80,tb=parseFloat(getComputedStyle(f).getPropertyValue('--tb'))||44;scrollTo({top:p.getBoundingClientRect().top+scrollY-hd-i*tb,behavior:'smooth'})});st.appendChild(t);return t});
+f.prepend(st);const mq=matchMedia('(max-width:860px)');
+const upd=()=>{if(!mq.matches)return;const cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd'))||80,tb=parseFloat(cs.getPropertyValue('--tb'))||44;const end=f.getBoundingClientRect().bottom;let n=0;ps.forEach((p,i)=>{const on=p.getBoundingClientRect().bottom<=hd+(n+1)*tb&&end>hd+ps.length*tb;ts[i].classList.toggle('on',on);ts[i].tabIndex=on?0:-1;if(on)n++})};
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
 </body>
 </html>
