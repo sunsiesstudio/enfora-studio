@@ -103,4 +103,6 @@ document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',(
 let sv=null;try{sv=localStorage.getItem('enfora-lang')}catch(_){}if(sv==='es'||sv==='ca')setLang(sv);
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 const hdr=document.querySelector('.top');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
-</script></body></html>
+</script>
+<style>.link:not(.pl){min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;gap:10px;transition:background .3s,color .3s}.link:not(.pl)::after{content:"→";width:auto!important;height:auto;background:none;font-size:14px}.link:not(.pl):hover{background:var(--wine);color:var(--cream);border-color:var(--wine)}.ex .link:not(.pl){margin-top:4px}</style>
+</body></html>
