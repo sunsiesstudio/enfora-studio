@@ -132,7 +132,7 @@ def card(p):
         t = p[l]
         return (f'<span class="meta"><span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span></span>'
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
-    return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
+    return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
 def main():
     posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
