@@ -18,7 +18,12 @@
  *   Ask the engine provider for its deep-link parameters and paste them with these placeholders:
  *   {checkin} {checkout} {adults} {children} {nights} {lang} {currency} {room} {promo} {id}
  *
- * Optional attributes: data-currency="EUR" data-room="…" data-promo="…" data-max-adults="6"
+ * Enquiry modes (no booking engine needed; good for villas and small houses):
+ *   data-engine="whatsapp" data-id="+34600000000"   opens WhatsApp with a ready message
+ *   data-engine="email"    data-id="hola@hotel.com" opens an email with a ready message
+ *   data-hotel="Sol de Mar" is used in the greeting and subject.
+ * Direct-booking perk: data-perk="Booking here: breakfast included" shows a line under the bar.
+ * Optional attributes: data-label="…" (button text) data-currency="EUR" data-room="…" data-promo="…" data-max-adults="6"
  *   data-max-children="4" data-children="false" data-target="_self" data-preview (shows the URL instead of leaving)
  * Theming: CSS variables --ebk-bg, --ebk-fg, --ebk-accent, --ebk-accent-fg, --ebk-line, --ebk-radius (button), --ebk-box-radius (box), --ebk-font
  * Measurement: pushes {event:'booking_search', …} to window.dataLayer and fires a 'ebk:search' DOM event.
@@ -27,9 +32,15 @@
   "use strict";
 
   var T = {
-    en: { in: "Arrival", out: "Departure", ad: "Adults", ch: "Children", go: "Check availability", err: "Choose a departure after your arrival.", nights: function (n) { return n + (n === 1 ? " night" : " nights"); } },
-    es: { in: "Llegada", out: "Salida", ad: "Adultos", ch: "Niños", go: "Ver disponibilidad", err: "Elige una salida posterior a la llegada.", nights: function (n) { return n + (n === 1 ? " noche" : " noches"); } },
-    ca: { in: "Arribada", out: "Sortida", ad: "Adults", ch: "Nens", go: "Veure disponibilitat", err: "Tria una sortida posterior a l'arribada.", nights: function (n) { return n + (n === 1 ? " nit" : " nits"); } }
+    en: { in: "Arrival", out: "Departure", ad: "Adults", ch: "Children", go: "Check availability", err: "Choose a departure after your arrival.", nights: function (n) { return n + (n === 1 ? " night" : " nights"); },
+      wa: "Ask on WhatsApp", ask: "Ask for availability", subj: function (h) { return "Availability" + (h ? " · " + h : ""); },
+      msg: function (h, i, o, n, a, c) { return "Hello" + (h ? " " + h : "") + ", do you have availability from " + i + " to " + o + " (" + n + (n === 1 ? " night" : " nights") + ") for " + a + (a == 1 ? " adult" : " adults") + (c > 0 ? " and " + c + (c == 1 ? " child" : " children") : "") + "? Thank you." } },
+    es: { in: "Llegada", out: "Salida", ad: "Adultos", ch: "Niños", go: "Ver disponibilidad", err: "Elige una salida posterior a la llegada.", nights: function (n) { return n + (n === 1 ? " noche" : " noches"); },
+      wa: "Consultar por WhatsApp", ask: "Pedir disponibilidad", subj: function (h) { return "Disponibilidad" + (h ? " · " + h : ""); },
+      msg: function (h, i, o, n, a, c) { return "Hola" + (h ? " " + h : "") + ", ¿tenéis disponibilidad del " + i + " al " + o + " (" + n + (n === 1 ? " noche" : " noches") + ") para " + a + (a == 1 ? " adulto" : " adultos") + (c > 0 ? " y " + c + (c == 1 ? " niño" : " niños") : "") + "? Gracias." } },
+    ca: { in: "Arribada", out: "Sortida", ad: "Adults", ch: "Nens", go: "Veure disponibilitat", err: "Tria una sortida posterior a l'arribada.", nights: function (n) { return n + (n === 1 ? " nit" : " nits"); },
+      wa: "Consultar per WhatsApp", ask: "Demanar disponibilitat", subj: function (h) { return "Disponibilitat" + (h ? " · " + h : ""); },
+      msg: function (h, i, o, n, a, c) { return "Hola" + (h ? " " + h : "") + ", teniu disponibilitat del " + i + " al " + o + " (" + n + (n === 1 ? " nit" : " nits") + ") per a " + a + (a == 1 ? " adult" : " adults") + (c > 0 ? " i " + c + (c == 1 ? " nen" : " nens") : "") + "? Gràcies." } }
   };
   var LOCALE = { en: "en-GB", es: "es-ES", ca: "ca-ES" };
 
@@ -44,6 +55,12 @@
       var q = { checkin: o.checkin, checkout: o.checkout, adults: o.adults, kids: o.children };
       if (o.currency) q.currency = o.currency.toLowerCase();
       return "https://hotels.cloudbeds.com/reservation/" + encodeURIComponent(o.id) + "/?" + qs(q) + (o.room ? "#room_type=" + encodeURIComponent(o.room) : "");
+    },
+    whatsapp: function (o) {
+      return "https://wa.me/" + String(o.id).replace(/\D/g, "") + "?text=" + encodeURIComponent(o.message);
+    },
+    email: function (o) {
+      return "mailto:" + o.id + "?subject=" + encodeURIComponent(o.subject) + "&body=" + encodeURIComponent(o.message);
     },
     template: function (o) {
       return (o.template || "").replace(/\{(\w+)\}/g, function (_, k) { return o[k] != null ? encodeURIComponent(o[k]).replace(/%2F/g, "/") : ""; });
@@ -75,6 +92,7 @@
     ".ebk input:focus-visible,.ebk select:focus-visible,.ebk button:focus-visible{outline:2px solid var(--_ac);outline-offset:2px}" +
     ".ebk button{margin:8px;border:0;border-radius:var(--_r);background:var(--_ac);color:var(--_acf);font:inherit;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:0 24px;min-height:48px;cursor:pointer;white-space:nowrap}" +
     ".ebk .ebk-n{grid-column:1/-1;padding:0 18px 10px;font-size:13px;opacity:.7;min-height:1em}.ebk .ebk-e{color:var(--_ac);opacity:1}" +
+    ".ebk .ebk-p{grid-column:1/-1;margin:0;padding:12px 18px 0;font-size:14px;display:flex;gap:8px;align-items:baseline}.ebk .ebk-p::before{content:'✓';color:var(--_ac);font-weight:600}" +
     ".ebk .ebk-u{grid-column:1/-1;padding:0 18px 12px;font:12px/1.5 ui-monospace,monospace;word-break:break-all;opacity:.8}" +
     "@media(max-width:720px){.ebk{grid-template-columns:1fr 1fr;border-radius:16px}.ebk label{border-right:0;border-bottom:1px solid var(--_ln)}.ebk label:nth-of-type(odd){border-right:1px solid var(--_ln)}.ebk button{grid-column:1/-1}}" +
     ".ebk.no-ch{grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,.7fr) auto}" +
@@ -96,7 +114,8 @@
       '<label for="' + uid + 'o">' + t.out + '<input id="' + uid + 'o" type="date" required min="' + iso(today) + '" value="' + iso(b) + '"></label>' +
       '<label for="' + uid + 'a">' + t.ad + '<select id="' + uid + 'a">' + opts(1, +(d.maxAdults || 6), 2) + "</select></label>" +
       (kids ? '<label for="' + uid + 'c">' + t.ch + '<select id="' + uid + 'c">' + opts(0, +(d.maxChildren || 4), 0) + "</select></label>" : "") +
-      '<button type="submit">' + t.go + '</button><p class="ebk-n" aria-live="polite"></p>' + (d.preview != null ? '<p class="ebk-u"></p>' : "");
+      '<button type="submit">' + (d.label || (d.engine === "whatsapp" ? t.wa : d.engine === "email" ? t.ask : t.go)) + '</button>' +
+      (d.perk ? '<p class="ebk-p"></p>' : "") + '<p class="ebk-n" aria-live="polite"></p>' + (d.preview != null ? '<p class="ebk-u"></p>' : "");
     var $ = function (s) { return f.querySelector(s); };
     var ci = $("#" + uid + "i"), co = $("#" + uid + "o"), note = $(".ebk-n");
     function state() {
@@ -115,6 +134,9 @@
         checkin: fmt(ci.value, d.dateFormat), checkout: fmt(co.value, d.dateFormat),
         adults: $("#" + uid + "a").value, children: kids ? $("#" + uid + "c").value : 0, nights: s.n, template: d.template
       };
+      var long = function (v) { return parse(v).toLocaleDateString(LOCALE[lang] || "en-GB", { day: "numeric", month: "long" }); };
+      o.subject = t.subj(d.hotel || "");
+      o.message = t.msg(d.hotel || "", long(ci.value), long(co.value), s.n, +o.adults, +o.children);
       var e = ENGINES[d.engine] || ENGINES.template;
       return e(o);
     }
@@ -134,8 +156,10 @@
       (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: "booking_search" }, detail));
       f.dispatchEvent(new CustomEvent("ebk:search", { bubbles: true, detail: detail }));
       if (d.preview != null) { upd(); return; }
-      if (d.target === "_blank") window.open(url, "_blank", "noopener"); else location.href = url;
+      if (d.engine === "email") { location.href = url; return; }
+      if (d.target === "_blank" || d.engine === "whatsapp") window.open(url, "_blank", "noopener"); else location.href = url;
     });
+    if (d.perk) $(".ebk-p").textContent = d.perk;
     upd();
   }
 

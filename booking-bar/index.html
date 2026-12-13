@@ -38,6 +38,8 @@ a{color:var(--wine)}
    <option value="mews">Mews</option>
    <option value="cloudbeds">Cloudbeds</option>
    <option value="template">Otro motor (Mirai, Amenitiz, SiteMinder, SynXis, Roiback…)</option>
+   <option value="whatsapp">Sin motor: consulta por WhatsApp</option>
+   <option value="email">Sin motor: consulta por email</option>
   </select>
  </label>
  <label>Idioma del buscador
@@ -54,7 +56,12 @@ a{color:var(--wine)}
  <label id="dfWrap" hidden>Formato de fecha del motor
   <select id="df"><option>YYYY-MM-DD</option><option>DD/MM/YYYY</option><option>DD-MM-YYYY</option><option>MM/DD/YYYY</option></select>
  </label>
- <label>Moneda (opcional)<input id="cur" placeholder="EUR"></label>
+ <label id="hotelWrap">Nombre del alojamiento (opcional)<input id="hotel" placeholder="Sol de Mar"></label>
+ <label id="curWrap">Moneda (opcional)<input id="cur" placeholder="EUR"></label>
+ <label class="full">Ventaja de reservar directo (opcional)
+  <input id="perk" placeholder="Reservando aquí: desayuno incluido">
+  <span class="hint">Una línea bajo el buscador. Que sea algo que no tenga Booking: desayuno, late check-out, mejor habitación, cancelación flexible.</span>
+ </label>
  <label>¿Mostrar niños?
   <select id="kids"><option value="true">Sí</option><option value="false">No</option></select>
  </label>
@@ -78,6 +85,7 @@ a{color:var(--wine)}
  <tr><td>Mews</td><td>Integrado. Necesita el ID de configuración del Booking Engine. <a href="https://docs.mews.com/booking-engine-guide/booking-engine-standalone/deeplinks">Documentación</a></td></tr>
  <tr><td>SiteMinder</td><td>Plantilla. SiteMinder documenta tipo de habitación y código promocional; fechas y ocupación, a confirmar con su soporte.</td></tr>
  <tr><td>Roiback, D-EDGE, Paraty, Neobookings</td><td>Plantilla, con el formato que da cada proveedor.</td></tr>
+ <tr><td>Sin motor (villas, casas pequeñas)</td><td>Consulta por WhatsApp o email con las fechas y las personas ya escritas.</td></tr>
 </table>
 <p class="hint">Orden según la cuota de sitios web en España de <a href="https://www.wmtips.com/technologies/hotel-booking/country/es/">wmtips</a>.</p>
 </main>
@@ -85,12 +93,14 @@ a{color:var(--wine)}
 <script>
 (function(){
  var $=function(id){return document.getElementById(id)};
- var HINT={mews:"En Mews: Booking Engine › configuración. Es un identificador largo con guiones.",cloudbeds:"En Cloudbeds: el código único del motor (Booking Engine summary), p. ej. hMLJNf.",template:""};
- var LABEL={mews:"ID de configuración (Mews)",cloudbeds:"Código del motor (Cloudbeds)",template:"ID del hotel (si la plantilla usa {id})"};
+ var HINT={mews:"En Mews: Booking Engine › configuración. Es un identificador largo con guiones.",cloudbeds:"En Cloudbeds: el código único del motor (Booking Engine summary), p. ej. hMLJNf.",template:"",whatsapp:"Número con prefijo de país, p. ej. +34 600 000 000.",email:"El email donde el hotel recibe las consultas."};
+ var LABEL={mews:"ID de configuración (Mews)",cloudbeds:"Código del motor (Cloudbeds)",template:"ID del hotel (si la plantilla usa {id})",whatsapp:"Número de WhatsApp del hotel",email:"Email del hotel"};
  function attrs(){
   var e=$('engine').value,a={engine:e,lang:$('lang').value};
   if($('id').value.trim())a.id=$('id').value.trim();
   if(e==='template'){a.template=$('tpl').value.trim();a["date-format"]=$('df').value}
+  if($('hotel').value.trim())a.hotel=$('hotel').value.trim();
+  if($('perk').value.trim())a.perk=$('perk').value.trim();
   if($('cur').value.trim())a.currency=$('cur').value.trim().toUpperCase();
   if($('kids').value==='false')a.children='false';
   return a;
@@ -99,6 +109,7 @@ a{color:var(--wine)}
   var e=$('engine').value;
   $('tplWrap').hidden=$('dfWrap').hidden=e!=='template';
   $('idLabel').textContent=LABEL[e];$('idHint').textContent=HINT[e];
+  var enq=e==='whatsapp'||e==='email';$('curWrap').hidden=enq;$('id').placeholder={whatsapp:'+34 600 000 000',email:'hola@hotel.com'}[e]||'aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
   var a=attrs(),f=document.createElement('form');f.className='ebk';
   Object.keys(a).forEach(function(k){f.setAttribute('data-'+k,a[k])});
   f.setAttribute('data-preview','');
@@ -106,7 +117,7 @@ a{color:var(--wine)}
   var attr=Object.keys(a).map(function(k){return ' data-'+k+'="'+String(a[k]).replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"'}).join('');
   $('code').textContent='<form class="ebk"'+attr+'></form>\n<script src="js/booking-bar.js" defer><\/script>';
  }
- ['engine','lang','id','tpl','df','cur','kids'].forEach(function(id){$(id).addEventListener('input',render)});
+ ['engine','lang','id','tpl','df','cur','kids','hotel','perk'].forEach(function(id){$(id).addEventListener('input',render)});
  $('copy').addEventListener('click',function(){navigator.clipboard&&navigator.clipboard.writeText($('code').textContent).then(function(){$('copy').textContent='Copiado'})});
  $('id').value='aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
  render();
