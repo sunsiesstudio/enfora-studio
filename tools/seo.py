@@ -14,6 +14,7 @@ When the own domain is live, change SITE_URL here and re-run.
 import glob, json, os, re, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n import localized, url_path, path_for
+from alt_i18n import ALT_TR
 
 SITE_URL = "https://sunsiesstudio.github.io/enfora-studio/"
 
@@ -363,6 +364,17 @@ def alt_for(src):
 
 HERO_RE = re.compile(r'<(section|div) class="(hero|arch)[ "]')
 
+def translate_alts(rel, html):
+    """es/ and ca/ pages: alt texts and aria-labels in their own language."""
+    lang, _ = split(rel)
+    if lang == "en":
+        return html
+    i = 0 if lang == "es" else 1
+    def tr(m):
+        t = ALT_TR.get(m.group(2))
+        return f'{m.group(1)}="{t[i]}"' if t else m.group(0)
+    return re.sub(r'\b(alt|aria-label)="([^"]+)"', tr, html)
+
 def images(rel, html):
     m = HERO_RE.search(html)
     hero_src = None
@@ -447,6 +459,7 @@ def run():
         else:
             html = head_meta(rel, html)
             html = images(rel, html)
+            html = translate_alts(rel, html)
             graph = {"@context": "https://schema.org", "@graph": page_nodes(rel, html)}
             tag = f'<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>\n'
             html = LD_RE.sub("", html)
