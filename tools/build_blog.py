@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Build the Enfora Journal: blog/index.html, blog/<slug>.html and blog/feed.xml
+from blog/posts/*.json. Run from the repo root: python3 tools/build_blog.py
+
+Post JSON: {slug, date (YYYY-MM-DD), cat, img (file in img/), read (minutes), order (optional, same-day sort),
+            en|es|ca: {title, dek, body (HTML: p, h2, ul/li, b, a)}}
+"""
+import json, glob, os, html, datetime
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "https://sunsiesstudio.github.io/enfora-studio/"
+L = ["en", "es", "ca"]
+CAT = {"geo": ("GEO", "GEO", "GEO"), "ai": ("AI", "IA", "IA"), "brand": ("Brand", "Marca", "Marca"),
+       "studio": ("Studio", "Estudio", "Estudi"), "ux": ("UX/UI", "UX/UI", "UX/UI"),
+       "trends": ("Trends", "Tendencias", "Tendències"), "booking": ("Booking", "Reserva", "Reserva"),
+       "weddings": ("Weddings", "Bodas", "Casaments"), "spas": ("Spas", "Spas", "Spas"), "villas": ("Villas", "Villas", "Viles"),
+       "arrival": ("Arrival", "Llegada", "Arribada"), "pre-arrival": ("Before arrival", "Antes de llegar", "Abans d'arribar"),
+       "accessibility": ("Accessibility", "Accesibilidad", "Accessibilitat"), "season": ("Season", "Temporada", "Temporada")}
+MON = {"en": "January February March April May June July August September October November December".split(),
+       "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
+       "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()}
+UI = {
+ "journal": ("Journal", "Diario", "Diari"),
+ "jlead": ("Notes on design, brand and guests, <em>for extraordinary places.</em>", "Notas sobre diseño, marca y huéspedes, <em>para lugares extraordinarios.</em>", "Notes sobre disseny, marca i hostes, <em>per a llocs extraordinaris.</em>"),
+ "jint": ("UX/UI, brand, GEO, AI and what is changing for boutique hotels, villas, spas and wedding venues. A new article every few days.",
+          "UX/UI, marca, GEO, IA y lo que está cambiando para hoteles boutique, villas, spas y espacios de boda. Un artículo nuevo cada pocos días.",
+          "UX/UI, marca, GEO, IA i el que està canviant per a hotels boutique, viles, spas i espais de casament. Un article nou cada pocs dies."),
+ "min": ("min read", "min de lectura", "min de lectura"),
+ "read": ("Read", "Leer", "Llegir"),
+ "more": ("More from the journal", "Más del diario", "Més del diari"),
+ "all": ("All articles", "Todos los artículos", "Tots els articles"),
+ "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu lugar.</em>", "Parla'ns del <em>teu lloc.</em>"),
+ "cb": ("Write to us", "Escríbenos", "Escriu-nos"),
+ "nS": ("Services", "Servicios", "Serveis"), "nW": ("Work", "Trabajos", "Treballs"), "nC": ("Contact", "Contacto", "Contacte"),
+ "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
+}
+def u(k, l): return UI[k][L.index(l)]
+def cat(c, l): return CAT.get(c, (c, c, c))[L.index(l)]
+def fdate(d, l):
+    y, m, dd = map(int, d.split("-"))
+    if l == "en": return f"{dd} {MON['en'][m-1]} {y}"
+    if l == "es": return f"{dd} de {MON['es'][m-1]} de {y}"
+    mm = MON['ca'][m-1]; return f"{dd} {'d’' if mm[0] in 'aeiou' else 'de '}{mm} de {y}"
+def multi(fn, tag="span", cls=""):
+    """Same content in 3 languages; only the active one shows."""
+    c = f' class="{cls}"' if cls else ""
+    return "".join(f'<{tag}{c} data-l="{l}"' + ("" if l == "en" else " hidden") + f'>{fn(l)}</{tag}>' for l in L)
+
+CSS = """:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#B5585E;--taupe:#8C7B72;--ink:#2E1F1A;--line:rgba(104,30,48,.18);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Mono",ui-monospace,monospace;--pad:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,160px);--max:1200px}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--ink);font:300 15px/1.8 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;color:var(--wine);text-wrap:balance}
+em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+.lbl{display:block;font:400 11px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.top img{height:34px;width:auto}
+.top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
+.jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
+.jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 32px}
+.jh .gl{font:400 clamp(26px,2.6vw,38px)/1.15 var(--serif);color:var(--wine);max-width:22ch;margin-bottom:24px}.jh .gl em{color:var(--rose)}
+.jh .intro{max-width:52ch;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:72px 40px;padding-bottom:var(--sec)}
+.card{display:block;text-decoration:none}
+.card figure{margin:0 0 24px;overflow:hidden;aspect-ratio:4/3}.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s ease}.card:hover img{transform:scale(1.03)}
+.card .meta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.card h2{font-size:clamp(28px,2.4vw,36px);line-height:1.05;margin-bottom:14px}
+.card p{font-size:14px;max-width:52ch;color:#5a4a43}
+.card .go{display:inline-flex;align-items:center;gap:16px;margin-top:20px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
+.card .go::after{content:"";width:32px;height:1px;background:currentColor;transition:width .4s}.card:hover .go::after{width:48px}
+.grid .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end}
+.grid .card:first-child figure{margin:0;aspect-ratio:16/10}.grid .card:first-child h2{font-size:clamp(38px,4vw,64px)}
+.ah{padding:calc(80px + var(--sec)*.6) 0 56px}
+.ah .wrap{max-width:calc(880px + 2*var(--pad))}
+.ah .meta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.ah h1{font-size:clamp(44px,6vw,88px);line-height:.98;letter-spacing:-.015em;margin-bottom:28px}
+.ah .dek{font:400 clamp(21px,2vw,27px)/1.35 var(--serif);color:var(--ink);max-width:40ch}
+.hero-img{margin:0 auto;max-width:calc(var(--max) + 2*var(--pad));padding:0 var(--pad)}.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.body{max-width:calc(680px + 2*var(--pad));margin:0 auto;padding:var(--sec) var(--pad)}
+.body p{margin:0 0 1.4em;font-size:15.5px}
+.body h2{font-size:clamp(30px,3vw,42px);line-height:1.05;margin:1.8em 0 .7em}
+.body ul{margin:0 0 1.6em;padding:0;list-style:none}
+.body li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);font-size:15px}.body li:last-child{border-bottom:1px solid var(--line)}
+.body li::before{content:"";position:absolute;left:0;top:28px;width:12px;height:1px;background:var(--rose)}
+.body b{font-weight:500;color:var(--wine)}
+.more{background:#EFE1CF;padding:var(--sec) 0}.more>.wrap>.lbl{margin-bottom:48px}
+.more .grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:48px}.more .grid .card:first-child{display:block;grid-column:auto}.more .grid .card:first-child figure{aspect-ratio:4/3;margin:0 0 24px}.more .grid .card:first-child h2,.more .card h2{font-size:clamp(26px,2.2vw,32px)}
+.all{display:inline-block;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
+.cta{background:var(--wine);color:var(--cream);padding:var(--sec) 0;text-align:center}
+.cta h2{color:var(--cream);font-size:clamp(44px,6vw,96px);line-height:.95;margin-bottom:40px}.cta h2 em{color:#EFB7AE}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 48px;border-radius:999px;background:#EFB7AE;color:var(--deep);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
+@media(max-width:860px){
+ .top .wrap{gap:12px}.top nav{position:fixed;left:0;right:0;top:80px;padding:10px var(--pad) 12px;gap:20px;overflow-x:auto;scrollbar-width:none;background:var(--cream);border-bottom:1px solid var(--line)}.top nav::-webkit-scrollbar{display:none}
+ .lang{margin-left:auto}.jh{padding-top:180px}.ah{padding-top:170px}
+ .grid,.more .grid{grid-template-columns:1fr;gap:56px}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
+ .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}
+}"""
+
+def head(title, desc, url, img, extra=""):
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/{img}"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Enfora Journal" href="{BASE}blog/feed.xml">
+<link rel="icon" href="../img/sello.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+{extra}<style>{CSS}</style></head><body>"""
+
+LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div>'
+def header(cur):
+    a = ' aria-current="page"' if cur else ""
+    return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
+<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
+{LANGBTN}</div></header>"""
+FOOT = f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
+<footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
+<script>
+function setLang(l){{document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{{localStorage.setItem('enfora-lang',l)}}catch(_){{}}}}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let sv=null;try{{sv=localStorage.getItem('enfora-lang')}}catch(_){{}}
+if(!sv){{const n=(navigator.language||'en').slice(0,2);if(n==='es'||n==='ca')sv=n}}
+if(sv==='es'||sv==='ca')setLang(sv);
+</script></body></html>"""
+
+def card(p):
+    def inner(l):
+        t = p[l]
+        return (f'<span class="meta"><span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span></span>'
+                f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
+    return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"]}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
+
+def main():
+    posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
+    today = datetime.date.today().isoformat()
+    posts = [p for p in posts if p["date"] <= today]  # future-dated posts wait for their day
+    posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
+    out = os.path.join(ROOT, "blog")
+    # index
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Enfora Journal", "url": BASE + "blog/",
+          "publisher": {"@type": "Organization", "name": "Enfora Studio"},
+          "blogPost": [{"@type": "BlogPosting", "headline": p["en"]["title"], "url": BASE + f"blog/{p['slug']}.html", "datePublished": p["date"]} for p in posts]}
+    s = head("Journal · Enfora Studio", UI["jint"][0], BASE + "blog/", posts[0]["img"] if posts else "wedding-sunset.jpg",
+             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+    s += header(True)
+    s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><p class="intro">{multi(lambda l:u("jint",l))}</p></div></section>'
+    s += '<section><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section></main>"
+    s += FOOT
+    open(os.path.join(out, "index.html"), "w").write(s)
+    # posts
+    for i, p in enumerate(posts):
+        e = p["en"]; url = BASE + f"blog/{p['slug']}.html"
+        ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": e["title"], "description": e["dek"],
+              "datePublished": p["date"], "image": BASE + "img/" + p["img"], "url": url, "inLanguage": ["en", "es", "ca"],
+              "author": {"@type": "Organization", "name": "Enfora Studio"}, "publisher": {"@type": "Organization", "name": "Enfora Studio"}}
+        s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+        s += header(False)
+        s += '<main><article><header class="ah"><div class="wrap">'
+        s += multi(lambda l: f'<span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span>', "div", "meta")
+        s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
+        s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"]}" alt="" fetchpriority="high"></figure>'
+        s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
+        others = [q for q in posts if q is not p][:3]
+        if others:
+            s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
+        s += "</main>" + FOOT
+        open(os.path.join(out, p["slug"] + ".html"), "w").write(s)
+    # feed
+    items = "".join(f"<item><title>{html.escape(p['en']['title'])}</title><link>{BASE}blog/{p['slug']}.html</link><guid>{BASE}blog/{p['slug']}.html</guid><pubDate>{datetime.datetime.fromisoformat(p['date']).strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate><description>{html.escape(p['en']['dek'])}</description></item>" for p in posts)
+    open(os.path.join(out, "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
+    print(f"built {len(posts)} posts")
+
+if __name__ == "__main__":
+    main()

@@ -81,7 +81,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
  <div class="wrap">
   <a href="#" aria-label="Enfora Studio"><img class="lg lg-c" src="img/logo-cream.svg" alt="Enfora Studio" width="88" height="36"><img class="lg lg-w" src="img/logo.svg" alt="" width="88" height="36"></a>
   <nav aria-label="Main">
-   <span class="ln" id="ln"><a href="#services" data-k="nS">Services</a><a href="#work" data-k="nW">Work</a><a href="#studio" data-k="nA">Studio</a><a href="2027/index.html">2027</a><a href="#contact" data-k="nC">Contact</a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div></span>
+   <span class="ln" id="ln"><a href="#services" data-k="nS">Services</a><a href="#work" data-k="nW">Work</a><a href="#studio" data-k="nA">Studio</a><a href="blog/index.html" data-k="nJ">Journal</a><a href="2027/index.html">2027</a><a href="#contact" data-k="nC">Contact</a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div></span>
    <button class="menu" id="menu" aria-expanded="false" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24"><path class="m1" d="M0 7h24" stroke="currentColor" stroke-width="1.4"/><path class="m2" d="M0 17h24" stroke="currentColor" stroke-width="1.4"/></svg></button>
   </nav>
  </div>
@@ -271,7 +271,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
   <div class="wrap">
    <div class="rv"><span class="lbl">Enfora Care</span><h3 data-k="crh">Ongoing care <em>for places that never stand still.</em></h3></div>
    <div class="rv"><p data-k="crp">Once your website is live, we stay with you month after month. We make sure everything keeps working, and we keep it up to date with you through the year.</p>
-    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="cr1">Technical maintenance and security</li><li data-k="cr2">Seasonal changes: photos, rates, texts</li><li data-k="cr3">New pages when you need them</li><li data-k="cr4">Campaigns: weddings, holidays, special occasions</li><li data-k="cr5">Improvements to direct booking</li><li data-k="cr6">Staying visible on Google and in AI assistants</li></ul>
+    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="cr1">Technical maintenance and security</li><li data-k="cr2">Seasonal changes: photos, rates, texts</li><li data-k="cr3">New pages when you need them</li><li data-k="cr4">Campaigns: weddings, holidays, special occasions</li><li data-k="cr5">Improvements to direct booking</li><li data-k="cr6">Staying visible on Google and in AI assistants</li><li data-k="cr7">Articles for your blog, written for you, if you’d like</li></ul>
     <a class="btn" href="#contact" data-k="crc">Let’s talk about your next chapter</a></div>
   </div>
  </div>
@@ -428,7 +428,7 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
 <footer>
  <div class="wrap">
   <img src="img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">
-  <nav aria-label="Footer"><a href="#services" data-k="nS">Services</a><a href="#work" data-k="nW">Work</a><a href="#studio" data-k="nA">Studio</a><a href="#contact" data-k="nC">Contact</a></nav>
+  <nav aria-label="Footer"><a href="#services" data-k="nS">Services</a><a href="#work" data-k="nW">Work</a><a href="#studio" data-k="nA">Studio</a><a href="blog/index.html" data-k="nJ">Journal</a><a href="#contact" data-k="nC">Contact</a></nav>
   <nav aria-label="Social"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles">LinkedIn</a></nav>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div>
   <div class="copy"><span>© 2026 Enfora Studio</span><span data-k="loc">Barcelona · Working remotely</span></div>
@@ -481,6 +481,10 @@ Object.assign(EN,{"aLi": "Martina on LinkedIn"});Object.assign(ES,{"aLi": "Marti
 Object.assign(EN,{"wgo": "See what’s included"});Object.assign(ES,{"wgo": "Ver qué incluye"});Object.assign(CA,{"wgo": "Veure què inclou"});
 
 Object.assign(EN,{"wy1p": "A new website that looks like the place, found on Google and in AI assistants (SEO and GEO), with booking made simple."});Object.assign(ES,{"wy1p": "Una web nueva que se parece al lugar, que te encuentren en Google y en los asistentes de IA (SEO y GEO), y reservar sea sencillo."});Object.assign(CA,{"wy1p": "Una web nova que s'assembla al lloc, que et trobin a Google i als assistents d'IA (SEO i GEO), i reservar sigui senzill."});
+
+Object.assign(EN,{"cr7": "Articles for your blog, written for you, if you’d like"});Object.assign(ES,{"cr7": "Artículos para tu blog, escritos por nosotros, si lo quieres"});Object.assign(CA,{"cr7": "Articles per al teu blog, escrits per nosaltres, si ho vols"});
+
+Object.assign(EN,{"nJ": "Journal"});Object.assign(ES,{"nJ": "Diario"});Object.assign(CA,{"nJ": "Diari"});
 
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
