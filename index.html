@@ -286,7 +286,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
   <div class="wrap">
    <div class="rv"><span class="lbl">Enfora Care</span><h3 data-k="crh">Ongoing care <em>for places that never stand still.</em></h3></div>
    <div class="rv"><p data-k="crp">Once your website is live, we stay with you all year: it keeps working, keeps improving and keeps converting.</p>
-    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="q0">Maintenance and security</li><li data-k="q1">Seasonal changes</li><li data-k="q2">New pages and campaigns</li><li data-k="q3">UX research and conversion</li><li data-k="q4">SEO and GEO, kept up to date</li><li data-k="q5">Articles for your blog</li></ul>
+    <span class="lbl crq" data-k="crq">What it includes</span><ul><li data-k="q0">Maintenance and security</li><li data-k="q1">Seasonal changes</li><li data-k="q2">New pages and campaigns</li><li data-k="q3">UX research and conversion</li><li data-k="q4">SEO and GEO, with articles for your blog</li></ul>
     <a class="btn" href="#contact" data-k="crc">Let’s talk</a></div>
   </div>
  </div>
@@ -502,6 +502,8 @@ Object.assign(EN,{"cr8": "UX/UI follow-up and UX research: we look at how guests
 Object.assign(EN,{"q0": "Maintenance and security", "q1": "Seasonal changes", "q2": "New pages and campaigns", "q3": "UX research and conversion", "q4": "SEO and GEO, kept up to date", "q5": "Articles for your blog", "crp": "Once your website is live, we stay with you all year: it keeps working, keeps improving and keeps converting.", "crh": "Ongoing care, <em>season after season.</em>"});Object.assign(ES,{"q0": "Mantenimiento y seguridad", "q1": "Cambios de temporada", "q2": "Páginas y campañas nuevas", "q3": "UX research y conversión", "q4": "SEO y GEO al día", "q5": "Artículos para tu blog", "crp": "Cuando tu web ya está publicada, seguimos a tu lado todo el año: que funcione, que mejore y que convierta.", "crh": "Cuidado continuo, <em>temporada tras temporada.</em>"});Object.assign(CA,{"q0": "Manteniment i seguretat", "q1": "Canvis de temporada", "q2": "Pàgines i campanyes noves", "q3": "UX research i conversió", "q4": "SEO i GEO al dia", "q5": "Articles per al teu blog", "crp": "Quan la teva web ja està publicada, seguim al teu costat tot l'any: que funcioni, que millori i que converteixi.", "crh": "Cura contínua, <em>temporada rere temporada.</em>"});
 
 Object.assign(EN,{"crc": "Let’s talk"});Object.assign(ES,{"crc": "Hablemos"});Object.assign(CA,{"crc": "Parlem-ne"});
+
+Object.assign(EN,{"q4": "SEO and GEO, with articles for your blog"});Object.assign(ES,{"q4": "SEO y GEO, con artículos para tu blog"});Object.assign(CA,{"q4": "SEO i GEO, amb articles per al teu blog"});
 
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
