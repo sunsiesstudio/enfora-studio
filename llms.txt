@@ -29,7 +29,7 @@ There are no public prices; every proposal is made to measure after a first conv
 
 ## Founder
 
-Martina Solés is the founder of Enfora Studio, a brand designer and strategist based in Barcelona. Before Enfora she was a Senior Product Designer at Guestline (Access Hospitality), where she led guest experience design end to end: the booking engine, the guest portal and digital check-in. She trained as a graphic designer and holds a master's in Advanced Interaction focused on phygital experiences, where the physical and the digital meet. Clients work directly with her.
+Martina Solés leads Enfora Studio from Barcelona. She is a designer with years of experience in hotel technology: booking engines, guest portals and digital check-in. Clients work directly with her.
 
 - LinkedIn: https://www.linkedin.com/in/martinasoles/
 - Portfolio: https://martinasoles.com

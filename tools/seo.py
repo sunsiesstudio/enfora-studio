@@ -54,9 +54,8 @@ def founder():
         "@type": "Person", "@id": FOUNDER, "name": "Martina Solés", "givenName": "Martina", "familyName": "Solés",
         "jobTitle": "Founder, Brand Designer & Strategist", "worksFor": {"@id": ORG},
         "image": SITE_URL + "img/martina-soles-4.jpg",
-        "description": ("Founder of Enfora Studio. Previously Senior Product Designer at Guestline (Access Hospitality), "
-                        "where she led guest experience design end to end: booking engine, guest portal and digital check-in. "
-                        "Trained as a graphic designer, with a master's in Advanced Interaction focused on phygital experiences."),
+        "description": ("Founder of Enfora Studio. Designer with years of experience in hotel technology: "
+                        "booking engines, guest portals and digital check-in."),
         "knowsLanguage": LANGS, "homeLocation": {"@type": "Place", "name": "Barcelona, Spain"},
         "sameAs": ["https://www.linkedin.com/in/martinasoles/", "https://martinasoles.com"],
     }
