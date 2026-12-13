@@ -132,7 +132,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
 </style>
 <section class="open-s" id="opening" aria-label="Enfora Studio">
  
- <div class="arch"><div class="ai"><img src="img/wedding-sunset.webp" srcset="img/wedding-sunset-800.webp 800w, img/wedding-sunset.webp 1448w" sizes="(max-width: 860px) 100vw, 60vw" alt="Candlelit table with burgundy flowers beside an infinity pool at sunset" fetchpriority="high"></div><div class="hp" aria-hidden="true"><img src="img/sdm-mob.webp" alt=""></div></div>
+ <div class="arch"><div class="ai"><img src="img/wedding-sunset.webp" srcset="img/wedding-sunset-800.webp 800w, img/wedding-sunset.webp 1448w" sizes="(max-width: 860px) 100vw, 60vw" alt="Candlelit table with burgundy flowers beside an infinity pool at sunset" fetchpriority="high"></div><div class="hp" aria-hidden="true"><div class="hps"><img src="img/wedding-sunset-800.webp" alt=""><span class="hpt"><i>✺ SOL DE MAR</i><b>RESERVE</b></span><span class="hpb"><em>A house of light<br><i>by the sea.</i></em><small>COSTA BRAVA</small></span></div></div></div>
  <h1 data-k="h1">Every experience begins on a screen, <em>long before arrival.</em></h1>
  <div class="corner cl"><p data-k="hSub">Brand, website and guest experience for independent hotels and singular places.</p></div>
  <div class="corner cr"><a class="btn" href="#contact" data-k="cta">Write to us</a><a class="hlink" href="2027/index.html#audit" data-k="hAud">Or ask for a free audit →</a></div>
@@ -604,5 +604,17 @@ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd
  .open-s .hlink{font-size:11px;letter-spacing:.12em;text-decoration-thickness:1px;color:rgba(245,233,218,.85)}
 }</style>
 <script>(()=>{const f=document.getElementById('five');document.querySelectorAll('.jidx a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=+a.dataset.i,ps=[...f.querySelectorAll('.panel')],cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd'))||80,tb=parseFloat(cs.getPropertyValue('--tb'))||44;let y=f.getBoundingClientRect().top+scrollY;for(let k=0;k<i;k++)y+=ps[k].offsetHeight;scrollTo({top:y-hd-i*tb,behavior:'smooth'})}))})()</script>
+<style>/* hero phone shows the same scene as the photo */
+.open-s .hps{position:relative;overflow:hidden;border-radius:14px;aspect-ratio:390/844;background:#2a1a14}
+.open-s .hps img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto!important;object-fit:cover;object-position:38% 60%;border-radius:0!important}
+.open-s .hps::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,8,.45) 0,rgba(20,10,8,0) 22%,rgba(20,10,8,0) 55%,rgba(20,10,8,.6) 100%)}
+.open-s .hpt,.open-s .hpb{position:absolute;left:9%;right:9%;z-index:1;color:#F6F1E8;font-family:"Cormorant Garamond",Georgia,serif}
+.open-s .hpt{top:6%;display:flex;justify-content:space-between;align-items:center;font-size:4px;letter-spacing:.14em;white-space:nowrap}
+.open-s .hpt i{font-style:normal}.open-s .hpt b{font-weight:400;border:.5px solid rgba(246,241,232,.7);padding:1px 2.5px;font-size:3.2px}
+.open-s .hpb{bottom:9%;text-align:center}
+.open-s .hpb em{display:block;font-style:normal;font-size:7.5px;line-height:1.1;white-space:nowrap}.open-s .hpb em i{font-style:italic}
+.open-s .hpb small{display:block;margin-top:4px;font-size:3px;letter-spacing:.24em}
+@media(min-width:861px){.open-s .hpt{font-size:5.5px}.open-s .hpt b{font-size:4.5px}.open-s .hpb em{font-size:10.5px}.open-s .hpb small{font-size:4px}}
+</style>
 </body>
 </html>
