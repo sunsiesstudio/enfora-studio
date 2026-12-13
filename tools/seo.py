@@ -220,6 +220,8 @@ PAGE_META = {
    "Brand & Digital Experience: positioning, identity, website, booking and pre-arrival messages for hotels that have changed or are repositioning."),
  "complete-journey.html": ("Guest journey design for hotel openings · Enfora Studio",
    "The Complete Journey: brand, website, booking, pre-arrival and in-room pieces as one story, for hotel openings, renovations and repositionings."),
+ "legal.html": ("Legal notice · Enfora Studio", "Who runs Enfora Studio, how this website may be used, intellectual property and applicable law."),
+ "privacy.html": ("Privacy and cookies · Enfora Studio", "What data Enfora Studio collects through its contact form, what it is used for, how long it is kept and your rights. No cookies or tracking."),
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
@@ -253,6 +255,8 @@ META_ES = {
    "El viaje completo: marca, web, reserva, antes de llegar y piezas en la habitación como una sola historia, para aperturas, reformas y reposicionamientos."),
  "blog/index.html": ("Journal: diseño, marca e IA para hoteles · Enfora Studio",
    "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar."),
+ "legal.html": ("Aviso legal · Enfora Studio", "Quién está detrás de Enfora Studio, cómo se puede usar esta web, propiedad intelectual y ley aplicable."),
+ "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Sin cookies ni seguimiento."),
  "2027/index.html": ("Una nueva temporada merece una nueva primera impresión · Enfora 2027",
    "Enfora Studio ayuda a hoteles independientes, villas y lugares singulares a preparar su presencia digital para 2027. Pide una auditoría gratuita."),
 }
@@ -277,6 +281,8 @@ META_CA = {
    "El viatge complet: marca, web, reserva, abans d'arribar i peces a l'habitació com una sola història, per a obertures, reformes i reposicionaments."),
  "blog/index.html": ("Journal: disseny, marca i IA per a hotels · Enfora Studio",
    "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
+ "legal.html": ("Avís legal · Enfora Studio", "Qui hi ha darrere d'Enfora Studio, com es pot fer servir aquest web, propietat intel·lectual i llei aplicable."),
+ "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Sense galetes ni seguiment."),
  "2027/index.html": ("Una nova temporada mereix una nova primera impressió · Enfora 2027",
    "Enfora Studio ajuda hotels independents, viles i llocs singulars a preparar la seva presència digital per al 2027. Demana una auditoria gratuïta."),
 }
@@ -391,6 +397,24 @@ def translate_alts(rel, html):
         return f'{m.group(1)}="{t[i]}"' if t else m.group(0)
     return re.sub(r'\b(alt|aria-label)="([^"]+)"', tr, html)
 
+def hoist_styles(html):
+    """Move <style> blocks that sit in the body into the end of <head>, in the same order.
+    Styles parsed late made the first paint change once they arrived (layout shift on mobile)."""
+    i = html.find("<body")
+    if i < 0:
+        return html
+    head, body = html[:i], html[i:]
+    parts = re.split(r"(<script\b.*?</script>)", body, flags=re.S)
+    moved = []
+    for k in range(0, len(parts), 2):
+        def take(m):
+            moved.append(m.group(0))
+            return ""
+        parts[k] = re.sub(r"<style\b[^>]*>.*?</style>\n?", take, parts[k], flags=re.S)
+    if not moved:
+        return html
+    return head.replace("</head>", "\n".join(moved) + "\n</head>", 1) + "".join(parts)
+
 def images(rel, html):
     m = HERO_RE.search(html)
     hero_src = None
@@ -417,6 +441,14 @@ def images(rel, html):
             if d:
                 tag = tag.replace("<img", f'<img width="{d[0]}" height="{d[1]}"', 1)
         is_svg = src.endswith(".svg")
+        if "srcset=" not in tag and src.endswith(".webp") and "-800." not in src and "-560." not in src:
+            base = src[:-5]
+            loc = os.path.normpath(os.path.join(os.path.dirname(os.path.join(ROOT, rel)), base))
+            d = dims(rel, src)
+            if d and os.path.exists(loc + "-560.webp") and d[1] > d[0]:
+                tag = tag.replace("<img", f'<img srcset="{base}-560.webp 560w, {src} {d[0]}w" sizes="(max-width: 860px) 50vw, 300px"', 1)
+            elif d and os.path.exists(loc + "-800.webp") and d[0] > 800:
+                tag = tag.replace("<img", f'<img srcset="{base}-800.webp 800w, {src} {d[0]}w" sizes="(max-width: 860px) 100vw, 60vw"', 1)
         if src == hero_src and not seen["hero"]:
             seen["hero"] = True
             tag = re.sub(r'\s*loading="lazy"', "", tag)
@@ -475,6 +507,7 @@ def run():
         else:
             html = head_meta(rel, html)
             html = images(rel, html)
+            html = hoist_styles(html)
             html = translate_alts(rel, html)
             graph = {"@context": "https://schema.org", "@graph": page_nodes(rel, html)}
             tag = f'<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>\n'

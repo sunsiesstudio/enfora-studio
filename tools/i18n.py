@@ -9,7 +9,8 @@ import glob, os, posixpath, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "es", "ca"]
 MAIN = ["index.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html",
-        "presence.html", "brand-experience.html", "complete-journey.html", "2027/index.html"]
+        "presence.html", "brand-experience.html", "complete-journey.html", "2027/index.html",
+        "legal.html", "privacy.html"]
 NAMES = {"en": "English", "es": "Español", "ca": "Català"}
 
 def localized():
@@ -108,9 +109,9 @@ def init_script(rel, lang):
     return f'<script id="i18n-init">{js}{click}{anchor}</script>'
 
 
-FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social"),
-      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes"),
-      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes")}
+FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy"),
+      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad"),
+      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat")}
 FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
 footer.ef .wrap>img{height:36px;width:auto;margin:0}
@@ -125,7 +126,9 @@ footer.ef nav.fn{flex-basis:100%;flex-direction:column;align-items:flex-start;ga
 footer.ef nav.fn a{padding:6px 0;opacity:1}
 footer.ef nav.fs{margin:40px auto 0 0;gap:24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
 footer.ef .lang{margin:40px -8px 0 0!important}
-footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}}</style>"""
+footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}}
+footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}footer.ef .copy{opacity:.85}
+.top nav a:not([aria-current]){opacity:.78!important}.top .lang :is(button,a):not([aria-current]){opacity:.75!important}footer.ef .lang a:not([aria-current]){opacity:.8}[data-k="nx"]{opacity:1!important}</style>"""
 
 def footer(rel, lang):
     t = FT[lang]
@@ -138,9 +141,18 @@ def footer(rel, lang):
             f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{up}sol-de-mar/index.html">Sol de Mar</a>'
             f'<a href="{h}#studio">{t[1]}</a><a href="{jr}">{t[2]}</a><a href="{h}#contact">{t[3]}</a></nav>'
             f'<nav class="fs" aria-label="{t[6]}"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
-            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span></div></div></footer>')
+            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[7]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[8]}</a></span></div></div></footer>')
 
 FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S)
+
+PRELOAD = ["instrument-serif-latin-400-normal", "instrument-serif-latin-400-italic", "dm-mono-latin-400-normal"]
+
+def preload_fonts(html, rel, lang):
+    """Preload the three faces seen above the fold, so text does not jump when fonts arrive."""
+    html = re.sub(r'<link rel="preload" href="[^"]*fonts/files/[^"]*"[^>]*>\n?', "", html)
+    up = "../" * path_for(rel, lang).count("/")
+    tags = "".join(f'<link rel="preload" href="{up}fonts/files/{f}.woff2" as="font" type="font/woff2" crossorigin>\n' for f in PRELOAD)
+    return re.sub(r'(<link href="[^"]*fonts/fonts\.css" rel="stylesheet">)', tags.replace("\\", "\\\\") + r"\1", html, count=1)
 
 def finish(html, rel, lang):
     """Language switcher as links, CSS for them, <html lang>, init script. Idempotent."""
@@ -150,6 +162,7 @@ def finish(html, rel, lang):
     html = re.sub(r'<style id="ef-css">.*?</style>\n?', "", html, flags=re.S)
     html = html.replace("</head>", FOOTER_CSS + "\n</head>", 1)
     html = css_links(html)
+    html = preload_fonts(html, rel, lang)
     # solid header: the translucent blur showed smudges of the photos underneath
     html = re.sub(r"color-mix\(in srgb,(var\(--[a-z]+\)) \d+%,transparent\);backdrop-filter:blur\(\d+px\);-webkit-backdrop-filter:blur\(\d+px\)", r"\1", html)
     html = re.sub(r'<html lang="[a-z-]+"', f'<html lang="{lang}"', html, count=1)

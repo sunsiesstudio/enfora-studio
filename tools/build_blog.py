@@ -69,7 +69,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:72px 40px;padding-bottom:var(--sec)}
 .card{display:block;text-decoration:none}
 .card figure{margin:0 0 24px;overflow:hidden;aspect-ratio:4/3}.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s ease}.card:hover img{transform:scale(1.03)}
-.card .meta{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.meta .cat{color:var(--rose)}
+.card .meta{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.meta .cat{color:#96404A}
 .card h2{font-size:clamp(28px,2.4vw,36px);line-height:1.05;margin-bottom:14px}
 .card p{font-size:14px;max-width:52ch;color:#5a4a43}
 .card .go{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;transition:background .3s,color .3s;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
@@ -132,7 +132,7 @@ def head(title, desc, url, img, extra="", date=None):
 <meta property="og:type" content="article">{f'<meta property="article:published_time" content="{date}">' if date else ""}<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Enfora Journal" href="{BASE}blog/feed.xml">
 <link rel="icon" href="../img/sello.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="../fonts/fonts.css" rel="stylesheet">
 {extra}<style>{CSS}</style></head><body>"""
 
 LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div>'

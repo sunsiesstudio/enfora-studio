@@ -10,9 +10,19 @@ window.enforaForm=function(f,opt){
   f.addEventListener('submit',async ev=>{
     ev.preventDefault();
     const n=f.elements.name,em=f.elements.email;
-    const ok=n.value.trim()&&em.value&&em.checkValidity();
+    em.value=em.value.trim().toLowerCase();
+    const lang=(document.documentElement.lang||'en').slice(0,2);
+    const L={en:{bad:'Please check your email address.',did:d=>`Did you mean <b>${d}</b>? We've corrected it; send again if it's right.`},
+             es:{bad:'Revisa tu email, parece que no es correcto.',did:d=>`¿Querías decir <b>${d}</b>? Lo hemos corregido; vuelve a enviar si es correcto.`},
+             ca:{bad:'Revisa el teu correu, sembla que no és correcte.',did:d=>`Volies dir <b>${d}</b>? L'hem corregit; torna a enviar si és correcte.`}}[lang]||null;
+    const re=/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/;
+    const TYPO={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmal.com':'gmail.com','gmail.co':'gmail.com','gmail.es':'gmail.com','gamil.com':'gmail.com','hotmial.com':'hotmail.com','hotmal.com':'hotmail.com','hotmail.co':'hotmail.com','outlok.com':'outlook.com','yahooo.com':'yahoo.com','yaho.com':'yahoo.com','icloud.co':'icloud.com','iclod.com':'icloud.com'};
+    const dom=em.value.split('@')[1]||'';
+    if(TYPO[dom]&&!f.dataset.fixed){em.value=em.value.replace(/@.*/,'@'+TYPO[dom]);f.dataset.fixed='1';show(err,L?L.did(em.value):T().fErr,'err');em.focus();return}
+    const ok=n.value.trim()&&em.value&&re.test(em.value);
+    if(n.value.trim()&&em.value&&!re.test(em.value)&&L){msg.hidden=true;show(err,L.bad,'err');em.setAttribute('aria-invalid','true');em.focus();return}
     msg.hidden=true;
-    if(!ok){show(err,T().fErr,'err');n.setAttribute('aria-invalid',!n.value.trim());em.setAttribute('aria-invalid',!(em.value&&em.checkValidity()));(n.value.trim()?em:n).focus();return}
+    if(!ok){show(err,T().fErr,'err');n.setAttribute('aria-invalid',!n.value.trim());em.setAttribute('aria-invalid',!(em.value&&re.test(em.value)));(n.value.trim()?em:n).focus();return}
     err.hidden=true;n.removeAttribute('aria-invalid');em.removeAttribute('aria-invalid');
     if(f.elements._gotcha&&f.elements._gotcha.value)return;
     if(!cfg.endpoint){show(msg,T().fNC+mailLink(),'warn');return}
