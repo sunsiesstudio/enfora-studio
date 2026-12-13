@@ -19,7 +19,7 @@ MON = {"en": "January February March April May June July August September Octobe
        "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
        "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()}
 UI = {
- "journal": ("Journal", "Diario", "Diari"),
+ "journal": ("Journal", "Journal", "Journal"),
  "jlead": ("Notes on design, brand and guests, <em>for extraordinary places.</em>", "Notas sobre diseño, marca y huéspedes, <em>para lugares extraordinarios.</em>", "Notes sobre disseny, marca i hostes, <em>per a llocs extraordinaris.</em>"),
  "jint": ("UX/UI, brand, GEO, AI and what is changing for boutique hotels, villas, spas and wedding venues. A new article every few days.",
           "UX/UI, marca, GEO, IA y lo que está cambiando para hoteles boutique, villas, spas y espacios de boda. Un artículo nuevo cada pocos días.",
