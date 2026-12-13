@@ -28,9 +28,9 @@ UI = {
  "read": ("Read", "Leer", "Llegir"),
  "more": ("More from the journal", "Más del diario", "Més del diari"),
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
- "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu lugar.</em>", "Parla'ns del <em>teu lloc.</em>"),
+ "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu proyecto.</em>", "Parla'ns del <em>teu projecte.</em>"),
  "cb": ("Write to us", "Escríbenos", "Escriu-nos"),
- "nS": ("Services", "Servicios", "Serveis"), "nW": ("Work", "Trabajos", "Treballs"), "nC": ("Contact", "Contacto", "Contacte"),
+ "nS": ("Services", "Servicios", "Serveis"), "nW": ("Sol de Mar", "Sol de Mar", "Sol de Mar"), "nC": ("Contact", "Contacto", "Contacte"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
