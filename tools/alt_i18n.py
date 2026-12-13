@@ -2,6 +2,8 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+    "Sol de Mar guest portal on the front desk iPad (concept project)": ("Portal del huésped de Sol de Mar en el iPad de recepción (proyecto conceptual)", "Portal de l'hoste de Sol de Mar a l'iPad de recepció (projecte conceptual)"),
+    "Sol de Mar welcome letter on the house paper, next to a wax-sealed envelope (concept project)": ("Carta de bienvenida de Sol de Mar en el papel de la casa, junto a un sobre con lacre (proyecto conceptual)", "Carta de benvinguda de Sol de Mar al paper de la casa, al costat d'un sobre amb lacre (projecte conceptual)"),
     "Sol de Mar booking confirmation email on a phone (concept project)": ("Email de confirmación de reserva de Sol de Mar en el móvil (proyecto conceptual)", "Correu de confirmació de reserva de Sol de Mar al mòbil (projecte conceptual)"),
     "Sol de Mar email seven days before arrival on a phone (concept project)": ("Email de Sol de Mar siete días antes de llegar, en el móvil (proyecto conceptual)", "Correu de Sol de Mar set dies abans d'arribar, al mòbil (projecte conceptual)"),
     "Sol de Mar arrival day email on a phone (concept project)": ("Email de Sol de Mar el día de llegada, en el móvil (proyecto conceptual)", "Correu de Sol de Mar el dia d'arribada, al mòbil (projecte conceptual)"),
