@@ -20,7 +20,7 @@ em{font-style:italic}h2 em{color:var(--rose)}p{margin:0;text-wrap:pretty}img{dis
 .top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}
 .top img{height:34px;width:auto}
 .top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
-.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.top nav a{white-space:nowrap;flex:0 0 auto}
 .lang{display:flex}.lang button{min-width:32px}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;background:var(--bg);color:var(--fg)}
 .hx{padding:calc(80px + var(--sec)/2) var(--pad) 64px;display:flex;flex-direction:column;justify-content:flex-end}
@@ -115,4 +115,5 @@ const hdr=document.querySelector('.top');addEventListener('scroll',()=>hdr.class
 .ex figure.scr img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
 .ex figure.phn{background:#4A1422!important;border-radius:20px}
 </style>
+<script>(()=>{const n=document.querySelector('.top nav'),a=n&&n.querySelector('a[aria-current]');if(a&&n.scrollWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2})()</script>
 </body></html>
