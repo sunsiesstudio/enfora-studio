@@ -98,12 +98,57 @@ def init_script(rel, lang):
         js = f"try{{localStorage.setItem('enfora-lang','{lang}');localStorage.setItem('soldemar-lang','{lang}')}}catch(e){{}}"
     click = ("document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-hl]');"
              "if(a){try{localStorage.setItem('enfora-lang',a.dataset.hl);localStorage.setItem('soldemar-lang',a.dataset.hl)}catch(_){}}});")
-    return f'<script id="i18n-init">{js}{click}</script>'
+    anchor = ("(function(){function t(h){try{return h&&h.length>1?document.getElementById(decodeURIComponent(h.slice(1))):null}catch(e){return null}}"
+              "function fix(el){if(el)el.scrollIntoView({block:'start',behavior:'auto'})}"
+              "if(location.hash){addEventListener('load',function(){var el=t(location.hash);fix(el);setTimeout(function(){fix(el)},500);setTimeout(function(){fix(el)},1300)})}"
+              "document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var a=e.target.closest&&e.target.closest('a[href*=\"#\"]');if(!a)return;"
+              "var u=new URL(a.href,location.href);if(u.pathname!==location.pathname)return;var el=t(u.hash);if(!el)return;"
+              "e.preventDefault();history.pushState(null,'',u.hash);el.scrollIntoView({block:'start',behavior:'smooth'});"
+              "setTimeout(function(){fix(el)},900);setTimeout(function(){fix(el)},1600)})})();")
+    return f'<script id="i18n-init">{js}{click}{anchor}</script>'
+
+
+FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social"),
+      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes"),
+      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes")}
+FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
+footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
+footer.ef .wrap>img{height:36px;width:auto;margin:0}
+footer.ef nav{display:flex;flex-wrap:wrap;gap:32px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+footer.ef a{color:inherit;text-decoration:none;opacity:.85}footer.ef a:hover{opacity:1}
+footer.ef .lang{color:var(--cream,#F5E9DA);margin:0 -8px 0 0!important}footer.ef .lang a{color:var(--cream,#F5E9DA);opacity:.55;font:500 12px var(--sans,"DM Mono",monospace);letter-spacing:.12em;min-width:36px;min-height:44px;text-transform:uppercase}footer.ef .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+footer.ef nav a{text-transform:inherit;letter-spacing:inherit;font:inherit}
+footer.ef .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(245,233,218,.18);padding-top:24px;margin:0;font-size:13px;opacity:.7}
+@media(max-width:860px){footer.ef .wrap{display:flex!important;flex-wrap:wrap;align-items:center;gap:0!important}
+footer.ef .wrap>img{flex-basis:100%;max-width:max-content;margin-bottom:40px}
+footer.ef nav.fn{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0!important;text-transform:none;letter-spacing:0;font:400 28px/1.15 var(--serif,Georgia,serif)}
+footer.ef nav.fn a{padding:6px 0;opacity:1}
+footer.ef nav.fs{margin:40px auto 0 0;gap:24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
+footer.ef .lang{margin:40px -8px 0 0!important}
+footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}}</style>"""
+
+def footer(rel, lang):
+    t = FT[lang]
+    depth = path_for(rel, lang).count("/")
+    up = "../" * depth
+    home = href(rel, lang, "index.html", lang)
+    h = "" if rel == "index.html" else home
+    jr = href(rel, lang, "blog/index.html", lang)
+    return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
+            f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{up}sol-de-mar/index.html">Sol de Mar</a>'
+            f'<a href="{h}#studio">{t[1]}</a><a href="{jr}">{t[2]}</a><a href="{h}#contact">{t[3]}</a></nav>'
+            f'<nav class="fs" aria-label="{t[6]}"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
+            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span></div></div></footer>')
+
+FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S)
 
 def finish(html, rel, lang):
     """Language switcher as links, CSS for them, <html lang>, init script. Idempotent."""
     html = LANG_ANY.sub(lambda m: '<div class="lang"' + (" " + m.group(1).strip() if m.group(1).strip() else "") + m.group(2) + ">", html)
     html = LANG_RE.sub(lambda m: switcher(rel, lang, m.group(1)), html)
+    html = FOOTER_RE.sub(lambda m: footer(rel, lang), html, count=1)
+    html = re.sub(r'<style id="ef-css">.*?</style>\n?', "", html, flags=re.S)
+    html = html.replace("</head>", FOOTER_CSS + "\n</head>", 1)
     html = css_links(html)
     html = re.sub(r'<html lang="[a-z-]+"', f'<html lang="{lang}"', html, count=1)
     html = re.sub(r'<script id="i18n-init">.*?</script>\n?', "", html, flags=re.S)

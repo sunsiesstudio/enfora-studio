@@ -69,7 +69,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:72px 40px;padding-bottom:var(--sec)}
 .card{display:block;text-decoration:none}
 .card figure{margin:0 0 24px;overflow:hidden;aspect-ratio:4/3}.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s ease}.card:hover img{transform:scale(1.03)}
-.card .meta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.card .meta{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.meta .cat{color:var(--rose)}
 .card h2{font-size:clamp(28px,2.4vw,36px);line-height:1.05;margin-bottom:14px}
 .card p{font-size:14px;max-width:52ch;color:#5a4a43}
 .card .go{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;transition:background .3s,color .3s;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
@@ -78,7 +78,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .grid .card:first-child figure{margin:0;aspect-ratio:16/10}.grid .card:first-child h2{font-size:clamp(38px,4vw,64px)}
 .ah{padding:calc(80px + var(--sec)*.6) 0 56px}
 .ah .wrap{max-width:calc(880px + 2*var(--pad))}
-.ah .meta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.ah .meta{display:flex;flex-direction:column;gap:6px;margin-bottom:28px}
 .ah h1{font-size:clamp(44px,6vw,88px);line-height:.98;letter-spacing:-.015em;margin-bottom:28px}
 .ah .dek{font:400 clamp(21px,2vw,27px)/1.35 var(--serif);color:var(--ink);max-width:40ch}
 .hero-img{margin:0 auto;max-width:calc(var(--max) + 2*var(--pad));padding:0 var(--pad)}.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -149,7 +149,7 @@ def foot():
 def card(p):
     def inner(l):
         t = p[l]
-        return (f'<span class="meta"><span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span></span>'
+        return (f'<span class="meta"><span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)} · {p["read"]} {u("min",l)}</span></span>'
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
     return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
@@ -183,7 +183,7 @@ def main():
             s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"])
             s += header(False)
             s += '<main><article><header class="ah"><div class="wrap">'
-            s += multi(lambda l: f'<span class="lbl">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)}</span><span class="lbl">{p["read"]} {u("min",l)}</span>', "div", "meta")
+            s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)} · {p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
             s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
             s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
