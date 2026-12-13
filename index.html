@@ -618,5 +618,16 @@ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd
 @media(min-width:861px){.open-s .hpt{font-size:5.5px}.open-s .hpt b{font-size:4.5px}.open-s .hpb em{font-size:10.5px}.open-s .hpb small{font-size:4px}}
 </style>
 <style>@media(max-width:860px){.open-s .corner.cl p{font-size:22px!important;line-height:1.28!important;letter-spacing:-.005em}}</style>
+<style>/* mobile footer hierarchy: sections first, then social + language, then legal */
+@media(max-width:860px){
+ footer .wrap{display:flex!important;flex-wrap:wrap;align-items:center;gap:0!important}
+ footer .wrap>img{flex-basis:100%;max-width:max-content;margin-bottom:40px}
+ footer nav:first-of-type{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0!important;text-transform:none;letter-spacing:0;font:400 28px/1.15 var(--serif)}
+ footer nav:first-of-type a{padding:6px 0;opacity:1}
+ footer nav:nth-of-type(2){margin:40px auto 0 0;gap:24px!important;font-size:12px}
+ footer nav:nth-of-type(2) a{padding:12px 0}
+ footer .lang{margin:40px -8px 0 0!important}
+ footer .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}
+}</style>
 </body>
 </html>
