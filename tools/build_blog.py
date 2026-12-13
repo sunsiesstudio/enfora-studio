@@ -144,10 +144,10 @@ def main():
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "Enfora Journal", "url": BASE + "blog/",
           "publisher": {"@type": "Organization", "name": "Enfora Studio"},
           "blogPost": [{"@type": "BlogPosting", "headline": p["en"]["title"], "url": BASE + f"blog/{p['slug']}.html", "datePublished": p["date"]} for p in posts]}
-    s = head("Journal · Enfora Studio", UI["jint"][0], BASE + "blog/", posts[0]["img"] if posts else "wedding-sunset.jpg",
+    s = head("Journal · Enfora Studio", "Notes on design, brand and guests for boutique hotels, villas, spas and wedding venues.", BASE + "blog/", posts[0]["img"] if posts else "wedding-sunset.jpg",
              f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     s += header(True)
-    s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><p class="intro">{multi(lambda l:u("jint",l))}</p></div></section>'
+    s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
     s += '<section><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section></main>"
     s += FOOT
     open(os.path.join(out, "index.html"), "w").write(s)
