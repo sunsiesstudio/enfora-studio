@@ -4,121 +4,294 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Buscador de reservas · Configurador · Enfora Studio</title>
+<title>Buscador de reservas · Configurador interno · Enfora Studio</title>
 <link rel="icon" href="../img/sello.svg">
 <style>
-:root{--cream:#F5E9DA;--wine:#681E30;--ink:#2A221D;--taupe:#7A6C61;--line:rgba(42,34,29,.16);--pad:24px}
+:root{--cream:#F5E9DA;--paper:#FBF5EC;--wine:#681E30;--ink:#2A221D;--taupe:#7A6C61;--line:rgba(42,34,29,.16);--pad:24px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:980px;margin:0 auto;padding:48px var(--pad) 80px}
+main{max-width:1080px;margin:0 auto;padding:48px var(--pad) 96px}
 h1{font:400 clamp(32px,4vw,48px)/1.1 Georgia,serif;color:var(--wine);margin:0 0 12px}
-h2{font:400 24px/1.2 Georgia,serif;color:var(--wine);margin:48px 0 16px}
-p.lead{max-width:60ch;margin:0 0 32px;color:var(--taupe)}
+h2{font:400 26px/1.2 Georgia,serif;color:var(--wine);margin:56px 0 16px}
+h3{font:600 13px/1.3 inherit;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe);margin:28px 0 12px}
+p.lead{max-width:62ch;margin:0 0 32px;color:var(--taupe)}
 .cfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
 .cfg label{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--taupe)}
 .cfg .full{grid-column:1/-1}
-.cfg input,.cfg select{font:16px inherit;font-family:inherit;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:46px}
-.hint{font-size:13px;color:var(--taupe);text-transform:none;letter-spacing:0}
-#stage{margin-top:8px}
-pre{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:13px/1.6 ui-monospace,monospace;white-space:pre-wrap;word-break:break-all}
-button.copy{margin-top:10px;border:1px solid var(--wine);background:none;color:var(--wine);border-radius:999px;min-height:44px;padding:0 20px;font:12px inherit;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.cfg input,.cfg select{font:16px inherit;font-family:inherit;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px;min-height:46px;width:100%}
+.cfg input[type=color]{padding:4px;height:46px}
+.cfg label.row{flex-direction:row;display:flex;gap:10px;align-items:center;align-self:center;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink)}
+.cfg .row input{width:auto;min-height:auto}
+.hint{font-size:13px;color:var(--taupe);text-transform:none;letter-spacing:0;line-height:1.45}
+[hidden]{display:none!important}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:8px}
+summary{cursor:pointer;font:400 20px/1.3 Georgia,serif;color:var(--wine);padding:10px 0;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:" +";color:var(--taupe)}details[open] summary::after{content:" –"}
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff;margin-bottom:16px}
+.tabs button{border:0;background:none;border-radius:999px;padding:8px 16px;font:13px inherit;font-family:inherit;color:var(--taupe);cursor:pointer;min-height:40px}
+.tabs button[aria-pressed=true]{background:var(--wine);color:#fff}
+.stage{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px}
+.stage iframe{display:block;width:390px;max-width:100%;height:560px;margin:0 auto;border:1px solid var(--line);border-radius:24px;background:#fff}
+.tests{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.tests button,button.copy{border:1px solid var(--wine);background:none;color:var(--wine);border-radius:999px;min-height:44px;padding:0 18px;font:13px inherit;font-family:inherit;cursor:pointer}
+pre{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:13px/1.6 ui-monospace,monospace;white-space:pre-wrap;word-break:break-all;margin:0}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+td code{font:12px ui-monospace,monospace;word-break:break-all}
+.st{font-size:12px;white-space:nowrap}.st b{font-weight:600}
+.ok{color:#2f6b3a}.no{color:var(--taupe)}.warn{color:#8a5a00}
 a{color:var(--wine)}
-@media(max-width:720px){.cfg{grid-template-columns:1fr}}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.tw table{min-width:560px}
+@media(max-width:760px){.cfg{grid-template-columns:1fr}.stage{padding:16px}}
 </style>
 </head>
 <body>
 <main>
 <h1>Buscador de reservas</h1>
-<p class="lead">Configura el buscador para el motor de reservas de un hotel. El huésped elige fechas y personas en la web y llega al motor con todo ya puesto. La reserva, los precios y el pago siguen en el motor del hotel.</p>
+<p class="lead">Herramienta interna. Configura el buscador para el motor de un alojamiento, pruébalo en escritorio y móvil, revisa el enlace que genera y copia el código. La disponibilidad, los precios, el pago y la reserva siempre se quedan en el motor del alojamiento.</p>
 
 <div class="cfg">
- <label>Motor
+ <label class="full">Motor
   <select id="engine">
-   <option value="mews">Mews</option>
-   <option value="cloudbeds">Cloudbeds</option>
-   <option value="template">Otro motor (Mirai, Amenitiz, SiteMinder, SynXis, Roiback…)</option>
-   <option value="whatsapp">Sin motor: consulta por WhatsApp</option>
-   <option value="email">Sin motor: consulta por email</option>
+   <optgroup label="Integración nativa">
+    <option value="mews">Mews</option>
+    <option value="cloudbeds">Cloudbeds</option>
+    <option value="synxis">SynXis (Sabre)</option>
+   </optgroup>
+   <optgroup label="Plantilla con el formato del proveedor">
+    <option value="template|mirai">Mirai</option>
+    <option value="template|amenitiz">Amenitiz</option>
+    <option value="template|roiback">Roiback</option>
+    <option value="template|siteminder">SiteMinder</option>
+    <option value="template|dedge">D-EDGE</option>
+    <option value="template|paraty">Paraty Tech</option>
+    <option value="template|neobookings">Neobookings</option>
+    <option value="template|other">Otro motor</option>
+   </optgroup>
+   <optgroup label="Sin motor">
+    <option value="whatsapp">Consulta por WhatsApp</option>
+    <option value="email">Consulta por email</option>
+   </optgroup>
   </select>
+  <span class="hint" id="engStatus"></span>
  </label>
- <label>Idioma del buscador
-  <select id="lang"><option value="es">Español</option><option value="en">English</option><option value="ca">Català</option></select>
- </label>
- <label class="full" id="idWrap"><span id="idLabel">ID de configuración</span>
-  <input id="id" placeholder="aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee">
+
+ <label class="full" data-for="mews cloudbeds whatsapp email template"><span id="idLabel">ID</span>
+  <input id="id" autocomplete="off">
   <span class="hint" id="idHint"></span>
  </label>
- <label class="full" id="tplWrap" hidden>Plantilla del enlace del motor
+ <label data-for="synxis">ID del hotel (Hotel)<input id="hotelId" inputmode="numeric" placeholder="27563"><span class="hint">En SynXis: Administration › Hotel. Solo números.</span></label>
+ <label data-for="synxis">ID de la cadena (Chain)<input id="chainId" inputmode="numeric" placeholder="10431"><span class="hint">Lo da Sabre al hotel. Solo números.</span></label>
+ <label class="full" data-for="synxis">Dominio propio del motor (opcional)<input id="base" placeholder="https://be.synxis.com/"><span class="hint">Si el hotel usa un dominio propio para SynXis (p. ej. https://reservas.hotel.com/). Solo https.</span></label>
+ <label class="full" data-for="template">Plantilla del enlace
   <input id="tpl" placeholder="https://motor.ejemplo.com/hotel?arrival={checkin}&amp;departure={checkout}&amp;adults={adults}&amp;children={children}">
-  <span class="hint">Pide al proveedor del motor su formato de enlace directo y sustituye los valores por: {checkin} {checkout} {adults} {children} {nights} {lang} {currency} {room} {promo} {id}</span>
+  <span class="hint">Pide al proveedor su formato oficial de enlace directo y sustituye los valores por: {checkin} {checkout} {nights} {adults} {children} {rooms} {childages} {lang} {locale} {currency} {room} {promo} {id}. Solo https. No uses formatos sin confirmar.</span>
  </label>
- <label id="dfWrap" hidden>Formato de fecha del motor
-  <select id="df"><option>YYYY-MM-DD</option><option>DD/MM/YYYY</option><option>DD-MM-YYYY</option><option>MM/DD/YYYY</option></select>
+ <label data-for="template">Formato de fecha del motor
+  <select id="df"><option>YYYY-MM-DD</option><option>DD/MM/YYYY</option><option>DD-MM-YYYY</option><option>MM/DD/YYYY</option><option>DD.MM.YYYY</option></select>
  </label>
- <label id="hotelWrap">Nombre del alojamiento (opcional)<input id="hotel" placeholder="Sol de Mar"></label>
- <label id="curWrap">Moneda (opcional)<input id="cur" placeholder="EUR"></label>
- <label class="full">Ventaja de reservar directo (opcional)
-  <input id="perk" placeholder="Reservando aquí: desayuno incluido">
-  <span class="hint">Una línea bajo el buscador. Que sea algo que no tenga Booking: desayuno, late check-out, mejor habitación, cancelación flexible.</span>
- </label>
- <label>¿Mostrar niños?
-  <select id="kids"><option value="true">Sí</option><option value="false">No</option></select>
- </label>
+ <label data-for="mews cloudbeds synxis template">Moneda (opcional)<input id="cur" placeholder="EUR" maxlength="3"></label>
+ <label data-for="mews cloudbeds synxis template"><span id="promoLabel">Código promocional (opcional)</span><input id="promo"><span class="hint" id="promoHint"></span></label>
+ <label data-for="mews cloudbeds synxis template"><span id="roomLabel">Habitación (opcional)</span><input id="room"><span class="hint" id="roomHint"></span></label>
+ <label data-for="synxis">Código de origen SRC (opcional)<input id="src" placeholder="Website"><span class="hint">Subfuente de la reserva en SynXis, útil para atribución.</span></label>
+ <label data-for="whatsapp email">Nombre del alojamiento<input id="hotel" placeholder="Sol de Mar"></label>
 </div>
 
-<h2>Así se ve</h2>
-<div id="stage"></div>
-<p class="hint">En esta página el botón no sale: muestra debajo el enlace que se abriría.</p>
+<h3>Idioma y ocupación</h3>
+<div class="cfg">
+ <label>Idioma del buscador
+  <select id="lang"><option value="es">Español</option><option value="en">English</option><option value="ca">Català</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option></select>
+ </label>
+ <label>Adultos máximos por habitación<input id="maxA" type="number" min="1" max="12" value="6"></label>
+ <label class="row"><input type="checkbox" id="kids" checked> Mostrar niños</label>
+ <label class="row" id="agesWrap"><input type="checkbox" id="ages"> Pedir la edad de cada niño</label>
+ <label class="row" id="roomsWrap"><input type="checkbox" id="rooms"> Varias habitaciones</label>
+ <label id="maxRWrap">Habitaciones máximas<input id="maxR" type="number" min="2" max="9" value="4"></label>
+ <p class="hint full" id="capHint"></p>
+</div>
 
-<h2>Código para la web del hotel</h2>
+<h3>Reserva directa y comportamiento</h3>
+<div class="cfg">
+ <label class="full">Ventaja de reservar directo (opcional)
+  <input id="perk" placeholder="Reservando aquí: desayuno incluido">
+  <span class="hint">Una línea bajo el buscador. Algo real que no tenga la OTA: desayuno, late check-out, mejor habitación, cancelación flexible.</span>
+ </label>
+ <label>Texto del botón (opcional)<input id="label" placeholder="Ver disponibilidad"></label>
+ <label>Abrir el motor
+  <select id="target"><option value="">En la misma pestaña</option><option value="_blank">En una pestaña nueva</option></select>
+ </label>
+ <label class="row"><input type="checkbox" id="sticky"> Botón fijo en móvil cuando el buscador queda fuera de la pantalla</label>
+ <label>Separación del botón fijo (banner de cookies)<input id="stickyOff" type="number" min="0" max="200" value="0"><span class="hint">Píxeles por encima del borde inferior.</span></label>
+ <label>Ubicación en la página (analítica)<input id="placement" placeholder="hero"></label>
+ <label>ID del componente (analítica)<input id="cid" placeholder="hero-bar"></label>
+</div>
+
+<details>
+ <summary>Diseño</summary>
+ <div class="cfg">
+  <label>Color principal<input id="ac" type="color" value="#681e30"></label>
+  <label>Texto del botón<input id="acf" type="color" value="#ffffff"></label>
+  <label>Fondo<input id="bg" type="color" value="#ffffff"></label>
+  <label>Texto<input id="fg" type="color" value="#2a221d"></label>
+  <label>Tipografía
+   <select id="font"><option value="">La de la web</option><option value="Georgia,serif">Serif (Georgia)</option><option value="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Sans</option></select>
+  </label>
+  <label>Radio del botón (px)<input id="rb" type="number" min="0" max="999" value="999"></label>
+  <label>Radio de la caja (px)<input id="rx" type="number" min="0" max="40" value="16"></label>
+ </div>
+</details>
+
+<h2>Vista previa</h2>
+<div class="tabs" role="group" aria-label="Dispositivo"><button type="button" id="vD" aria-pressed="true">Escritorio</button><button type="button" id="vM" aria-pressed="false">Móvil</button></div>
+<div class="stage"><div id="stage"></div><iframe id="mframe" title="Vista previa en móvil" hidden></iframe></div>
+<div class="tests" aria-label="Combinaciones de prueba">
+ <button type="button" data-t="weekend">Próximo fin de semana · 2 adultos</button>
+ <button type="button" data-t="family">Familia · 2 adultos y 2 niños (4 y 9 años)</button>
+ <button type="button" data-t="rooms">2 habitaciones · 3 adultos y 1 niño</button>
+ <button type="button" data-t="long">Estancia larga · 14 noches</button>
+ <button type="button" data-t="dst">Cambio de hora · 28 al 31 de marzo</button>
+ <button type="button" data-t="error">Error · salida antes de la llegada</button>
+</div>
+
+<h2>Enlace generado</h2>
+<pre id="url">—</pre>
+<table id="params" style="margin-top:12px"><thead><tr><th>Parámetro</th><th>Valor</th></tr></thead><tbody></tbody></table>
+
+<h2>Código para la web del alojamiento</h2>
 <pre id="code"></pre>
-<button class="copy" id="copy" type="button">Copiar código</button>
+<p><button class="copy" id="copy" type="button">Copiar código</button></p>
+<p class="hint">El enlace dentro del formulario es el plan B: si JavaScript no carga, el huésped sigue pudiendo ir al motor.</p>
 
-<h2>Motores en España</h2>
-<table>
- <tr><th>Motor</th><th>Cómo conectarlo</th></tr>
- <tr><td>Mirai</td><td>Plantilla. El formato de enlace directo lo da Mirai al hotel.</td></tr>
- <tr><td>Amenitiz</td><td>Plantilla, con el enlace que da Amenitiz.</td></tr>
- <tr><td>Cloudbeds</td><td>Integrado. Necesita el código del motor (Booking Engine summary en Cloudbeds). <a href="https://myfrontdesk.cloudbeds.com/hc/en-us/articles/115004684433-How-to-redirect-your-guests-to-a-particular-room-type-and-or-rate-plan-in-Cloudbeds-PMS">Documentación</a></td></tr>
- <tr><td>SynXis</td><td>Plantilla, con el formato que da Sabre al hotel.</td></tr>
- <tr><td>Mews</td><td>Integrado. Necesita el ID de configuración del Booking Engine. <a href="https://docs.mews.com/booking-engine-guide/booking-engine-standalone/deeplinks">Documentación</a></td></tr>
- <tr><td>SiteMinder</td><td>Plantilla. SiteMinder documenta tipo de habitación y código promocional; fechas y ocupación, a confirmar con su soporte.</td></tr>
- <tr><td>Roiback, D-EDGE, Paraty, Neobookings</td><td>Plantilla, con el formato que da cada proveedor.</td></tr>
- <tr><td>Sin motor (villas, casas pequeñas)</td><td>Consulta por WhatsApp o email con las fechas y las personas ya escritas.</td></tr>
+<h2>Estado de las integraciones</h2>
+<div class="tw"><table>
+ <thead><tr><th>Motor</th><th>Tipo</th><th>Documentado</th><th>Implementado</th><th>Verificado con un alojamiento real</th></tr></thead>
+ <tbody id="reg"></tbody>
 </table>
-<p class="hint">Orden según la cuota de sitios web en España de <a href="https://www.wmtips.com/technologies/hotel-booking/country/es/">wmtips</a>.</p>
+<p class="hint">Detalle de parámetros, fuentes y limitaciones en docs/booking-integrations.md (repositorio). Nada está marcado como verificado hasta probarlo con un alojamiento real y su motor en producción.</p>
 </main>
+
 <script src="../js/booking-bar.js"></script>
 <script>
 (function(){
  var $=function(id){return document.getElementById(id)};
- var HINT={mews:"En Mews: Booking Engine › configuración. Es un identificador largo con guiones.",cloudbeds:"En Cloudbeds: el código único del motor (Booking Engine summary), p. ej. hMLJNf.",template:"",whatsapp:"Número con prefijo de país, p. ej. +34 600 000 000.",email:"El email donde el hotel recibe las consultas."};
- var LABEL={mews:"ID de configuración (Mews)",cloudbeds:"Código del motor (Cloudbeds)",template:"ID del hotel (si la plantilla usa {id})",whatsapp:"Número de WhatsApp del hotel",email:"Email del hotel"};
+ var SCRIPT=new URL('../js/booking-bar.js',location.href).href;
+ var REG={
+  mews:{n:'Mews',k:'Nativa',d:'Sí · docs.mews.com',i:'Sí',v:'No',url:'https://docs.mews.com/booking-engine-guide/booking-engine-standalone/deeplinks',caps:'Fechas, adultos, niños, idioma, moneda, código, habitación. Sin edades ni varias habitaciones.'},
+  cloudbeds:{n:'Cloudbeds',k:'Nativa',d:'Sí · ayuda Cloudbeds',i:'Sí',v:'No',url:'https://myfrontdesk.cloudbeds.com/hc/en-us/articles/115004684433',caps:'Fechas, adultos, niños, moneda, tipo de habitación y promo (nombre privado del plan). Sin edades. Varias habitaciones: no documentado con claridad.'},
+  synxis:{n:'SynXis (Sabre)',k:'Nativa',d:'Sí · guía de enlaces de Sabre',i:'Sí',v:'No',url:'https://preferrednet.net/media/1291639/synxis-be-linking-designer.pdf',caps:'Hotel, cadena, fechas, adultos, niños, varias habitaciones (valores por habitación), moneda, promo, habitación, SRC. Edades e idioma no están en la guía oficial: no se envían.'},
+  mirai:{n:'Mirai',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Pedir a Mirai el formato de enlace profundo del hotel.'},
+  amenitiz:{n:'Amenitiz',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Amenitiz documenta el enlace del motor y el iframe, no parámetros de fechas.'},
+  roiback:{n:'Roiback',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Roiback menciona deeplinks, sin formato público.'},
+  siteminder:{n:'SiteMinder',k:'Plantilla',d:'Parcial',i:'Plantilla',v:'No',caps:'Sin formato público oficial de fechas y ocupación. Confirmar con soporte.'},
+  dedge:{n:'D-EDGE',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Hay implementaciones públicas de terceros, no documentación oficial. Confirmar con D-EDGE.'},
+  paraty:{n:'Paraty Tech',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Pedir a Paraty el formato.'},
+  neobookings:{n:'Neobookings',k:'Plantilla',d:'No público',i:'Plantilla',v:'No',caps:'Pedir a Neobookings el formato.'},
+  other:{n:'Otro motor',k:'Plantilla',d:'Según proveedor',i:'Plantilla',v:'No',caps:'Usar solo formatos confirmados por el proveedor.'},
+  whatsapp:{n:'WhatsApp',k:'Consulta',d:'Sí · wa.me',i:'Sí',v:'No',caps:'Mensaje con fechas, ocupación, edades y habitaciones.'},
+  email:{n:'Email',k:'Consulta',d:'Sí · mailto',i:'Sí',v:'No',caps:'Asunto y mensaje con fechas y ocupación.'}
+ };
+ var ID={mews:['ID de configuración (Mews)','En Mews Operations: Booking Engine › configuración. Identificador largo con guiones.','aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee'],
+  cloudbeds:['Código del motor (Cloudbeds)','En Cloudbeds: Settings › Booking Engine › Summary, el código tras /reservation/.','hMLJNf'],
+  template:['ID del hotel (si la plantilla usa {id})','',''],
+  whatsapp:['Número de WhatsApp del alojamiento','Con prefijo de país.','+34 600 000 000'],
+  email:['Email del alojamiento','Donde recibe las consultas.','hola@hotel.com']};
+ var PROMO={mews:['Código de bono (mewsVoucherCode)',''],cloudbeds:['Promo (nombre privado del plan)','Debe coincidir exactamente con el nombre del plan en Cloudbeds.'],synxis:['Código promocional (Promo)',''],template:['Código promocional ({promo})','']};
+ var ROOM={mews:['Habitación (GUID, mewsRoom)','Abre el paso de tarifas con esa habitación.'],cloudbeds:['Tipo de habitación (abreviatura)','Settings › Property › Accommodation abbreviation.'],synxis:['Código de habitación (Room)',''],template:['Habitación ({room})','']};
+ var eng='mews',sub='';
+ function caps(){return EnforaBooking.engines[eng]||EnforaBooking.engines.template}
  function attrs(){
-  var e=$('engine').value,a={engine:e,lang:$('lang').value};
-  if($('id').value.trim())a.id=$('id').value.trim();
-  if(e==='template'){a.template=$('tpl').value.trim();a["date-format"]=$('df').value}
-  if($('hotel').value.trim())a.hotel=$('hotel').value.trim();
-  if($('perk').value.trim())a.perk=$('perk').value.trim();
-  if($('cur').value.trim())a.currency=$('cur').value.trim().toUpperCase();
-  if($('kids').value==='false')a.children='false';
+  var a={engine:eng,lang:$('lang').value},v=function(id){return $(id).value.trim()};
+  if(eng==='synxis'){if(v('hotelId'))a['hotel-id']=v('hotelId');if(v('chainId'))a['chain-id']=v('chainId');if(v('base'))a.base=v('base');if(v('src'))a.src=v('src')}
+  else if(v('id'))a.id=v('id');
+  if(eng==='template'){a.template=v('tpl');if($('df').value!=='YYYY-MM-DD')a['date-format']=$('df').value}
+  if(['whatsapp','email'].indexOf(eng)<0){if(v('cur'))a.currency=v('cur').toUpperCase();if(v('promo'))a.promo=v('promo');if(v('room'))a.room=v('room')}
+  else if(v('hotel'))a.hotel=v('hotel');
+  if(!$('kids').checked)a.children='false';
+  else if($('ages').checked&&caps().ages)a['child-ages']='true';
+  if($('rooms').checked&&caps().rooms){a.rooms='true';if(+$('maxR').value!==4)a['max-rooms']=$('maxR').value}
+  if(+$('maxA').value!==6)a['max-adults']=$('maxA').value;
+  if(v('perk'))a.perk=v('perk');if(v('label'))a.label=v('label');if($('target').value)a.target=$('target').value;
+  if($('sticky').checked)a.sticky='mobile';
+  if(v('placement'))a.placement=v('placement');if(v('cid'))a['ebk-id']=v('cid');
   return a;
  }
- function render(){
-  var e=$('engine').value;
-  $('tplWrap').hidden=$('dfWrap').hidden=e!=='template';
-  $('idLabel').textContent=LABEL[e];$('idHint').textContent=HINT[e];
-  var enq=e==='whatsapp'||e==='email';$('curWrap').hidden=enq;$('id').placeholder={whatsapp:'+34 600 000 000',email:'hola@hotel.com'}[e]||'aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
-  var a=attrs(),f=document.createElement('form');f.className='ebk';
-  Object.keys(a).forEach(function(k){f.setAttribute('data-'+k,a[k])});
-  f.setAttribute('data-preview','');
-  $('stage').innerHTML='';$('stage').appendChild(f);EnforaBooking.init(f);
-  var attr=Object.keys(a).map(function(k){return ' data-'+k+'="'+String(a[k]).replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"'}).join('');
-  $('code').textContent='<form class="ebk"'+attr+'></form>\n<script src="js/booking-bar.js" defer><\/script>';
+ function styleVars(){
+  var s='--ebk-accent:'+$('ac').value+';--ebk-accent-fg:'+$('acf').value+';--ebk-bg:'+$('bg').value+';--ebk-fg:'+$('fg').value+';--ebk-radius:'+(+$('rb').value)+'px;--ebk-box-radius:'+(+$('rx').value)+'px';
+  if($('font').value)s+=';--ebk-font:'+$('font').value;
+  if(+$('stickyOff').value)s+=';--ebk-sticky-offset:'+(+$('stickyOff').value)+'px';
+  return s;
  }
- ['engine','lang','id','tpl','df','cur','kids','hotel','perk'].forEach(function(id){$(id).addEventListener('input',render)});
- $('copy').addEventListener('click',function(){navigator.clipboard&&navigator.clipboard.writeText($('code').textContent).then(function(){$('copy').textContent='Copiado'})});
+ function fallback(a){
+  try{
+   if(eng==='mews'&&a.id)return 'https://app.mews.com/distributor/'+encodeURIComponent(a.id);
+   if(eng==='cloudbeds'&&a.id)return 'https://hotels.cloudbeds.com/reservation/'+encodeURIComponent(a.id)+'/';
+   if(eng==='synxis'&&a['hotel-id'])return (a.base||'https://be.synxis.com/').replace(/\?.*$/,'')+'?Hotel='+encodeURIComponent(a['hotel-id'])+(a['chain-id']?'&Chain='+encodeURIComponent(a['chain-id']):'');
+   if(eng==='template'&&/^https:\/\//.test(a.template||'')){var u=new URL(a.template.replace(/\{\w+\}/g,''));return u.origin+u.pathname}
+   if(eng==='whatsapp'&&a.id)return 'https://wa.me/'+a.id.replace(/\D/g,'');
+   if(eng==='email'&&a.id)return 'mailto:'+a.id;
+  }catch(e){}
+  return '';
+ }
+ function attrString(a,preview){
+  return Object.keys(a).map(function(k){return ' data-'+k+'="'+String(a[k]).replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"'}).join('')+(preview?' data-preview':'');
+ }
+ var mobile=false,last=null;
+ function render(keep){
+  var a=attrs(),r=REG[eng==='template'?sub:eng];
+  document.querySelectorAll('[data-for]').forEach(function(el){el.hidden=el.getAttribute('data-for').split(' ').indexOf(eng)<0});
+  if(ID[eng]){$('idLabel').textContent=ID[eng][0];$('idHint').textContent=ID[eng][1];$('id').placeholder=ID[eng][2]}
+  if(PROMO[eng]){$('promoLabel').textContent=PROMO[eng][0];$('promoHint').textContent=PROMO[eng][1]}
+  if(ROOM[eng]){$('roomLabel').textContent=ROOM[eng][0];$('roomHint').textContent=ROOM[eng][1]}
+  $('engStatus').textContent=r.k+' · Documentado: '+r.d+' · Verificado con alojamiento real: '+r.v+'. '+r.caps;
+  var c=caps();$('agesWrap').hidden=!c.ages||!$('kids').checked;$('roomsWrap').hidden=!c.rooms;$('maxRWrap').hidden=!c.rooms||!$('rooms').checked;
+  $('capHint').textContent=(!c.ages?'Este motor no acepta edades de niños por enlace. ':'')+(!c.rooms?'Este motor no acepta varias habitaciones por enlace.':'');
+  var fb=fallback(a),inner=fb?'<a class="ebk-fallback" href="'+fb.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'">'+({es:'Reservar',en:'Book',ca:'Reservar',fr:'Réserver',de:'Buchen',it:'Prenota'}[a.lang])+'</a>':'';
+  // desktop preview
+  var f=document.createElement('form');f.className='ebk';f.setAttribute('style',styleVars());
+  Object.keys(a).forEach(function(k){if(k!=='sticky')f.setAttribute('data-'+k,a[k])});f.setAttribute('data-preview','');
+  $('stage').innerHTML='';$('stage').appendChild(f);var inst=EnforaBooking.init(f);
+  if(keep&&last)inst.set(last);
+  f.addEventListener('change',function(){showUrl(inst)});f.addEventListener('ebk:booking_search',function(){showUrl(inst)});
+  showUrl(inst);
+  // mobile preview
+  var sv=styleVars();
+  $('mframe').srcdoc='<!doctype html><html lang="'+a.lang+'"><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;padding:16px;background:#FBF5EC;font-family:Georgia,serif}</style></head><body><form class="ebk"'+attrString(Object.assign({},a,{sticky:undefined}),true).replace(/ data-sticky="undefined"/,'')+' style="'+sv+'"></form><script src="'+SCRIPT+'"><\/script></body></html>';
+  // code
+  $('code').textContent='<form class="ebk"'+attrString(a)+' style="'+sv+'">'+(inner?'\n  '+inner+'\n':'')+'</form>\n<script src="js/booking-bar.js" defer><\/script>';
+ }
+ function showUrl(inst){
+  var s=inst.check(),u=s.ok?inst.url():'';
+  $('url').textContent=s.ok?(u||'Configuración incompleta o no válida: revisa los identificadores y la plantilla.'):'Búsqueda no válida ('+s.err+').';
+  var tb=document.querySelector('#params tbody');tb.innerHTML='';
+  if(!u)return;
+  try{
+   var U=new URL(u),rows=[];
+   if(U.protocol==='mailto:'){rows.push(['para',U.pathname]);new URLSearchParams(U.search).forEach(function(v,k){rows.push([k,v])})}
+   else{rows.push(['destino',U.origin+U.pathname]);U.searchParams.forEach(function(v,k){rows.push([k,v])});if(U.hash)new URLSearchParams(U.hash.slice(1)).forEach(function(v,k){rows.push(['#'+k,v])})}
+   rows.forEach(function(r){var tr=document.createElement('tr');var a=document.createElement('td'),b=document.createElement('td');a.innerHTML='<code></code>';b.innerHTML='<code></code>';a.firstChild.textContent=r[0];b.firstChild.textContent=r[1];tr.appendChild(a);tr.appendChild(b);tb.appendChild(tr)});
+  }catch(e){}
+ }
+ function iso(off){var d=new Date();d.setDate(d.getDate()+off);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+ function nextFri(){var d=new Date(),k=(5-d.getDay()+7)%7||7;return iso(k)}
+ var TESTS={weekend:function(){var a=nextFri();return{checkin:a,checkout:addD(a,2),rooms:[{a:2,c:0}]}},
+  family:function(){var a=iso(40);return{checkin:a,checkout:addD(a,5),rooms:[{a:2,c:2,ages:[4,9]}]}},
+  rooms:function(){var a=iso(60);return{checkin:a,checkout:addD(a,3),rooms:[{a:2,c:1,ages:[7]},{a:1,c:0}]}},
+  long:function(){var a=iso(30);return{checkin:a,checkout:addD(a,14),rooms:[{a:2,c:0}]}},
+  dst:function(){var y=new Date().getFullYear()+(new Date().getMonth()>2?1:0);return{checkin:y+'-03-28',checkout:y+'-03-31',rooms:[{a:2,c:0}]}},
+  error:function(){var a=iso(20);return{checkin:a,checkout:addD(a,-2),rooms:[{a:2,c:0}]}}};
+ function addD(s,n){var p=s.split('-'),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n));return d.toISOString().slice(0,10)}
+ document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(){
+  last=TESTS[b.getAttribute('data-t')]();var f=$('stage').querySelector('form');f.__ebk.set(last);showUrl(f.__ebk);
+  var fr=$('mframe');try{var mf=fr.contentDocument.querySelector('form');if(mf&&mf.__ebk)mf.__ebk.set(last)}catch(e){}
+ })});
+ $('engine').addEventListener('change',function(){var v=$('engine').value.split('|');var prevE=eng;eng=v[0];sub=v[1]||'';if(prevE!==eng)$('id').value='';render(true)});
+ document.querySelectorAll('.cfg input,.cfg select').forEach(function(el){if(el.id!=='engine')el.addEventListener('input',function(){render(true)})});
+ $('vD').addEventListener('click',function(){mobile=false;$('vD').setAttribute('aria-pressed','true');$('vM').setAttribute('aria-pressed','false');$('stage').hidden=false;$('mframe').hidden=true});
+ $('vM').addEventListener('click',function(){mobile=true;$('vM').setAttribute('aria-pressed','true');$('vD').setAttribute('aria-pressed','false');$('stage').hidden=true;$('mframe').hidden=false});
+ $('copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText($('code').textContent).then(function(){$('copy').textContent='Copiado';setTimeout(function(){$('copy').textContent='Copiar código'},1800)})});
+ var tb=$('reg');Object.keys(REG).forEach(function(k){var r=REG[k],tr=document.createElement('tr');
+  tr.innerHTML='<td></td><td></td><td></td><td></td><td></td>';tr.children[0].textContent=r.n;tr.children[1].textContent=r.k;
+  tr.children[2].innerHTML=r.url?'<a></a>':'';if(r.url){tr.children[2].firstChild.href=r.url;tr.children[2].firstChild.textContent=r.d}else tr.children[2].textContent=r.d;
+  tr.children[3].textContent=r.i;tr.children[4].textContent=r.v;tr.children[4].className='st no';tb.appendChild(tr)});
  $('id').value='aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
  render();
 })();
