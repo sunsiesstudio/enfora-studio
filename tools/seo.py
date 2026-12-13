@@ -107,6 +107,15 @@ def split(rel):
             return l, rel[len(l) + 1:]
     return "en", rel
 
+def visible_faq(html, faq):
+    """Rebuild FAQPage from the questions shown on the page, so markup and text match the language."""
+    qs = re.findall(r"<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>", html, re.S)
+    if not qs:
+        return None
+    strip = lambda t: re.sub(r"<[^>]+>", "", t).strip()
+    faq["mainEntity"] = [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qs]
+    return faq
+
 def page_nodes(rel, html):
     lang, rel = split(rel)
     url = SITE_URL + url_path(rel, lang)
@@ -125,7 +134,10 @@ def page_nodes(rel, html):
                 if "English and Spanish" in a:
                     q["acceptedAnswer"]["text"] = "Yes. Enfora works remotely from Barcelona in English, Spanish and Catalan."
             faq.pop("@context", None); faq["@id"] = url + "#faq"; faq["isPartOf"] = {"@id": url + "#webpage"}
-            nodes.append(faq)
+            if lang != "en":
+                faq = visible_faq(html, faq)
+            if faq:
+                nodes.append(faq)
         return nodes
     if "/" not in rel and name in [m[0] for m in MOMENTS] + [w[0] for w in WAYS]:
         sv = find(old, "Service") or {}
@@ -138,7 +150,11 @@ def page_nodes(rel, html):
         nodes = base + [page, svc]
         faq = find(old, "FAQPage")
         if faq:
-            faq.pop("@context", None); faq["@id"] = url + "#faq"; nodes.append(faq)
+            faq.pop("@context", None); faq["@id"] = url + "#faq"
+            if lang != "en":
+                faq = visible_faq(html, faq)
+            if faq:
+                nodes.append(faq)
         return nodes
     if rel == "blog/index.html":
         return base + [{"@type": "Blog", "@id": url + "#blog", "url": url, "name": "Enfora Journal",
