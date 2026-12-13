@@ -253,4 +253,16 @@ addEventListener('hashchange',go);go();
 .env{transition:opacity .45s ease,visibility 0s .45s!important}
 </style>
 <style>.ecard i{letter-spacing:.14em!important}.ecard small{letter-spacing:.1em!important}</style>
+<style>
+/* extras cards v2 */
+.xcard img{border-radius:14px}
+.xcard .xr button{width:auto!important;min-height:36px!important;padding:0 16px!important;font-size:11px!important;letter-spacing:.14em!important;display:inline-flex;align-items:center;gap:6px;justify-self:end}
+.xcard .xr button[aria-pressed=false]::before{content:"+";font-size:15px;letter-spacing:0;line-height:1}
+.xcard .xr button[aria-pressed=true]{background:var(--wine);color:var(--paper)}
+.xcard .xr small{align-self:center}
+/* faster first text */
+.pg .in>*,.pg.on .in>*{transition:none!important;opacity:1!important;transform:none!important}
+.pg.on>img,.pg>img{transition:none!important;transform:none!important}
+</style>
+<style>#pages{touch-action:pan-x pan-y}</style>
 </body></html>
