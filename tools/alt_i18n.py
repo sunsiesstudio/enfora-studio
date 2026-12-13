@@ -8,6 +8,7 @@ ALT_TR = {
     "Sol de Mar email seven days before arrival on a phone (concept project)": ("Email de Sol de Mar siete días antes de llegar, en el móvil (proyecto conceptual)", "Correu de Sol de Mar set dies abans d'arribar, al mòbil (projecte conceptual)"),
     "Sol de Mar arrival day email on a phone (concept project)": ("Email de Sol de Mar el día de llegada, en el móvil (proyecto conceptual)", "Correu de Sol de Mar el dia d'arribada, al mòbil (projecte conceptual)"),
  "Enfora Studio": ("Enfora Studio", "Enfora Studio"),
+ "Welcome card and burgundy flowers waiting on a stone table": ("Tarjeta de bienvenida y flores granate esperando sobre una mesa de piedra", "Targeta de benvinguda i flors granat esperant sobre una taula de pedra"),
  "Booking a stay on a phone": ("Reservando una estancia en el móvil", "Reservant una estada al mòbil"),
  "Booking page on a phone resting on stone": ("Página de reserva en un móvil apoyado en piedra", "Pàgina de reserva en un mòbil recolzat en pedra"),
  "Candlelit table with burgundy flowers beside an infinity pool at sunset": ("Mesa con velas y flores granate junto a una piscina infinita al atardecer", "Taula amb espelmes i flors granat al costat d'una piscina infinita al capvespre"),

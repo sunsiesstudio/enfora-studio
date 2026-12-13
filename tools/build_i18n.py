@@ -44,6 +44,15 @@ def apply(html, d):
         el.append(BeautifulSoup(str(v), "html.parser"))
     return head + soup.decode(formatter=KEEP)
 
+# Mockups with on-screen text that have a Spanish and Catalan version (img/<name>-<lang>[-800].webp)
+LOCALIZED_IMAGES = ("svc-web",)
+
+def localize_images(html, lang):
+    for n in LOCALIZED_IMAGES:
+        for ext in ("-800.webp", ".webp", ".jpg"):
+            html = html.replace(f"img/{n}{ext}", f"img/{n}-{lang}{ext}")
+    return html
+
 def run():
     dicts = dictionaries()
     for rel in MAIN:
@@ -53,6 +62,7 @@ def run():
         open(src_path, "w", encoding="utf-8").write(finish(src, rel, "en"))
         for lang in ("es", "ca"):
             html = apply(src, dicts[rel][lang])
+            html = localize_images(html, lang)
             html = relocate(html, rel)
             html = finish(html, rel, lang)
             out = os.path.join(ROOT, path_for(rel, lang))
