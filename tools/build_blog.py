@@ -69,7 +69,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .card h2{font-size:clamp(28px,2.4vw,36px);line-height:1.05;margin-bottom:14px}
 .card p{font-size:14px;max-width:52ch;color:#5a4a43}
 .card .go{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;transition:background .3s,color .3s;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
-.card .go::after{content:"→";font-size:14px}.card:hover .go{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.card .go::after{content:"→";font-size:14px}@media(hover:hover){.card:hover .go{background:var(--wine);color:var(--cream);border-color:var(--wine)}}
 .grid .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end}
 .grid .card:first-child figure{margin:0;aspect-ratio:16/10}.grid .card:first-child h2{font-size:clamp(38px,4vw,64px)}
 .ah{padding:calc(80px + var(--sec)*.6) 0 56px}
