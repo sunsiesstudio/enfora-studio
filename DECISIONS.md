@@ -45,3 +45,7 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 - La analítica solo envía eventos de intención; `purchase` y similares dependen del motor.
 - La calculadora vive en la página Book, sin pedir email y con cifras ilustrativas.
 - Precios, oferta comercial, guía de Google y emails a proveedores: en Notion, no en este repo.
+
+## Peticiones durante la estancia (Sol de Mar, demo)
+- En Mi estancia el huésped pide servicios (lavandería, toallas, desayuno en la habitación, salida tardía, traslado…) sin llamar. La demo enseña cómo le llegaría a recepción por WhatsApp y email, pero no envía nada.
+- Para un hotel real hay dos niveles: básico (se abre el WhatsApp o el email del huésped con el mensaje ya escrito, sin coste) y pro (llega solo a recepción mediante un servicio externo). El pro solo se hace cuando un cliente real lo pida, porque supone coste y datos de huéspedes.
