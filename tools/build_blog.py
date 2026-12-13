@@ -120,7 +120,7 @@ def header(cur):
 FOOT = f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
 <footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
 <script>
-function setLang(l){{document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{{localStorage.setItem('enfora-lang',l)}}catch(_){{}}}}
+function setLang(l){{document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{{localStorage.setItem('enfora-lang',l);localStorage.setItem('soldemar-lang',l);localStorage.setItem('enfora-lang',l)}}catch(_){{}}}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let sv=null;try{{sv=localStorage.getItem('enfora-lang')}}catch(_){{}}
 if(!sv){{const n=(navigator.language||'en').slice(0,2);if(n==='es'||n==='ca')sv=n}}

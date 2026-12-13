@@ -510,7 +510,7 @@ Object.assign(EN,{"hAud": "Or ask for a free audit →", "nAud": "Free audit", "
 
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
- if(invf)invf.src='invite.html'+(l==='en'?'':'#'+l);try{localStorage.setItem('enfora-lang',l)}catch(_){}}
+ if(invf)invf.src='invite.html'+(l==='en'?'':'#'+l);try{localStorage.setItem('enfora-lang',l);localStorage.setItem('soldemar-lang',l);localStorage.setItem('enfora-lang',l)}catch(_){}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let saved=null;try{saved=localStorage.getItem('enfora-lang')}catch(_){}
 setLang(saved||(()=>{const n=(navigator.language||'').toLowerCase();return n.startsWith('ca')?'ca':n.startsWith('es')?'es':'en'})());

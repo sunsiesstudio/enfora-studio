@@ -592,7 +592,7 @@ function setLang(l){
  els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});
  document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.lang===l));
  renderSuites();renderXA();if($('dlg').open)render();
- try{localStorage.setItem('soldemar-lang',l)}catch(_){}
+ try{localStorage.setItem('soldemar-lang',l);localStorage.setItem('enfora-lang',l)}catch(_){}
 }
 document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',()=>setLang(x.dataset.lang)));
 
@@ -717,7 +717,7 @@ const hdr=$('hdr');const onSc=()=>hdr.classList.toggle('solid',scrollY>innerHeig
 const trk=$('sgrid');const step=()=>trk.querySelector('.suite')?.getBoundingClientRect().width+24||400;
 $('prv').addEventListener('click',()=>trk.scrollBy({left:-step(),behavior:'smooth'}));$('nxt').addEventListener('click',()=>trk.scrollBy({left:step(),behavior:'smooth'}));
 trk.addEventListener('keydown',e=>{if(e.key==='ArrowRight')trk.scrollBy({left:step(),behavior:'smooth'});if(e.key==='ArrowLeft')trk.scrollBy({left:-step(),behavior:'smooth'})});trk.tabIndex=0;
-let saved=null;try{saved=localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang')}catch(_){}
+let saved=null;try{saved=localStorage.getItem('enfora-lang')||localStorage.getItem('soldemar-lang')}catch(_){}
 setLang(saved||(()=>{const n=(navigator.language||'').toLowerCase();return n.startsWith('ca')?'ca':n.startsWith('es')?'es':'en'})());
 
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});

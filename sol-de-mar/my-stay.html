@@ -93,7 +93,7 @@ const pd=x=>{const[a,b,c]=x.split('-').map(Number);return new Date(a,b-1,c)};
 let B=null;try{B=JSON.parse(localStorage.getItem('sdm-booking'))}catch(e){}
 if(!B||!B.in){const a=new Date();a.setDate(a.getDate()+24);const o=new Date(a);o.setDate(o.getDate()+3);B={in:iso(a),out:iso(o),g:2,suite:'arch',xps:['spa'],name:'Laura',name2:'Marc'}}
 const S={...B,xps:new Set(B.xps||[]),status:'ok',checked:false};
-let lang=(()=>{try{return (localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang'))||B.lang||'en'}catch(e){return 'en'}})();
+let lang=(()=>{try{return (localStorage.getItem('enfora-lang')||localStorage.getItem('soldemar-lang'))||B.lang||'en'}catch(e){return 'en'}})();
 const eur=n=>new Intl.NumberFormat(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
 const fd=(x,o)=>pd(x).toLocaleDateString(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),o||{weekday:'short',day:'numeric',month:'short'});
 const nm=()=>{const a=(S.name||'Laura').trim(),b=(S.name2||'').trim();return b?(lang==='es'?`${a} y ${b}`:lang==='ca'?`${a} i ${b}`:`${a} & ${b}`):a};
@@ -137,7 +137,7 @@ function draw(){
  $('cx').onclick=()=>{$('dcT').textContent=t.cxT;$('dcP').textContent=t.cxP;$('dcY').textContent=t.yes;$('dcN').textContent=t.no;$('dc').showModal()};
 }
 $('dcY').onclick=()=>{S.status='x';$('dc').close();draw();scrollTo(0,0)};$('dcN').onclick=()=>$('dc').close();
-document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('soldemar-lang',lang)}catch(e){}draw()});
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('soldemar-lang',lang);localStorage.setItem('enfora-lang',lang)}catch(e){}draw()});
 draw();
 }
 </script>

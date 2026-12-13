@@ -79,8 +79,8 @@ footer{text-align:center;padding:32px var(--pad);font-size:13px;color:var(--mute
 </main>
 <footer><span data-l="en">Sol de Mar is a fictional hotel created by Enfora Studio to show its work. It is not a real client.</span><span data-l="es" hidden>Sol de Mar es un hotel ficticio creado por Enfora Studio para mostrar su trabajo. No es un cliente real.</span><span data-l="ca" hidden>Sol de Mar és un hotel fictici creat per Enfora Studio per mostrar la seva feina. No és un client real.</span></footer>
 <script>
-function setLang(l){document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('soldemar-lang',l)}catch(_){}}
+function setLang(l){document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('soldemar-lang',l);localStorage.setItem('enfora-lang',l)}catch(_){}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-let sv=null;try{sv=localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang')}catch(_){}
+let sv=null;try{sv=localStorage.getItem('enfora-lang')||localStorage.getItem('soldemar-lang')}catch(_){}
 if(!sv){const n=(navigator.language||'en').slice(0,2);if(n==='es'||n==='ca')sv=n}if(sv==='es'||sv==='ca')setLang(sv);
 </script></body></html>
