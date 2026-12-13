@@ -124,10 +124,10 @@ footer .lang{color:var(--cream);margin-left:-8px}
 .open-s .ai img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-out both}
 .open-s .ai::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,170,110,0),rgba(255,170,110,.28) 45%,rgba(255,200,150,0) 70%);mix-blend-mode:soft-light;animation:sweep 10s ease-in-out infinite alternate}
 .open-s .hp{position:absolute;z-index:3;right:-15%;bottom:17%;width:31%;min-width:120px;max-width:190px;padding:5px;border-radius:24px;background:#16100e;box-shadow:0 40px 70px -24px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06);animation:hpIn 1.4s 1.2s cubic-bezier(.2,.7,.2,1) both}
-.open-s .hp img{display:block;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:19px}
+.open-s .hp img{display:block;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:19px}.open-s .hp::before{display:none;content:"";position:absolute;left:50%;top:10px;width:32%;height:13px;transform:translateX(-50%);border-radius:10px;background:#16100e;z-index:1}
 @keyframes hpIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
 .open-s .arch img{animation:none}.open-s .ai img{animation:kb 20s ease-out both}
-@media(max-width:860px){.open-s .arch{margin-bottom:calc(var(--s5) + 28px)}.open-s .hp{right:5%;bottom:-28px;width:30%;min-width:0;max-width:150px;padding:4px;border-radius:20px}.open-s .hp img{border-radius:16px}}
+@media(max-width:860px){.open-s .arch{margin-bottom:calc(var(--s5) + 16px)}.open-s .hp{right:7%;bottom:-16px;width:24%;min-width:0;max-width:118px;padding:3px;border-radius:17px;box-shadow:0 24px 40px -14px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.08)}.open-s .hp img{border-radius:14px}.open-s .hp::before{width:30%;height:9px;top:7px}}
 @media(prefers-reduced-motion:reduce){.open-s .hp,.open-s .ai,.open-s .ai img{animation:none}}
 </style>
 <section class="open-s" id="opening" aria-label="Enfora Studio">
