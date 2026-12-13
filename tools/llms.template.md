@@ -49,6 +49,7 @@ Case studies of the concept, in the Enfora Journal:
 
 Articles on UX/UI, brand, GEO, AI and hospitality: [blog/]({SITE}blog/)
 - [When guests ask an AI where to stay]({SITE}blog/geo-when-guests-ask-ai.html): what GEO is and how it differs from SEO
+- [How to get Google to show “Official site” next to Booking]({SITE}blog/google-official-site-free-booking-links.html): free booking links and the Official site badge in Google hotel results, and how an independent hotel gets them
 - [AI in small hotels: where it helps and where it doesn't]({SITE}blog/ai-in-small-hotels.html)
 - [Why a small place needs a strong brand]({SITE}blog/why-a-strong-brand-matters.html)
 - [What it's like to work with Enfora]({SITE}blog/working-with-enfora.html): the process, step by step
