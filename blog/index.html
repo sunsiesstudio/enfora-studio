@@ -47,6 +47,11 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);font-size:15px}.body li:last-child{border-bottom:1px solid var(--line)}
 .body li::before{content:"";position:absolute;left:0;top:28px;width:12px;height:1px;background:var(--rose)}
 .body b{font-weight:500;color:var(--wine)}
+.body figure.in{display:block;aspect-ratio:auto;overflow:visible;margin:2.8em 0}
+.body figure.in img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.body figure.in figcaption{margin-top:12px;font:400 12px/1.5 var(--sans);color:var(--taupe)}
+@media(min-width:900px){.body figure.in{margin:3.2em -96px}.body figure.in figcaption{padding-left:96px}}
+@media(max-width:899px){.body figure.in{margin:2.4em calc(-1*var(--pad))}.body figure.in figcaption{padding:0 var(--pad)}}
 .more{background:#EFE1CF;padding:var(--sec) 0}.more>.wrap>.lbl{margin-bottom:48px}
 .more .grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:48px}.more .grid .card:first-child{display:block;grid-column:auto}.more .grid .card:first-child figure{aspect-ratio:4/3;margin:0 0 24px}.more .grid .card:first-child h2,.more .card h2{font-size:clamp(26px,2.2vw,32px)}
 .all{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
