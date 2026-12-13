@@ -21,3 +21,10 @@ Los documentos internos (precios, business plan, CRM) están en Notion, no en es
 
 ## Journal (blog)
 Artículos en `blog/posts/*.json` (en/es/ca). Para publicar: añadir el JSON y ejecutar `python3 tools/build_blog.py`, que genera `blog/index.html`, cada artículo y `blog/feed.xml`. Los artículos con fecha futura no salen hasta su día (al volver a ejecutar el script).
+
+## Reserva directa
+- `js/booking-bar.js`: Booking Bar v2 (Mews, Cloudbeds, SynXis, plantilla para otros motores, WhatsApp y email; 6 idiomas; analítica en `dataLayer`).
+- `booking-bar/`: configurador interno (no indexado).
+- `docs/booking-integrations.md`: registro de integraciones, parámetros, fuentes y estado de verificación.
+- `docs/booking-analytics.md`: eventos, GTM/GA4, dominios cruzados y consentimiento.
+- La calculadora de reserva directa está en `book.html` (y sus versiones `es/`, `ca/`).

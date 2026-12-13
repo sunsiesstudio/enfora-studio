@@ -37,3 +37,11 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 
 - **12 dic 2026** · Web estática en GitHub Pages (repo `sunsiesstudio/enfora-studio`) hasta tener dominio y clientes.
 - **12 dic 2026** · El repo es público: los documentos internos viven en Notion.
+
+## 13 dic 2026 · Infraestructura de reserva directa
+- Enfora no es proveedor de motores ni SaaS: el Booking Bar lleva al motor del hotel y no gestiona pagos, disponibilidad ni reservas.
+- Integraciones nativas solo con documentación oficial (Mews, Cloudbeds, SynXis). El resto, por plantilla con el formato que confirme el proveedor. No se inventan parámetros.
+- Ninguna integración se marca como verificada hasta probarla con un alojamiento real.
+- La analítica solo envía eventos de intención; `purchase` y similares dependen del motor.
+- La calculadora vive en la página Book, sin pedir email y con cifras ilustrativas.
+- Precios, oferta comercial, guía de Google y emails a proveedores: en Notion, no en este repo.
