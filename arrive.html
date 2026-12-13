@@ -92,7 +92,7 @@ footer .wrap{align-items:center}footer .lang button{color:var(--cream)}
 <section class="blk"><div class="wrap two"><h2 class="rv" data-k="h_inc">What it includes</h2><ol class="list"><li class="rv"><span class="no">01</span><b data-k="i0t">Stationery</b><p data-k="i0p">Welcome cards, letters, menus and envelopes.</p></li><li class="rv"><span class="no">02</span><b data-k="i1t">Signage</b><p data-k="i1p">Wayfinding and signs that feel part of the architecture.</p></li><li class="rv"><span class="no">03</span><b data-k="i2t">Amenities</b><p data-k="i2p">Labels and packaging for amenities and products.</p></li><li class="rv"><span class="no">04</span><b data-k="i3t">Welcome kits</b><p data-k="i3p">Key sleeves, welcome books and small details for special stays.</p></li></ol></div></section>
 <section class="blk alt"><div class="wrap two"><h2 class="rv" data-k="h_how">How we work</h2><ol class="steps"><li class="rv"><span class="no">1</span><b data-k="s0t">Walk the place</b><p data-k="s0p">We list every point where a guest meets the brand on site.</p></li><li class="rv"><span class="no">2</span><b data-k="s1t">Design the pieces</b><p data-k="s1p">Each piece designed as part of one family.</p></li><li class="rv"><span class="no">3</span><b data-k="s2t">Produce</b><p data-k="s2p">Files ready for print and support with trusted suppliers.</p></li></ol></div></section>
 <section class="blk"><div class="wrap two"><h2 class="rv" data-k="h_ex">In practice</h2><a class="ex rv" href="sol-de-mar/brand.html"><figure><img src="img/mk-sun-wine.webp" srcset="img/mk-sun-wine-800.webp 800w, img/mk-sun-wine.webp 1400w" sizes="(max-width: 860px) 100vw, 60vw" alt="" loading="lazy"></figure><span class="link" data-k="exl">See the whole Sol de Mar family</span><small data-k="cc">Concept project, not a real client.</small></a></div></section>
-<a class="next" href="discover.html" style="--bg:#4A1422;--fg:#F5E9DA"><span class="lbl" data-k="nx">Next moment</span><span class="nw" data-k="nxw">Discover</span><img src="img/svc-web.webp" srcset="img/svc-web-800.webp 800w, img/svc-web.webp 1536w" sizes="(max-width: 860px) 100vw, 60vw" alt="" loading="lazy"></a>
+<a class="next aud" href="2027/index.html#audit" style="--bg:#4A1422;--fg:#F5E9DA"><span class="lbl" data-k="nx">Your turn</span><span class="nw" data-k="nxw">Free audit of your website</span><img src="img/svc-web.webp" srcset="img/svc-web-800.webp 800w, img/svc-web.webp 1536w" sizes="(max-width: 860px) 100vw, 60vw" alt="" loading="lazy"></a>
 <section class="cta"><div class="wrap"><h2 data-k="ch">Tell us about <em>your place.</em></h2><a class="btn" href="index.html#contact" data-k="cb">Start a conversation</a></div></section>
 </main>
 <footer><div class="wrap"><a href="index.html" data-k="bk">All services</a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div><span>© 2026 Enfora Studio · Barcelona</span></div></footer>
@@ -101,6 +101,8 @@ const ES={"i0t": "Papelería", "i0p": "Tarjetas de bienvenida, cartas, menús y 
 Object.assign(ES,{"lbl": "En persona", "s0t": "Recorrerlo todo", "s0p": "Listamos cada punto donde el huésped se encuentra con tu marca en persona.", "ch": "Háblanos de <em>tu proyecto.</em>"});Object.assign(CA,{"lbl": "En persona", "s0t": "Recórrer-ho tot", "s0p": "Llistem cada punt on l'hoste es troba amb la teva marca en persona.", "ch": "Parla'ns del <em>teu projecte.</em>"});
 
 Object.assign(ES,{"exl":"Ver toda la familia de Sol de Mar"});Object.assign(CA,{"exl":"Veure tota la família de Sol de Mar"});
+
+Object.assign(ES,{"nx":"Ahora tú","nxw":"Auditoría gratis de tu web"});Object.assign(CA,{"nx":"Ara tu","nxw":"Auditoria gratuïta del teu web"});
 
 function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('enfora-lang',l)}catch(_){}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
@@ -117,4 +119,5 @@ const hdr=document.querySelector('.top');addEventListener('scroll',()=>hdr.class
 .ex figure.scr img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
 .ex figure.phn{background:#4A1422!important;border-radius:20px}
 </style>
+<style>.next.aud .nw{font-size:clamp(34px,4.2vw,60px);line-height:1.05}</style>
 </body></html>
