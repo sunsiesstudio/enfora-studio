@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mini auditoría · Enfora Studio</title>
+<link rel="icon" href="../img/sello.svg">
+<style>
+@font-face{font-family:"EnforaSerif";src:url(../fonts/files/instrument-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"EnforaSerif";font-style:italic;src:url(../fonts/files/instrument-serif-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"EnforaMono";src:url(../fonts/files/dm-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"EnforaMono";font-weight:500;src:url(../fonts/files/dm-mono-latin-500-normal.woff2) format("woff2");font-display:swap}
+:root{--cream:#F5E9DA;--wine:#681E30;--deep:#4A1422;--rose:#A64C54;--blush:#EFB7AE;--ink:#2A221D;--taupe:#7A6C61;--line:rgba(42,34,29,.16);
+ --serif:"EnforaSerif",Georgia,serif;--mono:"EnforaMono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1240px;margin:0 auto;padding:40px 16px 80px}
+h1{font:400 clamp(32px,4vw,48px)/1.1 var(--serif);color:var(--wine);margin:0 0 8px}
+p.lead{max-width:70ch;margin:0 0 28px;color:var(--taupe)}
+.grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start}
+.panel{display:flex;flex-direction:column;gap:14px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;margin:0;background:#fffaf3;display:flex;flex-direction:column;gap:10px}
+legend{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--wine);padding:0 6px}
+label{display:flex;flex-direction:column;gap:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
+input,select,textarea{font:15px/1.4 inherit;font-family:inherit;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+textarea{min-height:64px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hint{font-size:13px;color:var(--taupe);margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+button{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;border:1px solid var(--wine);background:none;color:var(--wine)}
+button.primary{background:var(--wine);color:#fff}
+button.small{min-height:36px;padding:0 12px;font-size:11px}
+.stagewrap{position:sticky;top:16px}
+.stage{width:100%;overflow:hidden;border-radius:6px;box-shadow:0 20px 50px -24px rgba(42,34,29,.45)}
+.stage .scaler{transform-origin:0 0}
+.note{font-size:13px;color:var(--taupe);margin-top:10px}
+
+/* the sheet: 1600 x 1000 */
+.sheet{width:1600px;height:1000px;background:var(--cream);color:var(--ink);display:flex;flex-direction:column;padding:56px 64px 44px;font-family:var(--mono)}
+.sheet .hd{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:24px}
+.sheet .kick{font:400 15px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin:0 0 10px}
+.sheet h2{font:400 64px/1 var(--serif);color:var(--wine);margin:0}
+.sheet h2 em{color:var(--rose)}
+.sheet .wm{text-align:right;font:400 40px/1 var(--serif);color:var(--wine)}
+.sheet .wm small{display:block;font:400 11px var(--mono);letter-spacing:.42em;text-transform:uppercase;margin-top:6px}
+.sheet .cols{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding:32px 0 24px;min-height:0}
+.col{display:grid;grid-template-columns:240px 1fr;gap:22px;align-items:start;min-height:0}
+.shot{position:relative;width:240px;height:520px;border-radius:26px;overflow:hidden;background:#e9dccb;border:6px solid #1d1714;box-shadow:0 18px 40px -20px rgba(42,34,29,.6)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.shot .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font:13px/1.4 var(--mono);color:var(--taupe)}
+.pin{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:var(--wine);color:#fff;font:500 15px/34px var(--mono);text-align:center;box-shadow:0 0 0 4px rgba(255,255,255,.85),0 6px 14px rgba(0,0,0,.35)}
+.txt .mo{font:400 13px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin:4px 0 12px}
+.txt h3{font:400 30px/1.08 var(--serif);color:var(--wine);margin:0 0 14px}
+.txt ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.txt li{display:grid;grid-template-columns:26px 1fr;gap:10px;font:400 15px/1.45 var(--mono)}
+.txt li b{width:26px;height:26px;border-radius:50%;background:var(--wine);color:#fff;font:500 12px/26px var(--mono);text-align:center}
+.sheet .ft{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--line);padding-top:22px}
+.sheet .cta{font:400 30px/1.15 var(--serif);color:var(--wine)}
+.sheet .cta em{color:var(--rose)}
+.sheet .meta{font:400 13px/1.6 var(--mono);color:var(--taupe);text-align:right;white-space:nowrap}
+
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.stagewrap{position:static;order:-1}}
+@media print{
+ @page{size:1600px 1000px;margin:0}
+ body{background:none}
+ main>*:not(.grid),.panel,.note{display:none!important}
+ main{padding:0;max-width:none}.grid{display:block}.stagewrap{position:static}
+ .stage{box-shadow:none;border-radius:0;overflow:visible;width:auto!important;height:auto!important}
+ .stage .scaler{transform:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Mini auditoría en imagen</h1>
+<p class="lead">Tres capturas del recorrido de un huésped por un hotel, con números encima y una frase por cada número. Se descarga como imagen o PDF y se envía con el primer mensaje. Sube una captura, toca encima para poner un número y escribe la nota.</p>
+
+<div class="grid">
+ <div class="panel">
+  <fieldset>
+   <legend>El lugar</legend>
+   <label>Nombre<input id="place" placeholder="Hotel Cala Blanca"></label>
+   <div class="row">
+    <label>Idioma de la imagen<select id="lang"><option value="es">Español</option><option value="ca">Català</option><option value="en">English</option></select></label>
+    <label>Fecha<input id="date" placeholder="13 dic 2026"></label>
+   </div>
+  </fieldset>
+  <div id="slots"></div>
+  <fieldset>
+   <legend>Cierre</legend>
+   <label>Frase final<textarea id="cta"></textarea></label>
+   <label>Contacto<input id="contact" placeholder="hola@enfora.studio · enfora.studio"></label>
+  </fieldset>
+  <div class="btns">
+   <button class="primary" id="png" type="button">Descargar imagen</button>
+   <button id="pdf" type="button">Imprimir o PDF</button>
+   <button id="reset" type="button">Empezar otra</button>
+  </div>
+  <p class="hint">Se guarda en este navegador mientras trabajas (las capturas solo si caben). Nada se sube a ningún sitio.</p>
+ </div>
+ <div class="stagewrap">
+  <div class="stage" id="stage"><div class="scaler" id="scaler"><div class="sheet" id="sheet"></div></div></div>
+  <p class="note">Toca una captura en la vista previa para añadir un número. Toca un número para quitarlo.</p>
+ </div>
+</div>
+</main>
+
+<script src="../js/vendor/html2canvas.min.js"></script>
+<script>
+(function(){
+const T={
+ es:{kick:'Mini auditoría · visto como un huésped',title:p=>`${p||'Tu lugar'}, <em>de la búsqueda a la reserva.</em>`,mo:['I · Descubrir','II · Desear','III · Reservar','IV · Anticipar','V · Llegar'],cta:'Esto es una muestra. Si te encaja, te preparo la <em>auditoría completa</em>, sin coste.',empty:'Sube una captura'},
+ ca:{kick:"Mini auditoria · vist com un hoste",title:p=>`${p||'El teu lloc'}, <em>de la cerca a la reserva.</em>`,mo:['I · Descobrir','II · Desitjar','III · Reservar','IV · Anticipar','V · Arribar'],cta:"Això és una mostra. Si t'encaixa, et preparo l'<em>auditoria completa</em>, sense cost.",empty:'Puja una captura'},
+ en:{kick:'Mini audit · seen as a guest',title:p=>`${p||'Your place'}, <em>from search to booking.</em>`,mo:['I · Discover','II · Desire','III · Book','IV · Anticipate','V · Arrive'],cta:"This is a sample. If it's useful, I'll prepare the <em>full audit</em>, free of charge.",empty:'Upload a screenshot'}};
+const KEY='enfora-mini-audit';
+const blank=()=>({place:'',lang:'es',date:'',cta:'',contact:'',slots:[0,2,0].map((m,i)=>({mo:[0,1,2][i],title:'',img:'',pins:[],notes:['','','']}))});
+let S=blank();
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&v.slots)S=v}catch(_){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){try{localStorage.setItem(KEY,JSON.stringify({...S,slots:S.slots.map(s=>({...s,img:''}))}))}catch(__){}}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function slotsUI(){
+ const t=T[S.lang];
+ $('slots').innerHTML=S.slots.map((s,i)=>`<fieldset data-i="${i}"><legend>Captura ${i+1}</legend>
+  <label>Imagen<input type="file" accept="image/*" data-f="img"></label>
+  <div class="row"><label>Momento<select data-f="mo">${t.mo.map((m,k)=>`<option value="${k}"${k==s.mo?' selected':''}>${m}</option>`).join('')}</select></label>
+  <label>Título<input data-f="title" value="${esc(s.title)}" placeholder="Google no te muestra"></label></div>
+  ${[0,1,2].map(n=>`<label>Nota ${n+1}<textarea data-f="note" data-n="${n}" placeholder="${['En la lista de precios sale Booking, pero no vuestra web.','Reservar desde el móvil son 7 toques; en Booking, 3.','La foto de la terraza al atardecer debería ser la primera.'][n]}">${esc(s.notes[n])}</textarea></label>`).join('')}
+  <div class="btns"><button class="small" type="button" data-f="clearpins">Quitar números</button></div></fieldset>`).join('');
+}
+function sheet(){
+ const t=T[S.lang];
+ $('sheet').innerHTML=`<div class="hd"><div><p class="kick">${t.kick}</p><h2>${t.title(esc(S.place))}</h2></div><div class="wm">enfora<small>studio</small></div></div>
+ <div class="cols">${S.slots.map((s,i)=>`<div class="col"><div class="shot" data-i="${i}">${s.img?`<img src="${s.img}" alt="">`:`<div class="empty">${t.empty}</div>`}${s.pins.map((p,k)=>`<span class="pin" data-k="${k}" style="left:${p[0]}%;top:${p[1]}%">${k+1}</span>`).join('')}</div>
+ <div class="txt"><p class="mo">${t.mo[s.mo]}</p><h3>${esc(s.title)}</h3><ol>${s.notes.map((n,k)=>n.trim()?`<li><b>${k+1}</b><span>${esc(n)}</span></li>`:'').join('')}</ol></div></div>`).join('')}</div>
+ <div class="ft"><div class="cta">${S.cta.trim()?esc(S.cta):t.cta}</div><div class="meta">${esc(S.contact||'Enfora Studio')}${S.date?'<br>'+esc(S.date):''}</div></div>`;
+ fit();
+}
+function fit(){const w=$('stage').clientWidth,k=w/1600;$('scaler').style.transform=`scale(${k})`;$('stage').style.height=(1000*k)+'px'}
+addEventListener('resize',fit);
+
+function bind(){
+ ['place','date','cta','contact'].forEach(id=>{$(id).value=S[id]||'';$(id).addEventListener('input',e=>{S[id]=e.target.value;save();sheet()})});
+ $('lang').value=S.lang;$('lang').addEventListener('change',e=>{S.lang=e.target.value;save();slotsUI();sheet()});
+ $('slots').addEventListener('input',e=>{const fs=e.target.closest('fieldset');if(!fs)return;const s=S.slots[+fs.dataset.i],f=e.target.dataset.f;
+  if(f==='title')s.title=e.target.value;else if(f==='note')s.notes[+e.target.dataset.n]=e.target.value;else if(f==='mo')s.mo=+e.target.value;else return;save();sheet()});
+ $('slots').addEventListener('change',e=>{const fs=e.target.closest('fieldset');if(!fs)return;const s=S.slots[+fs.dataset.i];
+  if(e.target.dataset.f==='mo'){s.mo=+e.target.value;save();sheet()}
+  if(e.target.dataset.f==='img'&&e.target.files[0]){shrink(e.target.files[0]).then(d=>{s.img=d;save();sheet()})}});
+ $('slots').addEventListener('click',e=>{if(e.target.dataset.f!=='clearpins')return;const s=S.slots[+e.target.closest('fieldset').dataset.i];s.pins=[];save();sheet()});
+ $('sheet').addEventListener('click',e=>{const pin=e.target.closest('.pin'),shot=e.target.closest('.shot');if(!shot)return;const s=S.slots[+shot.dataset.i];
+  if(pin){s.pins.splice(+pin.dataset.k,1)}else{if(!s.img||s.pins.length>=3)return;const r=shot.getBoundingClientRect();s.pins.push([Math.round((e.clientX-r.left)/r.width*1000)/10,Math.round((e.clientY-r.top)/r.height*1000)/10])}
+  save();sheet()});
+ $('png').addEventListener('click',exportPNG);
+ $('pdf').addEventListener('click',()=>{$('scaler').style.transform='none';setTimeout(()=>{print();fit()},50)});
+ $('reset').addEventListener('click',()=>{S=blank();save();bind0();});
+}
+function bind0(){['place','date','cta','contact'].forEach(id=>$(id).value=S[id]||'');$('lang').value=S.lang;slotsUI();sheet()}
+function shrink(file){return new Promise(res=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const w=Math.min(720,im.width),h=Math.round(im.height*w/im.width),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(im,0,0,w,h);res(c.toDataURL('image/jpeg',.82))};im.src=fr.result};fr.readAsDataURL(file)})}
+async function exportPNG(){
+ if(!window.html2canvas){alert('No se ha podido cargar el exportador. Usa «Imprimir o PDF».');return}
+ const clone=$('sheet').cloneNode(true),box=document.createElement('div');box.style.cssText='position:fixed;left:-20000px;top:0';box.appendChild(clone);document.body.appendChild(box);
+ try{await document.fonts.ready;const c=await html2canvas(clone,{scale:1.5,backgroundColor:'#F5E9DA',useCORS:true});
+  const a=document.createElement('a');a.download=`mini-auditoria-${(S.place||'enfora').toLowerCase().replace(/[^a-z0-9]+/g,'-')}.png`;a.href=c.toDataURL('image/png');a.click()}
+ finally{box.remove()}
+}
+slotsUI();bind();sheet();
+Promise.all(['400 40px EnforaSerif','italic 400 40px EnforaSerif','400 15px EnforaMono','500 15px EnforaMono'].map(f=>document.fonts.load(f))).then(()=>sheet()).catch(()=>{});
+})();
+</script>
+</body>
+</html>
