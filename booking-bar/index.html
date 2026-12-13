@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Buscador de reservas · Configurador · Enfora Studio</title>
+<link rel="icon" href="../img/sello.svg">
+<style>
+:root{--cream:#F5E9DA;--wine:#681E30;--ink:#2A221D;--taupe:#7A6C61;--line:rgba(42,34,29,.16);--pad:24px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:48px var(--pad) 80px}
+h1{font:400 clamp(32px,4vw,48px)/1.1 Georgia,serif;color:var(--wine);margin:0 0 12px}
+h2{font:400 24px/1.2 Georgia,serif;color:var(--wine);margin:48px 0 16px}
+p.lead{max-width:60ch;margin:0 0 32px;color:var(--taupe)}
+.cfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.cfg label{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--taupe)}
+.cfg .full{grid-column:1/-1}
+.cfg input,.cfg select{font:16px inherit;font-family:inherit;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:46px}
+.hint{font-size:13px;color:var(--taupe);text-transform:none;letter-spacing:0}
+#stage{margin-top:8px}
+pre{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:13px/1.6 ui-monospace,monospace;white-space:pre-wrap;word-break:break-all}
+button.copy{margin-top:10px;border:1px solid var(--wine);background:none;color:var(--wine);border-radius:999px;min-height:44px;padding:0 20px;font:12px inherit;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+a{color:var(--wine)}
+@media(max-width:720px){.cfg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Buscador de reservas</h1>
+<p class="lead">Configura el buscador para el motor de reservas de un hotel. El huésped elige fechas y personas en la web y llega al motor con todo ya puesto. La reserva, los precios y el pago siguen en el motor del hotel.</p>
+
+<div class="cfg">
+ <label>Motor
+  <select id="engine">
+   <option value="mews">Mews</option>
+   <option value="cloudbeds">Cloudbeds</option>
+   <option value="template">Otro motor (Mirai, Amenitiz, SiteMinder, SynXis, Roiback…)</option>
+  </select>
+ </label>
+ <label>Idioma del buscador
+  <select id="lang"><option value="es">Español</option><option value="en">English</option><option value="ca">Català</option></select>
+ </label>
+ <label class="full" id="idWrap"><span id="idLabel">ID de configuración</span>
+  <input id="id" placeholder="aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee">
+  <span class="hint" id="idHint"></span>
+ </label>
+ <label class="full" id="tplWrap" hidden>Plantilla del enlace del motor
+  <input id="tpl" placeholder="https://motor.ejemplo.com/hotel?arrival={checkin}&amp;departure={checkout}&amp;adults={adults}&amp;children={children}">
+  <span class="hint">Pide al proveedor del motor su formato de enlace directo y sustituye los valores por: {checkin} {checkout} {adults} {children} {nights} {lang} {currency} {room} {promo} {id}</span>
+ </label>
+ <label id="dfWrap" hidden>Formato de fecha del motor
+  <select id="df"><option>YYYY-MM-DD</option><option>DD/MM/YYYY</option><option>DD-MM-YYYY</option><option>MM/DD/YYYY</option></select>
+ </label>
+ <label>Moneda (opcional)<input id="cur" placeholder="EUR"></label>
+ <label>¿Mostrar niños?
+  <select id="kids"><option value="true">Sí</option><option value="false">No</option></select>
+ </label>
+</div>
+
+<h2>Así se ve</h2>
+<div id="stage"></div>
+<p class="hint">En esta página el botón no sale: muestra debajo el enlace que se abriría.</p>
+
+<h2>Código para la web del hotel</h2>
+<pre id="code"></pre>
+<button class="copy" id="copy" type="button">Copiar código</button>
+
+<h2>Motores en España</h2>
+<table>
+ <tr><th>Motor</th><th>Cómo conectarlo</th></tr>
+ <tr><td>Mirai</td><td>Plantilla. El formato de enlace directo lo da Mirai al hotel.</td></tr>
+ <tr><td>Amenitiz</td><td>Plantilla, con el enlace que da Amenitiz.</td></tr>
+ <tr><td>Cloudbeds</td><td>Integrado. Necesita el código del motor (Booking Engine summary en Cloudbeds). <a href="https://myfrontdesk.cloudbeds.com/hc/en-us/articles/115004684433-How-to-redirect-your-guests-to-a-particular-room-type-and-or-rate-plan-in-Cloudbeds-PMS">Documentación</a></td></tr>
+ <tr><td>SynXis</td><td>Plantilla, con el formato que da Sabre al hotel.</td></tr>
+ <tr><td>Mews</td><td>Integrado. Necesita el ID de configuración del Booking Engine. <a href="https://docs.mews.com/booking-engine-guide/booking-engine-standalone/deeplinks">Documentación</a></td></tr>
+ <tr><td>SiteMinder</td><td>Plantilla. SiteMinder documenta tipo de habitación y código promocional; fechas y ocupación, a confirmar con su soporte.</td></tr>
+ <tr><td>Roiback, D-EDGE, Paraty, Neobookings</td><td>Plantilla, con el formato que da cada proveedor.</td></tr>
+</table>
+<p class="hint">Orden según la cuota de sitios web en España de <a href="https://www.wmtips.com/technologies/hotel-booking/country/es/">wmtips</a>.</p>
+</main>
+<script src="../js/booking-bar.js"></script>
+<script>
+(function(){
+ var $=function(id){return document.getElementById(id)};
+ var HINT={mews:"En Mews: Booking Engine › configuración. Es un identificador largo con guiones.",cloudbeds:"En Cloudbeds: el código único del motor (Booking Engine summary), p. ej. hMLJNf.",template:""};
+ var LABEL={mews:"ID de configuración (Mews)",cloudbeds:"Código del motor (Cloudbeds)",template:"ID del hotel (si la plantilla usa {id})"};
+ function attrs(){
+  var e=$('engine').value,a={engine:e,lang:$('lang').value};
+  if($('id').value.trim())a.id=$('id').value.trim();
+  if(e==='template'){a.template=$('tpl').value.trim();a["date-format"]=$('df').value}
+  if($('cur').value.trim())a.currency=$('cur').value.trim().toUpperCase();
+  if($('kids').value==='false')a.children='false';
+  return a;
+ }
+ function render(){
+  var e=$('engine').value;
+  $('tplWrap').hidden=$('dfWrap').hidden=e!=='template';
+  $('idLabel').textContent=LABEL[e];$('idHint').textContent=HINT[e];
+  var a=attrs(),f=document.createElement('form');f.className='ebk';
+  Object.keys(a).forEach(function(k){f.setAttribute('data-'+k,a[k])});
+  f.setAttribute('data-preview','');
+  $('stage').innerHTML='';$('stage').appendChild(f);EnforaBooking.init(f);
+  var attr=Object.keys(a).map(function(k){return ' data-'+k+'="'+String(a[k]).replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"'}).join('');
+  $('code').textContent='<form class="ebk"'+attr+'></form>\n<script src="js/booking-bar.js" defer><\/script>';
+ }
+ ['engine','lang','id','tpl','df','cur','kids'].forEach(function(id){$(id).addEventListener('input',render)});
+ $('copy').addEventListener('click',function(){navigator.clipboard&&navigator.clipboard.writeText($('code').textContent).then(function(){$('copy').textContent='Copiado'})});
+ $('id').value='aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
+ render();
+})();
+</script>
+</body>
+</html>
