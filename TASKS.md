@@ -4,7 +4,7 @@ Fuente de referencia de las tareas para lanzar Enfora y conseguir los primeros c
 
 > Este repositorio es público. Aquí no van precios, márgenes, datos de prospectos ni colaboraciones privadas: eso vive en Notion (Enfora Studio → Estrategia interna, Business plan, CRM).
 
-Última revisión: 12 dic 2026
+Última revisión: 13 dic 2026
 
 ## Cómo leer esto
 
@@ -24,7 +24,7 @@ Fuente de referencia de las tareas para lanzar Enfora y conseguir los primeros c
 | 4. Infraestructura | 0 | 5 | 1 |
 | 5. Servicios y modelo económico | 1 | 5 | 0 |
 | 6. CRM y captación | 0 | 7 | 1 |
-| 7. Redes | 0 | 5 | 0 |
+| 7. Redes | 0 | 6 | 0 |
 | 8. Colaboraciones | 0 | 2 | 0 |
 | 9. Operativa | 0 | 3 | 0 |
 
@@ -112,15 +112,16 @@ Sin correos en frío ni contactos automáticos. Contacto personal y con algo de 
 
 ## 7. Redes
 
-Sin Pinterest, TikTok, publicidad ni blog en esta fase.
+Sin Pinterest, TikTok ni publicidad en esta fase. El blog (Journal) vive en la web.
 
 | ID | Tarea | Prio | Estado | Resp. | Depende | Tiempo | Fecha | Hecho cuando |
 |---|---|---|---|---|---|---|---|---|
 | RED-01 | Perfil de Instagram @enforastudio (bio, enlace, destacados) | P2 | Pendiente | Martina | WEB-08 | 1 | 22 dic | Perfil completo y coherente con la web |
 | RED-02 | Banco de contenidos reutilizables (Sol de Mar, invitación, portal, mockups, reflexiones de hospitality) | P2 | Pendiente | Claude | | 2 | 9 ene | 15-20 piezas preparadas en una carpeta |
 | RED-03 | Calendario editorial mensual (2 posts IG + 1 LinkedIn por semana) | P2 | Pendiente | Ambos | RED-02 | 1 | 9 ene | Calendario de enero en Notion |
-| RED-04 | LinkedIn: actualizar perfil personal y crear página de Enfora | P2 | Pendiente | Martina | | 1 | 9 ene | Perfil cuenta Enfora y la experiencia en Guestline |
+| RED-04 | LinkedIn: actualizar perfil personal | P2 | Pendiente | Martina | | 1 | 9 ene | Perfil cuenta Enfora y la experiencia en Guestline |
 | RED-05 | Publicar según calendario | P2 | Pendiente | Martina | RED-03 | continuo | | Ritmo sostenido 4 semanas seguidas |
+| RED-06 | Crear la página de empresa de Enfora Studio en LinkedIn (logo, portada, descripción, web, servicios) | P2 | Pendiente | Martina (crear) · Claude (textos e imágenes) | | 1 | 20 dic | Página publicada, enlazada desde el perfil de Martina y desde el pie de la web |
 
 ## 8. Colaboraciones
 
