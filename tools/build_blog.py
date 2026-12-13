@@ -115,7 +115,7 @@ LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="bu
 def header(cur):
     a = ' aria-current="page"' if cur else ""
     return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
-<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
+<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../sol-de-mar/index.html">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
 {LANGBTN}</div></header>"""
 FOOT = f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
 <footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
