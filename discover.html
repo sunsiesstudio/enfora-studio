@@ -116,4 +116,6 @@ const hdr=document.querySelector('.top');addEventListener('scroll',()=>hdr.class
 .ex figure.phn{background:#4A1422!important;border-radius:20px}
 </style>
 <script>(()=>{const n=document.querySelector('.top nav'),a=n&&n.querySelector('a[aria-current]');if(a&&n.scrollWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2})()</script>
+<style>/* mobile hero: image right after the title, before the long intro */
+@media(max-width:860px){.hero{display:flex!important;flex-direction:column}.hero .hx{display:contents}.hero .hx>*{margin-left:var(--pad);margin-right:var(--pad)}.hero .hx>:first-child{display:block;margin-top:176px}.hero figure{order:1;margin:8px 0 24px!important}.hero .hx .intro{order:2}.hero .hx>:last-child{margin-bottom:48px}}</style>
 </body></html>
