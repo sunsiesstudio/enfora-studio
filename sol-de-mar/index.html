@@ -606,6 +606,7 @@ document.addEventListener('click',e=>{
  const sb=e.target.closest('[data-suite]');if(sb&&!dlg.open){st.suite=sb.dataset.suite;openBook(1)}
 });
 $('qIn').value=st.in;$('qOut').value=st.out;
+{const qp=new URLSearchParams(location.search),ci=qp.get('checkin'),co=qp.get('checkout'),re=/^\d{4}-\d{2}-\d{2}$/;if(ci&&co&&re.test(ci)&&re.test(co)&&parse(ci)>=today){st.in=ci;st.out=co;st.g=Math.min(3,Math.max(1,+qp.get('adults')||2));$('qIn').value=st.in;$('qOut').value=st.out;$('qG').value=st.g;setTimeout(()=>openBook(nights()>0?1:0),400)}}
 $('bar').addEventListener('submit',e=>{e.preventDefault();st.in=$('qIn').value||st.in;st.out=$('qOut').value||st.out;st.g=+$('qG').value;openBook(nights()>0?1:0)});
 $('close').addEventListener('click',()=>dlg.close());
 

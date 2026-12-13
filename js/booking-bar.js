@@ -77,7 +77,8 @@
     ".ebk .ebk-n{grid-column:1/-1;padding:0 18px 10px;font-size:13px;opacity:.7;min-height:1em}.ebk .ebk-e{color:var(--_ac);opacity:1}" +
     ".ebk .ebk-u{grid-column:1/-1;padding:0 18px 12px;font:12px/1.5 ui-monospace,monospace;word-break:break-all;opacity:.8}" +
     "@media(max-width:720px){.ebk{grid-template-columns:1fr 1fr;border-radius:16px}.ebk label{border-right:0;border-bottom:1px solid var(--_ln)}.ebk label:nth-of-type(odd){border-right:1px solid var(--_ln)}.ebk button{grid-column:1/-1}}" +
-    ".ebk.no-ch{grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,.7fr) auto}";
+    ".ebk.no-ch{grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,.7fr) auto}" +
+    "@media(max-width:720px){.ebk.no-ch{grid-template-columns:1fr 1fr}.ebk.no-ch label:nth-of-type(3){grid-column:1/-1;border-right:0}}";
 
   function init(f) {
     if (f.dataset.ready) return;
