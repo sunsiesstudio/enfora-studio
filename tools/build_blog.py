@@ -194,5 +194,12 @@ def main():
     open(os.path.join(out, "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
     print(f"built {len(posts)} posts")
 
+def _seo():
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import seo
+    seo.run()
+
 if __name__ == "__main__":
     main()
+    _seo()
