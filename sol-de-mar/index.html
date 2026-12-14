@@ -781,6 +781,14 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 .xa.xa .xb,.rituals .xa.xa .xb{order:3;margin-left:auto;width:auto!important;min-height:40px!important;padding:0 18px!important;font:500 11px var(--sans)!important;letter-spacing:.14em!important;white-space:nowrap}
 
 @media(max-width:860px){.bar{gap:18px 14px!important;padding:24px var(--pad) 28px!important;border-bottom:0!important}.bar .go{margin-top:4px}.bar+style+.manif,.manif{padding-top:clamp(48px,12vw,72px)!important}}
+
+/* suite cards: one component, footer always aligned */
+.suite{display:flex!important;flex-direction:column}
+.suite .sb{display:flex;flex-direction:column;flex:1}
+.suite .sp{margin-top:auto!important;flex-wrap:nowrap!important;align-items:center!important}
+.suite .sb>ul.sf{margin-bottom:20px}
+.suite .pr{flex-wrap:nowrap!important;white-space:nowrap}
+.suite .sp button{flex:none;margin-top:0!important;min-height:48px!important;padding:0 24px!important}
 </style>
 <script>
 /* start loading lazy images ~1.5 screens ahead so they are ready when you scroll to them */
