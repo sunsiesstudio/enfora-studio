@@ -186,7 +186,8 @@ def page(kind):
         if tag == "upd":
             body.append(f'<p class="upd" data-k="{key}">{txt}</p>')
         else:
-            body.append(f'<{tag} data-k="{key}">{txt}</{tag}>')
+            idattr = ' id="cookies"' if tag == "h2" and txt == "Cookies" else ""
+            body.append(f'<{tag}{idattr} data-k="{key}">{txt}</{tag}>')
     dES.update({"ndiscover": "Descubrir", "ndesire": "Desear", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Llegar"})
     dCA.update({"ndiscover": "Descobrir", "ndesire": "Desitjar", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Arribar"})
     main = f'<main>\n<section class="legal"><div class="wrap">\n' + "\n".join(body) + "\n</div></section>\n</main>"

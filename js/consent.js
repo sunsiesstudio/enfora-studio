@@ -8,9 +8,9 @@
   var GTM_ID = "GTM-K49VFR63";
   var KEY = "enfora-consent", DAYS = 182;
   var T = {
-    en: { t: "We'd like to measure how the site is used", p: "With your permission we use Google Analytics and Microsoft Clarity (via Google Tag Manager) to see which pages work and where visitors get stuck. Nothing loads until you accept.", y: "Accept", n: "Reject", m: "Privacy", h: "privacy.html" },
-    es: { t: "Nos gustaría medir cómo se usa la web", p: "Con tu permiso usamos Google Analytics y Microsoft Clarity (a través de Google Tag Manager) para ver qué páginas funcionan y dónde se atascan las visitas. No se carga nada hasta que aceptes.", y: "Aceptar", n: "Rechazar", m: "Privacidad", h: "privacy.html" },
-    ca: { t: "Ens agradaria mesurar com es fa servir el web", p: "Amb el teu permís fem servir Google Analytics i Microsoft Clarity (a través de Google Tag Manager) per veure quines pàgines funcionen i on s'encallen les visites. No es carrega res fins que acceptis.", y: "Acceptar", n: "Rebutjar", m: "Privacitat", h: "privacy.html" }
+    en: { t: "Cookies", p: "We use analytics cookies to understand how the site is used.", y: "Accept", n: "Reject", m: "Learn more", h: "privacy.html" },
+    es: { t: "Cookies", p: "Usamos cookies de analítica para entender cómo se usa la web.", y: "Aceptar", n: "Rechazar", m: "Más información", h: "privacy.html" },
+    ca: { t: "Galetes", p: "Fem servir galetes d'analítica per entendre com es fa servir el web.", y: "Acceptar", n: "Rebutjar", m: "Més informació", h: "privacy.html" }
   };
   var cs = document.currentScript;
   var lang = (document.documentElement.lang || "en").slice(0, 2);
@@ -42,17 +42,18 @@
     document.head.appendChild(s);
   }
 
-  var css = "#ec{position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:460px;margin-left:auto;background:#F5E9DA;color:#2A221D;border:1px solid rgba(42,34,29,.16);border-radius:16px;padding:20px 20px 18px;box-shadow:0 18px 50px -20px rgba(42,34,29,.45);font:400 13px/1.55 'DM Mono',ui-monospace,monospace}" +
-    "#ec h2{font:400 22px/1.15 'Instrument Serif',Georgia,serif;color:#681E30;margin:0 0 8px}#ec p{margin:0 0 16px}#ec a{color:#681E30}" +
-    "#ec .b{display:flex;gap:10px;flex-wrap:wrap}#ec button{flex:1 1 140px;min-height:44px;border-radius:999px;font:500 11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border:1px solid #681E30}" +
+  var css = "#ec{position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:400px;margin-left:auto;background:#F5E9DA;color:#2A221D;border:1px solid rgba(42,34,29,.16);border-radius:16px;padding:16px 16px 14px;box-shadow:0 18px 50px -20px rgba(42,34,29,.45);font:400 13px/1.55 'DM Mono',ui-monospace,monospace}" +
+    "#ec h2{font:400 22px/1.15 'Instrument Serif',Georgia,serif;color:#681E30;margin:0 0 8px}#ec p{margin:0 0 12px}#ec a{color:#681E30}" +
+    "#ec .b{display:flex;gap:10px;flex-wrap:wrap}#ec button{flex:1 1 120px;min-height:44px;border-radius:999px;font:500 11px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border:1px solid #681E30}" +
     "#ec .y{background:#681E30;color:#F5E9DA}#ec .n{background:transparent;color:#681E30}#ec button:focus-visible{outline:2px solid #681E30;outline-offset:2px}";
 
   function open() {
     if (document.getElementById("ec")) return;
     var t = T[lang];
     if (!document.getElementById("ec-css")) { var st = document.createElement("style"); st.id = "ec-css"; st.textContent = css; document.head.appendChild(st); }
-    var d = document.createElement("div"); d.id = "ec"; d.setAttribute("role", "dialog"); d.setAttribute("aria-live", "polite"); d.setAttribute("aria-labelledby", "ec-t");
-    d.innerHTML = '<h2 id="ec-t">' + t.t + "</h2><p>" + t.p + ' <a href="' + privacy + '">' + t.m + '</a></p><div class="b"><button type="button" class="n">' + t.n + '</button><button type="button" class="y">' + t.y + "</button></div>";
+    var d = document.createElement("div"); d.id = "ec"; d.setAttribute("role", "dialog"); d.setAttribute("aria-live", "polite"); 
+    d.setAttribute("aria-label", t.t);
+    d.innerHTML = "<p>" + t.p + ' <a href="' + privacy + '#cookies">' + t.m + '</a></p><div class="b"><button type="button" class="n">' + t.n + '</button><button type="button" class="y">' + t.y + "</button></div>";
     d.querySelector(".y").onclick = function () { write("granted"); d.remove(); loadGTM(); };
     d.querySelector(".n").onclick = function () {
       var was = read() === "granted"; write("denied"); d.remove();
