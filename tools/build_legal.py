@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 OWNER = {
     "name": "Martina Solés Caldés",
-    "nif": "",          # NIF/DNI of the owner
+    "nif": "39437615K",          # NIF/DNI of the owner
     "address": "",      # postal address for legal notices
     "email": "",        # contact email, e.g. hola@enfora.studio
 }
