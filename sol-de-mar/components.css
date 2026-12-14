@@ -1,0 +1,13 @@
+/* Sol de Mar · shared button components (one source for every page)
+   primary   : filled terracotta, 48px      secondary : outline, 48px
+   small     : 40px action chips (Add, Copy, Request, Calendar)
+   All: Karla 500 11px, uppercase, pill. */
+:root{--b-font:500 11px "Karla",system-ui,sans-serif;--b-track:.2em;--b-h:48px;--b-hs:40px}
+html body .bar .go,html body .suite .sp button,html body .res,html body .btn,html body dialog .btn{
+  min-height:var(--b-h)!important;height:auto!important;padding:0 26px!important;border-radius:999px!important;
+  font:var(--b-font)!important;letter-spacing:var(--b-track)!important;text-transform:uppercase!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px}
+html body .bar .go{height:var(--b-h)!important;align-self:end}
+html body .rituals .xa.xa .xb,html body .xa.xa .xb,html body .xb,html body .xp button:not(.mi),html body #cpw,html body .svu,html body [data-r],html body [data-s],html body .xcard .xr button,html body .cal{
+  min-height:var(--b-hs)!important;padding:0 18px!important;border-radius:999px!important;
+  font:var(--b-font)!important;letter-spacing:.16em!important;text-transform:uppercase!important}
