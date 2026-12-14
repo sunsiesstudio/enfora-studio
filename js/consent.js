@@ -40,6 +40,13 @@
     var s = document.createElement("script"); s.async = true;
     s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_ID;
     document.head.appendChild(s);
+    // Microsoft Clarity, only after consent
+    var CL = "zt1o4vw0qd";
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    var c = document.createElement("script"); c.async = true;
+    c.src = "https://www.clarity.ms/tag/" + CL;
+    document.head.appendChild(c);
+    window.clarity("consent");
   }
 
   var css = "#ec{position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:400px;margin-left:auto;background:#F5E9DA;color:#2A221D;border:1px solid rgba(42,34,29,.16);border-radius:16px;padding:16px 16px 14px;box-shadow:0 18px 50px -20px rgba(42,34,29,.45);font:400 13px/1.55 'DM Mono',ui-monospace,monospace}" +
