@@ -162,6 +162,8 @@ def write(rel, html_en_paths, lang):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(h)
 
+from build_i18n import localize_images
+
 def main():
     global CUR
     posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
@@ -187,7 +189,7 @@ def main():
             s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)} · {p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
             s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
-            s += multi(lambda l: p[l]["body"], "div", "body") + "</article>"
+            s += multi(lambda l: p[l]["body"] if l == "en" else localize_images(p[l]["body"], l), "div", "body") + "</article>"
             others = [q for q in posts if q is not p][:3]
             if others:
                 s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'

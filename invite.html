@@ -99,7 +99,7 @@ html:not(.opened),html:not(.opened) body{overflow:hidden!important;height:100%!i
 .top{position:absolute!important;top:28px!important}
 .pg.cover::after{content:"";position:absolute;left:50%;bottom:16px;width:1px;height:34px;background:rgba(246,239,227,.7);z-index:2;animation:sc 2s ease-in-out infinite}
 @keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.col{height:min(60vh,460px)}
+.col{height:clamp(220px,calc(100svh - 330px),460px)}
 /* envelope card */
 .ecard{display:flex!important;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:12px;gap:2px;text-align:center;font:400 13px var(--sans)!important}
 .ecard .csun svg{width:20px;height:20px;fill:var(--wine)}
@@ -237,7 +237,7 @@ const envEl=document.getElementById('env');{const sv=document.querySelector('.wm
 let stage=0;function openEnv(){if(stage===0){stage=1;envEl.classList.add('open');$('etap').style.opacity=0;setTimeout(()=>{$('etap').textContent=({en:'Enter',es:'Entrar',ca:'Entrar'})[lang]+' →';$('etap').classList.add('btn');$('etap').style.opacity=''},1300);return}
  if(stage===1){stage=2;opened=true;envEl.classList.add('gone');document.documentElement.classList.add('opened');show()}}
 envEl.addEventListener('click',openEnv);envEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnv()}});
-function go(){lang=(Q&&Q.l)||({'#es':'es','#ca':'ca'})[location.hash]||'en';document.documentElement.lang=lang;build()}
+function go(){lang=(Q&&Q.l)||({'#es':'es','#ca':'ca','#en':'en'})[location.hash]||(()=>{try{const v=localStorage.getItem('enfora-lang')||localStorage.getItem('soldemar-lang');if(['es','ca','en'].includes(v))return v}catch(e){}const n=(navigator.language||'en').slice(0,2);return ['es','ca'].includes(n)?n:'en'})();document.documentElement.lang=lang;build()}
 addEventListener('hashchange',go);go();
 }
 </script>
