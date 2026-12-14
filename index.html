@@ -423,6 +423,38 @@ html{overflow-x:clip}
 @media(max-width:860px){.aud .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.aud .ai{grid-column:1;grid-row:auto}.aud .ai img{aspect-ratio:4/3}.aud .lead{font-size:17px;margin-bottom:32px}}
 </style>
 
+<style>/* desktop hero: text left, photo right, no overlap */
+@media(min-width:861px){
+.open-s{height:auto!important;min-height:min(100vh,980px)!important;display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:6vw;padding:150px var(--pad) 90px!important;align-items:start}
+.open-s .ring{display:none}
+.open-s h1{position:static!important;inset:auto!important;grid-column:1;grid-row:2;display:block!important;text-align:left!important;font-size:clamp(46px,4.7vw,86px)!important;line-height:1!important;text-shadow:none!important;max-width:15ch;margin:0}
+.open-s h1 em{display:block!important;text-shadow:none!important;align-self:auto;max-width:none;margin-top:.08em}
+.open-s .arch{position:relative!important;left:auto!important;top:auto!important;bottom:auto!important;transform:none!important;grid-column:2;grid-row:1/6;align-self:center;justify-self:end;width:100%;max-width:540px;aspect-ratio:4/5;margin:0!important}
+.open-s .corner{position:static!important;max-width:none!important;text-align:left!important;animation:none}
+.open-s .cl{grid-column:1;grid-row:3;margin-top:36px!important;max-width:34ch!important}
+.open-s .cr{grid-column:1;grid-row:4;margin-top:40px!important;flex-direction:row!important;align-items:center!important;gap:28px!important}
+.open-s .hp{right:auto!important;left:-14%!important;bottom:8%!important;width:30%!important;max-width:170px!important}
+}
+</style>
+
+<style>/* desktop: journey intro in two columns; panels without overlapping title */
+@media(min-width:861px){
+.journey .head{max-width:none!important;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:7vw;align-items:start;text-align:left!important}
+.journey .head>.lbl{grid-column:1;grid-row:1}
+.journey .head>h2{grid-column:1;grid-row:2/7;align-self:start;margin:0}
+.journey .head>.lead,.journey .head>.one,.journey .head>.for,.journey .head>.jidx{grid-column:2;max-width:none!important;margin-left:0!important}
+.journey .head>.lead{grid-row:2;margin-top:12px!important}
+.journey .head>.one{grid-row:3}.journey .head>.for{grid-row:4}.journey .head>.jidx{grid-row:5;width:100%;margin-top:var(--s5)!important}
+#five .pg{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important;grid-template-rows:auto minmax(0,1fr)!important;column-gap:6vw!important;row-gap:var(--s4)!important;align-items:center!important}
+#five .panel h3{grid-column:1/-1!important;grid-row:1!important;align-self:end!important;font-size:clamp(56px,6.4vw,104px)!important;line-height:1!important;margin:0!important}
+#five .panel figure{grid-column:1!important;grid-row:2!important;align-self:start!important;max-height:100%;margin:0!important}
+#five .panel figure img{max-height:min(58vh,560px);width:100%;object-fit:cover}
+#five .ptx{grid-column:2!important;grid-row:2!important;align-self:start!important}
+#five .ptx>.gl{margin-top:0!important}
+#five .pg{align-content:center}
+}
+</style>
+
 <style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
 footer.ef .wrap>img{height:36px;width:auto;margin:0}
@@ -520,7 +552,7 @@ footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}
 <!-- 8. STUDIO -->
 <section class="split" id="studio">
  <div class="side st-side">
-  <figure class="me rv"><img srcset="img/martina-soles-4-560.webp 560w, img/martina-soles-4.webp 720w" sizes="(max-width: 860px) 50vw, 300px" width="720" height="900" src="img/martina-soles-4.webp" alt="Martina Solés, founder of Enfora Studio" loading="lazy"><figcaption data-k="who">Martina Solés · Founder</figcaption><a class="me-li" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener" aria-label="Martina Solés on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></figure>
+  <figure class="me rv"><img srcset="img/martina-soles-5-560.webp 560w, img/martina-soles-5.webp 720w" sizes="(max-width: 860px) 50vw, 300px" width="720" height="900" src="img/martina-soles-5.webp" alt="Martina Solés, founder of Enfora Studio" loading="lazy"><figcaption data-k="who">Martina Solés · Founder</figcaption><a class="me-li" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener" aria-label="Martina Solés on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></figure>
   <span class="lbl" data-k="al">The studio</span>
   <h2 class="rv" data-k="ah">Hospitality expertise. <em>Independent creative thinking.</em></h2>
   <div class="stack rv">
