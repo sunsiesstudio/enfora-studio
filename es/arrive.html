@@ -143,7 +143,10 @@ footer .wrap{align-items:center}footer .lang :is(button,a){color:var(--cream)}
 </style>
 
 <style>
-#door{position:relative;height:260vh;background:#EFB7AE;color:#4A1422}
+#door{position:relative;height:260vh;background:#EEE9A8;color:#4A1422}
+#door h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,8vw,128px);line-height:.95;margin:0;color:#4A1422}
+#door .gl{font-family:var(--serif);font-size:clamp(22px,2.4vw,34px);line-height:1.1;margin:10px 0 0;color:#4A1422}
+#door .gl em{color:#681E30}
 #door .st{position:sticky;top:0;height:100vh;overflow:hidden}
 #door .ttl{position:absolute;left:0;right:0;top:clamp(84px,13vh,130px);text-align:center;padding:0 var(--pad);z-index:3;opacity:calc(1 - var(--o,0)*1.6)}
 #door .dl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#681E30;margin-bottom:16px}
@@ -166,11 +169,11 @@ footer .wrap{align-items:center}footer .lang :is(button,a){color:var(--cream)}
 #door .over .oh{font-family:var(--serif);font-size:clamp(30px,4vw,60px);line-height:1.05;max-width:20ch;margin:0 auto;color:#F5E9DA}
 #door .over .oh em{color:#EFB7AE}
 #door .over p:not(.oh){margin:24px auto 0;max-width:40ch;font-size:clamp(16px,1.4vw,19px);color:#F5E9DA}
-#door .cue{position:absolute;left:0;right:0;bottom:22px;text-align:center;z-index:4;color:#681E30;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;opacity:calc(1 - var(--o,0)*5)}
+#door .cue{position:absolute;left:0;right:0;bottom:22px;text-align:center;z-index:4;color:#4A1422;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;opacity:calc(1 - var(--o,0)*5)}
 #door .cue::after{content:"";display:block;width:1px;height:30px;background:currentColor;margin:10px auto 0;animation:dcue 2s ease-in-out infinite;transform-origin:top}
 @keyframes dcue{50%{transform:scaleY(.4)}}
 .rm #door{height:100vh}
-@media(max-width:860px){#door .ttl{top:124px}}
+@media(max-width:860px){#door .ttl{top:150px}}
 </style>
 
 <style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
@@ -197,15 +200,11 @@ footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}
 <nav aria-label="Services"><a href="discover.html" data-k="ndiscover">Descubrir</a><a href="desire.html" data-k="ndesire">Desear</a><a href="book.html" data-k="nbook">Reservar</a><a href="anticipate.html" data-k="nanticipate">Anticipar</a><a href="arrive.html" aria-current="page" data-k="narrive">Llegar</a></nav>
 <div class="lang" role="group" aria-label="Language"><a href="../arrive.html" hreflang="en" lang="en" data-hl="en" title="English">EN</a><a href="arrive.html" hreflang="es" lang="es" data-hl="es" title="Español" aria-current="true">ES</a><a href="../ca/arrive.html" hreflang="ca" lang="ca" data-hl="ca" title="Català">CA</a></div></div></header>
 <main>
-<section class="hero" style="--bg:#EEE9A8;--fg:#4A1422">
-<div class="hx"><span class="lbl">V / V · <span data-k="lbl">En persona</span></span><h1 data-k="w">Llegar</h1><p class="gl" data-k="g">Llegan, <em>y te reconocen.</em></p><p class="intro" data-k="in">La historia no debería detenerse en la puerta. Diseñamos las piezas físicas que el huésped toca durante la estancia, para que la habitación continúe lo que empezó la pantalla.</p></div>
-<figure><img width="1536" height="1024" src="../img/svc-experience.webp" srcset="../img/svc-experience-800.webp 800w, ../img/svc-experience.webp 1536w" sizes="(max-width: 860px) 100vw, 60vw" alt="Libro de bienvenida, sobre sellado, tarjeta llave y amenities en una habitación de hotel" fetchpriority="high"></figure>
-</section>
 <section class="door" id="door" aria-labelledby="doorH"><div class="st" id="doorSt">
-<div class="ttl"><span class="dl" data-k="dl">El umbral</span><h2 id="doorH" data-k="dh">Se abre la puerta. <em>La historia sigue.</em></h2></div>
-<div class="way"><img src="../img/house-sunset.webp" srcset="../img/house-sunset-800.webp 800w, ../img/house-sunset.webp 1600w" sizes="100vw" alt="Terraza de Sol de Mar al atardecer vista a través de una puerta abierta (proyecto conceptual)" width="1600" height="1067" loading="lazy"></div>
+<div class="ttl"><span class="dl">V / V · <span data-k="lbl">En persona</span></span><h1 id="doorH" data-k="w">Llegar</h1><p class="gl" data-k="g">Llegan, <em>y te reconocen.</em></p></div>
+<div class="way"><img src="../img/house-sunset.webp" srcset="../img/house-sunset-800.webp 800w, ../img/house-sunset.webp 1600w" sizes="100vw" alt="Terraza de Sol de Mar al atardecer vista a través de una puerta abierta (proyecto conceptual)" width="1600" height="1067" fetchpriority="high"></div>
 <div class="leaves" aria-hidden="true"><div class="leaf l"><i></i></div><div class="leaf r"><i></i></div></div>
-<div class="over"><p class="oh" data-k="do">Dentro, todo <em>cuenta lo mismo.</em></p><p data-k="dop">La tarjeta en la almohada, el cartel de la puerta, la carta del desayuno. Si todo encaja con lo que vieron en la web, el huésped lo nota antes de saber explicarlo.</p></div>
+<div class="over"><p class="oh" data-k="do">Dentro, todo <em>cuenta lo mismo.</em></p><p data-k="in">La historia no debería detenerse en la puerta. Diseñamos las piezas físicas que el huésped toca durante la estancia, para que la habitación continúe lo que empezó la pantalla.</p></div>
 <div class="cue" aria-hidden="true" data-k="dc">Desliza para abrir</div>
 </div></section>
 <section class="blk"><div class="wrap two"><h2 class="rv" data-k="h_inc">Qué incluye</h2><div class="incw"><ol class="list"><li class="rv"><span class="no">01</span><b data-k="i0t">Papelería</b><p data-k="i0p">Tarjetas de bienvenida, cartas, menús y sobres.</p></li><li class="rv"><span class="no">02</span><b data-k="i1t">Señalética</b><p data-k="i1p">Orientación y señales que se sienten parte de la arquitectura.</p></li><li class="rv"><span class="no">03</span><b data-k="i2t">Amenities</b><p data-k="i2p">Etiquetas y packaging para amenities y productos.</p></li><li class="rv"><span class="no">04</span><b data-k="i3t">Kits de bienvenida</b><p data-k="i3p">Fundas de llave, libros de bienvenida y detalles para estancias especiales.</p></li></ol></div></div></section>
