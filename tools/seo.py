@@ -53,7 +53,7 @@ def founder():
     return {
         "@type": "Person", "@id": FOUNDER, "name": "Martina Solés", "givenName": "Martina", "familyName": "Solés",
         "jobTitle": "Founder, Brand Designer & Strategist", "worksFor": {"@id": ORG},
-        "image": SITE_URL + "img/martina-soles-4.jpg",
+        "image": SITE_URL + "img/martina-soles-5.jpg",
         "description": ("Founder of Enfora Studio. Designer with years of experience in hotel technology: "
                         "booking engines, guest portals and digital check-in."),
         "knowsLanguage": LANGS, "homeLocation": {"@type": "Place", "name": "Barcelona, Spain"},
