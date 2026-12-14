@@ -56,5 +56,6 @@ Articles on UX/UI, brand, GEO, AI and hospitality: [blog/]({SITE}blog/)
 
 ## Contact
 
+- Email: hola@enforastudio.com
 - Contact form: {SITE}#contact
 - Instagram: https://www.instagram.com/enforastudio/

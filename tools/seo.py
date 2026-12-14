@@ -39,7 +39,7 @@ def org():
         "slogan": "From the first impression to the moment of arrival.",
         "founder": {"@id": FOUNDER},
         "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"},
-        "areaServed": ["Spain", "Europe"], "knowsLanguage": LANGS,
+        "areaServed": ["Spain", "Europe"], "knowsLanguage": LANGS, "email": "hola@enforastudio.com",
         "sameAs": ["https://www.instagram.com/enforastudio/"],
         "knowsAbout": ["boutique hotel web design", "hotel branding", "visual identity for hospitality", "direct booking optimisation",
                        "hotel SEO", "GEO (generative engine optimisation)", "visibility in AI assistants",

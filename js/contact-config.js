@@ -5,5 +5,5 @@
    While endpoint is empty, the forms say honestly that nothing has been sent. */
 window.ENFORA_FORM = {
   endpoint: "",
-  email: ""
+  email: "hola@enforastudio.com"
 };

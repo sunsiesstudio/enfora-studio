@@ -14,7 +14,7 @@ OWNER = {
     "name": "Martina Solés Caldés",
     "nif": "39437615K",          # NIF/DNI of the owner
     "address": "",      # postal address for legal notices
-    "email": "",        # contact email, e.g. hola@enfora.studio
+    "email": "hola@enforastudio.com",  # contact email
 }
 FORM_PROVIDER = "Formspree"   # service that receives the contact form
 UPDATED = {"en": "14 December 2026", "es": "14 de diciembre de 2026", "ca": "14 de desembre de 2026"}
