@@ -44,14 +44,17 @@ def apply(html, d):
         el.append(BeautifulSoup(str(v), "html.parser"))
     return head + soup.decode(formatter=KEEP)
 
-# Mockups with on-screen text that have a Spanish and Catalan version (img/<name>-<lang>[-800].webp)
-LOCALIZED_IMAGES = ("svc-web",)
+# Mockups with on-screen text that have Spanish and Catalan versions: img/<name>-<lang>[-<width>].webp
+# (screens regenerated from the Sol de Mar demo in each language)
+LOCALIZED_IMAGES = ("svc-web", "mk-book0", "mk-book1", "mk-book2", "mk-book-d", "mk-m-xp", "mk-arr-m",
+                    "mk-inv0", "mk-inv1", "mk-inv2", "mk-inv6", "mk-mail0", "mk-mail1", "mk-mail2",
+                    "mk-room-w", "mk-portal-w", "svc-invite", "svc-invite-t")
 
 def localize_images(html, lang):
-    for n in LOCALIZED_IMAGES:
-        for ext in ("-800.webp", ".webp", ".jpg"):
-            html = html.replace(f"img/{n}{ext}", f"img/{n}-{lang}{ext}")
-    return html
+    import re
+    names = "|".join(re.escape(n) for n in LOCALIZED_IMAGES)
+    return re.sub(r"img/(" + names + r")((?:-\d+)?\.(?:webp|jpg))",
+                  lambda m: f"img/{m.group(1)}-{lang}{m.group(2)}", html)
 
 def run():
     dicts = dictionaries()
