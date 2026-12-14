@@ -280,4 +280,17 @@ addEventListener('hashchange',go);go();
 .pls{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}.pls li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;background:#fff;border-radius:14px;padding:8px;box-shadow:0 10px 24px -20px rgba(60,20,20,.4)}.pls img{width:64px;height:64px;object-fit:cover;border-radius:10px}.pls b{display:block;font:400 19px/1.15 var(--cg);color:var(--ink)}.pls small{display:block;font-size:12.5px;line-height:1.45;opacity:.8;margin-top:2px}
 .gdl{display:inline-flex;min-height:44px;align-items:center;margin-top:10px;color:var(--wine);font:500 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;text-underline-offset:5px;position:relative;z-index:4}
 </style>
+<script id="enfora-link" data-base="">(function(){
+var L=function(){var l='en';try{l=localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang')||document.documentElement.lang||'en'}catch(e){}l=(l||'en').slice(0,2);return l==='es'||l==='ca'?l:'en'};
+var cs=document.currentScript,base=cs&&cs.dataset.base!=null?cs.dataset.base:'../';
+function href(){var l=L();return base+(l==='en'?'':l+'/')+'index.html'}
+var busy=false;
+function run(){if(busy)return;busy=true;var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(n.nodeValue.indexOf('Enfora Studio')<0)return 2;for(var p=n.parentNode;p&&p!==document.body;p=p.parentNode){var t=p.nodeName;if(t==='A'||t==='SCRIPT'||t==='STYLE'||t==='TITLE'||t==='BUTTON'||t==='TEXTAREA'||t==='OPTION'||t==='SVG'||t==='text'||(p.namespaceURI&&p.namespaceURI.indexOf('svg')>-1))return 2}return 1}}),list=[],n;
+while(n=w.nextNode())list.push(n);
+list.forEach(function(t){var parts=t.nodeValue.split('Enfora Studio'),f=document.createDocumentFragment();parts.forEach(function(s,i){if(s)f.appendChild(document.createTextNode(s));if(i<parts.length-1){var a=document.createElement('a');a.href=href();a.className='enfora-link';a.textContent='Enfora Studio';f.appendChild(a)}});t.parentNode.replaceChild(f,t)});
+document.querySelectorAll('a.enfora-link').forEach(function(a){a.href=href()});busy=false}
+var st=document.createElement('style');st.textContent='a.enfora-link{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}';document.head.appendChild(st);
+var tm;new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(run,60)}).observe(document.body,{childList:true,subtree:true,characterData:true});
+if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);
+})();</script>
 </body></html>
