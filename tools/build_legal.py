@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER = {
     "name": "Martina Solés Caldés",
     "nif": "39437615K",          # NIF/DNI of the owner
-    "address": "",      # postal address for legal notices
+    "address": "C/ Mercancies, 16, 07300 Inca (Illes Balears)",  # postal address for legal notices
     "email": "hola@enforastudio.com",  # contact email
 }
 FORM_PROVIDER = "Formspree"   # service that receives the contact form
