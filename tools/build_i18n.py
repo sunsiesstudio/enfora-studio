@@ -48,7 +48,7 @@ def apply(html, d):
 # (screens regenerated from the Sol de Mar demo in each language)
 LOCALIZED_IMAGES = ("svc-web", "mk-book0", "mk-book1", "mk-book2", "mk-book-d", "mk-m-xp", "mk-arr-m",
                     "mk-inv0", "mk-inv1", "mk-inv2", "mk-inv6", "mk-mail0", "mk-mail1", "mk-mail2",
-                    "mk-room-w", "mk-portal-w", "svc-invite", "svc-invite-t", "blog-geo-1")
+                    "mk-room-w", "mk-portal-w", "svc-invite", "svc-invite-t", "blog-geo-1", "mk-keysleeve")
 
 def localize_images(html, lang):
     import re
