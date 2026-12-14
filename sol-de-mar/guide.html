@@ -118,7 +118,7 @@ function draw(){
  $('m').innerHTML=`<div class="gh"><div><div class="k">${g.k}</div><h1>${g.h}</h1><p class="i">${g.i}</p><div class="cta"><a class="btn" href="my-stay.html">${g.stay}</a></div></div>
  <div class="wf" aria-labelledby="wfh"><h2 id="wfh">${g.wifi}</h2><div><span>${g.net}</span><b>${WIFI.net}</b></div><div><span>${g.pw}</span><b id="pw">${WIFI.pw}</b><button type="button" id="cpw">${g.copy}</button></div></div></div>
  <nav class="toc" aria-label="${g.toc}">${g.s.map(s=>`<a href="#${s.id}">${s.k}</a>`).join('')}</nav>
- ${g.s.map(s=>`<section class="gs${s.img?'':' noimg'}" id="${s.id}" aria-labelledby="${s.id}-h">${s.img?`<div class="ph"><img src="img/${s.img}-800.webp" alt="" loading="lazy"></div>`:''}<div><div class="k">${s.k}</div><h2 id="${s.id}-h">${s.t}</h2>${s.p?`<p>${s.p}</p>`:''}<dl>${s.items.map(i=>`<div><dt>${i[0]}</dt><dd>${link(i[1])}</dd></div>`).join('')}</dl></div></section>`).join('')}
+ ${g.s.map(s=>`<section class="gs${s.img?'':' noimg'}" id="${s.id}" aria-labelledby="${s.id}-h">${s.img?`<div class="ph"><img src="img/${s.img}-800.webp" alt="" loading="lazy"></div>`:''}<div><div class="k">${s.k}</div><h2 id="${s.id}-h">${s.t}</h2>${s.p?`<p>${link(s.p)}</p>`:''}<dl>${s.items.map(i=>`<div><dt>${i[0]}</dt><dd>${link(i[1])}</dd></div>`).join('')}</dl></div></section>`).join('')}
  <p class="note">${g.cc}</p>`;
  $('cpw').onclick=()=>{const b=$('cpw');(navigator.clipboard?navigator.clipboard.writeText(WIFI.pw):Promise.reject()).then(()=>{b.textContent=g.copied;setTimeout(()=>b.textContent=g.copy,1600)}).catch(()=>{})};
 }
