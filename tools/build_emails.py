@@ -205,6 +205,8 @@ def run():
     for lang in T:
         for i, kind in enumerate(KINDS):
             src = fill(render(lang, kind), SAMPLE[lang])
+            # in the preview, links open the real page (not inside the small frame)
+            src = src.replace("<head>", '<head><base target="_top">', 1) if "<head>" in src else '<base target="_top">' + src
             subj = T[lang][kind]["subject"].replace("{hotel}", B["name"])
             subj = fill(subj, SAMPLE[lang])
             cards += (f'<figure data-lang="{lang}"{"" if lang=="es" else " hidden"}><figcaption><b>{names["es"][i]}</b><span>{html.escape(subj)}</span>'
@@ -237,7 +239,7 @@ code{{font-size:13px;background:#fff;border:1px solid var(--line);border-radius:
 <p>Cada motor llama distinto a los mismos datos. Al instalarlas, se cambia cada campo por la etiqueta del motor del hotel (por ejemplo, el nombre del huésped o la fecha de llegada).</p>
 <p>{fields}</p>
 </main>
-<script>document.querySelectorAll('.tabs button').forEach(function(b){{b.addEventListener('click',function(){{document.querySelectorAll('.tabs button').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}});document.querySelectorAll('figure').forEach(function(f){{f.hidden=f.dataset.lang!==b.dataset.l}})}})}})</script>
+<script>document.querySelectorAll('.tabs button').forEach(function(b){{b.addEventListener('click',function(){{document.querySelectorAll('.tabs button').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}});document.querySelectorAll('figure').forEach(function(f){{f.hidden=f.dataset.lang!==b.dataset.l}});try{{localStorage.setItem('soldemar-lang',b.dataset.l);localStorage.setItem('enfora-lang',b.dataset.l)}}catch(e){{}}}})}});try{{localStorage.setItem('soldemar-lang','es')}}catch(e){{}}</script>
 </body></html>
 """
     with open(os.path.join(OUT, "index.html"), "w") as f:
