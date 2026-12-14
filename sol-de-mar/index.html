@@ -100,7 +100,7 @@ header .right{justify-content:flex-end;align-items:center}
 
 <main id="top">
 <style>
-.hero{position:relative;height:100vh;height:calc(100svh - 34px);min-height:520px;color:var(--lime);overflow:hidden}
+.hero{position:relative;height:100vh;height:calc(100svh - 33px);height:calc(100dvh - 33px);min-height:520px;color:var(--lime);overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:slow 24s ease-out both}
 @keyframes slow{from{transform:scale(1.1)}to{transform:none}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,10,.45),rgba(20,12,10,0) 30%,rgba(20,12,10,0) 55%,rgba(20,12,10,.6))}
@@ -784,5 +784,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 /* start loading lazy images ~1.5 screens ahead so they are ready when you scroll to them */
 (()=>{if(!('IntersectionObserver' in window))return;const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.loading='eager';o.unobserve(e.target)}}),{rootMargin:'1600px 0px'});document.querySelectorAll('img[loading=lazy]').forEach(i=>o.observe(i))})();
 </script>
+<script>(()=>{const c=document.querySelector(".concept,#cc"),h=document.querySelector(".hero");if(!c||!h)return;const f=()=>h.style.height="calc(100dvh - "+Math.ceil(c.getBoundingClientRect().height)+"px)";f();addEventListener("resize",f)})();</script>
 </body>
 </html>
