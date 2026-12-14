@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n import localized, url_path, path_for
 from alt_i18n import ALT_TR
 
-SITE_URL = "https://sunsiesstudio.github.io/enfora-studio/"
+SITE_URL = "https://enforastudio.com/"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORG, FOUNDER, WEBSITE = SITE_URL + "#organization", SITE_URL + "#founder", SITE_URL + "#website"

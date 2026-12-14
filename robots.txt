@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://sunsiesstudio.github.io/enfora-studio/sitemap.xml
+Sitemap: https://enforastudio.com/sitemap.xml

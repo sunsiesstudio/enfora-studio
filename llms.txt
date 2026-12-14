@@ -6,26 +6,26 @@
 - Based in Barcelona, Spain. Works remotely with clients in Spain and Europe.
 - Languages: English, Spanish and Catalan.
 - Tagline: "From the first impression to the moment of arrival."
-- Website: https://sunsiesstudio.github.io/enfora-studio/
+- Website: https://enforastudio.com/
 
 ## What Enfora does: the five moments of the guest journey
 
 Enfora designs the five moments a guest goes through as one story. Clients can hire one moment or the whole journey.
 
-1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), copywriting and content. [discover.html](https://sunsiesstudio.github.io/enfora-studio/discover.html)
-2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html](https://sunsiesstudio.github.io/enfora-studio/desire.html)
-3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html](https://sunsiesstudio.github.io/enfora-studio/book.html)
-4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html](https://sunsiesstudio.github.io/enfora-studio/anticipate.html)
-5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [arrive.html](https://sunsiesstudio.github.io/enfora-studio/arrive.html)
+1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), copywriting and content. [discover.html](https://enforastudio.com/discover.html)
+2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html](https://enforastudio.com/desire.html)
+3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html](https://enforastudio.com/book.html)
+4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html](https://enforastudio.com/anticipate.html)
+5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [arrive.html](https://enforastudio.com/arrive.html)
 
 ## Ways to work together
 
-- **Digital Presence**: a new website, visibility in search and AI assistants, and an easier path to direct bookings. Covers Discover and Book. [presence.html](https://sunsiesstudio.github.io/enfora-studio/presence.html)
-- **Brand & Digital Experience**: positioning, identity and digital experience. Covers Discover, Desire, Book and Anticipate. [brand-experience.html](https://sunsiesstudio.github.io/enfora-studio/brand-experience.html)
-- **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html](https://sunsiesstudio.github.io/enfora-studio/complete-journey.html)
+- **Digital Presence**: a new website, visibility in search and AI assistants, and an easier path to direct bookings. Covers Discover and Book. [presence.html](https://enforastudio.com/presence.html)
+- **Brand & Digital Experience**: positioning, identity and digital experience. Covers Discover, Desire, Book and Anticipate. [brand-experience.html](https://enforastudio.com/brand-experience.html)
+- **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html](https://enforastudio.com/complete-journey.html)
 - **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
 
-There are no public prices; every proposal is made to measure after a first conversation. A free audit is available through the 2027 campaign page: [2027/](https://sunsiesstudio.github.io/enfora-studio/2027/)
+There are no public prices; every proposal is made to measure after a first conversation. A free audit is available through the 2027 campaign page: [2027/](https://enforastudio.com/2027/)
 
 ## Founder
 
@@ -39,22 +39,22 @@ Martina Solés leads Enfora Studio from Barcelona. She is a designer with years 
 **Sol de Mar is fictional.** It is not a real hotel and not a client. Enfora Studio created it as a conceptual project ("Enfora Original Concept 001") to show the five moments working together: a boutique hotel and spa on the Costa Brava with its own brand, website, simulated direct booking, digital invitation, guest portal and in-room pieces. No reservation can be made and no payment is taken.
 
 Case studies of the concept, in the Enfora Journal:
-- [Sol de Mar, from the first search to the room](https://sunsiesstudio.github.io/enfora-studio/blog/case-sol-de-mar-complete-journey.html): the complete journey
-- [The Sol de Mar website and booking](https://sunsiesstudio.github.io/enfora-studio/blog/case-sol-de-mar-website.html)
-- [The Sol de Mar identity](https://sunsiesstudio.github.io/enfora-studio/blog/case-sol-de-mar-identity.html): logo, symbol, palette, type, stationery and amenities
-- [The Sol de Mar invitation and guest portal](https://sunsiesstudio.github.io/enfora-studio/blog/case-sol-de-mar-before-arrival.html)
-- [The Sol de Mar room](https://sunsiesstudio.github.io/enfora-studio/blog/case-sol-de-mar-in-the-room.html)
+- [Sol de Mar, from the first search to the room](https://enforastudio.com/blog/case-sol-de-mar-complete-journey.html): the complete journey
+- [The Sol de Mar website and booking](https://enforastudio.com/blog/case-sol-de-mar-website.html)
+- [The Sol de Mar identity](https://enforastudio.com/blog/case-sol-de-mar-identity.html): logo, symbol, palette, type, stationery and amenities
+- [The Sol de Mar invitation and guest portal](https://enforastudio.com/blog/case-sol-de-mar-before-arrival.html)
+- [The Sol de Mar room](https://enforastudio.com/blog/case-sol-de-mar-in-the-room.html)
 
 ## Journal
 
-Articles on UX/UI, brand, GEO, AI and hospitality: [blog/](https://sunsiesstudio.github.io/enfora-studio/blog/)
-- [When guests ask an AI where to stay](https://sunsiesstudio.github.io/enfora-studio/blog/geo-when-guests-ask-ai.html): what GEO is and how it differs from SEO
-- [How to get Google to show “Official site” next to Booking](https://sunsiesstudio.github.io/enfora-studio/blog/google-official-site-free-booking-links.html): free booking links and the Official site badge in Google hotel results, and how an independent hotel gets them
-- [AI in small hotels: where it helps and where it doesn't](https://sunsiesstudio.github.io/enfora-studio/blog/ai-in-small-hotels.html)
-- [Why a small place needs a strong brand](https://sunsiesstudio.github.io/enfora-studio/blog/why-a-strong-brand-matters.html)
-- [What it's like to work with Enfora](https://sunsiesstudio.github.io/enfora-studio/blog/working-with-enfora.html): the process, step by step
+Articles on UX/UI, brand, GEO, AI and hospitality: [blog/](https://enforastudio.com/blog/)
+- [When guests ask an AI where to stay](https://enforastudio.com/blog/geo-when-guests-ask-ai.html): what GEO is and how it differs from SEO
+- [How to get Google to show “Official site” next to Booking](https://enforastudio.com/blog/google-official-site-free-booking-links.html): free booking links and the Official site badge in Google hotel results, and how an independent hotel gets them
+- [AI in small hotels: where it helps and where it doesn't](https://enforastudio.com/blog/ai-in-small-hotels.html)
+- [Why a small place needs a strong brand](https://enforastudio.com/blog/why-a-strong-brand-matters.html)
+- [What it's like to work with Enfora](https://enforastudio.com/blog/working-with-enfora.html): the process, step by step
 
 ## Contact
 
-- Contact form: https://sunsiesstudio.github.io/enfora-studio/#contact
+- Contact form: https://enforastudio.com/#contact
 - Instagram: https://www.instagram.com/enforastudio/
