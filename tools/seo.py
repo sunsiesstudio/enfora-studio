@@ -220,7 +220,7 @@ PAGE_META = {
  "complete-journey.html": ("Guest journey design for hotel openings · Enfora Studio",
    "The Complete Journey: brand, website, booking, pre-arrival and in-room pieces as one story, for hotel openings, renovations and repositionings."),
  "legal.html": ("Legal notice · Enfora Studio", "Who runs Enfora Studio, how this website may be used, intellectual property and applicable law."),
- "privacy.html": ("Privacy and cookies · Enfora Studio", "What data Enfora Studio collects through its contact form, what it is used for, how long it is kept and your rights. No cookies or tracking."),
+ "privacy.html": ("Privacy and cookies · Enfora Studio", "What data Enfora Studio collects through its contact form, what it is used for, how long it is kept and your rights. Analytics only with your consent."),
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
@@ -255,7 +255,7 @@ META_ES = {
  "blog/index.html": ("Journal: diseño, marca e IA para hoteles · Enfora Studio",
    "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar."),
  "legal.html": ("Aviso legal · Enfora Studio", "Quién está detrás de Enfora Studio, cómo se puede usar esta web, propiedad intelectual y ley aplicable."),
- "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Sin cookies ni seguimiento."),
+ "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Analítica solo con tu permiso."),
  "2027/index.html": ("Una nueva temporada merece una nueva primera impresión · Enfora 2027",
    "Enfora Studio ayuda a hoteles independientes, villas y lugares singulares a preparar su presencia digital para 2027. Pide una auditoría gratuita."),
 }
@@ -281,7 +281,7 @@ META_CA = {
  "blog/index.html": ("Journal: disseny, marca i IA per a hotels · Enfora Studio",
    "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
  "legal.html": ("Avís legal · Enfora Studio", "Qui hi ha darrere d'Enfora Studio, com es pot fer servir aquest web, propietat intel·lectual i llei aplicable."),
- "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Sense galetes ni seguiment."),
+ "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Analítica només amb el teu permís."),
  "2027/index.html": ("Una nova temporada mereix una nova primera impressió · Enfora 2027",
    "Enfora Studio ajuda hotels independents, viles i llocs singulars a preparar la seva presència digital per al 2027. Demana una auditoria gratuïta."),
 }

@@ -109,9 +109,9 @@ def init_script(rel, lang):
     return f'<script id="i18n-init">{js}{click}{anchor}</script>'
 
 
-FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy"),
-      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad"),
-      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat")}
+FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
+      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
+      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
 FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
 footer.ef .wrap>img{height:36px;width:auto;margin:0}
@@ -141,7 +141,7 @@ def footer(rel, lang):
             f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{up}sol-de-mar/index.html">Sol de Mar</a>'
             f'<a href="{h}#studio">{t[1]}</a><a href="{jr}">{t[2]}</a><a href="{h}#contact">{t[3]}</a></nav>'
             f'<nav class="fs" aria-label="{t[6]}"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
-            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[7]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[8]}</a></span></div></div></footer>')
+            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[7]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[8]}</a> · <a href="#" data-consent-open>{t[9]}</a></span></div></div></footer>')
 
 FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S)
 
@@ -167,5 +167,8 @@ def finish(html, rel, lang):
     html = re.sub(r"color-mix\(in srgb,(var\(--[a-z]+\)) \d+%,transparent\);backdrop-filter:blur\(\d+px\);-webkit-backdrop-filter:blur\(\d+px\)", r"\1", html)
     html = re.sub(r'<html lang="[a-z-]+"', f'<html lang="{lang}"', html, count=1)
     html = re.sub(r'<script id="i18n-init">.*?</script>\n?', "", html, flags=re.S)
+    html = re.sub(r'<script id="consent" [^>]*></script>\n?', "", html)
+    up = "../" * path_for(rel, lang).count("/")
+    html = html.replace("</head>", f'<script id="consent" src="{up}js/consent.js" data-privacy="{href(rel, lang, "privacy.html", lang)}" defer></script>\n</head>', 1)
     html = re.sub(r"(<meta charset=\"utf-8\">)", r"\1" + "\n" + init_script(rel, lang).replace("\\", "\\\\"), html, count=1)
     return html
