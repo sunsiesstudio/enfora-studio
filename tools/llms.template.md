@@ -25,7 +25,7 @@ Enfora designs the five moments a guest goes through as one story. Clients can h
 - **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html]({SITE}complete-journey.html)
 - **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
 
-There are no public prices; every proposal is made to measure after a first conversation. A free audit is available through the 2027 campaign page: [2027/]({SITE}2027/)
+There are no public prices; every proposal is made to measure after a first conversation. A free audit is available from the home page: [Request a free audit]({SITE}#audit)
 
 ## Founder
 

@@ -256,8 +256,6 @@ META_ES = {
    "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar."),
  "legal.html": ("Aviso legal · Enfora Studio", "Quién está detrás de Enfora Studio, cómo se puede usar esta web, propiedad intelectual y ley aplicable."),
  "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Analítica solo con tu permiso."),
- "2027/index.html": ("Una nueva temporada merece una nueva primera impresión · Enfora 2027",
-   "Enfora Studio ayuda a hoteles independientes, villas y lugares singulares a preparar su presencia digital para 2027. Pide una auditoría gratuita."),
 }
 META_CA = {
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
@@ -282,8 +280,6 @@ META_CA = {
    "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
  "legal.html": ("Avís legal · Enfora Studio", "Qui hi ha darrere d'Enfora Studio, com es pot fer servir aquest web, propietat intel·lectual i llei aplicable."),
  "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Analítica només amb el teu permís."),
- "2027/index.html": ("Una nova temporada mereix una nova primera impressió · Enfora 2027",
-   "Enfora Studio ajuda hotels independents, viles i llocs singulars a preparar la seva presència digital per al 2027. Demana una auditoria gratuïta."),
 }
 META = {"en": PAGE_META, "es": META_ES, "ca": META_CA}
 LOCALE = {"en": "en_GB", "es": "es_ES", "ca": "ca_ES"}
@@ -498,7 +494,7 @@ Sitemap: {SITE}sitemap.xml
 
 def run():
     pages = []
-    for d in ("", "blog", "2027", "sol-de-mar", "es", "es/blog", "es/2027", "ca", "ca/blog", "ca/2027"):
+    for d in ("", "blog", "sol-de-mar", "es", "es/blog", "ca", "ca/blog"):
         pages += glob.glob(os.path.join(ROOT, d, "*.html"))
     for p in sorted(pages):
         rel = os.path.relpath(p, ROOT).replace(os.sep, "/")

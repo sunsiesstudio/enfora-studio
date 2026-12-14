@@ -2,6 +2,7 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+    "Sol de Mar terrace at sunset seen through an open door (concept project)": ("Terraza de Sol de Mar al atardecer vista a través de una puerta abierta (proyecto conceptual)", "Terrassa de Sol de Mar al capvespre vista a través d'una porta oberta (projecte conceptual)"),
     "Boutique hotel front desk with a tablet, a brass bell and an armchair": ("Recepción de un hotel boutique con una tableta, una campanilla de latón y una butaca", "Recepció d'un hotel boutique amb una tauleta, una campaneta de llautó i una butaca"),
     "Sol de Mar guest portal on the front desk iPad (concept project)": ("Portal del huésped de Sol de Mar en el iPad de recepción (proyecto conceptual)", "Portal de l'hoste de Sol de Mar a l'iPad de recepció (projecte conceptual)"),
     "Sol de Mar welcome letter on the house paper, next to a wax-sealed envelope (concept project)": ("Carta de bienvenida de Sol de Mar en el papel de la casa, junto a un sobre con lacre (proyecto conceptual)", "Carta de benvinguda de Sol de Mar al paper de la casa, al costat d'un sobre amb lacre (projecte conceptual)"),

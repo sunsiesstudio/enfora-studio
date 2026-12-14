@@ -406,6 +406,23 @@ html{overflow-x:clip}
 
 <style id="a11y-home">#five .panel .gl,#five .panel .op{opacity:1!important}.panel .gl em{opacity:1}</style>
 
+<style>
+.aud{background:var(--deep);color:var(--cream);padding:var(--sec,120px) 0}
+.aud .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:start}
+.aud .at{grid-column:1}.aud .ai{grid-column:2;grid-row:1/3;margin:0}.aud .ab{grid-column:1}
+.aud .lbl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--blush);margin-bottom:20px}
+.aud h2{font:400 clamp(40px,5vw,72px)/1.02 var(--serif);margin:0;color:var(--cream)}.aud h2 em{color:var(--blush)}
+.aud .ai img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.aud .lead{font-size:18px;line-height:1.6;margin:8px 0 40px;max-width:52ch}
+.aud .alh{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--blush);padding-bottom:16px;border-bottom:1px solid rgba(245,233,218,.22)}
+.aud .al{list-style:none;margin:0 0 40px;padding:0}
+.aud .al li{display:grid;grid-template-columns:48px 1fr;padding:20px 0;border-bottom:1px solid rgba(245,233,218,.22)}
+.aud .al li>span{font:italic 400 22px/1 var(--serif);color:var(--blush)}
+.aud .al b{display:block;font-weight:400;font-size:17px;margin-bottom:6px}.aud .al small{display:block;font-size:14px;line-height:1.55;opacity:.8}
+.aud .btn{background:var(--cream);color:var(--deep);border-color:var(--cream)}
+@media(max-width:860px){.aud .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.aud .ai{grid-column:1;grid-row:auto}.aud .ai img{aspect-ratio:4/3}.aud .lead{font-size:17px;margin-bottom:32px}}
+</style>
+
 <style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
 footer.ef .wrap>img{height:36px;width:auto;margin:0}
@@ -424,23 +441,6 @@ footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!im
 footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}footer.ef .copy{opacity:.85}
 .top nav a:not([aria-current]){opacity:.78!important}.top .lang :is(button,a):not([aria-current]){opacity:.75!important}footer.ef .lang a:not([aria-current]){opacity:.8}[data-k="nx"]{opacity:1!important}</style>
 <script id="consent" src="../js/consent.js" data-privacy="privacy.html" defer></script>
-<style>
-.aud{background:var(--deep);color:var(--cream);padding:var(--sec,120px) 0}
-.aud .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:start}
-.aud .at{grid-column:1}.aud .ai{grid-column:2;grid-row:1/3;margin:0}.aud .ab{grid-column:1}
-.aud .lbl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--blush);margin-bottom:20px}
-.aud h2{font:400 clamp(40px,5vw,72px)/1.02 var(--serif);margin:0;color:var(--cream)}.aud h2 em{color:var(--blush)}
-.aud .ai img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-.aud .lead{font-size:18px;line-height:1.6;margin:8px 0 40px;max-width:52ch}
-.aud .alh{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--blush);padding-bottom:16px;border-bottom:1px solid rgba(245,233,218,.22)}
-.aud .al{list-style:none;margin:0 0 40px;padding:0}
-.aud .al li{display:grid;grid-template-columns:48px 1fr;padding:20px 0;border-bottom:1px solid rgba(245,233,218,.22)}
-.aud .al li>span{font:italic 400 22px/1 var(--serif);color:var(--blush)}
-.aud .al b{display:block;font-weight:400;font-size:17px;margin-bottom:6px}.aud .al small{display:block;font-size:14px;line-height:1.55;opacity:.8}
-.aud .btn{background:var(--cream);color:var(--deep);border-color:var(--cream)}
-@media(max-width:860px){.aud .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.aud .ai{grid-column:1;grid-row:auto}.aud .ai img{aspect-ratio:4/3}.aud .lead{font-size:17px;margin-bottom:32px}}
-</style>
-
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://enforastudio.com/#organization", "name": "Enfora Studio", "alternateName": "Enfora", "url": "https://enforastudio.com/", "logo": "https://enforastudio.com/img/logo.svg", "image": "https://enforastudio.com/img/wedding-sunset.jpg", "description": "Enfora Studio is an independent brand and digital experience studio in Barcelona for boutique hotels, villas, wedding venues, spas and retreats. It designs the whole guest journey: website and visibility in search and AI assistants, brand, direct booking, pre-arrival communication and the pieces guests find in the room.", "slogan": "From the first impression to the moment of arrival.", "founder": {"@id": "https://enforastudio.com/#founder"}, "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"}, "areaServed": ["Spain", "Europe"], "knowsLanguage": ["en", "es", "ca"], "sameAs": ["https://www.instagram.com/enforastudio/"], "knowsAbout": ["boutique hotel web design", "hotel branding", "visual identity for hospitality", "direct booking optimisation", "hotel SEO", "GEO (generative engine optimisation)", "visibility in AI assistants", "pre-arrival guest communication", "digital guest invitations", "guest portals", "wedding venue websites", "spa and wellness branding", "hospitality stationery and amenities"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/presence.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/brand-experience.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/complete-journey.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/discover.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/desire.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/book.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/anticipate.html#service"}}, {"@type": "Offer", "itemOffered": {"@id": "https://enforastudio.com/arrive.html#service"}}]}}, {"@type": "Person", "@id": "https://enforastudio.com/#founder", "name": "Martina Solés", "givenName": "Martina", "familyName": "Solés", "jobTitle": "Founder, Brand Designer & Strategist", "worksFor": {"@id": "https://enforastudio.com/#organization"}, "image": "https://enforastudio.com/img/martina-soles-4.jpg", "description": "Founder of Enfora Studio. Designer with years of experience in hotel technology: booking engines, guest portals and digital check-in.", "knowsLanguage": ["en", "es", "ca"], "homeLocation": {"@type": "Place", "name": "Barcelona, Spain"}, "sameAs": ["https://www.linkedin.com/in/martinasoles/", "https://martinasoles.com"]}, {"@type": "WebSite", "@id": "https://enforastudio.com/#website", "url": "https://enforastudio.com/", "name": "Enfora Studio", "publisher": {"@id": "https://enforastudio.com/#organization"}, "inLanguage": ["en", "es", "ca"]}, {"@type": "WebPage", "@id": "https://enforastudio.com/ca/#webpage", "url": "https://enforastudio.com/ca/", "name": "Enfora Studio · Disseny web i branding per a hotels boutique", "description": "Estudi a Barcelona que dissenya webs, marques i experiències de l'hoste per a hotels boutique, viles, spas i espais de casament, perquè reservin directe.", "isPartOf": {"@id": "https://enforastudio.com/#website"}, "inLanguage": "ca", "about": {"@id": "https://enforastudio.com/#organization"}, "mentions": {"@id": "https://enforastudio.com/#sol-de-mar"}}, {"@type": "CreativeWork", "@id": "https://enforastudio.com/#sol-de-mar", "name": "Sol de Mar", "description": "Fictional boutique hotel brand on the Costa Brava. A conceptual project created by Enfora Studio; not a real hotel or client.", "creator": {"@id": "https://enforastudio.com/#organization"}, "genre": "Conceptual brand and digital experience project"}]}</script>
 </head>
 <body>
