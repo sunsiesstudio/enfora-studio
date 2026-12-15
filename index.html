@@ -61,7 +61,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 <style>.lang a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}</style>
 <style>
 .top{position:fixed;inset:0 0 auto;z-index:50;color:var(--cream);transition:color .4s,background .4s}
-.top.light{color:var(--wine);background:var(--cream)}.top.sc:not(.light){background:var(--deep);box-shadow:0 1px 0 rgba(245,233,218,.1)}
+.top.light{color:var(--wine);background:var(--hbg,var(--cream))}.top.sc:not(.light){background:var(--deep);box-shadow:0 1px 0 rgba(245,233,218,.1)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);height:80px;max-width:none}
 .top .lg{height:36px;width:auto}.top .lg-w{display:none}.top.light .lg-w{display:block}.top.light .lg-c{display:none}
 .top nav{display:flex;align-items:center;gap:var(--s4);font:400 12px var(--sans);letter-spacing:.04em;text-transform:uppercase}
@@ -707,6 +707,7 @@ function frame(){
   if(i!==last){last=i;txs.forEach((x,k)=>x.classList.toggle('on',k===i));figs.forEach((x,k)=>x.classList.toggle('on',k===i));pr.forEach((x,k)=>x.classList.toggle('on',k<=i))}}
  const y=40;let cur=null;zones.forEach(d=>{const b=d.getBoundingClientRect();if(b.top<=y&&b.bottom>y)cur=d});const onDark=!!cur&&isDark(cur);
  top.classList.toggle('light',!onDark);
+ {const bg=cur&&!onDark?getComputedStyle(cur).backgroundColor:'';top.style.setProperty('--hbg',bg&&bg!=='rgba(0, 0, 0, 0)'?bg:'');}
 }
 addEventListener('scroll',()=>top.classList.toggle('sc',scrollY>60),{passive:true});
 let raf=0;const req=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;frame()})};
