@@ -706,8 +706,7 @@ function frame(){
  if(!RM&&twice){const r=twice.getBoundingClientRect(),t=Math.max(1,twice.offsetHeight-vh);const q=Math.min(1,Math.max(0,-r.top/t));const i=Math.min(2,Math.floor(q*3));
   if(i!==last){last=i;txs.forEach((x,k)=>x.classList.toggle('on',k===i));figs.forEach((x,k)=>x.classList.toggle('on',k===i));pr.forEach((x,k)=>x.classList.toggle('on',k<=i))}}
  const y=40;let cur=null;zones.forEach(d=>{const b=d.getBoundingClientRect();if(b.top<=y&&b.bottom>y)cur=d});const onDark=!!cur&&isDark(cur);
- top.classList.toggle('light',!onDark);
- {const bg=cur&&!onDark?getComputedStyle(cur).backgroundColor:'';top.style.setProperty('--hbg',bg&&bg!=='rgba(0, 0, 0, 0)'?bg:'');}
+ {const bg=cur?getComputedStyle(cur).backgroundColor:'',m=bg.match(/[\d.]+/g),tr=!m||(m.length>3&&+m[3]===0),dk=onDark||(!tr&&(.299*m[0]+.587*m[1]+.114*m[2])/255<.5);top.classList.toggle('light',!dk);top.style.setProperty('--hbg',!dk&&!tr?bg:'');}
 }
 addEventListener('scroll',()=>top.classList.toggle('sc',scrollY>60),{passive:true});
 let raf=0;const req=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;frame()})};
