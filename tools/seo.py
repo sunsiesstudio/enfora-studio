@@ -36,7 +36,7 @@ def org():
         "description": ("Enfora Studio is an independent brand and digital experience studio in Barcelona for boutique hotels, "
                         "villas, wedding venues, spas and retreats. It designs the whole guest journey: website and visibility "
                         "in search and AI assistants, brand, direct booking, pre-arrival communication and the pieces guests find in the room."),
-        "slogan": "From the first impression to the moment of arrival.",
+        "slogan": "Your guests choose you long before they arrive.",
         "founder": {"@id": FOUNDER},
         "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"},
         "areaServed": ["Spain", "Europe"], "knowsLanguage": LANGS, "email": "hola@enforastudio.com",
@@ -54,8 +54,8 @@ def founder():
         "@type": "Person", "@id": FOUNDER, "name": "Martina Solés", "givenName": "Martina", "familyName": "Solés",
         "jobTitle": "Founder, Brand Designer & Strategist", "worksFor": {"@id": ORG},
         "image": SITE_URL + "img/martina-soles-5.jpg",
-        "description": ("Founder of Enfora Studio. Designer with years of experience in hotel technology: "
-                        "booking engines, guest portals and digital check-in."),
+        "description": ("Founder of Enfora Studio. Designer with years of experience in hotel technology; previously at Guestline, "
+                        "designing booking engines, guest portals and digital check-in."),
         "knowsLanguage": LANGS, "homeLocation": {"@type": "Place", "name": "Barcelona, Spain"},
         "sameAs": ["https://www.linkedin.com/in/martinasoles/", "https://martinasoles.com"],
     }
@@ -202,7 +202,7 @@ def demo(rel, html):
 # ---------- Phase 2: head metadata and images ----------
 PAGE_META = {
  "index.html": ("Enfora Studio · Web design and branding for boutique hotels",
-   "Barcelona studio designing websites, brands and guest experiences for boutique hotels, villas, spas and wedding venues, so more guests book direct."),
+   "Independent studio for brand, web design and guest experience for boutique hotels, villas, spas and venues. From the first search to arrival, with direct bookings at the centre."),
  "discover.html": ("Hotel website design, SEO and GEO · Enfora Studio",
    "Websites for boutique hotels, villas and spas that guests and AI assistants can find and understand: design, build, SEO, GEO and content."),
  "desire.html": ("Hotel branding and visual identity · Enfora Studio",
@@ -235,7 +235,7 @@ def set_meta_tag(html, attr, key, val):
 
 META_ES = {
  "index.html": ("Enfora Studio · Diseño web y branding para hoteles boutique",
-   "Estudio en Barcelona que diseña webs, marcas y experiencias del huésped para hoteles boutique, villas, spas y espacios de boda, para que reserven directo."),
+   "Estudio independiente de marca, diseño web y experiencia del huésped para hoteles boutique, villas, spas y espacios para celebrar. Del primer clic a la llegada, con la reserva directa en el centro."),
  "discover.html": ("Diseño web para hoteles, SEO y GEO · Enfora Studio",
    "Webs para hoteles boutique, villas y spas que los huéspedes y los asistentes de IA encuentran y entienden: diseño, desarrollo, SEO, GEO y contenido."),
  "desire.html": ("Branding e identidad visual para hoteles · Enfora Studio",
@@ -259,7 +259,7 @@ META_ES = {
 }
 META_CA = {
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
-   "Estudi a Barcelona que dissenya webs, marques i experiències de l'hoste per a hotels boutique, viles, spas i espais de casament, perquè reservin directe."),
+   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, viles, spas i espais per celebrar. Del primer clic a l'arribada, amb la reserva directa al centre."),
  "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",
    "Webs per a hotels boutique, viles i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
  "desire.html": ("Branding i identitat visual per a hotels · Enfora Studio",

@@ -5,7 +5,7 @@
 - Founded and led by Martina Solés (Founder, Brand Designer & Strategist).
 - Based in Barcelona, Spain. Works remotely with clients in Spain and Europe.
 - Languages: English, Spanish and Catalan.
-- Tagline: "From the first impression to the moment of arrival."
+- Tagline: "Your guests choose you long before they arrive."
 - Website: {SITE}
 
 ## What Enfora does: the five moments of the guest journey
@@ -25,11 +25,11 @@ Enfora designs the five moments a guest goes through as one story. Clients can h
 - **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html]({SITE}complete-journey.html)
 - **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
 
-There are no public prices; every proposal is made to measure after a first conversation. A free review is available from the home page: [Request a free review]({SITE}#audit)
+There are no public prices; every proposal is made to measure after a first conversation. A free review is available from the home page: Enfora looks at the website and booking process the way a prospective guest would and sends three concrete opportunities to improve the experience and encourage direct bookings, by email, with no obligation. [Request a free review]({SITE}#audit)
 
 ## Founder
 
-Martina Solés leads Enfora Studio from Barcelona. She is a designer with years of experience in hotel technology: booking engines, guest portals and digital check-in. Clients work directly with her.
+Martina Solés leads Enfora Studio from Barcelona. She is a designer with years of experience in hotel technology; before founding Enfora she worked at Guestline, designing booking engines, guest portals and digital check-in. Clients work directly with her.
 
 - LinkedIn: https://www.linkedin.com/in/martinasoles/
 - Portfolio: https://martinasoles.com
