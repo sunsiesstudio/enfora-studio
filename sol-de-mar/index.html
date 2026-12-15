@@ -353,7 +353,7 @@ aside .note{font-size:12.5px;color:var(--mute);margin-top:auto}
 .err{color:#9c2f1c;font-size:14px;margin:0}
 @media(max-width:760px){.bk{grid-template-columns:1fr;min-height:100dvh}.bk aside{order:2}.opt{grid-template-columns:80px minmax(0,1fr)}.opt img{width:80px;height:64px}.opt .pr{grid-column:2;padding:0}.fields{grid-template-columns:1fr}}
 </style>
-<dialog id="sdlg" class="sdlg" aria-label="Suite" autofocus></dialog>
+<dialog id="sdlg" class="sdlg" aria-label="Suite" tabindex="-1"></dialog>
 <dialog id="dlg" aria-labelledby="bkTitle">
  <div class="bk">
   <main>
@@ -664,7 +664,7 @@ function openSuite(id){
  <h3>${L.knowK}</h3><ul>${L.know.map(x=>`<li>${x}</li>`).join('')}</ul>
  <p class="sdn">${L.note}</p></div>
  <div class="sdbar"><span class="pr"><small>${L.fr}</small> <b>${eur(s.price)}</b> <small>${T[lang].per}</small></span><button type="button" class="btn go" data-sdbook="${id}">${L.book}</button></div></div>`;
- if(!sdlg.open)sdlg.showModal();sdlg.scrollTop=0;
+ if(!sdlg.open)sdlg.showModal();sdlg.focus({preventScroll:true});sdlg.scrollTop=0;
  if(location.hash!=='#suite-'+id)history.pushState(null,'','#suite-'+id);
 }
 function closeSuite(){if(sdlg.open)sdlg.close();if(location.hash.startsWith('#suite-'))history.pushState(null,'',location.pathname+location.search)}
