@@ -47,7 +47,7 @@ ALT_TR = {
  "Sol de Mar website on a desktop screen and a phone": ("Web de Sol de Mar en una pantalla de ordenador y un móvil", "Web de Sol de Mar en una pantalla d'ordinador i un mòbil"),
  "Sol de Mar website on a phone (concept project)": ("Web de Sol de Mar en el móvil (proyecto conceptual)", "Web de Sol de Mar al mòbil (projecte conceptual)"),
  "Sol de Mar welcome pieces in the room: guide, card, amenities and key": ("Piezas de bienvenida de Sol de Mar en la habitación: guía, tarjeta, amenities y llave", "Peces de benvinguda de Sol de Mar a l'habitació: guia, targeta, amenities i clau"),
- "Stationery, colour swatches and typography for a hotel brand": ("Papelería, muestras de color y tipografía para la marca de un hotel", "Papereria, mostres de color i tipografia per a la marca d'un hotel"),
+ "Sol de Mar stationery, moodboard and fabric swatches (concept project)": ("Papelería, moodboard y muestras de tela de Sol de Mar (proyecto conceptual)", "Papereria, moodboard i mostres de tela de Sol de Mar (projecte conceptual)"),
  "Stationery, colour swatches and typography for a hotel identity": ("Papelería, muestras de color y tipografía para la identidad de un hotel", "Papereria, mostres de color i tipografia per a la identitat d'un hotel"),
  "Stone alley with bougainvillea leading to a blue door": ("Callejón de piedra con buganvilla que lleva a una puerta azul", "Carreró de pedra amb buguenvíl·lea que porta a una porta blava"),
  "Stone bench with cushions on a terrace facing the sea": ("Banco de piedra con cojines en una terraza frente al mar", "Banc de pedra amb coixins en una terrassa davant del mar"),

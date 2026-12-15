@@ -224,9 +224,9 @@ PAGE_META = {
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
-OG_IMG = {"index.html": "wedding-sunset.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand.jpg", "book.html": "svc-phone.jpg",
+OG_IMG = {"index.html": "wedding-sunset.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
           "anticipate.html": "svc-invite.jpg", "arrive.html": "svc-experience.jpg", "presence.html": "svc-web.jpg",
-          "brand-experience.html": "svc-brand.jpg", "complete-journey.html": "svc-experience.jpg", "blog/index.html": "card-table.jpg"}
+          "brand-experience.html": "svc-brand-sdm.jpg", "complete-journey.html": "svc-experience.jpg", "blog/index.html": "card-table.jpg"}
 
 def set_meta_tag(html, attr, key, val):
     tag = f'<meta {attr}="{key}" content="{val}">'
@@ -318,7 +318,7 @@ ALT = {
  "logo": "Enfora Studio", "logo-cream": "Enfora Studio",
  "wedding-sunset": "Candlelit table with burgundy flowers beside an infinity pool at sunset",
  "svc-web": "Hotel website on a desktop screen and a phone",
- "svc-brand": "Stationery, colour swatches and typography for a hotel brand",
+ "svc-brand-sdm": "Sol de Mar stationery, moodboard and fabric swatches (concept project)",
  "svc-phone": "Booking a stay on a phone",
  "svc-care": "Laptop and phone showing a hotel website on a stone ledge",
  "svc-experience": "Welcome book, sealed envelope, key card and amenities in a hotel room",
