@@ -319,6 +319,7 @@ ALT = {
  "wedding-sunset": "Candlelit table with burgundy flowers beside an infinity pool at sunset",
  "svc-web": "Hotel website on a desktop screen and a phone",
  "svc-brand-sdm": "Sol de Mar stationery, moodboard and fabric swatches (concept project)",
+ "svc-brand-kit": "Sol de Mar brand pieces: book, menu, envelope, key card and key (concept project)",
  "svc-phone": "Booking a stay on a phone",
  "svc-care": "Laptop and phone showing a hotel website on a stone ledge",
  "svc-experience": "Welcome book, sealed envelope, key card and amenities in a hotel room",
