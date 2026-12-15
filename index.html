@@ -699,7 +699,7 @@ ln.addEventListener('click',e=>{if(e.target.tagName==='A'){top.classList.remove(
 
 const RM=document.documentElement.classList.contains('rm');
 const twice=document.getElementById('twice'),txs=twice?[...twice.querySelectorAll('.tx')]:[],figs=twice?[...twice.querySelectorAll('figure')]:[],pr=twice?[...twice.querySelectorAll('.prog i')]:[];
-const zones=[...document.querySelectorAll('main>section,footer')];const isDark=e=>e.matches('.open-s,.panel.dk,.inv,.contact,footer');
+const zones=[...document.querySelectorAll('main>section,footer')];const isDark=e=>e.matches('.open-s,#five,.inv,.contact,footer');
 let last=-1;
 function frame(){
  const vh=innerHeight;
