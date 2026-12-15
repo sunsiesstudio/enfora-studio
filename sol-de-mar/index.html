@@ -66,6 +66,7 @@ img{display:block;max-width:100%}a{color:inherit}
 @media(max-width:820px){.coll figure:nth-child(1) img,.coll figure:nth-child(3) img{aspect-ratio:3/4!important}}
 </style>
 <link rel="stylesheet" href="components.css"><script id="consent" src="../js/consent.js" data-base="../" data-lang-key="soldemar-lang" defer></script>
+<style>html body .opts .opt[data-s],html body .opts .opt[data-x]{min-height:0!important;padding:10px!important;border-radius:16px!important;font:inherit!important;letter-spacing:0!important;text-transform:none!important}html body .opts .opt.xo[data-x]{padding:12px!important}</style>
 </head>
 <body>
 <style>
@@ -606,11 +607,11 @@ const dlg=$('dlg');if(location.hash==='#book')setTimeout(()=>openBook(0),400);dl
 function openBook(step=0){st.step=step;render();if(!dlg.open)dlg.showModal()}
 document.addEventListener('click',e=>{
  const bk=e.target.closest('[data-book]');if(bk){openBook(0)}
- const sb=e.target.closest('[data-suite]');if(sb&&!dlg.open){st.suite=sb.dataset.suite;openBook(1)}
+ const sb=e.target.closest('[data-suite]');if(sb&&!dlg.open){st.suite=sb.dataset.suite;openBook(st.dt?1:0)}
 });
 $('qIn').value=st.in;$('qOut').value=st.out;
-{const qp=new URLSearchParams(location.search),ci=qp.get('checkin'),co=qp.get('checkout'),re=/^\d{4}-\d{2}-\d{2}$/;if(ci&&co&&re.test(ci)&&re.test(co)&&parse(ci)>=today){st.in=ci;st.out=co;st.g=Math.min(3,Math.max(1,+qp.get('adults')||2));$('qIn').value=st.in;$('qOut').value=st.out;$('qG').value=st.g;setTimeout(()=>openBook(nights()>0?1:0),400)}}
-$('bar').addEventListener('submit',e=>{e.preventDefault();st.in=$('qIn').value||st.in;st.out=$('qOut').value||st.out;st.g=+$('qG').value;openBook(nights()>0?1:0)});
+{const qp=new URLSearchParams(location.search),ci=qp.get('checkin'),co=qp.get('checkout'),re=/^\d{4}-\d{2}-\d{2}$/;if(ci&&co&&re.test(ci)&&re.test(co)&&parse(ci)>=today){st.dt=true;st.in=ci;st.out=co;st.g=Math.min(3,Math.max(1,+qp.get('adults')||2));$('qIn').value=st.in;$('qOut').value=st.out;$('qG').value=st.g;setTimeout(()=>openBook(nights()>0?1:0),400)}}
+$('bar').addEventListener('submit',e=>{e.preventDefault();st.dt=true;st.in=$('qIn').value||st.in;st.out=$('qOut').value||st.out;st.g=+$('qG').value;openBook(nights()>0?1:0)});
 $('close').addEventListener('click',()=>dlg.close());
 
 function summary(){
@@ -626,7 +627,7 @@ function render(){
  $('bar2').hidden=st.step>3;
  if(st.step===0){
   p.innerHTML=`<h3 id="bkTitle">${t.when}</h3><div class="fields"><label>${({es:'Llegada',ca:'Arribada'})[lang]||'Arrival'}<input type="date" id="fIn" value="${st.in}" min="${iso(today)}"></label><label>${({es:'Salida',ca:'Sortida'})[lang]||'Departure'}<input type="date" id="fOut" value="${st.out}"></label><label>${({es:'Adultos',ca:'Adults'})[lang]||'Adults'}<select id="fG">${[1,2,3].map(g=>`<option ${g==st.g?'selected':''}>${g}</option>`).join('')}</select></label><label>${({es:'Niños (0-12)',ca:'Nens (0-12)'})[lang]||'Children (0-12)'}<select id="fK">${[0,1,2].map(g=>`<option ${g==st.k?'selected':''}>${g}</option>`).join('')}</select></label><label class="full pet"><input type="checkbox" id="fP" ${st.p?'checked':''}><span>${({es:'Viajo con mi perro',ca:'Viatjo amb el meu gos'})[lang]||'Travelling with my dog'}<small>${({es:'Perros pequeños y medianos · 20 € por noche',ca:'Gossos petits i mitjans · 20 € per nit'})[lang]||'Small and medium dogs · €20 per night'}</small></span></label></div><p class="err" id="err" hidden></p>${navHTML(false)}`;
-  ['fIn','fOut','fG','fK','fP'].forEach(id=>$(id).addEventListener('change',()=>{st.in=$('fIn').value;st.out=$('fOut').value;st.g=+$('fG').value;st.k=+$('fK').value;st.p=$('fP').checked;summary()}));
+  ['fIn','fOut','fG','fK','fP'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='fIn'||id==='fOut')st.dt=true;st.in=$('fIn').value;st.out=$('fOut').value;st.g=+$('fG').value;st.k=+$('fK').value;st.p=$('fP').checked;summary()}));
  }else if(st.step===1){
   p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>`<button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button>`).join('')}</div>${navHTML(true)}`;
   p.querySelectorAll('[data-s]').forEach(o=>o.addEventListener('click',()=>{st.suite=o.dataset.s;p.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===o));summary()}));
