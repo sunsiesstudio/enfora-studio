@@ -67,6 +67,33 @@ img{display:block;max-width:100%}a{color:inherit}
 </style>
 <link rel="stylesheet" href="components.css"><script id="consent" src="../js/consent.js" data-base="../" data-lang-key="soldemar-lang" defer></script>
 <style>html body .opts .opt[data-s],html body .opts .opt[data-x]{min-height:0!important;padding:10px!important;border-radius:16px!important;font:inherit!important;letter-spacing:0!important;text-transform:none!important}html body .opts .opt.xo[data-x]{padding:12px!important}</style>
+<style>
+.sdlg{width:100%;max-width:100%;height:100%;max-height:100%;margin:0;padding:0;border:0;background:#F6F1E8;color:var(--ink)}
+.sdlg::backdrop{background:rgba(20,10,10,.4)}
+.sd{max-width:980px;margin:0 auto;padding:0 0 120px}
+.sdtop{position:sticky;top:0;z-index:2;background:inherit;padding:14px 24px;background:#F6F1E8}
+.sdx{background:none;border:0;padding:8px 0;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra);cursor:pointer;min-height:44px}
+.sdg{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;padding:0 24px;height:min(62vh,560px)}
+.sdg img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:16px;display:block}.sdx:focus:not(:focus-visible){outline:none}
+.sdg img:first-child{grid-row:1/3}
+.sdb{padding:32px 24px 0;max-width:680px}
+.sdb h2{font:400 clamp(36px,6vw,56px)/1.05 var(--serif);color:var(--sea);margin:0 0 12px}
+.sdb .sdlead{font:italic 400 22px/1.35 var(--serif);color:var(--ink);margin:0 0 16px}
+.sdb p{font:400 16px/1.7 var(--sans);margin:0 0 16px}
+.sdb h3{font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin:32px 0 12px}
+.sdb ul{margin:0;padding:0;list-style:none;font:400 15px/1.6 var(--sans)}
+.sdb li{padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.sdf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0 0}
+.sdf dt{font:500 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.sdf dd{margin:0;font:400 15px/1.4 var(--sans)}
+.sdn{font-size:12.5px!important;color:var(--mute);margin-top:32px!important}
+.sdbar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px calc(14px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.sdbar .pr b{font:400 24px var(--serif)}.sdbar .pr small{font-size:12px;color:var(--mute)}
+.sdbar .btn{min-height:50px;padding:0 26px;border:0;background:var(--terra);color:var(--lime,#F6F1E8);font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.sfig{display:block}.suite h3 a{color:inherit;text-decoration:none}
+.smore{display:inline-block;margin:4px 0 14px;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--terra);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+@media(max-width:700px){.sdg{grid-template-columns:1fr;grid-template-rows:none;height:auto;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;gap:8px}.sdg img{flex:0 0 86%;height:360px;scroll-snap-align:start}.sdf{grid-template-columns:1fr 1fr}.sdtop,.sdg,.sdb{padding-left:20px;padding-right:20px}}
+</style>
 </head>
 <body>
 <style>
@@ -326,6 +353,7 @@ aside .note{font-size:12.5px;color:var(--mute);margin-top:auto}
 .err{color:#9c2f1c;font-size:14px;margin:0}
 @media(max-width:760px){.bk{grid-template-columns:1fr;min-height:100dvh}.bk aside{order:2}.opt{grid-template-columns:80px minmax(0,1fr)}.opt img{width:80px;height:64px}.opt .pr{grid-column:2;padding:0}.fields{grid-template-columns:1fr}}
 </style>
+<dialog id="sdlg" class="sdlg" aria-label="Suite"></dialog>
 <dialog id="dlg" aria-labelledby="bkTitle">
  <div class="bk">
   <main>
@@ -545,9 +573,9 @@ ca:{steps:['Dates','Suite','Experiències','Les teves dades'],next:'Continuar',b
  endP:'Fins ben aviat.',cal:'Afegir al calendari',calOk:'Desat només en aquesta vista prèvia.'}
 };
 const SUITES=[
- {id:'arch',f:{en:["42 m²","2 guests","Garden view"],es:["42 m²","2 huéspedes","Vista al jardín"],ca:["42 m²","2 hostes","Vista al jardí"]},img:'suite-arches',price:420,en:['Arch Suite','Stone arches, linen curtains and a bedroom that stays cool all day.'],es:['Suite de los Arcos','Arcos de piedra, cortinas de lino y un dormitorio fresco todo el día.'],ca:['Suite dels Arcs','Arcs de pedra, cortines de lli i un dormitori fresc tot el dia.']},
- {id:'terrace',f:{en:["36 m²","2 guests","Private terrace, sea view"],es:["36 m²","2 huéspedes","Terraza privada, vista al mar"],ca:["36 m²","2 hostes","Terrassa privada, vista al mar"]},img:'bench-sea',price:360,en:['Terrace Suite','A stone bench in the shade, and the cove at your feet.'],es:['Suite Terraza','Un banco de piedra a la sombra y la cala a tus pies.'],ca:['Suite Terrassa','Un banc de pedra a l\'ombra i la cala als teus peus.']},
- {id:'bath',f:{en:["48 m²","2 guests","Olive hills view"],es:["48 m²","2 huéspedes","Vista a los olivos"],ca:["48 m²","2 hostes","Vista a les oliveres"]},img:'suite-bath',price:460,en:['Bath Suite','A stone bath by the window, facing the olive hills.'],es:['Suite del Baño','Una bañera de piedra junto a la ventana, frente a las colinas de olivos.'],ca:['Suite del Bany','Una banyera de pedra al costat de la finestra, davant dels turons d\'oliveres.']}
+ {id:'arch',f:{en:["42 m²","2 adults + 1 child","Garden view"],es:["42 m²","2 adultos + 1 niño","Vista al jardín"],ca:["42 m²","2 adults + 1 nen","Vista al jardí"]},img:'suite-arches',price:420,en:['Arch Suite','Stone arches, linen curtains and a bedroom that stays cool all day.'],es:['Suite de los Arcos','Arcos de piedra, cortinas de lino y un dormitorio fresco todo el día.'],ca:['Suite dels Arcs','Arcs de pedra, cortines de lli i un dormitori fresc tot el dia.']},
+ {id:'terrace',f:{en:["36 m²","2 adults + 1 child","Private terrace, sea view"],es:["36 m²","2 adultos + 1 niño","Terraza privada, vista al mar"],ca:["36 m²","2 adults + 1 nen","Terrassa privada, vista al mar"]},img:'bench-sea',price:360,en:['Terrace Suite','A stone bench in the shade, and the cove at your feet.'],es:['Suite Terraza','Un banco de piedra a la sombra y la cala a tus pies.'],ca:['Suite Terrassa','Un banc de pedra a l\'ombra i la cala als teus peus.']},
+ {id:'bath',f:{en:["48 m²","2 adults + 1 child","Olive hills view"],es:["48 m²","2 adultos + 1 niño","Vista a los olivos"],ca:["48 m²","2 adults + 1 nen","Vista a les oliveres"]},img:'suite-bath',price:460,en:['Bath Suite','A stone bath by the window, facing the olive hills.'],es:['Suite del Baño','Una bañera de piedra junto a la ventana, frente a las colinas de olivos.'],ca:['Suite del Bany','Una banyera de pedra al costat de la finestra, davant dels turons d\'oliveres.']}
 ];
 const XPS=[
  {id:'sail',img:'sail',time:'18:30',price:180,en:'Sunset sail for two',es:'Velero al atardecer para dos',f:{"en": ["2 hours", "For 2", "Skipper, cava and snacks", "Free cancellation up to 48 h before"], "es": ["2 horas", "Para 2", "Patrón, cava y aperitivo", "Cancelación gratuita hasta 48 h antes"], "ca": ["2 hores", "Per a 2", "Patró, cava i aperitiu", "Cancel·lació gratuïta fins a 48 h abans"]},ca:'Veler a la posta de sol per a dos',d:{"en": "Two hours along the coves on a wooden sailing boat, with a skipper, cava and local nibbles on board. Back after sunset.", "es": "Dos horas recorriendo las calas en un velero de madera, con patrón, cava y algo para picar a bordo. Volvéis después de la puesta de sol.", "ca": "Dues hores recorrent les cales en un veler de fusta, amb patró, cava i alguna cosa per picar a bord. Torneu després de la posta de sol."}},
@@ -576,7 +604,7 @@ const guestName=()=>{const n=st.name.trim()||'Laura',m=st.name2.trim();return m?
 
 function renderSuites(){
  const fr=({es:'desde',ca:'des de'})[lang]||'from',bk=({es:'Reservar',ca:'Reservar'})[lang]||'Reserve';
- $('sgrid').innerHTML=SUITES.map(s=>`<article class="suite"><figure><img src="img/${s.img}.webp" alt="${s[lang][0]}" loading="lazy"></figure><div class="sb"><h3>${s[lang][0]}</h3><p>${s[lang][1]}</p><ul class="sf">${(s.f?s.f[lang]:[]).map(x=>`<li>${x}</li>`).join('')}</ul><div class="sp"><span class="pr"><small>${fr}</small><b>${eur(s.price)}</b><small>${T[lang].per}</small></span><button type="button" data-suite="${s.id}" aria-label="${bk}: ${s[lang][0]}">${bk}</button></div></div></article>`).join('');
+ $('sgrid').innerHTML=SUITES.map(s=>`<article class="suite"><a href="#suite-${s.id}" data-sdopen="${s.id}" class="sfig"><figure><img src="img/${s.img}.webp" alt="${s[lang][0]}" loading="lazy"></figure></a><div class="sb"><h3><a href="#suite-${s.id}" data-sdopen="${s.id}">${s[lang][0]}</a></h3><p>${s[lang][1]}</p><ul class="sf">${(s.f?s.f[lang]:[]).map(x=>`<li>${x}</li>`).join('')}</ul><a class="smore" href="#suite-${s.id}" data-sdopen="${s.id}">${(SDL[lang]||SDL.en).more} →</a><div class="sp"><span class="pr"><small>${fr}</small><b>${eur(s.price)}</b><small>${T[lang].per}</small></span><button type="button" data-suite="${s.id}" aria-label="${bk}: ${s[lang][0]}">${bk}</button></div></div></article>`).join('');
 }
 
 const XL={en:{info:'More info',less:'Less info',add:'Add',added:'Added',fr:'from'},es:{info:'Más info',less:'Menos info',add:'Añadir',added:'Añadido',fr:'desde'},ca:{info:'Més info',less:'Menys info',add:'Afegir',added:'Afegit',fr:'des de'}};
@@ -605,6 +633,50 @@ document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',(
 
 const dlg=$('dlg');if(location.hash==='#book')setTimeout(()=>openBook(0),400);dlg.addEventListener('close',()=>renderXA());
 function openBook(step=0){st.step=step;render();if(!dlg.open)dlg.showModal()}
+const SDET={
+ arch:{imgs:['suite-arches','suite-nook','flowers'],
+  es:{long:'En la planta baja de la casa antigua, bajo tres arcos de piedra. Cortinas de lino, suelo de barro cocido y una butaca junto a la ventana para leer por la tarde. Es la suite más fresca en verano.',bed:'Cama de 180 cm',extra:['Butaca de lectura junto a la ventana','Acceso directo al jardín']},
+  ca:{long:"A la planta baixa de la casa antiga, sota tres arcs de pedra. Cortines de lli, terra de fang cuit i una butaca al costat de la finestra per llegir a la tarda. És la suite més fresca a l'estiu.",bed:'Llit de 180 cm',extra:['Butaca de lectura al costat de la finestra','Accés directe al jardí']},
+  en:{long:'On the ground floor of the old house, beneath three stone arches. Linen curtains, terracotta floors and an armchair by the window for reading in the afternoon. The coolest suite in summer.',bed:'180 cm bed',extra:['Reading armchair by the window','Direct access to the garden']}},
+ terrace:{imgs:['bench-sea','terrace','breakfast'],
+  es:{long:'En lo alto del jardín, con terraza privada y un banco de piedra a la sombra de los pinos. Desde la cama se oye la cala; desde la terraza, se ve. Aquí el desayuno se sirve fuera.',bed:'Cama de 160 cm',extra:['Terraza privada con hamacas','Desayuno en la terraza']},
+  ca:{long:"A dalt del jardí, amb terrassa privada i un banc de pedra a l'ombra dels pins. Des del llit se sent la cala; des de la terrassa, es veu. Aquí l'esmorzar se serveix a fora.",bed:'Llit de 160 cm',extra:['Terrassa privada amb gandules','Esmorzar a la terrassa']},
+  en:{long:'At the top of the garden, with a private terrace and a stone bench in the shade of the pines. From the bed you hear the cove; from the terrace you see it. Breakfast is served outside.',bed:'160 cm bed',extra:['Private terrace with loungers','Breakfast on the terrace']}},
+ bath:{imgs:['suite-bath','suite-sunset','lemon-table'],
+  es:{long:'La más amplia de la casa. Una bañera de piedra exenta junto a una ventana grande, dormitorio separado y luz de tarde. Pensada para quedarse más de dos noches.',bed:'Cama de 180 cm',extra:['Bañera de piedra exenta','Dormitorio separado']},
+  ca:{long:'La més àmplia de la casa. Una banyera de pedra exempta al costat d\'una finestra gran, dormitori separat i llum de tarda. Pensada per quedar-s\'hi més de dues nits.',bed:'Llit de 180 cm',extra:['Banyera de pedra exempta','Dormitori separat']},
+  en:{long:'The largest in the house. A freestanding stone bath by a large window, a separate bedroom and afternoon light. Made for staying more than two nights.',bed:'180 cm bed',extra:['Freestanding stone bath','Separate bedroom']}}
+};
+const SDL={
+ es:{back:'Todas las suites',size:'Tamaño',cap:'Capacidad',capV:'2 adultos + 1 niño',bed:'Cama',view:'Vistas',inK:'En la suite',base:['Ropa de cama de lino','Albornoces y jabones de la casa','Cafetera y té de hierbas del jardín','Aire acondicionado y ventilador de techo','Wifi'],knowK:'Bueno saber',know:['Entrada desde las 15:00 · salida hasta las 12:00','Desayuno incluido','Niños bienvenidos: cuna gratis','Perros pequeños y medianos: 20 € por noche'],book:'Reservar esta suite',fr:'desde',more:'Ver la suite',note:'Proyecto conceptual: Sol de Mar es un hotel ficticio creado por Enfora Studio.'},
+ ca:{back:'Totes les suites',size:'Mida',cap:'Capacitat',capV:'2 adults + 1 nen',bed:'Llit',view:'Vistes',inK:'A la suite',base:['Roba de llit de lli','Barnussos i sabons de la casa',"Cafetera i te d'herbes del jardí",'Aire condicionat i ventilador de sostre','Wifi'],knowK:'Bo de saber',know:['Entrada a partir de les 15:00 · sortida fins a les 12:00','Esmorzar inclòs','Nens benvinguts: bressol gratuït','Gossos petits i mitjans: 20 € per nit'],book:'Reservar aquesta suite',fr:'des de',more:'Veure la suite',note:'Projecte conceptual: Sol de Mar és un hotel fictici creat per Enfora Studio.'},
+ en:{back:'All suites',size:'Size',cap:'Sleeps',capV:'2 adults + 1 child',bed:'Bed',view:'View',inK:'In the suite',base:['Linen bedding','Bathrobes and house soaps','Coffee maker and garden herb tea','Air conditioning and ceiling fan','Wi-Fi'],knowK:'Good to know',know:['Check-in from 15:00 · check-out until 12:00','Breakfast included','Children welcome: free cot','Small and medium dogs: €20 per night'],book:'Book this suite',fr:'from',more:'See the suite',note:'Concept project: Sol de Mar is a fictional hotel created by Enfora Studio.'}
+};
+const sdlg=$('sdlg');
+function openSuite(id){
+ const s=SUITES.find(x=>x.id===id),d=SDET[id];if(!s||!d)return;
+ const L=SDL[lang]||SDL.en,D=d[lang]||d.en,f=(s.f&&(s.f[lang]||s.f.en))||[];
+ sdlg.innerHTML=`<div class="sd"><div class="sdtop"><button type="button" class="sdx" data-sdclose>← ${L.back}</button></div>
+ <div class="sdg">${d.imgs.map((im,i)=>`<img src="img/${im}.webp" alt="${i?'':s[lang][0]}" ${i?'loading="lazy"':''}>`).join('')}</div>
+ <div class="sdb"><h2>${s[lang][0]}</h2><p class="sdlead">${s[lang][1]}</p><p>${D.long}</p>
+ <dl class="sdf"><div><dt>${L.size}</dt><dd>${f[0]||''}</dd></div><div><dt>${L.cap}</dt><dd>${L.capV}</dd></div><div><dt>${L.bed}</dt><dd>${D.bed}</dd></div><div><dt>${L.view}</dt><dd>${f[2]||''}</dd></div></dl>
+ <h3>${L.inK}</h3><ul>${[...D.extra,...L.base].map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h3>${L.knowK}</h3><ul>${L.know.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <p class="sdn">${L.note}</p></div>
+ <div class="sdbar"><span class="pr"><small>${L.fr}</small> <b>${eur(s.price)}</b> <small>${T[lang].per}</small></span><button type="button" class="btn go" data-sdbook="${id}">${L.book}</button></div></div>`;
+ if(!sdlg.open)sdlg.showModal();sdlg.scrollTop=0;
+ if(location.hash!=='#suite-'+id)history.pushState(null,'','#suite-'+id);
+}
+function closeSuite(){if(sdlg.open)sdlg.close();if(location.hash.startsWith('#suite-'))history.pushState(null,'',location.pathname+location.search)}
+sdlg.addEventListener('click',e=>{
+ if(e.target.closest('[data-sdclose]'))closeSuite();
+ const b=e.target.closest('[data-sdbook]');if(b){st.suite=b.dataset.sdbook;closeSuite();openBook(st.dt?1:0)}
+});
+sdlg.addEventListener('cancel',e=>{e.preventDefault();closeSuite()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-sdopen]');if(a){e.preventDefault();openSuite(a.dataset.sdopen)}});
+const hs=()=>{const m=location.hash.match(/^#suite-(\w+)$/);if(m)openSuite(m[1]);else if(sdlg.open)sdlg.close()};
+addEventListener('popstate',hs);setTimeout(hs,300);
+
 document.addEventListener('click',e=>{
  const bk=e.target.closest('[data-book]');if(bk){openBook(0)}
  const sb=e.target.closest('[data-suite]');if(sb&&!dlg.open){st.suite=sb.dataset.suite;openBook(st.dt?1:0)}
@@ -626,7 +698,7 @@ function render(){
  $('stepLbl').textContent=st.step<4?`${st.step+1} / 4 · ${t.steps[st.step]}`:t.okK;
  $('bar2').hidden=st.step>3;
  if(st.step===0){
-  p.innerHTML=`<h3 id="bkTitle">${t.when}</h3><div class="fields"><label>${({es:'Llegada',ca:'Arribada'})[lang]||'Arrival'}<input type="date" id="fIn" value="${st.in}" min="${iso(today)}"></label><label>${({es:'Salida',ca:'Sortida'})[lang]||'Departure'}<input type="date" id="fOut" value="${st.out}"></label><label>${({es:'Adultos',ca:'Adults'})[lang]||'Adults'}<select id="fG">${[1,2,3].map(g=>`<option ${g==st.g?'selected':''}>${g}</option>`).join('')}</select></label><label>${({es:'Niños (0-12)',ca:'Nens (0-12)'})[lang]||'Children (0-12)'}<select id="fK">${[0,1,2].map(g=>`<option ${g==st.k?'selected':''}>${g}</option>`).join('')}</select></label><label class="full pet"><input type="checkbox" id="fP" ${st.p?'checked':''}><span>${({es:'Viajo con mi perro',ca:'Viatjo amb el meu gos'})[lang]||'Travelling with my dog'}<small>${({es:'Perros pequeños y medianos · 20 € por noche',ca:'Gossos petits i mitjans · 20 € per nit'})[lang]||'Small and medium dogs · €20 per night'}</small></span></label></div><p class="err" id="err" hidden></p>${navHTML(false)}`;
+  p.innerHTML=`<h3 id="bkTitle">${t.when}</h3><div class="fields"><label>${({es:'Llegada',ca:'Arribada'})[lang]||'Arrival'}<input type="date" id="fIn" value="${st.in}" min="${iso(today)}"></label><label>${({es:'Salida',ca:'Sortida'})[lang]||'Departure'}<input type="date" id="fOut" value="${st.out}"></label><label>${({es:'Adultos',ca:'Adults'})[lang]||'Adults'}<select id="fG">${[1,2,3].map(g=>`<option ${g==st.g?'selected':''}>${g}</option>`).join('')}</select></label><label>${({es:'Niños (0-12)',ca:'Nens (0-12)'})[lang]||'Children (0-12)'}<select id="fK">${[0,1].map(g=>`<option ${g==st.k?'selected':''}>${g}</option>`).join('')}</select></label><label class="full pet"><input type="checkbox" id="fP" ${st.p?'checked':''}><span>${({es:'Viajo con mi perro',ca:'Viatjo amb el meu gos'})[lang]||'Travelling with my dog'}<small>${({es:'Perros pequeños y medianos · 20 € por noche',ca:'Gossos petits i mitjans · 20 € per nit'})[lang]||'Small and medium dogs · €20 per night'}</small></span></label></div><p class="err" id="err" hidden></p>${navHTML(false)}`;
   ['fIn','fOut','fG','fK','fP'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='fIn'||id==='fOut')st.dt=true;st.in=$('fIn').value;st.out=$('fOut').value;st.g=+$('fG').value;st.k=+$('fK').value;st.p=$('fP').checked;summary()}));
  }else if(st.step===1){
   p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>`<button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button>`).join('')}</div>${navHTML(true)}`;
