@@ -461,6 +461,8 @@ html{overflow-x:clip}
 
 <style>/* desktop hero: text uses the whole column */@media(min-width:861px){.open-s h1{max-width:none!important}.open-s .cl{max-width:46ch!important}.open-s .cl p{max-width:none!important}.open-s .cr{flex-direction:column!important;align-items:flex-start!important;gap:18px!important}.open-s .cr .btn,.open-s .hlink{white-space:nowrap}}</style>
 
+<style>/* desktop hero fits the screen: photo sized by height, text centred vertically */@media(min-width:861px){.open-s{min-height:0!important;height:min(100vh,980px)!important;padding:112px var(--pad) 56px!important;grid-template-rows:1fr auto auto auto 1fr!important}.open-s .arch{height:min(calc(100vh - 168px),812px,48vw);width:auto!important;max-width:none!important;aspect-ratio:4/5;align-self:center!important}}@media(min-width:861px) and (max-width:1100px){.open-s .hp{left:-6%!important}}@media(min-width:861px) and (max-height:600px){.open-s{height:auto!important;min-height:600px!important}.open-s .arch{height:432px}}</style>
+
 <style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
 footer.ef .wrap>img{height:36px;width:auto;margin:0}
