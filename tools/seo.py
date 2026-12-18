@@ -225,8 +225,8 @@ PAGE_META = {
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
 OG_IMG = {"index.html": "wedding-sunset.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
-          "anticipate.html": "svc-invite.jpg", "arrive.html": "svc-experience.jpg", "presence.html": "svc-web.jpg",
-          "brand-experience.html": "svc-brand-sdm.jpg", "complete-journey.html": "svc-experience.jpg", "blog/index.html": "card-table.jpg"}
+          "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "presence.html": "svc-web.jpg",
+          "brand-experience.html": "svc-brand-sdm.jpg", "complete-journey.html": "card-sdm.jpg", "blog/index.html": "card-table.jpg"}
 
 def set_meta_tag(html, attr, key, val):
     tag = f'<meta {attr}="{key}" content="{val}">'
