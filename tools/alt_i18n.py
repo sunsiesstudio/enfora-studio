@@ -2,6 +2,8 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+    'Three phones showing the guest invitation by the sea': ('Tres móviles con la invitación del huésped junto al mar', "Tres mòbils amb la invitació de l'hoste vora el mar"),
+    'Laptop and phone showing a hotel website on a stone wall': ('Pantalla y móvil con la web de un hotel sobre piedra', "Pantalla i mòbil amb el web d'un hotel sobre pedra"),
     'The websites of Sol de Mar, Undone and Endins on three laptops': ('Las webs de Sol de Mar, Undone y Endins en tres portátiles', 'Els webs de Sol de Mar, Undone i Endins en tres portàtils'),
     'Printed brand pieces from Sol de Mar, Undone and Endins': ('Piezas de marca de Sol de Mar, Undone y Endins', 'Peces de marca de Sol de Mar, Undone i Endins'),
     'Choosing a room at Sol de Mar, Undone and Endins on three phones': ('Elegir habitación en Sol de Mar, Undone y Endins en tres móviles', 'Triar habitació a Sol de Mar, Undone i Endins en tres mòbils'),
