@@ -45,6 +45,10 @@ Case studies of the concept, in the Enfora Journal:
 - [The Sol de Mar invitation and guest portal]({SITE}blog/case-sol-de-mar-before-arrival.html)
 - [The Sol de Mar room]({SITE}blog/case-sol-de-mar-in-the-room.html)
 
+**Undone is fictional too.** "Enfora Original Concept 002" is a small hotel on the Norfolk Broads with its own brand, website, room pages and simulated direct booking. It uses the same booking logic as Sol de Mar with a different look. No reservation can be made and no payment is taken.
+
+- [Undone, the concept website]({SITE}undone/)
+
 ## Journal
 
 Articles on UX/UI, brand, GEO, AI and hospitality: [blog/]({SITE}blog/)

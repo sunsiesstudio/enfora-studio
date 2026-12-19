@@ -7,6 +7,7 @@ Website of Enfora Studio, an independent brand and digital experience studio for
 - `invite.html`: invitation demo
 - `2027/`: New Year campaign landing
 - `sol-de-mar/`: concept hotel project
+- `undone/`: second concept hotel (small hotel by a lake), with room pages and the same simulated booking
 - `llms.txt`, `robots.txt`: readable by AI assistants
 
 Static site, no build step. Works on GitHub Pages.
