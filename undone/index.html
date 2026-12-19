@@ -46,6 +46,6 @@
 <sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}"><h2 id="bkT" tabindex="-1">See you soon, {{ guest }}.</h2><p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 480px">{{ okText }}</p><p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 480px">This is a demo, so nothing has been reserved and no email has been sent.</p><div class="bkn" style="flex-wrap: wrap"><a class="bt gh" style="display: inline-flex; align-items: center; text-decoration: none" href="my-stay.html">My stay</a><a class="bt" style="display: inline-flex; align-items: center; text-decoration: none" href="invite.html">Open your invitation</a></div></sc-if>
 </div><aside class="bka paper"><h3 style="font-size: 34px">Your stay</h3><sc-for list="{{ lines }}" as="x" hint-placeholder-count="3"><div class="sl"><span>{{ x.a }}</span><span>{{ x.b }}</span></div></sc-for><sc-if value="{{ hasRoom }}" hint-placeholder-val="{{ false }}"><div class="sl tt"><span>Total</span><b>{{ total }}</b></div></sc-if><p style="margin: auto 0 0; font-size: 14px; line-height: 1.5">Simulated booking with fictional prices. No reservation is made and no payment is taken.</p></aside></div></dialog></template></div></div>
 <script>try{var l=localStorage.getItem('enfora-lang');if(l==='es'||l==='ca')document.querySelectorAll('a.en').forEach(function(a){a.href='../'+l+'/index.html'})}catch(e){}window.UNDONE_ROOM=''</script>
-<script src="booking.js"></script>
+<script src="booking.js?v=e0205084"></script>
 </body>
 </html>
