@@ -243,7 +243,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
 </style>
 
 <style>
-.work .wrap.un{grid-template-columns:minmax(0,8fr) minmax(0,4fr);margin-top:var(--s7);padding-top:var(--s7)}@media(max-width:860px){.work .wrap.un{grid-template-columns:1fr;margin-top:var(--s5);padding-top:var(--s5)}}
+.work.undone{background:linear-gradient(rgba(235,221,156,.5),rgba(235,221,156,.5)),url(../undone/img/paper.webp) 0 0/620px #EBDD9C}.work.undone .wrap{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}.work.undone .devs{aspect-ratio:auto;overflow:visible}.work.undone .devs img{height:auto;object-fit:contain}.work.undone .lbl{color:#5b5230}.work.undone .lead{color:#2b2414}@media(max-width:860px){.work.undone .wrap{grid-template-columns:minmax(0,1fr);gap:var(--s4)}.work.undone .hd h2{margin-bottom:0}.work.undone .devs{margin:0 calc(var(--pad)*-.5)}}
 .work .wrap.jr{display:block!important;margin-top:var(--s7)}@media(max-width:860px){.work .wrap.jr{margin-top:var(--s5)}.work{padding-bottom:var(--s6)!important}}
 .jl{font:italic 400 clamp(22px,2vw,28px)/1.3 var(--serif);color:var(--wine);max-width:40ch;margin-bottom:var(--s5)}
 .jt{list-style:none;margin:0;padding:var(--s4) 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3);border-top:1px solid var(--line);position:relative}
@@ -270,7 +270,7 @@ footer .lang{color:var(--cream);margin-left:-8px}
 <style>.jt figure{aspect-ratio:16/10!important}.jt figure img{object-position:top}.jt figure.phn{display:flex;align-items:center;justify-content:center;padding:0;box-sizing:border-box;background:#E9DCCD url(../img/envelopes-800.webp) center/cover no-repeat}.jt figure.phn img{width:auto!important;height:78%!important;max-height:78%;border:3px solid #1d1a18;box-sizing:border-box;aspect-ratio:780/1688;object-fit:cover;border-radius:8px;border-radius:14px!important;box-shadow:0 24px 40px -14px rgba(30,10,14,.55)}.jt a:hover figure.phn img{transform:none}</style>
 
 <style>
-.split{display:block;background:var(--butter)}.split>.side{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto}
+.split{display:block;background:#F5E9DA}#studio .side{background:none!important}.split>.side{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto}
 @media(min-width:900px){.st-side{display:grid!important;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:var(--s7);align-content:start}.st-side>*:not(.me){grid-column:2}.st-side .me{grid-column:1;grid-row:1/span 5;width:100%;margin:0}}
 @media(max-width:899px){.st-side .me{order:3;margin:var(--s5) 0 0}.st-side .li-in{order:2}}.st-side .li-in{margin-top:var(--s4);justify-self:start;align-self:flex-start}
 .aq{margin:var(--s5) 0 0;padding:0 0 0 var(--s3);border-left:2px solid var(--wine);max-width:44ch}.aq p{font:italic 400 clamp(24px,2.4vw,32px)/1.25 var(--serif);color:var(--wine);margin:0}.aq p em{font-style:normal}.aq small{display:block;margin-top:var(--s2);font-size:12.5px;line-height:1.6;color:#5b5230}
@@ -545,8 +545,11 @@ footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}
 <li class="rv"><a href="arrive.html"><figure><img width="1400" height="846" src="../img/mk-room-x.webp" srcset="../img/mk-room-x-800.webp 800w, ../img/mk-room-x.webp 1400w" sizes="(max-width: 860px) 100vw, 60vw" alt="Targeta de benvinguda i funda de la clau esperant a l'habitació" loading="lazy"></figure><span class="mn">V · <span data-k="s5">Arribar</span></span><b data-k="j5">L'habitació</b><span class="go" data-k="j5a">Veure les peces</span></a></li>
 </ol>
 </div>
-<div class="wrap un" id="undone">
-<a class="devs rv" href="../undone/index.html" aria-label="Undone, a fictional hotel website designed by Enfora Studio as a concept project"><img width="1536" height="1024" src="../img/svc-undone.webp" srcset="../img/svc-undone-800.webp 800w, ../img/svc-undone.webp 1536w" sizes="(max-width: 860px) 100vw, 60vw" alt="Undone website on a desktop screen and a phone" loading="lazy"></a>
+</section>
+<!-- 6b. UNDONE -->
+<section class="work undone" id="undone">
+<div class="wrap">
+<a class="devs rv" href="../undone/index.html" aria-label="Undone, a fictional hotel website designed by Enfora Studio as a concept project"><img width="1600" height="902" src="../img/undone-devices.webp" srcset="../img/undone-devices-900.webp 900w, ../img/undone-devices.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" alt="Undone website on a desktop screen and a phone" loading="lazy"></a>
 <div class="txt rv"><div class="hd"><span class="lbl" data-k="ul">Concepte original Enfora — 002</span><h2>Undone</h2></div><div><p class="lead" data-k="up">Un hotel petit al costat d'un llac tranquil. Per dins, la mateixa reserva que Sol de Mar; per fora, un lloc completament diferent. També és fictici: entra en una habitació, tria les teves dates i prova'l.</p><a class="link" href="../undone/index.html" data-k="ua">Visitar Undone</a></div></div>
 </div>
 </section>
