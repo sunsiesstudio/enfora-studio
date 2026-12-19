@@ -122,8 +122,14 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
  .top .wrap{gap:12px}.top nav{position:fixed;left:0;right:0;top:80px;padding:10px var(--pad) 12px;gap:20px;overflow-x:auto;scrollbar-width:none;background:var(--cream);border-bottom:1px solid var(--line)}.top nav::-webkit-scrollbar{display:none}
  .lang{margin-left:auto}.jh{padding:168px 0 48px}.jh h1{margin:12px 0 20px}.ah{padding-top:172px}
  .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
- .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}
+ .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}.hero-img.w img{aspect-ratio:auto;height:auto}
 }"""
+
+def wide(img):
+    """Landscape pictures are shown whole on phones, so screenshots are never cut at the sides."""
+    from PIL import Image
+    w, h = Image.open(os.path.join(ROOT, "img", img)).size
+    return " w" if w / h >= 1.4 else ""
 
 def head(title, desc, url, img, extra="", date=None):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -188,7 +194,7 @@ def main():
             s += '<main><article><header class="ah"><div class="wrap">'
             s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)} · {p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
-            s += f'</div></header><figure class="hero-img"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
+            s += f'</div></header><figure class="hero-img{wide(p["img"])}"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
             s += multi(lambda l: p[l]["body"] if l == "en" else localize_images(p[l]["body"], l), "div", "body") + "</article>"
             others = [q for q in posts if q is not p][:3]
             if others:

@@ -11,7 +11,7 @@
 .rw2{display:flex;justify-content:space-between;align-items:baseline;gap:6px 24px;border-top:1px solid currentColor;padding:15px 0}.rw2 span:last-child{text-align:right}
 
 /* invitation */
-.iv{min-height:100vh;min-height:100dvh;background-color:#B9CFDD}
+.iv{min-height:100vh;min-height:100dvh}.in2{visibility:hidden}.open .in2{visibility:visible}
 .gate{position:fixed;inset:33px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:20px;z-index:5;background-color:#B9CFDD;transition:opacity .5s 1.5s,visibility 0s 2s}
 .gate .for{font-size:clamp(36px,5vw,58px);text-align:center;transition:opacity .4s}
 .par{position:relative;width:min(400px,78vw);aspect-ratio:4/3;border:0;padding:0;background:none;cursor:pointer;color:inherit}
@@ -22,8 +22,8 @@
 .par:not(.un) svg{animation:nudge 4s 1.4s infinite}@keyframes nudge{0%,86%,100%{transform:none}90%{transform:rotate(-3deg)}95%{transform:rotate(3deg)}}
 .par.un .L{transform:translate(-170px,70px) rotate(-50deg);opacity:0}.par.un .R{transform:translate(170px,70px) rotate(50deg);opacity:0}.par.un .v{transform:scaleY(0)}.par.un .h{transform:scaleX(0)}.par.un .bx{transform:translateY(-16px) scale(1.06)}
 .open .gate{opacity:0;visibility:hidden}.open .for,.open .tap{opacity:0}.tap{transition:opacity .3s}
-.let{max-width:1120px;margin:0 auto;padding:clamp(20px,4vw,50px) clamp(14px,2vw,24px) 60px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.7vw,24px);visibility:hidden}.open .let{visibility:visible}
-.let>*{min-width:0}.let .full{grid-column:1/-1}.let .c{padding:clamp(24px,3.4vw,44px);box-sizing:border-box;display:flex;flex-direction:column;gap:20px}
+.let{padding:0 clamp(14px,1.7vw,24px);outline:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.7vw,24px)}
+.let>*{min-width:0}.let .full{grid-column:1/-1}.let .c{padding:clamp(24px,3vw,44px) clamp(20px,2.6vw,38px);box-sizing:border-box;display:flex;flex-direction:column;gap:20px}
 .let img{display:block;width:100%;height:100%;object-fit:cover}.let h1{font-size:clamp(48px,7vw,96px)}.let h2{font-size:clamp(36px,4.2vw,56px)}
 .cd{display:flex;gap:clamp(20px,4vw,50px);margin-top:auto}.cd b{display:block;font:300 clamp(44px,6vw,80px)/1 Newsreader,Georgia,serif}
 .days{display:grid;gap:0}.day{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;border-top:1px solid currentColor;padding:18px 0}.day b{font-weight:500}.day em{display:block;font-style:normal;font-weight:500;margin-top:4px}
