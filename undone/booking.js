@@ -21,7 +21,7 @@ fmt(s){return s?this.par(s).toLocaleDateString('en-GB',{day:'numeric',month:'sho
 gbp(n){return '\u00a3'+n.toLocaleString('en-GB')}
 nights(){const s=this.state;return s.i&&s.o?Math.round((this.par(s.o)-this.par(s.i))/864e5):0}
 rooms(){return [['Small',160,2,'Rooms 1 to 4. Double bed, 18 m\u00b2','img/bed.webp'],['Lake',210,2,'Rooms 5 to 8. King-size bed, 26 m\u00b2','img/wide.webp'],['Top',290,4,'Room 9, upstairs. King-size bed and sofa bed, 38 m\u00b2','img/top.webp']]}
-extras(){return [['supper','Supper for two',70,'In the restaurant, Thursday to Sunday','img/food.webp'],['picnic','Picnic for the boat',38,'Sandwiches, soup in a flask and something sweet','img/row.webp'],['late','Late check-out',30,'Keep the room until 2 pm','img/chair.webp']]}
+extras(){return [['supper','Supper for two',70,'In the restaurant, Thursday to Sunday','img/food.webp'],['picnic','Picnic for the boat',38,'Sandwiches, soup in a flask and something sweet','img/row.webp'],['late','Late check-out',30,'Keep the room until 2 pm','img/bow.webp']]}
 fits(r){const s=this.state;return s.g+s.k<=r[2]&&(!s.dog||r[0]==='Small')}
 save(){const s=this.state,j=JSON.stringify({i:s.i,o:s.o,g:s.g,k:s.k,dog:s.dog});if(!s.o||j===this.last)return;if(this.last)try{localStorage.setItem('undone-booking',j)}catch(e){}this.last=j}
 top(){setTimeout(()=>{if(!this.dlg||!this.dlg.open)return;const h=this.dlg.querySelector('h2');if(h)h.focus({preventScroll:true});this.dlg.scrollTop=0},40)}

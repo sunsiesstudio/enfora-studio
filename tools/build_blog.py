@@ -34,7 +34,7 @@ UI = {
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
  "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu proyecto.</em>", "Parla'ns del <em>teu projecte.</em>"),
  "cb": ("Write to us", "Escríbenos", "Escriu-nos"),
- "nS": ("Services", "Servicios", "Serveis"), "nW": ("Sol de Mar", "Sol de Mar", "Sol de Mar"), "nC": ("Contact", "Contacto", "Contacte"),
+ "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Proyectos demo", "Projectes demo"), "nC": ("Contact", "Contacto", "Contacte"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
@@ -140,7 +140,7 @@ LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="bu
 def header(cur):
     a = ' aria-current="page"' if cur else ""
     return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
-<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../sol-de-mar/index.html">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
+<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
 {LANGBTN}</div></header>"""
 def foot():
     return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
