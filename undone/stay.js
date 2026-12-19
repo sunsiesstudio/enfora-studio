@@ -18,7 +18,8 @@ window.Stay = (function () {
   };
   var s = null;
   try { s = JSON.parse(localStorage.getItem('undone-stay') || 'null'); } catch (e) {}
-  if (!s || !s.i || !s.o || !ROOMS[s.room] || par(s.i) < today) s = { i: iso(add(today, 24)), o: iso(add(today, 27)), g: 2, k: 0, dog: false, room: 'Lake', xs: { supper: true }, name: 'Anna', name2: 'Tom', demo: true };
+  if (!s || !s.i || !s.o || !ROOMS[s.room] || par(s.i) < today) s = { i: iso(add(today, 24)), o: iso(add(today, 27)), g: 2, k: 0, dog: false, room: 'Lake', xs: { supper: true }, name: 'Katie', name2: 'Tom', demo: true };
+  if (s.demo) s.name = 'Katie';
   s.xs = s.xs || {};
   return {
     s: s, ROOMS: ROOMS, X: X, iso: iso, par: par, add: add, today: today,

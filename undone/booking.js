@@ -55,7 +55,7 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  const ppl=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'');
  const lines=[{a:this.fmt(s.i)+' to '+(s.o?this.fmt(s.o):'...'),b:n?nt:''},{a:s.room,b:this.gbp(cur[1]*n)},...xs.map(x=>({a:x[1],b:this.gbp(x[2])})),...(s.dog?[{a:s.dog===1?'1 dog':s.dog+' dogs',b:this.gbp(dog)}]:[]),{a:ppl,b:''}];
  const showCal=()=>{const d=this.par(s.i);this.setState({y:d.getFullYear(),m:d.getMonth()});if(this.cal&&!this.cal.open){this.cal.showModal();const h=this.cal.querySelector('.ct');if(h)h.focus({preventScroll:true})}};
- const who=s.name.trim()||'Anna',two=s.name2.trim(),lab=['Dates','Room','Extras','Your details'];
+ const who=s.name.trim()||'Katie',two=s.name2.trim(),lab=['Dates','Room','Extras','Your details'];
  return {calRef:this.calRef,dlgRef:this.dlgRef,months:[mon(0),mon(1)],prevM:mv(-1),nextM:mv(1),noPrev:s.y===this.today.getFullYear()&&s.m===this.today.getMonth(),
  inTxt:this.fmt(s.i),outTxt:this.fmt(s.o),openIn:showCal,openOut:showCal,calLab:s.i&&!s.o?'Now choose when you leave':'Choose when you arrive',range:n?this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt:'From '+this.fmt(s.i),
  closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
