@@ -12,7 +12,7 @@ constructor(p){super(p);const t=new Date();t.setHours(0,0,0,0);this.today=t;cons
  try{s=JSON.parse(localStorage.getItem('undone-booking')||'{}')||{}}catch(e){}
  const ok=s.i&&s.o&&this.par(s.i)>=t&&this.par(s.o)>this.par(s.i);
  const i=ok?s.i:this.iso(a),o=ok?s.o:this.iso(b),d=this.par(i);
- this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||'Lake'),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:''};
+ this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||'Ribbon'),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:''};
  this.calRef=e=>{this.cal=e};this.dlgRef=e=>{this.dlg=e}}
 add(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}
 iso(d){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
@@ -20,19 +20,19 @@ par(s){const q=s.split('-').map(Number);return new Date(q[0],q[1]-1,q[2])}
 fmt(s){return s?this.par(s).toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'Choose'}
 gbp(n){return '\u00a3'+n.toLocaleString('en-GB')}
 nights(){const s=this.state;return s.i&&s.o?Math.round((this.par(s.o)-this.par(s.i))/864e5):0}
-rooms(){return [['Small',160,2,'Rooms 1 to 4. Double bed, 18 m\u00b2','img/smallbed.webp'],['Lake',210,2,'Rooms 5 to 8. King-size bed, 26 m\u00b2','img/wide.webp'],['Top',290,4,'Room 9, upstairs. King-size bed and sofa bed, 38 m\u00b2','img/top.webp']]}
+rooms(){return [['Button',160,2,'Rooms 1 to 4. Double bed, 18 m\u00b2','img/smallbed.webp'],['Ribbon',210,2,'Rooms 5 to 8. King-size bed, 26 m\u00b2','img/wide.webp'],['Bow',290,4,'Room 9, upstairs. King-size bed and sofa bed, 38 m\u00b2','img/top.webp']]}
 about(k){const z={"room": "img/room.webp", "bow": "img/bow.webp", "smallbed": "img/smallbed.webp", "smallbath": "img/smallbath.webp", "lakebath": "img/lakebath.webp", "lamp": "img/lamp.webp", "wide": "img/wide.webp", "view": "img/view.webp", "top": "img/top.webp", "topsofa": "img/topsofa.webp", "topbed": "img/topbed.webp"},F={
- Small:['On the ground floor, with the reeds just outside the window. Dogs are welcome.',[[z.room,'The Small room with a window over the lake'],[z.smallbed,'Bed under the window'],[z.smallbath,'Stone bathroom with a round mirror']],[['Size','18 m\u00b2'],['Sleeps','2'],['Bed','Double'],['View','The lake'],['Bathroom','Walk-in shower']]],
- Lake:['On the ground floor, with the widest view of the water and a desk by the window.',[[z.wide,'The Lake room with a wide window'],[z.view,'The lake from the bed'],[z.lakebath,'Stone bathroom with a walk-in shower']],[['Size','26 m\u00b2'],['Sleeps','2'],['Bed','King-size'],['View','The lake, from the bed'],['Bathroom','Walk-in shower']]],
- Top:['Upstairs, with two windows full of lake. The sofa turns into a bed for two more.',[[z.top,'The Top room with two windows over the lake'],[z.topsofa,'Sofa and a low round table'],[z.topbed,'Bed and reading lamp']],[['Size','38 m\u00b2'],['Sleeps','4'],['Bed','King-size and sofa bed'],['View','The lake, from two windows'],['Bathroom','Walk-in shower']]]}[k];
+ Button:['On the ground floor, with the reeds just outside the window. Dogs are welcome.',[[z.room,'The Button room with a window over the lake'],[z.smallbed,'Bed under the window'],[z.smallbath,'Stone bathroom with a round mirror']],[['Size','18 m\u00b2'],['Sleeps','2'],['Bed','Double'],['View','The lake'],['Bathroom','Walk-in shower']]],
+ Ribbon:['On the ground floor, with the widest view of the water and a desk by the window.',[[z.wide,'The Ribbon room with a wide window'],[z.view,'The lake from the bed'],[z.lakebath,'Stone bathroom with a walk-in shower']],[['Size','26 m\u00b2'],['Sleeps','2'],['Bed','King-size'],['View','The lake, from the bed'],['Bathroom','Walk-in shower']]],
+ Bow:['Upstairs, with two windows full of lake. The sofa turns into a bed for two more.',[[z.top,'The Bow room with two windows over the lake'],[z.topsofa,'Sofa and a low round table'],[z.topbed,'Bed and reading lamp']],[['Size','38 m\u00b2'],['Sleeps','4'],['Bed','King-size and sofa bed'],['View','The lake, from two windows'],['Bathroom','Walk-in shower']]]}[k];
  return {x:F[0],ph:F[1].map(p=>({s:p[0],a:p[1]})),fa:F[2].map(f=>({a:f[0],b:f[1]}))}}
 extras(){return [['supper','Supper for two',70,'In the restaurant, Thursday to Sunday','img/food.webp'],['picnic','Picnic for the boat',38,'Sandwiches, soup in a flask and something sweet','img/row.webp'],['late','Late check-out',30,'Keep the room until 2 pm','img/bow.webp']]}
-fits(r){const s=this.state;return s.g+s.k<=r[2]&&(!s.dog||r[0]==='Small')}
+fits(r){const s=this.state;return s.g+s.k<=r[2]&&(!s.dog||r[0]==='Button')}
 save(){const s=this.state,j=JSON.stringify({i:s.i,o:s.o,g:s.g,k:s.k,dog:s.dog});if(!s.o||j===this.last)return;if(this.last)try{localStorage.setItem('undone-booking',j)}catch(e){}this.last=j}
 top(){setTimeout(()=>{if(!this.dlg||!this.dlg.open)return;const h=this.dlg.querySelector('h2');if(h)h.focus({preventScroll:true});this.dlg.scrollTop=0},40)}
 open(step,room){this.setState(s=>({step,err:'',...(room?{room}:{})}),()=>{if(step===1)this.settle();if(this.dlg&&!this.dlg.open){this.dlg.showModal();this.top()}})}
 settle(){const r=this.rooms(),c=r.find(x=>x[0]===this.state.room);if(this.fits(c))return true;const f=r.find(x=>this.fits(x));if(f){this.setState({room:f[0]});return true}return false}
-none(){const s=this.state;return !this.rooms().some(r=>this.fits(r))?(s.dog?'Dogs stay in the Small rooms, which sleep two.':'Our biggest room sleeps four.'):''}
+none(){const s=this.state;return !this.rooms().some(r=>this.fits(r))?(s.dog?'Dogs stay in the Button rooms, which sleep two.':'Our biggest room sleeps four.'):''}
 pick(v){this.setState(s=>!s.i||s.o||v<=s.i?{i:v,o:'',err:''}:{o:v,err:''})}
 next(){const s=this.state;
  if(s.step===0){if(!(this.nights()>0))return this.setState({err:'Choose a departure after your arrival.'});const n=this.none();if(n)return this.setState({err:n});this.settle()}
@@ -59,11 +59,11 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  return {calRef:this.calRef,dlgRef:this.dlgRef,months:[mon(0),mon(1)],prevM:mv(-1),nextM:mv(1),noPrev:s.y===this.today.getFullYear()&&s.m===this.today.getMonth(),
  inTxt:this.fmt(s.i),outTxt:this.fmt(s.o),openIn:showCal,openOut:showCal,calLab:s.i&&!s.o?'Now choose when you leave':'Choose when you arrive',range:n?this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt:'From '+this.fmt(s.i),
  closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
- gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'Lake')),bookStart:()=>this.open(0),
+ gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'Ribbon')),bookStart:()=>this.open(0),
  s0:s.step===0,s1:s.step===1,s2:s.step===2,s3:s.step===3,s4:s.step===4,b1:s.step>0?'on':'',b2:s.step>1?'on':'',b3:s.step>2?'on':'',stepLab:s.step<4?(s.step+1)+' / 4  '+lab[s.step]:'Your stay is booked',
  g:s.g,k:s.k,gDn:()=>this.setState({g:s.g-1,err:''}),gUp:()=>this.setState({g:s.g+1,err:''}),kDn:()=>this.setState({k:s.k-1,err:''}),kUp:()=>this.setState({k:s.k+1,err:''}),gMin:s.g<=1,gMax:s.g+s.k>=4,kMin:s.k<=0,kMax:s.g+s.k>=4,
  dn:s.dog,dDn:()=>this.setState({dog:s.dog-1,err:''}),dUp:()=>this.setState({dog:s.dog+1,err:''}),dMin:s.dog<=0,dMax:s.dog>=2,
- rooms:R.map(r=>{const ok=this.fits(r);return {n:r[0],p:this.gbp(r[1]),t:ok?r[3]:s.dog&&r[0]!=='Small'?'Dogs stay in the Small rooms':'Sleeps '+r[2],img:r[4],off:!ok,on:r[0]===s.room,cls:'opw'+(r[0]===s.room?' on':''),pick:()=>this.setState({room:r[0],err:''}),open:s.info===r[0],il:(s.info===r[0]?'Close':'About')+' '+r[0],info:()=>this.setState({info:s.info===r[0]?'':r[0]}),...this.about(r[0])}}),
+ rooms:R.map(r=>{const ok=this.fits(r);return {n:r[0],p:this.gbp(r[1]),t:ok?r[3]:s.dog&&r[0]!=='Button'?'Dogs stay in the Button rooms':'Sleeps '+r[2],img:r[4],off:!ok,on:r[0]===s.room,cls:'opw'+(r[0]===s.room?' on':''),pick:()=>this.setState({room:r[0],err:''}),open:s.info===r[0],il:s.info===r[0]?'Close':'About this room',ila:(s.info===r[0]?'Close: ':'About this room: ')+r[0],info:()=>this.setState({info:s.info===r[0]?'':r[0]}),...this.about(r[0])}}),
  extras:X.map(x=>({n:x[1],p:'+ '+this.gbp(x[2]),t:x[3],img:x[4],on:!!s.xs[x[0]],cls:'op'+(s.xs[x[0]]?' on':''),pick:()=>this.setState(q=>({xs:{...q.xs,[x[0]]:!q.xs[x[0]]}}))})),
  name:s.name,name2:s.name2,email:s.email,req:s.req,setName:set('name'),setName2:set('name2'),setEmail:set('email'),setReq:set('req'),err:s.err,
  back:()=>{this.setState({step:s.step-1,err:''});this.top()},next:()=>this.next(),lines,total:this.gbp(cur[1]*n+xs.reduce((a,x)=>a+x[2],0)+dog),guest:two?who+' and '+two:who,okText:s.room+', '+this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt+'. Breakfast is in the restaurant from 8, and the lake is at the end of the garden.'}}

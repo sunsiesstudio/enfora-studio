@@ -7,9 +7,9 @@ window.Stay = (function () {
   var add = function (d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; };
   var today = new Date(); today.setHours(0, 0, 0, 0);
   var ROOMS = {
-    Small: { p: 160, max: 2, img: 'img/room.webp', t: 'Rooms 1 to 4, on the ground floor by the reeds.', f: ['Double bed', 'Lake view', 'Walk-in shower'] },
-    Lake: { p: 210, max: 2, img: 'img/wide.webp', t: 'Rooms 5 to 8, on the ground floor, with the widest window.', f: ['King-size bed', 'Lake view from the bed', 'Walk-in shower'] },
-    Top: { p: 290, max: 4, img: 'img/top.webp', t: 'Room 9, upstairs, with two windows full of lake.', f: ['King-size bed and sofa bed', 'Sitting area', 'Walk-in shower'] }
+    Button: { p: 160, max: 2, img: 'img/room.webp', t: 'Rooms 1 to 4, on the ground floor by the reeds.', f: ['Double bed', 'Lake view', 'Walk-in shower'] },
+    Ribbon: { p: 210, max: 2, img: 'img/wide.webp', t: 'Rooms 5 to 8, on the ground floor, with the widest window.', f: ['King-size bed', 'Lake view from the bed', 'Walk-in shower'] },
+    Bow: { p: 290, max: 4, img: 'img/top.webp', t: 'Room 9, upstairs, with two windows full of lake.', f: ['King-size bed and sofa bed', 'Sitting area', 'Walk-in shower'] }
   };
   var X = {
     supper: { n: 'Supper for two', p: 70, img: 'img/food.webp', t: 'In the restaurant, Thursday to Sunday.', d: '7 pm, supper in the restaurant' },
@@ -18,7 +18,8 @@ window.Stay = (function () {
   };
   var s = null;
   try { s = JSON.parse(localStorage.getItem('undone-stay') || 'null'); } catch (e) {}
-  if (!s || !s.i || !s.o || !ROOMS[s.room] || par(s.i) < today) s = { i: iso(add(today, 24)), o: iso(add(today, 27)), g: 2, k: 0, dog: false, room: 'Lake', xs: { supper: true }, name: 'Katie', name2: 'Tom', demo: true };
+  if (s) s.room = { Small: 'Button', Lake: 'Ribbon', Top: 'Bow' }[s.room] || s.room;
+  if (!s || !s.i || !s.o || !ROOMS[s.room] || par(s.i) < today) s = { i: iso(add(today, 24)), o: iso(add(today, 27)), g: 2, k: 0, dog: false, room: 'Ribbon', xs: { supper: true }, name: 'Katie', name2: 'Tom', demo: true };
   if (s.demo) s.name = 'Katie';
   s.xs = s.xs || {};
   return {
