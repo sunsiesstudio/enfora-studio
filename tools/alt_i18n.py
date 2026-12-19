@@ -2,6 +2,17 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+    'The websites of Sol de Mar, Undone and Endins on three laptops': ('Las webs de Sol de Mar, Undone y Endins en tres portátiles', 'Els webs de Sol de Mar, Undone i Endins en tres portàtils'),
+    'Printed brand pieces from Sol de Mar, Undone and Endins': ('Piezas de marca de Sol de Mar, Undone y Endins', 'Peces de marca de Sol de Mar, Undone i Endins'),
+    'Choosing a room at Sol de Mar, Undone and Endins on three phones': ('Elegir habitación en Sol de Mar, Undone y Endins en tres móviles', 'Triar habitació a Sol de Mar, Undone i Endins en tres mòbils'),
+    'The digital invitations of Sol de Mar, Undone and Endins on three phones': ('Las invitaciones digitales de Sol de Mar, Undone y Endins en tres móviles', 'Les invitacions digitals de Sol de Mar, Undone i Endins en tres mòbils'),
+    'What waits in the room at Sol de Mar, Undone and Endins: letter, key and breakfast card': ('Lo que espera en la habitación en Sol de Mar, Undone y Endins: carta, llave y carta de desayuno', "El que espera a l'habitació a Sol de Mar, Undone i Endins: carta, clau i carta d'esmorzar"),
+    'Endins website home page on a laptop': ('Portada de la web de Endins en un portátil', "Portada del web d'Endins en un portàtil"),
+    'Endins booking flow, choosing a room': ('Reserva de Endins: elegir habitación', "Reserva d'Endins: triar habitació"),
+    'Endins digital invitation on a phone: a green door to open': ('Invitación digital de Endins en el móvil: una puerta verde que se abre', "Invitació digital d'Endins al mòbil: una porta verda que s'obre"),
+    'Endins guest portal to manage the booking': ('Portal del huésped de Endins para gestionar la reserva', "Portal de l'hoste d'Endins per gestionar la reserva"),
+    'Endins breakfast card, door hanger and room key': ('Carta de desayuno, colgador y llave de Endins', "Carta d'esmorzar, penjador i clau d'Endins"),
+    'Endins website on a laptop and a phone': ('Web de Endins en un portátil y un móvil', "Web d'Endins en un portàtil i un mòbil"),
     "Sol de Mar terrace at sunset seen through an open door (concept project)": ("Terraza de Sol de Mar al atardecer vista a través de una puerta abierta (proyecto conceptual)", "Terrassa de Sol de Mar al capvespre vista a través d'una porta oberta (projecte conceptual)"),
     "Boutique hotel front desk with a tablet, a brass bell and an armchair": ("Recepción de un hotel boutique con una tableta, una campanilla de latón y una butaca", "Recepció d'un hotel boutique amb una tauleta, una campaneta de llautó i una butaca"),
     "Sol de Mar guest portal on the front desk iPad (concept project)": ("Portal del huésped de Sol de Mar en el iPad de recepción (proyecto conceptual)", "Portal de l'hoste de Sol de Mar a l'iPad de recepció (projecte conceptual)"),

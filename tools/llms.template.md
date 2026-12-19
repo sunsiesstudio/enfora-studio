@@ -53,6 +53,14 @@ Case studies of the concept, in the Enfora Journal:
 - [The Undone invitation and guest portal]({SITE}blog/case-undone-before-arrival.html)
 - [Undone, in the room]({SITE}blog/case-undone-in-the-room.html)
 
+**Endins is fictional too.** "Enfora Original Concept 003" is a small hotel in Gràcia, Barcelona, with its own brand, trilingual website, eight room pages, simulated direct booking, digital invitation, guest portal and in-room pieces. No reservation can be made and no payment is taken.
+
+- [Endins, from the first search to the room]({SITE}blog/case-endins-complete-journey.html): the complete journey
+- [The Endins website and booking]({SITE}blog/case-endins-website.html)
+- [The Endins identity]({SITE}blog/case-endins-identity.html)
+- [The Endins invitation and guest portal]({SITE}blog/case-endins-before-arrival.html)
+- [Endins, in the room]({SITE}blog/case-endins-in-the-room.html)
+
 ## Journal
 
 Articles on UX/UI, brand, GEO, AI and hospitality: [blog/]({SITE}blog/)
