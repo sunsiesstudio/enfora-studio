@@ -591,7 +591,7 @@ const XPS=[
 ];
 const EN={};const els=[...document.querySelectorAll('[data-k]')];els.forEach(e=>{EN[e.dataset.k]??=e.innerHTML});
 let lang='en';
-const st={step:0,in:'',out:'',g:2,k:0,p:0,suite:'arch',xps:new Set(['spa']),name:'',name2:'',email:''};
+const st={step:0,in:'',out:'',g:2,k:0,p:0,suite:'',xps:new Set(),name:'',name2:'',email:''};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -603,7 +603,7 @@ st.in=iso(a);st.out=iso(b);
 const nights=()=>Math.round((parse(st.out)-parse(st.in))/864e5);
 const fmt=s=>parse(s).toLocaleDateString(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),{day:'numeric',month:'short'});
 const eur=n=>new Intl.NumberFormat(({es:'es-ES',ca:'ca-ES'}[lang]||'en-GB'),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
-const suite=()=>SUITES.find(s=>s.id===st.suite);
+const suite=()=>SUITES.find(s=>s.id===st.suite)||SUITES.find(s=>s.id==='arch');
 const guestName=()=>{const n=st.name.trim()||'Laura',m=st.name2.trim();return m?(lang==='es'?`${n} y ${m}`:lang==='ca'?`${n} i ${m}`:`${n} & ${m}`):n};
 
 function renderSuites(){
@@ -698,7 +698,7 @@ function summary(){
  const t=T[lang],s=suite(),n=Math.max(nights(),0);const xs=XPS.filter(x=>st.xps.has(x.id));
  const pet=st.p*20*n,total=s.price*n+xs.reduce((a,x)=>a+x.price,0)+pet;
  const kd=st.k?' · '+st.k+' '+(({es:['niño','niños'],ca:['nen','nens']})[lang]||['child','children'])[st.k==1?0:1]:'';
- $('sum').innerHTML=`<div><span>${fmt(st.in)} → ${fmt(st.out)}</span><span>${t.nights(n)}</span></div><div><span>${s[lang][0]}</span><span>${eur(s.price*n)}</span></div>${xs.map(x=>`<div><span>${x[lang]}</span><span>${eur(x.price)}</span></div>`).join('')}${st.p?`<div><span>${st.p+' '+(({es:['perro','perros'],ca:['gos','gossos']})[lang]||['dog','dogs'])[st.p===1?0:1]}</span><span>${eur(pet)}</span></div>`:''}<div><span>${t.guests(st.g)}${kd}</span><span></span></div><div class="tot"><span>${t.total}</span><span>${eur(total)}</span></div>`;
+ $('sum').innerHTML=`<div><span>${fmt(st.in)} → ${fmt(st.out)}</span><span>${t.nights(n)}</span></div>${st.suite?`<div><span>${s[lang][0]}</span><span>${eur(s.price*n)}</span></div>`:''}${xs.map(x=>`<div><span>${x[lang]}</span><span>${eur(x.price)}</span></div>`).join('')}${st.p?`<div><span>${st.p+' '+(({es:['perro','perros'],ca:['gos','gossos']})[lang]||['dog','dogs'])[st.p===1?0:1]}</span><span>${eur(pet)}</span></div>`:''}<div><span>${t.guests(st.g)}${kd}</span><span></span></div>${st.suite?`<div class="tot"><span>${t.total}</span><span>${eur(total)}</span></div>`:''}`;
 }
 function render(){
  const t=T[lang];const p=$('pane');
@@ -711,9 +711,9 @@ function render(){
   const cu=()=>CT.forEach(c=>{const v=Number(st[c.k])||0;$('c-'+c.k).textContent=v;p.querySelectorAll(`[data-c="${c.k}"]`).forEach(b=>{b.disabled=+b.dataset.n<0?v<=c.lo:v>=c.hi})});
   p.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.c]=(Number(st[b.dataset.c])||0)+ +b.dataset.n;cu();summary()}));cu();
  }else if(st.step===1){
-  p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>{const L=SDL[lang]||SDL.en,d=SDET[s.id],D=d[lang]||d.en,f=s.f[lang]||s.f.en;return `<div class="optw"><button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button><button type="button" class="opi" data-i="${s.id}" aria-expanded="false" aria-controls="oi-${s.id}" aria-label="${XL[lang].info}: ${s[lang][0]}">${XL[lang].info}</button><div class="opd" id="oi-${s.id}" hidden><div class="oph">${d.imgs.map(m=>`<img src="img/${m}-800.webp" alt="" loading="lazy">`).join('')}</div><p>${D.long}</p><dl class="opf"><div><dt>${L.size}</dt><dd>${f[0]}</dd></div><div><dt>${L.cap}</dt><dd>${L.capV}</dd></div><div><dt>${L.bed}</dt><dd>${D.bed}</dd></div><div><dt>${L.view}</dt><dd>${f[2]}</dd></div></dl></div></div>`}).join('')}</div>${navHTML(true)}`;
+  p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>{const L=SDL[lang]||SDL.en,d=SDET[s.id],D=d[lang]||d.en,f=s.f[lang]||s.f.en;return `<div class="optw"><button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button><button type="button" class="opi" data-i="${s.id}" aria-expanded="false" aria-controls="oi-${s.id}" aria-label="${XL[lang].info}: ${s[lang][0]}">${XL[lang].info}</button><div class="opd" id="oi-${s.id}" hidden><div class="oph">${d.imgs.map(m=>`<img src="img/${m}-800.webp" alt="" loading="lazy">`).join('')}</div><p>${D.long}</p><dl class="opf"><div><dt>${L.size}</dt><dd>${f[0]}</dd></div><div><dt>${L.cap}</dt><dd>${L.capV}</dd></div><div><dt>${L.bed}</dt><dd>${D.bed}</dd></div><div><dt>${L.view}</dt><dd>${f[2]}</dd></div></dl></div></div>`}).join('')}</div><p class="err" id="err" role="alert" hidden></p>${navHTML(true)}`;
   p.querySelectorAll('[data-i]').forEach(o=>o.addEventListener('click',()=>{const op=o.getAttribute('aria-expanded')==='true';o.setAttribute('aria-expanded',!op);$('oi-'+o.dataset.i).hidden=op;o.textContent=op?XL[lang].info:XL[lang].less}));
-  p.querySelectorAll('[data-s]').forEach(o=>o.addEventListener('click',()=>{st.suite=o.dataset.s;p.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===o));summary()}));
+  p.querySelectorAll('[data-s]').forEach(o=>o.addEventListener('click',()=>{st.suite=o.dataset.s;p.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===o));$('err').hidden=true;summary()}));
  }else if(st.step===2){
   p.innerHTML=`<h3 id="bkTitle">${t.chooseX}</h3><div class="opts">${XPS.map(x=>`<button type="button" class="opt xo" data-x="${x.id}" aria-pressed="${st.xps.has(x.id)}"><img src="img/${x.img}.webp" alt="" loading="lazy"><span><b>${x[lang]}</b><small class="xd">${x.d[lang]}</small><small class="xf">${x.f[lang].slice(0,2).join(" · ")}</small></span><span class="pr">+ ${eur(x.price)}</span><span class="tick" aria-hidden="true"></span></button>`).join('')}</div>${navHTML(true)}`;
   p.querySelectorAll('[data-x]').forEach(o=>o.addEventListener('click',()=>{const id=o.dataset.x;st.xps.has(id)?st.xps.delete(id):st.xps.add(id);o.setAttribute('aria-pressed',st.xps.has(id));summary();renderXA()}));
@@ -733,6 +733,7 @@ function navHTML(back,label){const t=T[lang];return `<div class="nav">${back?`<b
 function next(){
  const t=T[lang];
  if(st.step===0&&!(nights()>0)){const e=$('err');e.textContent=t.errDates;e.hidden=false;return}
+ if(st.step===1&&!st.suite){const e=$('err');e.textContent=({es:'Elige una suite para continuar.',ca:'Tria una suite per continuar.'})[lang]||'Please choose a suite to continue.';e.hidden=false;e.scrollIntoView({block:'center'});return}
  if(st.step===3){const em=$('fE'),e=$('err'),v=(em.value||'').trim().toLowerCase();if(!st.name.trim()){e.textContent=t.errName;e.hidden=false;$('fN')&&$('fN').focus();return}if(!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(v)||/\.\./.test(v)){e.textContent=t.errMail;e.hidden=false;em.focus();return}const dm=v.split('@')[1],fix={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmail.co':'gmail.com','gmail.es':'gmail.com','gamil.com':'gmail.com','hotmial.com':'hotmail.com','hotmail.co':'hotmail.com','hotmai.com':'hotmail.com','yahoo.co':'yahoo.com','outlok.com':'outlook.com','icloud.co':'icloud.com','iclod.com':'icloud.com'}[dm];if(fix&&!em.dataset.ok){em.dataset.ok='1';e.textContent=t.didYou(v.split('@')[0]+'@'+fix);e.hidden=false;em.value=v.split('@')[0]+'@'+fix;st.email=em.value;em.focus();return}st.email=v}
  st.step++;render();
 }

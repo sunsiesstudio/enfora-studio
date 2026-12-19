@@ -12,7 +12,7 @@ constructor(p){super(p);const t=new Date();t.setHours(0,0,0,0);this.today=t;cons
  try{s=JSON.parse(localStorage.getItem('undone-booking')||'{}')||{}}catch(e){}
  const ok=s.i&&s.o&&this.par(s.i)>=t&&this.par(s.o)>this.par(s.i);
  const i=ok?s.i:this.iso(a),o=ok?s.o:this.iso(b),d=this.par(i);
- this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||'Ribbon'),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:''};
+ this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||''),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:''};
  this.calRef=e=>{this.cal=e};this.dlgRef=e=>{this.dlg=e}}
 add(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}
 iso(d){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
@@ -31,12 +31,12 @@ fits(r){const s=this.state;return s.g+s.k<=r[2]&&(!s.dog||r[0]==='Button')}
 save(){const s=this.state,j=JSON.stringify({i:s.i,o:s.o,g:s.g,k:s.k,dog:s.dog});if(!s.o||j===this.last)return;if(this.last)try{localStorage.setItem('undone-booking',j)}catch(e){}this.last=j}
 top(){setTimeout(()=>{if(!this.dlg||!this.dlg.open)return;const h=this.dlg.querySelector('h2');if(h)h.focus({preventScroll:true});this.dlg.scrollTop=0},40)}
 open(step,room){this.setState(s=>({step,err:'',...(room?{room}:{})}),()=>{if(step===1)this.settle();if(this.dlg&&!this.dlg.open){this.dlg.showModal();this.top()}})}
-settle(){const r=this.rooms(),c=r.find(x=>x[0]===this.state.room);if(this.fits(c))return true;const f=r.find(x=>this.fits(x));if(f){this.setState({room:f[0]});return true}return false}
+settle(){const c=this.rooms().find(x=>x[0]===this.state.room);if(c&&!this.fits(c))this.setState({room:''})}
 none(){const s=this.state;return !this.rooms().some(r=>this.fits(r))?(s.dog?'Dogs stay in the Button rooms, which sleep two.':'Our biggest room sleeps four.'):''}
 pick(v){this.setState(s=>!s.i||s.o||v<=s.i?{i:v,o:'',err:''}:{o:v,err:''})}
 next(){const s=this.state;
  if(s.step===0){if(!(this.nights()>0))return this.setState({err:'Choose a departure after your arrival.'});const n=this.none();if(n)return this.setState({err:n});this.settle()}
- if(s.step===1){const n=this.none();if(n)return this.setState({err:n})}
+ if(s.step===1){const n=this.none();if(n)return this.setState({err:n});if(!s.room)return this.setState({err:'Please choose a room.'})}
  if(s.step===3){const v=s.email.trim().toLowerCase();if(!s.name.trim())return this.setState({err:'Please add your name.'});
   if(!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(v)||v.includes('..'))return this.setState({err:'Check your email: it needs to look like name@domain.com.'});
   const q=v.split('@'),f={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmail.co':'gmail.com','gmail.es':'gmail.com','gamil.com':'gmail.com','hotmial.com':'hotmail.com','hotmail.co':'hotmail.com','hotmai.com':'hotmail.com','yahoo.co':'yahoo.com','outlok.com':'outlook.com','icloud.co':'icloud.com'}[q[1]];
@@ -53,20 +53,20 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  const R=this.rooms(),cur=R.find(r=>r[0]===s.room),X=this.extras(),xs=X.filter(x=>s.xs[x[0]]),dog=s.dog*15*n;
  const nt=n===1?'1 night':n+' nights',set=k=>e=>this.setState({[k]:e.target.value,err:''});
  const ppl=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'');
- const lines=[{a:this.fmt(s.i)+' to '+(s.o?this.fmt(s.o):'...'),b:n?nt:''},{a:s.room,b:this.gbp(cur[1]*n)},...xs.map(x=>({a:x[1],b:this.gbp(x[2])})),...(s.dog?[{a:s.dog===1?'1 dog':s.dog+' dogs',b:this.gbp(dog)}]:[]),{a:ppl,b:''}];
+ const lines=[{a:this.fmt(s.i)+' to '+(s.o?this.fmt(s.o):'...'),b:n?nt:''},...(cur?[{a:s.room,b:this.gbp(cur[1]*n)}]:[]),...xs.map(x=>({a:x[1],b:this.gbp(x[2])})),...(s.dog?[{a:s.dog===1?'1 dog':s.dog+' dogs',b:this.gbp(dog)}]:[]),{a:ppl,b:''}];
  const showCal=()=>{const d=this.par(s.i);this.setState({y:d.getFullYear(),m:d.getMonth()});if(this.cal&&!this.cal.open){this.cal.showModal();const h=this.cal.querySelector('.ct');if(h)h.focus({preventScroll:true})}};
  const who=s.name.trim()||'Katie',two=s.name2.trim(),lab=['Dates','Room','Extras','Your details'];
  return {calRef:this.calRef,dlgRef:this.dlgRef,months:[mon(0),mon(1)],prevM:mv(-1),nextM:mv(1),noPrev:s.y===this.today.getFullYear()&&s.m===this.today.getMonth(),
  inTxt:this.fmt(s.i),outTxt:this.fmt(s.o),openIn:showCal,openOut:showCal,calLab:s.i&&!s.o?'Now choose when you leave':'Choose when you arrive',range:n?this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt:'From '+this.fmt(s.i),
  closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
- gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'Ribbon')),bookStart:()=>this.open(0),
+ gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'')),bookStart:()=>this.open(0),
  s0:s.step===0,s1:s.step===1,s2:s.step===2,s3:s.step===3,s4:s.step===4,b1:s.step>0?'on':'',b2:s.step>1?'on':'',b3:s.step>2?'on':'',stepLab:s.step<4?(s.step+1)+' / 4  '+lab[s.step]:'Your stay is booked',
  g:s.g,k:s.k,gDn:()=>this.setState({g:s.g-1,err:''}),gUp:()=>this.setState({g:s.g+1,err:''}),kDn:()=>this.setState({k:s.k-1,err:''}),kUp:()=>this.setState({k:s.k+1,err:''}),gMin:s.g<=1,gMax:s.g+s.k>=4,kMin:s.k<=0,kMax:s.g+s.k>=4,
  dn:s.dog,dDn:()=>this.setState({dog:s.dog-1,err:''}),dUp:()=>this.setState({dog:s.dog+1,err:''}),dMin:s.dog<=0,dMax:s.dog>=2,
  rooms:R.map(r=>{const ok=this.fits(r);return {n:r[0],p:this.gbp(r[1]),t:ok?r[3]:s.dog&&r[0]!=='Button'?'Dogs stay in the Button rooms':'Sleeps '+r[2],img:r[4],off:!ok,on:r[0]===s.room,cls:'opw'+(r[0]===s.room?' on':''),pick:()=>this.setState({room:r[0],err:''}),open:s.info===r[0],il:s.info===r[0]?'Close':'About this room',ila:(s.info===r[0]?'Close: ':'About this room: ')+r[0],info:()=>this.setState({info:s.info===r[0]?'':r[0]}),...this.about(r[0])}}),
  extras:X.map(x=>({n:x[1],p:'+ '+this.gbp(x[2]),t:x[3],img:x[4],on:!!s.xs[x[0]],cls:'op'+(s.xs[x[0]]?' on':''),pick:()=>this.setState(q=>({xs:{...q.xs,[x[0]]:!q.xs[x[0]]}}))})),
  name:s.name,name2:s.name2,email:s.email,req:s.req,setName:set('name'),setName2:set('name2'),setEmail:set('email'),setReq:set('req'),err:s.err,
- back:()=>{this.setState({step:s.step-1,err:''});this.top()},next:()=>this.next(),lines,total:this.gbp(cur[1]*n+xs.reduce((a,x)=>a+x[2],0)+dog),guest:two?who+' and '+two:who,okText:s.room+', '+this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt+'. Breakfast is in the restaurant from 8, and the lake is at the end of the garden.'}}
+ back:()=>{this.setState({step:s.step-1,err:''});this.top()},next:()=>this.next(),lines,total:cur?this.gbp(cur[1]*n+xs.reduce((a,x)=>a+x[2],0)+dog):'',hasRoom:!!cur,guest:two?who+' and '+two:who,okText:s.room+', '+this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt+'. Breakfast is in the restaurant from 8, and the lake is at the end of the garden.'}}
 }
 const HOLE = /\{\{\s*([\w.]+)\s*\}\}/g, ONE = /^\s*\{\{\s*([\w.]+)\s*\}\}\s*$/;
 const get = (s, p) => p.split('.').reduce((o, k) => o == null ? o : o[k], s);
