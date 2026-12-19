@@ -28,7 +28,7 @@ window.Stay = (function () {
     fmt: function (v, o) { return (typeof v === 'string' ? par(v) : v).toLocaleDateString('en-GB', o || { day: 'numeric', month: 'long' }); },
     who: function () { return s.name2 ? s.name + ' and ' + s.name2 : s.name; },
     ref: function () { return 'UND-' + s.i.slice(2).replace(/-/g, ''); },
-    total: function () { var n = this.nights(); return ROOMS[s.room].p * n + (s.dog ? 15 * n : 0) + Object.keys(X).reduce(function (a, k) { return a + (s.xs[k] ? X[k].p : 0); }, 0); },
+    total: function () { var n = this.nights(); return ROOMS[s.room].p * n + (Number(s.dog) || 0) * 15 * n + Object.keys(X).reduce(function (a, k) { return a + (s.xs[k] ? X[k].p : 0); }, 0); },
     esc: function (t) { return String(t).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
   };
 })();

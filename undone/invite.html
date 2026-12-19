@@ -33,7 +33,7 @@
 var S=Stay,s=S.s,$=function(i){return document.getElementById(i)},r=S.ROOMS[s.room],n=S.nights(),L={weekday:'long',day:'numeric',month:'long'};
 document.querySelectorAll('[data-who]').forEach(function(e){e.textContent=S.who()});
 $('d1').textContent=S.fmt(s.i);$('dA').textContent=S.fmt(s.i,L)+', from 3 pm';
-$('dG').textContent=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'')+(s.dog?', one dog':'');
+$('dG').textContent=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'')+(s.dog?', '+(Number(s.dog)===1?'1 dog':Number(s.dog)+' dogs'):'');
 $('cd').textContent=Math.round((S.par(s.i)-S.today)/864e5);
 $('rI').src=r.img;$('rN').textContent=s.room;$('rT').textContent=r.t;$('rF').innerHTML=r.f.map(function(x){return '<div class="rw2"><span>'+x+'</span></div>'}).join('');
 var MID=['Breakfast from 8 to 11. The boats are by the jetty if you want to row.','A flat path goes round the lake in about two hours. There is a pub halfway.','Nothing planned. Swim, read, or ask us for a flask of coffee.'];

@@ -154,7 +154,7 @@ header .right{justify-content:flex-end;align-items:center}
 <form class="bar" id="bar" aria-label="Check availability">
  <label><span data-k="lIn">Arrival</span><input type="date" id="qIn" required></label>
  <label><span data-k="lOut">Departure</span><input type="date" id="qOut" required></label>
- <label><span data-k="lGuests">Guests</span><select id="qG"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+ <label><span data-k="lGuests">Guests</span><select id="qG"><option value="1">1</option><option value="2" selected>2</option></select></label>
  <button class="go" type="submit" data-k="check">Check availability</button>
 </form>
 
@@ -352,6 +352,10 @@ aside .note{font-size:12.5px;color:var(--mute);margin-top:auto}
 .ok .mail small{display:block;color:var(--mute);font-size:12px;margin-bottom:6px}
 .err{color:#9c2f1c;font-size:14px;margin:0}
 @media(max-width:760px){.bk{grid-template-columns:1fr;min-height:100dvh}.bk aside{order:2}.opt{grid-template-columns:80px minmax(0,1fr)}.opt img{width:80px;height:64px}.opt .pr{grid-column:2;padding:0}.fields{grid-template-columns:1fr}}
+.cts{margin-top:24px}.ct{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent);font:400 17px var(--sans)}.ct small{display:block;margin-top:2px;font-size:13.5px;color:var(--mute)}
+.cn{display:flex;align-items:center;gap:8px;flex:none}.cn button{width:44px;height:44px;padding:0;border:1px solid var(--terra);border-radius:50%;background:none;color:var(--terra);font:400 20px/1 var(--sans);cursor:pointer}.cn button:disabled{opacity:.3;cursor:default}.cn output{min-width:28px;text-align:center;font-size:17px}
+#bkTitle{outline:none}.optw .opt{width:100%}.opi{display:block;min-height:44px;padding:0 4px;margin-left:126px;border:0;background:none;color:var(--terra);font:500 14px var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.opd{padding:8px 0 20px}.opd[hidden]{display:none}.opd p{margin:16px 0;font-size:15.5px;line-height:1.6}.oph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.oph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}.opf{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin:0}.opf dt{font-size:13px;color:var(--mute)}.opf dd{margin:2px 0 0;font-size:15px}
+@media(max-width:760px){.oph{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.oph::-webkit-scrollbar{display:none}.oph img{flex:0 0 72%;scroll-snap-align:start}.opi{margin-left:0}}
 </style>
 <dialog id="sdlg" class="sdlg" aria-label="Suite" tabindex="-1"></dialog>
 <dialog id="dlg" aria-labelledby="bkTitle">
@@ -587,7 +591,7 @@ const XPS=[
 ];
 const EN={};const els=[...document.querySelectorAll('[data-k]')];els.forEach(e=>{EN[e.dataset.k]??=e.innerHTML});
 let lang='en';
-const st={step:0,in:'',out:'',g:2,k:0,p:false,suite:'arch',xps:new Set(['spa']),name:'',name2:'',email:''};
+const st={step:0,in:'',out:'',g:2,k:0,p:0,suite:'arch',xps:new Set(['spa']),name:'',name2:'',email:''};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -632,7 +636,7 @@ function setLang(l){
 document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',()=>setLang(x.dataset.lang)));
 
 const dlg=$('dlg');if(location.hash==='#book')setTimeout(()=>openBook(0),400);dlg.addEventListener('close',()=>renderXA());
-function openBook(step=0){st.step=step;render();if(!dlg.open)dlg.showModal()}
+function openBook(step=0){st.step=step;render();if(!dlg.open)dlg.showModal();const h=$('bkTitle');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
 const SDET={
  arch:{imgs:['suite-arches','suite-nook','flowers'],
   es:{long:'En la planta baja de la casa antigua, bajo tres arcos de piedra. Cortinas de lino, suelo de barro cocido y una butaca junto a la ventana para leer por la tarde. Es la suite más fresca en verano.',bed:'Cama de 180 cm',extra:['Butaca de lectura junto a la ventana','Acceso directo al jardín']},
@@ -682,15 +686,19 @@ document.addEventListener('click',e=>{
  const sb=e.target.closest('[data-suite]');if(sb&&!dlg.open){st.suite=sb.dataset.suite;openBook(st.dt?1:0)}
 });
 $('qIn').value=st.in;$('qOut').value=st.out;
-{const qp=new URLSearchParams(location.search),ci=qp.get('checkin'),co=qp.get('checkout'),re=/^\d{4}-\d{2}-\d{2}$/;if(ci&&co&&re.test(ci)&&re.test(co)&&parse(ci)>=today){st.dt=true;st.in=ci;st.out=co;st.g=Math.min(3,Math.max(1,+qp.get('adults')||2));$('qIn').value=st.in;$('qOut').value=st.out;$('qG').value=st.g;setTimeout(()=>openBook(nights()>0?1:0),400)}}
+{const qp=new URLSearchParams(location.search),ci=qp.get('checkin'),co=qp.get('checkout'),re=/^\d{4}-\d{2}-\d{2}$/;if(ci&&co&&re.test(ci)&&re.test(co)&&parse(ci)>=today){st.dt=true;st.in=ci;st.out=co;st.g=Math.min(2,Math.max(1,+qp.get('adults')||2));$('qIn').value=st.in;$('qOut').value=st.out;$('qG').value=st.g;setTimeout(()=>openBook(nights()>0?1:0),400)}}
 $('bar').addEventListener('submit',e=>{e.preventDefault();st.dt=true;st.in=$('qIn').value||st.in;st.out=$('qOut').value||st.out;st.g=+$('qG').value;openBook(nights()>0?1:0)});
 $('close').addEventListener('click',()=>dlg.close());
 
+const CT=[
+ {k:'g',lo:1,hi:2,en:['Adults','13 and over'],es:['Adultos','A partir de 13 años'],ca:['Adults','A partir de 13 anys']},
+ {k:'k',lo:0,hi:1,en:['Children','Up to 12'],es:['Niños','Hasta 12 años'],ca:['Nens','Fins a 12 anys']},
+ {k:'p',lo:0,hi:2,en:['Dogs','Small and medium. €20 a night each'],es:['Perros','Pequeños y medianos. 20 € por noche cada uno'],ca:['Gossos','Petits i mitjans. 20 € per nit cadascun']}];
 function summary(){
  const t=T[lang],s=suite(),n=Math.max(nights(),0);const xs=XPS.filter(x=>st.xps.has(x.id));
- const pet=st.p?20*n:0,total=s.price*n+xs.reduce((a,x)=>a+x.price,0)+pet;
+ const pet=st.p*20*n,total=s.price*n+xs.reduce((a,x)=>a+x.price,0)+pet;
  const kd=st.k?' · '+st.k+' '+(({es:['niño','niños'],ca:['nen','nens']})[lang]||['child','children'])[st.k==1?0:1]:'';
- $('sum').innerHTML=`<div><span>${fmt(st.in)} → ${fmt(st.out)}</span><span>${t.nights(n)}</span></div><div><span>${s[lang][0]}</span><span>${eur(s.price*n)}</span></div>${xs.map(x=>`<div><span>${x[lang]}</span><span>${eur(x.price)}</span></div>`).join('')}${st.p?`<div><span>${({es:'Perro',ca:'Gos'})[lang]||'Dog'}</span><span>${eur(pet)}</span></div>`:''}<div><span>${t.guests(st.g)}${kd}</span><span></span></div><div class="tot"><span>${t.total}</span><span>${eur(total)}</span></div>`;
+ $('sum').innerHTML=`<div><span>${fmt(st.in)} → ${fmt(st.out)}</span><span>${t.nights(n)}</span></div><div><span>${s[lang][0]}</span><span>${eur(s.price*n)}</span></div>${xs.map(x=>`<div><span>${x[lang]}</span><span>${eur(x.price)}</span></div>`).join('')}${st.p?`<div><span>${st.p+' '+(({es:['perro','perros'],ca:['gos','gossos']})[lang]||['dog','dogs'])[st.p===1?0:1]}</span><span>${eur(pet)}</span></div>`:''}<div><span>${t.guests(st.g)}${kd}</span><span></span></div><div class="tot"><span>${t.total}</span><span>${eur(total)}</span></div>`;
 }
 function render(){
  const t=T[lang];const p=$('pane');
@@ -698,10 +706,13 @@ function render(){
  $('stepLbl').textContent=st.step<4?`${st.step+1} / 4 · ${t.steps[st.step]}`:t.okK;
  $('bar2').hidden=st.step>3;
  if(st.step===0){
-  p.innerHTML=`<h3 id="bkTitle">${t.when}</h3><div class="fields"><label>${({es:'Llegada',ca:'Arribada'})[lang]||'Arrival'}<input type="date" id="fIn" value="${st.in}" min="${iso(today)}"></label><label>${({es:'Salida',ca:'Sortida'})[lang]||'Departure'}<input type="date" id="fOut" value="${st.out}"></label><label>${({es:'Adultos',ca:'Adults'})[lang]||'Adults'}<select id="fG">${[1,2,3].map(g=>`<option ${g==st.g?'selected':''}>${g}</option>`).join('')}</select></label><label>${({es:'Niños (0-12)',ca:'Nens (0-12)'})[lang]||'Children (0-12)'}<select id="fK">${[0,1].map(g=>`<option ${g==st.k?'selected':''}>${g}</option>`).join('')}</select></label><label class="full pet"><input type="checkbox" id="fP" ${st.p?'checked':''}><span>${({es:'Viajo con mi perro',ca:'Viatjo amb el meu gos'})[lang]||'Travelling with my dog'}<small>${({es:'Perros pequeños y medianos · 20 € por noche',ca:'Gossos petits i mitjans · 20 € per nit'})[lang]||'Small and medium dogs · €20 per night'}</small></span></label></div><p class="err" id="err" hidden></p>${navHTML(false)}`;
-  ['fIn','fOut','fG','fK','fP'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='fIn'||id==='fOut')st.dt=true;st.in=$('fIn').value;st.out=$('fOut').value;st.g=+$('fG').value;st.k=+$('fK').value;st.p=$('fP').checked;summary()}));
+  p.innerHTML=`<h3 id="bkTitle">${t.when}</h3><div class="fields"><label>${({es:'Llegada',ca:'Arribada'})[lang]||'Arrival'}<input type="date" id="fIn" value="${st.in}" min="${iso(today)}"></label><label>${({es:'Salida',ca:'Sortida'})[lang]||'Departure'}<input type="date" id="fOut" value="${st.out}"></label></div><div class="cts">${CT.map(c=>`<div class="ct"><span>${(c[lang]||c.en)[0]}<small>${(c[lang]||c.en)[1]}</small></span><span class="cn"><button type="button" data-c="${c.k}" data-n="-1" aria-label="${(c[lang]||c.en)[0]}: ${({es:'quitar',ca:'treure'})[lang]||'fewer'}">−</button><output id="c-${c.k}" aria-live="polite"></output><button type="button" data-c="${c.k}" data-n="1" aria-label="${(c[lang]||c.en)[0]}: ${({es:'añadir',ca:'afegir'})[lang]||'more'}">+</button></span></div>`).join('')}</div><p class="err" id="err" hidden></p>${navHTML(false)}`;
+  ['fIn','fOut'].forEach(id=>$(id).addEventListener('change',()=>{st.dt=true;st.in=$('fIn').value;st.out=$('fOut').value;summary()}));
+  const cu=()=>CT.forEach(c=>{const v=Number(st[c.k])||0;$('c-'+c.k).textContent=v;p.querySelectorAll(`[data-c="${c.k}"]`).forEach(b=>{b.disabled=+b.dataset.n<0?v<=c.lo:v>=c.hi})});
+  p.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.c]=(Number(st[b.dataset.c])||0)+ +b.dataset.n;cu();summary()}));cu();
  }else if(st.step===1){
-  p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>`<button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button>`).join('')}</div>${navHTML(true)}`;
+  p.innerHTML=`<h3 id="bkTitle">${t.choose}</h3><div class="opts">${SUITES.map(s=>{const L=SDL[lang]||SDL.en,d=SDET[s.id],D=d[lang]||d.en,f=s.f[lang]||s.f.en;return `<div class="optw"><button type="button" class="opt" data-s="${s.id}" aria-pressed="${s.id===st.suite}"><img src="img/${s.img}.webp" alt=""><span><b>${s[lang][0]}</b><small>${s[lang][1]}</small></span><span class="pr">${eur(s.price)} ${t.per}</span></button><button type="button" class="opi" data-i="${s.id}" aria-expanded="false" aria-controls="oi-${s.id}" aria-label="${XL[lang].info}: ${s[lang][0]}">${XL[lang].info}</button><div class="opd" id="oi-${s.id}" hidden><div class="oph">${d.imgs.map(m=>`<img src="img/${m}-800.webp" alt="" loading="lazy">`).join('')}</div><p>${D.long}</p><dl class="opf"><div><dt>${L.size}</dt><dd>${f[0]}</dd></div><div><dt>${L.cap}</dt><dd>${L.capV}</dd></div><div><dt>${L.bed}</dt><dd>${D.bed}</dd></div><div><dt>${L.view}</dt><dd>${f[2]}</dd></div></dl></div></div>`}).join('')}</div>${navHTML(true)}`;
+  p.querySelectorAll('[data-i]').forEach(o=>o.addEventListener('click',()=>{const op=o.getAttribute('aria-expanded')==='true';o.setAttribute('aria-expanded',!op);$('oi-'+o.dataset.i).hidden=op;o.textContent=op?XL[lang].info:XL[lang].less}));
   p.querySelectorAll('[data-s]').forEach(o=>o.addEventListener('click',()=>{st.suite=o.dataset.s;p.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===o));summary()}));
  }else if(st.step===2){
   p.innerHTML=`<h3 id="bkTitle">${t.chooseX}</h3><div class="opts">${XPS.map(x=>`<button type="button" class="opt xo" data-x="${x.id}" aria-pressed="${st.xps.has(x.id)}"><img src="img/${x.img}.webp" alt="" loading="lazy"><span><b>${x[lang]}</b><small class="xd">${x.d[lang]}</small><small class="xf">${x.f[lang].slice(0,2).join(" · ")}</small></span><span class="pr">+ ${eur(x.price)}</span><span class="tick" aria-hidden="true"></span></button>`).join('')}</div>${navHTML(true)}`;
