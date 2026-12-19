@@ -46,15 +46,13 @@ def apply(html, d):
 
 # Mockups with on-screen text that have Spanish and Catalan versions: img/<name>-<lang>[-<width>].webp
 # (screens regenerated from the Sol de Mar demo in each language)
-LOCALIZED_IMAGES = ("svc-web", "mk-book0", "mk-book1", "mk-book2", "mk-book-d", "mk-m-xp", "mk-arr-m",
-                    "mk-inv0", "mk-inv1", "mk-inv2", "mk-inv6", "mk-mail0", "mk-mail1", "mk-mail2",
-                    "mk-room-w", "mk-portal-w", "svc-invite", "svc-invite-t", "blog-geo-1", "mk-keysleeve", "svc-phone-x")
-
 def localize_images(html, lang):
+    """Use img/<name>-<lang>[-<width>] wherever that file exists."""
     import re
-    names = "|".join(re.escape(n) for n in LOCALIZED_IMAGES)
-    return re.sub(r"img/(" + names + r")((?:-\d+)?\.(?:webp|jpg))",
-                  lambda m: f"img/{m.group(1)}-{lang}{m.group(2)}", html)
+    def f(m):
+        n = f"{m.group(1)}-{lang}{m.group(2)}"
+        return "img/" + n if os.path.exists(os.path.join(ROOT, "img", n)) else m.group(0)
+    return re.sub(r"img/([\w-]+?)((?:-(?:560|800|900))?\.(?:webp|jpg))", f, html)
 
 def run():
     dicts = dictionaries()

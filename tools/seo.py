@@ -408,6 +408,10 @@ def translate_alts(rel, html):
     if lang == "en":
         return html
     i = 0 if lang == "es" else 1
+    def im(m):
+        n = f"{m.group(1)}-{lang}{m.group(2)}"
+        return "img/" + n if os.path.exists(os.path.join(ROOT, "img", n)) else m.group(0)
+    html = re.sub(r"img/([\w-]+?)((?:-(?:560|800|900))?\.(?:webp|jpg))", im, html)
     def tr(m):
         t = ALT_TR.get(m.group(2))
         return f'{m.group(1)}="{t[i]}"' if t else m.group(0)

@@ -57,3 +57,7 @@ a{color:#5A1230}@media (hover:hover){a:hover{opacity:.75}}
 
 input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #15141B;outline-offset:3px}
 .paper{background-image:url(img/paper.webp);background-size:620px 620px}
+
+/* idiomas */
+.concept{position:relative;padding-right:120px!important;padding-left:120px!important}.concept .lg{position:absolute;right:10px;top:0;display:flex}.concept .lg button{border:0;background:none;color:inherit;font:500 12px/33px 'Instrument Sans',Arial,sans-serif;padding:0 7px;opacity:.65;cursor:pointer;height:33px}.concept .lg button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.concept{text-align:left!important;padding-left:14px!important;padding-right:104px!important;text-overflow:clip}:lang(es) .menu,:lang(ca) .menu,:lang(es) .hd nav,:lang(ca) .hd nav{gap:0 12px!important;justify-content:space-between;width:100%}:lang(es) .menu a,:lang(ca) .menu a,:lang(es) .hd nav a,:lang(ca) .hd nav a{font-size:13.5px!important;letter-spacing:-.01em}}

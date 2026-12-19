@@ -4,6 +4,21 @@
  * Choice is kept for 6 months in localStorage under "enfora-consent".
  * Reopen the banner from any link with data-consent-open, or window.EnforaConsent.open().
  */
+/* On refresh, every page starts again from the top. Going back still returns to where you were. */
+(function () {
+  try {
+    var n = performance.getEntriesByType("navigation")[0];
+    if (!n || n.type !== "reload") return;
+    var h = history, root = document.documentElement, done = false, top = function () { if (done) return; var b = root.style.scrollBehavior; root.style.scrollBehavior = "auto"; window.scrollTo(0, 0); root.style.scrollBehavior = b; };
+    h.scrollRestoration = "manual";
+    if (location.hash) h.replaceState(h.state, "", location.pathname + location.search);
+    top();
+    ["wheel", "touchstart", "keydown"].forEach(function (e) { window.addEventListener(e, function () { done = true; }, { passive: true, once: true }); });
+    window.addEventListener("load", function () { top(); setTimeout(top, 60); });
+    window.addEventListener("pagehide", function () { h.scrollRestoration = "auto"; });
+  } catch (e) {}
+})();
+
 (function () {
   var GTM_ID = "GTM-K49VFR63";
   var KEY = "enfora-consent", DAYS = 182;
