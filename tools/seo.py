@@ -69,6 +69,11 @@ def fictional():
             "description": "Fictional boutique hotel brand on the Costa Brava. A conceptual project created by Enfora Studio; not a real hotel or client.",
             "creator": {"@id": ORG}, "genre": "Conceptual brand and digital experience project"}
 
+def fictional_undone():
+    return {"@type": "CreativeWork", "@id": SITE_URL + "#undone", "name": "Undone",
+            "description": "Fictional small hotel on the Norfolk Broads. A conceptual project created by Enfora Studio; not a real hotel or client.",
+            "creator": {"@id": ORG}, "genre": "Conceptual brand and digital experience project"}
+
 LD_RE = re.compile(r'<script type="application/ld\+json"[^>]*>(.*?)</script>\n?', re.S)
 
 def old_nodes(html):
@@ -172,6 +177,10 @@ def page_nodes(rel, html):
             post["about"] = {"@id": SITE_URL + "#sol-de-mar"}
             post["genre"] = "Case study (conceptual project)"
             nodes.append(fictional())
+        if "case-undone" in rel:
+            post["about"] = {"@id": SITE_URL + "#undone"}
+            post["genre"] = "Case study (conceptual project)"
+            nodes.append(fictional_undone())
         return nodes
     return base + [page]
 

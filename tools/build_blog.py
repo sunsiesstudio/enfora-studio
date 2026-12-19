@@ -60,7 +60,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.top img{height:34px;width:auto}
 .top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
-.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0;white-space:nowrap}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
 .jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
 .jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 32px}

@@ -36,6 +36,8 @@ next(){const s=this.state;
   if(!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(v)||v.includes('..'))return this.setState({err:'Check your email: it needs to look like name@domain.com.'});
   const q=v.split('@'),f={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmail.co':'gmail.com','gmail.es':'gmail.com','gamil.com':'gmail.com','hotmial.com':'hotmail.com','hotmail.co':'hotmail.com','hotmai.com':'hotmail.com','yahoo.co':'yahoo.com','outlok.com':'outlook.com','icloud.co':'icloud.com'}[q[1]];
   if(f&&s.tip!==v)return this.setState({tip:v,email:q[0]+'@'+f,err:'Did you mean '+q[0]+'@'+f+'?'})}
+
+ if(s.step===3)try{localStorage.setItem('undone-stay',JSON.stringify({i:s.i,o:s.o,g:s.g,k:s.k,dog:s.dog,room:s.room,xs:s.xs,name:s.name.trim(),name2:s.name2.trim()}))}catch(e){}
  this.setState({step:s.step+1,err:''});this.top()}
 renderVals(){this.save();const s=this.state,n=this.nights();
  const mon=o=>{const f=new Date(s.y,s.m+o,1),y=f.getFullYear(),m=f.getMonth(),l=(f.getDay()+6)%7,c=new Date(y,m+1,0).getDate(),days=[];

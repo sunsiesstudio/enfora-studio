@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undone, my stay · Concept by Enfora Studio</title>
+<meta name="description" content="Undone guest portal: change dates, add extras and check in online. Interactive demo of a fictional small hotel. Conceptual project by Enfora Studio, not a real hotel.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -100 360 360'%3E%3Crect x='-30' y='-100' width='360' height='360' rx='60' fill='%23B9CFDD'/%3E%3Cpath d='M0 16Q0 -1 16 4L118 44Q150 36 182 44L284 4Q300 -1 300 16V144Q300 161 284 156L182 116Q150 124 118 116L16 156Q0 161 0 144Z' fill='%235A1230'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fonts/newsreader.woff2" crossorigin>
+<link rel="stylesheet" href="undone.css"><link rel="stylesheet" href="pieces.css"><script id="consent" src="../js/consent.js" data-base="../" data-lang-key="enfora-lang" defer></script>
+</head>
+<body class="pz ">
+<div class="concept"><span>Concept by <a class="en" href="../index.html">Enfora Studio</a> · Simulated guest portal, nothing is sent</span></div>
+<header class="hd"><a class="sf" href="index.html">Undone</a><nav aria-label="Main"><a href="index.html">Hotel</a><a href="invite.html">Invitation</a><a href="my-stay.html" aria-current="page">My stay</a><a href="in-room.html">In the room</a></nav></header><div class="po"><section class="top bl paper"><h1>Hello, <span data-who>Anna and Tom</span></h1><div class="cp"><div id="ref"></div><div id="sta" role="status" style="margin-top: 6px">Booked</div></div></section>
+<nav class="tabs" aria-label="Sections"><a href="#booking">Your booking</a><a href="#extras">Extras</a><a href="#during">During your stay</a><a href="#checkin">Check-in</a></nav>
+<div class="pg"><main>
+<section class="card pa paper" id="booking"><h2>Your booking</h2><p>Change your dates or the number of guests.</p><form id="fB" novalidate><div class="fl"><label>Arriving<input type="date" id="bI" required></label><label>Leaving<input type="date" id="bO" required></label><label>Guests<select id="bG"></select></label></div><button class="b" type="submit">Change booking</button><p class="msg" id="mB" role="status" hidden></p></form></section>
+<section class="card" id="extras" style="background-color: #fff"><h2>Extras</h2><div id="xs"></div></section>
+<section class="card bt2 paper" id="during"><h2>During your stay</h2><p>Ask for what you need from here, without calling reception.</p><div class="rq"><span><span class="sf">Extra towels and robes</span><small>Included. At your door within the hour.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: Extra towels and robes">Ask</button></div><div class="rq"><span><span class="sf">Breakfast in your room</span><small>£12 each, between 8 and 11.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: Breakfast in your room">Ask</button></div><div class="rq"><span><span class="sf">A flask for the boat</span><small>Coffee or soup. Included.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: A flask for the boat">Ask</button></div><div class="rq"><span><span class="sf">Room made up later</span><small>Or not today. Just tell us.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: Room made up later">Ask</button></div><div class="rq"><span><span class="sf">Laundry</span><small>From £15. Back the next day, folded.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: Laundry">Ask</button></div><div class="rq"><span><span class="sf">A lift from Norwich station</span><small>£35 for up to four people.</small></span><button type="button" class="b l s" data-rq aria-label="Ask for: A lift from Norwich station">Ask</button></div></section>
+<section class="card bl paper" id="checkin"><h2>Check in online</h2><p>It takes a minute, and your key will be ready at the desk.</p><form id="fC" novalidate><div class="fl"><label>Full name<input id="cN" autocomplete="name"></label><label>Arriving at<select id="cT"><option>3 pm</option><option>4 pm</option><option>5 pm</option><option>6 pm</option><option>7 pm</option><option>Later</option></select></label><label class="w">Anything we should know<textarea id="cR" placeholder="Allergies, a birthday, a late train"></textarea></label></div><button class="b" type="submit">Check in</button><p class="msg" id="mC" role="status" hidden></p></form></section>
+<section class="card pa paper"><h2>Cancel</h2><p id="cP"></p><div id="cB" style="display: flex; flex-wrap: wrap; gap: 12px"></div></section>
+</main><aside class="side bu paper"><img id="sI" src="img/wide.webp" alt="Your room"><div style="padding: 26px 28px 30px"><h2 class="sf" style="font-size: 36px; margin-bottom: 18px">Your stay</h2><div id="sum"></div><a class="b" href="invite.html" style="background: #B9CFDD; color: #5A1230; width: 100%; box-sizing: border-box; margin-top: 22px">Open your invitation</a></div></aside></div></div><footer class="ft cp"><span>The Broads, Norfolk</span><span>Concept by <a class="en" href="../index.html" style="color: inherit">Enfora Studio</a>. Undone is a fictional hotel.</span></footer>
+<script>try{var l=localStorage.getItem('enfora-lang');if(l==='es'||l==='ca')document.querySelectorAll('a.en').forEach(function(a){a.href='../'+l+'/index.html'})}catch(e){}</script>
+<script src="stay.js"></script><script>
+(function(){
+var S=Stay,s=S.s,$=function(i){return document.getElementById(i)},D={weekday:'short',day:'numeric',month:'short'};
+function draw(){var r=S.ROOMS[s.room],n=S.nights();
+ document.querySelectorAll('[data-who]').forEach(function(e){e.textContent=S.who()});$('ref').textContent='Reference '+S.ref();$('sI').src=r.img;
+ var row=function(a,b){return '<div class="rw2"><span>'+a+'</span><span>'+b+'</span></div>'};
+ $('sum').innerHTML=row(S.fmt(s.i,D)+' to '+S.fmt(s.o,D),n+(n===1?' night':' nights'))+row(s.room,S.gbp(r.p*n))+Object.keys(S.X).filter(function(k){return s.xs[k]}).map(function(k){return row(S.X[k].n,S.gbp(S.X[k].p))}).join('')+(s.dog?row('Dog',S.gbp(15*n)):'')+row('Guests',(+s.g+ +(s.k||0)))+'<div class="tt2"><span>Total</span><b>'+S.gbp(S.total())+'</b></div>';
+ $('xs').innerHTML=Object.keys(S.X).map(function(k){var x=S.X[k],on=!!s.xs[k];return '<div class="x"><img src="'+x.img+'" alt="" loading="lazy" style="object-fit:cover"><span><span class="sf">'+x.n+'</span><small>'+x.t+' '+S.gbp(x.p)+'</small></span><button type="button" class="b s '+(on?'on':'l')+'" data-x="'+k+'" aria-pressed="'+on+'" aria-label="'+(on?'Added: ':'Add: ')+x.n+'">'+(on?'Added':'Add')+'</button></div>'}).join('');
+ $('bI').value=s.i;$('bO').value=s.o;$('bI').min=S.iso(S.today);$('bO').min=S.iso(S.add(S.par(s.i),1));
+ $('bG').innerHTML='';for(var i=1;i<=r.max;i++)$('bG').add(new Option(i,i));$('bG').value=Math.min(r.max,+s.g+ +(s.k||0));
+ $('sta').textContent=s.off?'Cancelled':s.inn?'Checked in':'Booked';
+ $('cP').textContent=s.off?'Your booking is cancelled. Nothing will be charged.':'Free until '+S.fmt(S.add(S.par(s.i),-7))+'. After that we charge the first night.';
+ $('cB').innerHTML=s.off?'<button type="button" class="b l" data-c="back">Undo</button>':'<button type="button" class="b l" data-c="ask">Cancel booking</button>'}
+function msg(i,t){$(i).hidden=false;$(i).textContent=t}
+$('xs').addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(!b)return;var k=b.dataset.x;s.xs[k]=!s.xs[k];S.save();draw();$('xs').querySelector('[data-x="'+k+'"]').focus()});
+$('fB').addEventListener('submit',function(e){e.preventDefault();var i=$('bI').value,o=$('bO').value;if(!i||!o||S.par(i)<S.today||S.par(o)<=S.par(i))return msg('mB','Choose a departure after your arrival.');s.i=i;s.o=o;s.g=Math.max(1,+$('bG').value-(s.k||0));if(+$('bG').value<=(s.k||0))s.k=0;S.save();draw();var n=S.nights();msg('mB','Updated. '+S.fmt(s.i)+' to '+S.fmt(s.o)+', '+n+(n===1?' night.':' nights.'))});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-rq]');if(b){var on=b.textContent==='Ask';b.textContent=on?'Asked':'Ask';b.className='b s '+(on?'on':'l');b.setAttribute('aria-pressed',on)}
+ var c=e.target.closest('[data-c]');if(!c)return;if(c.dataset.c==='ask'){$('cB').innerHTML='<button type="button" class="b" data-c="yes">Yes, cancel it</button><button type="button" class="b l" data-c="no">Keep it</button>';$('cB').firstChild.focus();return}
+ if(c.dataset.c==='yes')s.off=true;if(c.dataset.c==='back')s.off=false;S.save();draw();$('cB').firstChild.focus()});
+$('cN').value=s.name+(s.demo?' Hall':'');
+$('fC').addEventListener('submit',function(e){e.preventDefault();if(!$('cN').value.trim())return msg('mC','Please add your name.');s.inn=true;S.save();draw();msg('mC','You are checked in. We expect you '+($('cT').value==='Later'?'late, and someone will be up.':'at '+$('cT').value+'.'))});
+draw();
+})();
+</script>
+</body>
+</html>
