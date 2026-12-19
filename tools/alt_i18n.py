@@ -2,6 +2,15 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+    'Endins website on a laptop and its invitation on a phone, with the hotel terrace behind': ('Web de Endins en un portátil y su invitación en un móvil, con la azotea del hotel detrás', "Web d'Endins en un portàtil i la seva invitació en un mòbil, amb el terrat de l'hotel al darrere"),
+    'Endins brand pieces: red welcome card with a cat, biscuit box, letter and envelope': ('Piezas de marca de Endins: tarjeta roja con un gato, caja de galletas, carta y sobre', "Peces de marca d'Endins: targeta vermella amb un gat, capsa de galetes, carta i sobre"),
+    'Endins booking on two phones: the calendar and the rooms': ('Reserva de Endins en dos móviles: el calendario y las habitaciones', "Reserva d'Endins en dos mòbils: el calendari i les habitacions"),
+    'Endins invitation on a phone: a green door to open, in front of the hotel': ('Invitación de Endins en el móvil: una puerta verde que se abre, delante del hotel', "Invitació d'Endins al mòbil: una porta verda que s'obre, davant de l'hotel"),
+    'Endins breakfast card, door hanger and key on the breakfast table': ('Carta de desayuno, colgador y llave de Endins en la mesa del desayuno', "Carta d'esmorzar, penjador i clau d'Endins a la taula de l'esmorzar"),
+    'Three phones showing the Sol de Mar invitation by the sea': ('Tres móviles con la invitación de Sol de Mar junto al mar', 'Tres mòbils amb la invitació de Sol de Mar vora el mar'),
+    'Undone, a concept hotel by a lake in Norfolk, with its windows lit at dusk': ('Undone, un hotel conceptual junto a un lago en Norfolk, con las ventanas encendidas al anochecer', 'Undone, un hotel conceptual vora un llac a Norfolk, amb les finestres enceses al vespre'),
+    'Undone guest portal on a laptop and digital invitation on a phone (concept project)': ('Portal del huésped de Undone en un portátil e invitación digital en un móvil (proyecto conceptual)', "Portal de l'hoste d'Undone en un portàtil i invitació digital en un mòbil (projecte conceptual)"),
+    'Undone guest portal on a laptop and digital invitation on a phone': ('Portal del huésped de Undone en un portátil e invitación digital en un móvil', "Portal de l'hoste d'Undone en un portàtil i invitació digital en un mòbil"),
     'Three phones showing the guest invitation by the sea': ('Tres móviles con la invitación del huésped junto al mar', "Tres mòbils amb la invitació de l'hoste vora el mar"),
     'Laptop and phone showing a hotel website on a stone wall': ('Pantalla y móvil con la web de un hotel sobre piedra', "Pantalla i mòbil amb el web d'un hotel sobre pedra"),
     'The websites of Sol de Mar, Undone and Endins on three laptops': ('Las webs de Sol de Mar, Undone y Endins en tres portátiles', 'Els webs de Sol de Mar, Undone i Endins en tres portàtils'),
