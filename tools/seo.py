@@ -356,7 +356,7 @@ ALT = {
  "mk-room-w": "Welcome card and key sleeve for the room, shown over a suite (Sol de Mar concept)",
  "mk-arr-m": "In-room welcome card shown on a phone (Sol de Mar concept)",
  "envelopes": "Envelopes sealed with burgundy wax on a wooden table",
- "blog-ia-desk": "Hotel front desk with a tablet and a brass bell",
+ "blog-ia-desk2": "Hotel front desk with a tablet and a brass bell",
  "blog-ia-2": "Handwritten card with a sprig of rosemary on a linen pillow",
  "blog-geo-1": "Hands holding a phone on a terrace above the sea at dusk",
  "blog-geo-2": "Stone villa entrance with an olive tree and an engraved plaque",
