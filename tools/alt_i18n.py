@@ -3,7 +3,7 @@ Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages.""
 
 ALT_TR = {
  'Undone wedding table on the lawn by the lake, with the house lit behind': ('Mesa de boda de Undone en el jardín junto al lago, con la casa iluminada detrás', 'Taula de casament d’Undone al jardí vora el llac, amb la casa il·luminada al darrere'),
- 'Green tiled hammam at Endins, with a copper basin and steam': ('Hammam de azulejo verde en Endins, con una pila de cobre y vapor', 'Hammam de rajola verda a Endins, amb una pica de coure i vapor'),
+ 'Small pool under a brick vault at Endins, with burgundy and cream tiles': ('Piscina pequeña bajo una bóveda de ladrillo en Endins, con azulejos granates y crema', 'Piscina petita sota una volta de maó a Endins, amb rajoles granat i crema'),
  'Bride and groom walking towards the sea at Sol de Mar': ('Pareja de novios caminando hacia el mar en Sol de Mar', 'Parella de nuvis caminant cap al mar a Sol de Mar'),
  'Wooden jetty with a swimming ladder at Undone, a concept hotel by a lake in Norfolk': ('Embarcadero de madera con una escalera para bañarse en Undone, un hotel concepto junto a un lago en Norfolk', 'Embarcador de fusta amb una escala per banyar-se a Undone, un hotel concepte al costat d’un llac a Norfolk'),
  'Endins website on a laptop, showing the rooms': ('Web de Endins en un portátil, con las habitaciones', 'Web d’Endins en un portàtil, amb les habitacions'),
