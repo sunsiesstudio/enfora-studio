@@ -2,6 +2,7 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'Wooden jetty with a swimming ladder at Undone, a concept hotel by a lake in Norfolk': ('Embarcadero de madera con una escalera para bañarse en Undone, un hotel concepto junto a un lago en Norfolk', 'Embarcador de fusta amb una escala per banyar-se a Undone, un hotel concepte al costat d’un llac a Norfolk'),
  'Endins website on a laptop, showing the rooms': ('Web de Endins en un portátil, con las habitaciones', 'Web d’Endins en un portàtil, amb les habitacions'),
  'Undone website on a laptop by the lake': ('Web de Undone en un portátil junto al lago', 'Web d’Undone en un portàtil al costat del llac'),
  'Endins letter, striped envelope and blue tag': ('Carta, sobre de rayas y etiqueta azul de Endins', 'Carta, sobre de ratlles i etiqueta blava d’Endins'),
