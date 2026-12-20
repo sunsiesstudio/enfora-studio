@@ -14,7 +14,7 @@ add=function(v,n){var d=E.par(v);d.setDate(d.getDate()+n);return d},
 hr=function(h){h=+h;var m=h%1?'.30':'',H=Math.floor(h);return E.lang()==='en'?(H===12?12:H%12)+m+(H<12?' am':' pm'):H+m+'\u00a0h'},
 who=function(){return E.esc(s.fn)+(s.two?t('and')+E.esc(s.two):'')},pl=function(n,a,b){return n+' '+(n===1?a:b)},
 row=function(a,b){return '<div><dt>'+a+'</dt><dd>'+b+'</dd></div>'},out=function(){return hr(s.x.tard?14:11)},
-price=function(x){return x[1]?E.eur(x[1]):t('free')},PIC={vermut:'pati',spa:'piscina',massatge:'hammam',tard:r().k,bressol:'virreina'};
+price=function(x){return x[1]?E.eur(x[1]):t('free')},PIC={vermut:'pati',spa:'piscina',massatge:'massatge',tard:r().k,bressol:'virreina'};
 function xs(){$('xs').innerHTML=E.X.map(function(x){var o=!!s.x[x[0]];return '<div class="ex x3"><img src="img/'+PIC[x[0]]+'-900.webp" alt="" loading="lazy"><span><b>'+x[2][E.L()]+'</b>'+x[3][E.L()]+(x[1]?' '+price(x)+'.':'')+'</span><button type="button" class="b'+(o?' sel':' alt')+'" data-ad="'+x[0]+'" aria-pressed="'+o+'" aria-label="'+(o?t('on'):t('add'))+': '+x[2][E.L()]+'">'+(o?t('on'):t('add'))+'</button></div>'}).join('')}
 function pic(){var i=$('rf');i.innerHTML='<img src="img/'+s.r+'.webp" alt="'+t('rm')+' '+r().n+'" style="object-position:'+r().o+'">'}
 // balco i llit de cada foto, per als detalls
