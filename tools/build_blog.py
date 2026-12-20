@@ -160,6 +160,35 @@ def card(p):
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
     return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
+HOTELS = [
+ ("undone", "Undone", "Norfolk", "#EBDD9C", "undone-devices", ("Bow-tied curtains, a quiet lake and weddings on the lawn.", "Cortinas con lazo, un lago tranquilo y bodas en el jardín.", "Cortines amb llaç, un llac tranquil i casaments al jardí."),
+  ["undone/index.html", "undone/index.html#book", "undone/invite.html", "undone/my-stay.html", "undone/in-room.html", "undone/index.html#weddings"]),
+ ("sol-de-mar", "Sol de Mar", "Begur", "#E6D6C3", "svc-web", ("A stone house by the sea, with a spa and weddings on the cliff.", "Una casa de piedra frente al mar, con spa y bodas en el acantilado.", "Una casa de pedra davant del mar, amb spa i casaments al penya-segat."),
+  ["sol-de-mar/index.html", "sol-de-mar/index.html#book", "sol-de-mar/invite.html", "sol-de-mar/my-stay.html", "sol-de-mar/stationery.html", "sol-de-mar/index.html#weddings"]),
+ ("endins", "Endins", "Barcelona", "#C9DCCB", "endins-devices", ("A green door in Gràcia, eight rooms, a spa and a cat.", "Una puerta verde en Gràcia, ocho habitaciones, un spa y un gato.", "Una porta verda a Gràcia, vuit habitacions, un spa i un gat."),
+  ["endins/index.html", "endins/index.html#book", "endins/invitacio.html", "endins/la-meva-estada.html", "endins/a-lhabitacio.html", "endins/index.html#spa"]),
+]
+PIECES = [("Booking", "La reserva", "La reserva"), ("Invitation", "La invitación", "La invitació"), ("Guest portal", "El portal del huésped", "El portal de l’hoste"), ("Pieces in the room", "Las piezas de la habitación", "Les peces de l’habitació"), ("Weddings", "Bodas", "Casaments")]
+CASES = [("complete-journey", ("The whole project", "El proyecto completo", "El projecte complet")), ("website", ("Website and booking", "La web y la reserva", "La web i la reserva")), ("identity", ("Identity", "La identidad", "La identitat")), ("before-arrival", ("Invitation and portal", "La invitación y el portal", "La invitació i el portal")), ("in-the-room", ("In the room", "En la habitación", "A l’habitació"))]
+HUI = {"h": ("The three hotels", "Los tres hoteles", "Els tres hotels"), "p": ("We made them up to show our work. Everything in them can be opened and tried.", "Los hemos inventado para enseñar cómo trabajamos. Puedes abrir y probar cada parte.", "Els hem inventat per ensenyar com treballem. Pots obrir i provar cada part."),
+       "web": ("Visit the website", "Visitar la web", "Visitar la web"), "try": ("Try it", "Pruébalo", "Prova-ho"), "how": ("How we made it", "Cómo lo hicimos", "Com ho vam fer"), "art": ("Articles", "Artículos", "Articles")}
+HCSS = """<style>.hs{padding-bottom:var(--sec)}.hs .sh{margin-bottom:56px}.hs h2.t,.arts h2.t{font-size:clamp(40px,4.6vw,72px);line-height:1}.hs .sh p{margin-top:18px;max-width:46ch}
+.ht{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.ho{scroll-margin-top:110px;display:flex;flex-direction:column}.ho .im{display:flex;align-items:center;aspect-ratio:4/3;overflow:hidden;margin-bottom:24px}.ho .im img{width:100%;height:auto}.ho .im.full img{height:100%;object-fit:cover}
+.ho h3{font-size:clamp(34px,3vw,46px);line-height:1}.ho .lbl{margin-top:8px}.ho .d{margin:14px 0 22px;max-width:34ch}
+.ho .vw{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:var(--wine);color:var(--cream);text-decoration:none;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}.ho .vw::after{content:"→";font-size:14px}@media(hover:hover){.ho .vw:hover{background:var(--deep)}}
+.ho h4{font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe);margin:34px 0 8px}.ho ul{list-style:none;margin:0;padding:0}.ho li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:50px;border-top:1px solid var(--line);text-decoration:none;font:400 20px/1.2 var(--serif);color:var(--wine)}.ho li:last-child a{border-bottom:1px solid var(--line)}.ho li a::after{content:"→";font:400 14px var(--sans)}@media(hover:hover){.ho li a:hover{color:var(--rose)}}
+.arts{scroll-margin-top:110px}.arts h2.t{margin-bottom:48px}.jmp{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}.jmp a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--wine);font:400 13px var(--sans)}@media(hover:hover){.jmp a:hover{background:var(--wine);color:var(--cream)}}
+@media(max-width:860px){.ht{grid-template-columns:minmax(0,1fr);gap:96px}.ho{scroll-margin-top:130px}.hs .sh{margin-bottom:44px}}</style>"""
+def hotels(posts):
+    i = L.index(CUR); t = lambda k: HUI[k][i]; have = {p["slug"] for p in posts}; out = ""
+    for slug, name, place, bg, img, desc, urls in HOTELS:
+        pcs = list(PIECES)
+        if slug == "endins": pcs[4] = ("Spa", "Spa", "Spa")
+        tr = "".join(f'<li><a href="../{h}">{p[i]}</a></li>' for p, h in zip(pcs, urls[1:]))
+        cs = "".join(f'<li><a href="case-{slug}-{k}.html">{n[i]}</a></li>' for k, n in CASES if f"case-{slug}-{k}" in have)
+        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{urls[0]}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{urls[0]}">{t("web")}</a><h4>{t("try")}</h4><ul>{tr}</ul><h4>{t("how")}</h4><ul>{cs}</ul></article>'
+    return f'{HCSS}<section class="hs"><div class="wrap"><div class="sh"><h2 class="t">{t("h")}</h2><p>{t("p")}</p></div><div class="ht">{out}</div></div></section>'
+
 def write(rel, html_en_paths, lang):
     """html is written with paths relative to blog/; move it into es/ or ca/ when needed."""
     h = html_en_paths if lang == "en" else relocate(html_en_paths, rel)
@@ -182,8 +211,9 @@ def main():
         url = BASE + url_path("blog/index.html", lang)
         s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
         s += header(True)
-        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
-        s += '<section><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section></main>"
+        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><nav class="jmp" aria-label="Journal">{"".join(f'<a href="#{h[0]}">{h[1]}</a>' for h in HOTELS)}<a href="#articles">{HUI["art"][L.index(lang)]}</a></nav></div></section>'
+        s += hotels(posts)
+        s += f'<section class="arts" id="articles"><div class="wrap"><h2 class="t">{HUI["art"][L.index(lang)]}</h2><div class="grid">' + "".join(card(p) for p in posts if p["cat"] != "case") + "</div></div></section></main>"
         s += foot()
         write("blog/index.html", s, lang)
         # posts
@@ -196,7 +226,8 @@ def main():
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
             s += f'</div></header><figure class="hero-img{wide(p["img"])}"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
             s += multi(lambda l: p[l]["body"] if l == "en" else localize_images(p[l]["body"], l), "div", "body") + "</article>"
-            others = [q for q in posts if q is not p][:3]
+            fam = next((h[0] for h in HOTELS if p["slug"].startswith("case-" + h[0])), None)
+            others = [q for q in posts if q is not p and (q["slug"].startswith(f"case-{fam}-") if fam else q["cat"] != "case")][:3]
             if others:
                 s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
             s += "</main>" + foot()
