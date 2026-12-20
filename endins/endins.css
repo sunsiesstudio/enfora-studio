@@ -92,3 +92,4 @@ dialog{width:100vw;height:100dvh}.dg{display:block;overflow:auto}.dm{min-height:
 /* door like the hotel's real one: square, in a stone frame */
 .dr{border-radius:3px 3px 0 0;border-color:#D8C8A4;box-shadow:inset 0 0 0 2px #B9A67E}
 .lf{grid-template-rows:1fr 1.5fr .9fr;padding:16% 12% 11%}
+@media(max-width:700px){.p3 p{font-size:11.5vw}.p3{gap:18px}.p3 svg{width:min(62%,210px)}.rm .sh2 h2{font-size:19.5vw}}
