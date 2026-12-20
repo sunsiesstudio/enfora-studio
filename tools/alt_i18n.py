@@ -2,6 +2,20 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'Endins website on a laptop, showing the rooms': ('Web de Endins en un portátil, con las habitaciones', 'Web d’Endins en un portàtil, amb les habitacions'),
+ 'Undone website on a laptop by the lake': ('Web de Undone en un portátil junto al lago', 'Web d’Undone en un portàtil al costat del llac'),
+ 'Endins letter, striped envelope and blue tag': ('Carta, sobre de rayas y etiqueta azul de Endins', 'Carta, sobre de ratlles i etiqueta blava d’Endins'),
+ 'Undone letter, envelope and bow-shaped luggage tag': ('Carta, sobre y etiqueta con forma de lazo de Undone', 'Carta, sobre i etiqueta en forma de llaç d’Undone'),
+ 'Sol de Mar stationery, moodboard and fabric swatches': ('Papelería, moodboard y muestras de tela de Sol de Mar', 'Papereria, moodboard i mostres de tela de Sol de Mar'),
+ 'Endins booking on a laptop, choosing a room': ('Reserva de Endins en un portátil, eligiendo habitación', 'Reserva d’Endins en un portàtil, triant habitació'),
+ 'Undone booking on a laptop, choosing a room': ('Reserva de Undone en un portátil, eligiendo habitación', 'Reserva d’Undone en un portàtil, triant habitació'),
+ 'Sol de Mar booking, choosing a suite': ('Reserva de Sol de Mar, eligiendo suite', 'Reserva de Sol de Mar, triant suite'),
+ 'Endins invitation on three phones: the date, the room and the plan for each day': ('Invitación de Endins en tres móviles: la fecha, la habitación y el plan de cada día', 'Invitació d’Endins en tres mòbils: la data, l’habitació i el pla de cada dia'),
+ 'Undone invitation on three phones': ('Invitación de Undone en tres móviles', 'Invitació d’Undone en tres mòbils'),
+ 'Sol de Mar invitation on three phones': ('Invitación de Sol de Mar en tres móviles', 'Invitació de Sol de Mar en tres mòbils'),
+ 'Endins door hangers: still asleep, with a cat, and come on in, with a chair': ('Colgadores de puerta de Endins, uno con un gato y otro con una butaca', 'Penjadors de porta d’Endins, un amb un gat i l’altre amb una butaca'),
+ 'Undone breakfast card, room tag and wifi card on a bed': ('Carta de desayuno, etiqueta de habitación y tarjeta del wifi de Undone sobre una cama', 'Carta d’esmorzar, etiqueta d’habitació i targeta del wifi d’Undone sobre un llit'),
+ 'Sol de Mar key sleeve with a QR code': ('Funda de llave de Sol de Mar con un código QR', 'Funda de clau de Sol de Mar amb un codi QR'),
     'Endins website on a laptop and its invitation on a phone, with the hotel terrace behind': ('Web de Endins en un portátil y su invitación en un móvil, con la azotea del hotel detrás', "Web d'Endins en un portàtil i la seva invitació en un mòbil, amb el terrat de l'hotel al darrere"),
     'Endins brand pieces: red welcome card with a cat, biscuit box, letter and envelope': ('Piezas de marca de Endins: tarjeta roja con un gato, caja de galletas, carta y sobre', "Peces de marca d'Endins: targeta vermella amb un gat, capsa de galetes, carta i sobre"),
     'Endins booking on two phones: the calendar and the rooms': ('Reserva de Endins en dos móviles: el calendario y las habitaciones', "Reserva d'Endins en dos mòbils: el calendari i les habitacions"),
