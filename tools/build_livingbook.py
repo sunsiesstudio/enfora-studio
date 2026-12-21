@@ -303,8 +303,7 @@ def asof_banner(day, slug=None, latest=None):
 
 def footer(book, base):
     return (f'<footer class="foot"><div class="foot-t"><p class="foot-tag">{e(book["tagline"])}</p>'
-            f'<p>Revised, never republished. Earlier editions stay readable in the <a href="{BASE}archive/">archive</a>.</p>'
-            f'<p>Published by <a href="{e(book["publisher_url"])}">{e(book["publisher"])}</a> · Born on {fmt(book["born"])}</p></div>'
+            f'<p>Published by <a href="{e(book["publisher_url"])}">{e(book["publisher"])}</a></p></div>'
             f'<p class="foot-word" aria-hidden="true">Living Book</p></footer>')
 
 
@@ -348,7 +347,6 @@ def cover(book, revs, editions, day=None):
    <div class="stamp-w"><dt class="vh">Last revised</dt><dd><span class="stamp"><span>Last revised</span><time datetime="{last}">{fmt(last, True)}</time></span></dd></div>
   </dl>
   <a class="read" href="{first}">Read the book <span aria-hidden="true">→</span></a>
-  <p class="tagline">{e(book["tagline"])}</p>
  </section>
  <section class="leaf contents" id="contents" aria-labelledby="contents-h">
   <div class="contents-top"><h2 id="contents-h" class="lbl">Contents</h2>
