@@ -242,6 +242,39 @@ def render_blocks(r, sources):
                            f'<div class="was"><span class="was-l">As it read on {fmt(r["_prev"]["date"])}</span>{block(b, sources, r["chapter"]+"-was")}</div></div>')
     return "".join(out)
 
+# Flat pictograms, drawn for the book in the manner of the Endins concept (two or three colours, no outlines).
+INK, CREAM, RED, CRIMSON, YELLOW, BLUE, OLIVE, PINK, LILAC = "#221613", "#FBF8F0", "#D23A22", "#B72B1D", "#F2C230", "#2C57C9", "#5E6B1E", "#F3C6C9", "#93A6DE"
+ICONS = {
+    "bell": f'<rect x="18" y="112" width="124" height="16" rx="3" fill="{INK}"/><path d="M30 110a50 50 0 0 1 100 0z" fill="{YELLOW}"/>'
+            f'<rect x="74" y="50" width="12" height="14" fill="{INK}"/><circle cx="80" cy="44" r="10" fill="{INK}"/>'
+            f'<path d="M50 98q4-20 24-26" fill="none" stroke="{CREAM}" stroke-width="7" stroke-linecap="round"/>',
+    "parasol": f'<path d="M80 22C44 22 18 46 14 78h132C142 46 116 22 80 22z" fill="{YELLOW}"/><path d="M80 22 62 78h36z" fill="{CREAM}"/>'
+               f'<path d="M14 78q11 10 22 0q11 10 22 0q11 10 22 0q11 10 22 0q11 10 22 0q11 10 22 0" fill="{YELLOW}"/>'
+               f'<path d="M80 80v62M58 142h44" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>',
+    "telephone": f'<path d="M34 138 48 84h64l14 54z" fill="{BLUE}"/><circle cx="80" cy="112" r="17" fill="{CREAM}"/><circle cx="80" cy="112" r="5" fill="{BLUE}"/>'
+                 f'<path d="M24 70q0-20 20-20h72q20 0 20 20l-18 5q-4-10-12-9H54q-8-1-12 9z" fill="{INK}"/>',
+    "arch": f'<path d="M28 146V76a52 52 0 0 1 104 0v70z" fill="{OLIVE}"/><path d="M48 146V80a32 32 0 0 1 64 0v66z" fill="{PINK}"/>'
+            f'<circle cx="80" cy="104" r="11" fill="{RED}"/><rect x="48" y="112" width="64" height="34" fill="{BLUE}"/>',
+    "sun": f'<circle cx="80" cy="66" r="26" fill="{YELLOW}"/><path d="M80 18v12M80 102v8M32 66h12M116 66h12M46 32l8 8M106 100l8 8M114 32l-8 8M54 92l-8 8" stroke="{YELLOW}" stroke-width="7" stroke-linecap="round"/>'
+           f'<path d="M14 120q16-14 33 0t33 0 33 0 33 0M14 142q16-14 33 0t33 0 33 0 33 0" fill="none" stroke="{BLUE}" stroke-width="8" stroke-linecap="round"/>',
+    "letter": f'<rect x="20" y="44" width="120" height="86" rx="3" fill="{CREAM}"/><path d="M20 48 80 96l60-48" fill="none" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
+              f'<rect x="20" y="44" width="120" height="86" rx="3" fill="none" stroke="{INK}" stroke-width="6"/><circle cx="80" cy="98" r="15" fill="{CRIMSON}"/>'
+              f'<path d="M74 98h12" stroke="{CREAM}" stroke-width="4" stroke-linecap="round"/>',
+    "lemon": f'<ellipse cx="78" cy="94" rx="46" ry="38" fill="{YELLOW}" transform="rotate(-20 78 94)"/><path d="M112 58q22-22 34-8-14 22-34 8z" fill="{OLIVE}"/>'
+             f'<path d="M110 60q2-12 8-18" stroke="{INK}" stroke-width="5" stroke-linecap="round" fill="none"/>',
+    "key": f'<circle cx="52" cy="80" r="26" fill="none" stroke="{YELLOW}" stroke-width="12"/><path d="M78 80h64M124 80v20M106 80v14" stroke="{YELLOW}" stroke-width="12" stroke-linecap="round"/>',
+    "cup": f'<path d="M30 70h84v26a42 42 0 0 1-84 0z" fill="{CREAM}"/><path d="M114 80h8a14 14 0 0 1 0 28h-12" fill="none" stroke="{CREAM}" stroke-width="8"/>'
+           f'<rect x="20" y="132" width="104" height="8" rx="4" fill="{INK}"/><path d="M58 30q-8 10 0 20t0 20M82 30q-8 10 0 20t0 20" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>',
+}
+FRIEZE = ["bell", "lemon", "parasol", "telephone", "key", "arch", "cup", "sun", "letter"]
+
+
+def icon(name, cls="ic"):
+    """A pictogram as inline SVG; purely decorative."""
+    if name not in ICONS:
+        return ""
+    return f'<svg class="{cls}" viewBox="0 0 160 160" aria-hidden="true" focusable="false">{ICONS[name]}</svg>'
+
 
 def accent(c):
     """Chapter colour for lines and figures on cream; light chapters fall back to wine."""
@@ -302,10 +335,13 @@ def asof_banner(day, slug=None, latest=None):
 
 
 def footer(book, base):
-    return (f'<footer class="foot"><p class="foot-tag">{e(book["tagline"])}</p>'
+    frieze = "".join(f'<li>{icon(n)}</li>' for n in FRIEZE)
+    return (f'<footer class="foot"><ul class="frieze" aria-hidden="true">{frieze}</ul>'
+            f'<p class="foot-word" aria-hidden="true"><span>The Living Book</span><span>of Hospitality</span></p>'
+            f'<div class="foot-t"><p class="foot-tag">{e(book["tagline"])}</p>'
             f'<p>{e(book["title"])} is revised, never republished. Earlier editions remain readable in the '
             f'<a href="{BASE}archive/">archive</a>.</p>'
-            f'<p>Published by <a href="{e(book["publisher_url"])}">{e(book["publisher"])}</a> · Born on {fmt(book["born"])}</p></footer>')
+            f'<p>Published by <a href="{e(book["publisher_url"])}">{e(book["publisher"])}</a> · Born on {fmt(book["born"])}</p></div></footer>')
 
 
 def page(headhtml, body, data):
@@ -330,7 +366,7 @@ def cover(book, revs, editions, day=None):
                  f'<span class="ix-n">{c["n"]}</span>'
                  f'<span class="ix-i">{img(im.get("src_small") or im["src"], None, 240, 160, "", "160px")}</span>'
                  f'<span class="ix-t"><span class="ix-h">{e(c["title"])}</span><span class="ix-p">{e(c["dek"])}</span></span>'
-                 f'{when}<span class="ix-a" aria-hidden="true">→</span></a></li>')
+                 f'<span class="ix-ic">{icon(c.get("icon"))}</span>{when}<span class="ix-a" aria-hidden="true">→</span></a></li>')
     cv = book["cover"]
     first = f'{base}{book["chapters"][0]["slug"]}/'
     alive_to = f' data-until="{day}"' if day else ""
@@ -388,8 +424,8 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
     stage = ('<p class="stage">This chapter is being written. Its argument will grow as evidence arrives.</p>'
              if r.get("stage") == "in-progress" else "")
     pager = '<nav class="pager" aria-label="Chapters">'
-    pager += (f'<a class="pg-p" href="{base}{prv["slug"]}/"><span class="lbl">Chapter {prv["n"]}</span>{e(prv["title"])}</a>' if prv else "<span></span>")
-    pager += (f'<a class="pg-n" href="{base}{nxt["slug"]}/"><span class="lbl">Chapter {nxt["n"]}</span>{e(nxt["title"])}</a>' if nxt else
+    pager += (f'<a class="pg-p" href="{base}{prv["slug"]}/">{icon(prv.get("icon"))}<span class="lbl">Chapter {prv["n"]}</span>{e(prv["title"])}</a>' if prv else "<span></span>")
+    pager += (f'<a class="pg-n" href="{base}{nxt["slug"]}/">{icon(nxt.get("icon"))}<span class="lbl">Chapter {nxt["n"]}</span>{e(nxt["title"])}</a>' if nxt else
               f'<a class="pg-n" href="{base}#contents"><span class="lbl">The end, for now</span>Back to the contents</a>')
     pager += "</nav>"
     body = f"""{demo_strip(book)}
@@ -398,6 +434,7 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
 <main id="main" class="chapter" style="--c:{c["color"]};--ca:{accent(c)}">
  <header class="opening op-{c["tone"]}">
   <div class="op-t">
+   <span class="op-ic">{icon(c.get("icon"))}</span>
    <p class="lbl">Chapter {c["n"]}</p>
    <h1>{e(c["title"])}</h1>
    <p class="op-e">{e(r.get("eyebrow"))}</p>
@@ -417,6 +454,7 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
   {stage}
   {render_blocks(r, sources)}
  </article>
+ <p class="endmark">{icon(c.get("icon"), "ic ic-end")}</p>
  {pager}
 </main>
 {footer(book, base)}"""
