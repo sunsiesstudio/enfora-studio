@@ -161,6 +161,13 @@ def apply():
             if alt is not None:
                 tag2 = re.sub(r'alt="[^"]*"', 'alt="' + H.escape(alt, quote=True) + '"', tag, count=1)
                 b = b.replace(tag, tag2)
+        # sections hidden from the admin (content JSON "hidden": [section ids])
+        hidden = set(json.load(open(cp, encoding="utf-8")).get("hidden") or [])
+        b = re.sub(r'(<section\b[^>]*?)\sdata-off(?:="")?', r"\1", b)
+        for sid in hidden:
+            b = re.sub(r'(<section\b[^>]*\sid="' + re.escape(sid) + r'")', r"\1 data-off", b, count=1)
+        if "cms-off" not in head:
+            head = head.replace("</head>", '<style id="cms-off">[data-off]{display:none!important}</style>\n</head>', 1)
         # ES / CA: one override block, applied last
         old = re.search(re.escape(MARK_A) + r"Object.assign\(ES,(.*?)\);Object.assign\(CA,(.*?)\);" + re.escape(MARK_B), b, re.S)
         es, ca = (json.loads(old.group(1)), json.loads(old.group(2))) if old else ({}, {})
