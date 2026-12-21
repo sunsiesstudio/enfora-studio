@@ -47,26 +47,26 @@
     {
       "key": "h1",
       "en": "Direct bookings drop off between a nice website <em>and a clunky booking flow.</em>",
-      "es": "Muchas reservas directas se pierden entre una web bonita <em>y un motor de reservas incómodo.</em>",
-      "ca": "Moltes reserves directes es perden entre un web bonic <em>i un motor de reserves incòmode.</em>"
+      "es": "Una web bonita no sirve de mucho <em>si reservar cuesta.</em>",
+      "ca": "Un web bonic no serveix de gaire <em>si reservar-hi costa.</em>"
     },
     {
       "key": "hSub",
       "en": "Enfora Studio brings brand strategy, web design and hospitality tech together for independent hotels, villas, spas and venues. Easier to find on Google and AI assistants, simpler to book directly.",
-      "es": "En Enfora Studio unimos estrategia de marca, diseño web y tecnología hotelera para hoteles boutique, villas, spas y espacios singulares. Más fáciles de encontrar en Google y en asistentes de IA; más claros para reservar directo.",
-      "ca": "A Enfora Studio unim estratègia de marca, disseny web i tecnologia hotelera per a hotels boutique, viles, spas i espais singulars. Més fàcils de trobar a Google i en assistents d’IA; més clars per reservar directe."
+      "es": "Unimos marca, diseño web y tecnología hotelera para hoteles independientes, villas, spas y espacios para eventos. Para que te encuentren en Google y en la IA, y que reservar directamente contigo sea fácil.",
+      "ca": "Unim marca, disseny web i tecnologia hotelera per a hotels independents, viles, spas i espais per a esdeveniments. Perquè et trobin a Google i a la IA, i que reservar directament amb tu sigui fàcil."
     },
     {
       "key": "cta",
       "en": "Request a free review",
-      "es": "Pedir una revisión gratuita",
+      "es": "Pide una revisión gratis",
       "ca": "Demana una revisió gratuïta"
     },
     {
       "key": "hAud",
       "en": "Start a conversation →",
-      "es": "Hablemos de tu proyecto →",
-      "ca": "Parlem del teu projecte →"
+      "es": "O cuéntanos tu proyecto →",
+      "ca": "O explica’ns el teu projecte →"
     },
     {
       "key": "vl",
@@ -83,20 +83,20 @@
     {
       "key": "vp",
       "en": "Every guest goes through five stages, from the first search to opening the room door.",
-      "es": "Cada huésped pasa por cinco fases desde que busca alojamiento hasta que abre la puerta de su habitación.",
-      "ca": "Cada hoste passa per cinc fases des que busca allotjament fins que obre la porta de l’habitació."
+      "es": "Desde que buscan dónde dormir hasta que abren la puerta de la habitación, cada huésped pasa por cinco momentos.",
+      "ca": "Des que busquen on dormir fins que obren la porta de l’habitació, cada hoste passa per cinc moments."
     },
     {
       "key": "vone",
       "en": "You can fix one specific bottleneck <em>or rethink the whole sequence.</em>",
-      "es": "Podemos desbloquear un punto concreto <em>o diseñar el recorrido completo.</em>",
-      "ca": "Podem desbloquejar un punt concret <em>o dissenyar el recorregut complet.</em>"
+      "es": "Podemos arreglar un punto concreto <em>o repensar todo el recorrido.</em>",
+      "ca": "Podem arreglar un punt concret <em>o repensar tot el recorregut.</em>"
     },
     {
       "key": "vfor",
       "en": "Built for independent boutique hotels, villas, spas and distinctive venues.",
-      "es": "Pensado para hoteles independientes, villas, spas y espacios con carácter.",
-      "ca": "Pensat per a hotels independents, viles, spas i espais amb caràcter."
+      "es": "Para hoteles boutique independientes, villas, spas y espacios con carácter.",
+      "ca": "Per a hotels boutique independents, viles, spas i espais amb caràcter."
     },
     {
       "key": "s1",
@@ -131,14 +131,14 @@
     {
       "key": "g1",
       "en": "Guests search, compare and ask AI <em>before they ever land on your site.</em>",
-      "es": "Antes de entrar en tu web, <em>buscan, comparan y preguntan a una IA.</em>",
-      "ca": "Abans d’entrar al teu web, <em>busquen, comparen i pregunten a una IA.</em>"
+      "es": "Antes de llegar a tu web, <em>buscan, comparan y le preguntan a la IA.</em>",
+      "ca": "Abans d’arribar al teu web, <em>busquen, comparen i ho pregunten a la IA.</em>"
     },
     {
       "key": "op1",
       "en": "Almost nobody stumbles onto an independent property by luck. They check Google, scroll Instagram or ask ChatGPT where to stay. We structure your website, content and technical SEO/GEO so you show up accurately, with photography that looks like the actual place.",
-      "es": "Casi nadie da con un hotel independiente por casualidad. Primero pasan por Google, Instagram o le preguntan a ChatGPT dónde quedarse. Ordenamos tu web, contenidos y SEO/GEO técnico para que aparezcas con precisión y con fotos fieles al lugar.",
-      "ca": "Gairebé ningú troba un hotel independent per casualitat. Primer passen per Google, Instagram o pregunten a ChatGPT on allotjar-se. Ordenem el teu web, els continguts i el SEO/GEO tècnic perquè apareguis amb precisió i amb fotos fidels al lloc."
+      "es": "Casi nadie encuentra un hotel independiente por casualidad. Lo buscan en Google, lo ven en Instagram o le preguntan a ChatGPT dónde dormir. Ordenamos tu web, los textos y el SEO/GEO para que aparezcas tal como eres, con fotos que se parecen al sitio de verdad.",
+      "ca": "Gairebé ningú troba un hotel independent per casualitat. El busquen a Google, el veuen a Instagram o pregunten a ChatGPT on dormir. Endrecem el teu web, els textos i el SEO/GEO perquè hi apareguis tal com ets, amb fotos que s’assemblen al lloc de veritat."
     },
     {
       "key": "wd",
@@ -161,20 +161,20 @@
     {
       "key": "g2",
       "en": "They compare you side by side <em>with the place down the road.</em>",
-      "es": "Te comparan cara a cara <em>con el alojamiento de al lado.</em>",
-      "ca": "Et comparen cara a cara <em>amb l’allotjament del costat.</em>"
+      "es": "Te comparan <em>con el hotel de al lado.</em>",
+      "ca": "Et comparen <em>amb l’hotel del costat.</em>"
     },
     {
       "key": "op2",
       "en": "When guests are paying for atmosphere, they rarely pick the cheapest room. They pick the property whose pacing, photos and copy feel calm and credible.",
-      "es": "Cuando alguien paga por una experiencia, rara vez elige la habitación más barata. Elige el lugar cuyas fotos, ritmo y textos transmiten calma y credibilidad.",
-      "ca": "Quan algú paga per una experiència, poques vegades tria l’habitació més barata. Tria el lloc les fotos, el ritme i els textos del qual transmeten calma i credibilitat."
+      "es": "Quien paga por un ambiente casi nunca elige la habitación más barata. Elige el sitio que, por sus fotos y sus textos, le transmite calma y confianza.",
+      "ca": "Qui paga per un ambient gairebé mai tria l’habitació més barata. Tria el lloc que, per les fotos i els textos, li transmet calma i confiança."
     },
     {
       "key": "sv2",
       "en": "Brand strategy · Verbal &amp; visual identity · Brand story · Art direction",
-      "es": "Estrategia de marca · Identidad verbal y visual · Relato · Dirección de arte",
-      "ca": "Estratègia de marca · Identitat verbal i visual · Relat · Direcció d’art"
+      "es": "Estrategia de marca · Identidad visual y tono · Historia de marca · Dirección de arte",
+      "ca": "Estratègia de marca · Identitat visual i to · Història de marca · Direcció d’art"
     },
     {
       "key": "sx2",
@@ -185,20 +185,20 @@
     {
       "key": "g3",
       "en": "They book on your domain, <em>without friction.</em>",
-      "es": "Reservan en tu dominio, <em>sin fricción.</em>",
-      "ca": "Reserven al teu domini, <em>sense fricció.</em>"
+      "es": "Reservan en tu web, <em>sin complicaciones.</em>",
+      "ca": "Reserven al teu web, <em>sense complicacions.</em>"
     },
     {
       "key": "op3",
       "en": "Every direct booking saves OTA commission and keeps the guest relationship in-house. We tighten the path from room selection to confirmation so booking with you feels as straightforward as Booking.com.",
-      "es": "Cada reserva directa te ahorra comisiones de OTA y te permite mantener la relación con el huésped. Pulimos el paso de elegir habitación a confirmar para que reservar contigo sea tan sencillo como en Booking.com.",
-      "ca": "Cada reserva directa t’estalvia comissions d’OTA i et permet mantenir la relació amb l’hoste. Polim el pas de triar habitació a confirmar perquè reservar amb tu sigui tan senzill com a Booking.com."
+      "es": "Cada reserva directa es una comisión menos para la OTA y un huésped que sigue siendo tuyo. Simplificamos el camino de elegir habitación a pagar para que reservar contigo sea tan fácil como en Booking.",
+      "ca": "Cada reserva directa és una comissió menys per a l’OTA i un hoste que continua sent teu. Simplifiquem el camí d’escollir habitació a pagar perquè reservar amb tu sigui tan fàcil com a Booking."
     },
     {
       "key": "sv3",
       "en": "Booking UX · Booking engine integration · Conversion audit",
-      "es": "UX de reserva · Integración con motor de reservas · Auditoría de conversión",
-      "ca": "UX de reserva · Integració amb motor de reserves · Auditoria de conversió"
+      "es": "Experiencia de reserva · Integración con tu motor de reservas · Revisión de conversión",
+      "ca": "Experiència de reserva · Integració amb el teu motor de reserves · Revisió de conversió"
     },
     {
       "key": "sx3",
@@ -209,20 +209,20 @@
     {
       "key": "g4",
       "en": "The weeks between deposit and check-in <em>shouldn’t go silent.</em>",
-      "es": "Entre la reserva y el check-in <em>no debería haber silencio.</em>",
-      "ca": "Entre la reserva i el check-in <em>no hi hauria d’haver silenci.</em>"
+      "es": "Entre la reserva y la llegada, <em>que no haya silencio.</em>",
+      "ca": "Entre la reserva i l’arribada, <em>que no hi hagi silenci.</em>"
     },
     {
       "key": "op4",
       "en": "Most properties send a confirmation email and nothing else until arrival. A clear pre-arrival flow answers practical questions (parking, late check-in, dinner) before reception gets a call, and makes room upgrades or extras feel natural.",
-      "es": "La mayoría de alojamientos mandan un correo de confirmación y desaparecen hasta la llegada. Una secuencia previa clara resuelve dudas prácticas (parking, llegada tardía, cenas) antes de que llamen a recepción y facilita la venta de extras.",
-      "ca": "La majoria d’allotjaments envien un correu de confirmació i desapareixen fins a l’arribada. Una seqüència prèvia clara resol dubtes pràctics (pàrquing, arribada tardana, sopars) abans que truquin a recepció i facilita la venda d’extres."
+      "es": "Casi todos mandan la confirmación y no vuelven a escribir hasta el día de llegada. Con unos mensajes bien pensados antes de llegar resuelves las dudas de siempre (aparcamiento, llegar tarde, la cena) antes de que llamen a recepción, y ofrecer un upgrade o un extra sale solo.",
+      "ca": "Gairebé tothom envia la confirmació i no torna a escriure fins al dia d’arribada. Amb uns missatges ben pensats abans d’arribar resols els dubtes de sempre (aparcament, arribar tard, el sopar) abans que truquin a recepció, i oferir un upgrade o un extra surt sol."
     },
     {
       "key": "sv4",
       "en": "Pre-arrival sequences · Digital invitations · Area guides · Guest portal · Upsells",
-      "es": "Comunicación pre-llegada · Invitaciones digitales · Guías · Portal del huésped · Extras",
-      "ca": "Comunicació pre-arribada · Invitacions digitals · Guies · Portal de l’hoste · Extres"
+      "es": "Mensajes antes de llegar · Invitaciones digitales · Guías · Portal del huésped · Extras",
+      "ca": "Missatges abans d’arribar · Invitacions digitals · Guies · Portal de l’hoste · Extres"
     },
     {
       "key": "sx4",
@@ -233,14 +233,14 @@
     {
       "key": "g5",
       "en": "The physical details <em>match what they saw online.</em>",
-      "es": "Los detalles físicos <em>confirman lo que vieron en pantalla.</em>",
-      "ca": "Els detalls físics <em>confirmen el que van veure en pantalla.</em>"
+      "es": "Lo que encuentran <em>se parece a lo que vieron.</em>",
+      "ca": "El que troben <em>s’assembla al que van veure.</em>"
     },
     {
       "key": "op5",
       "en": "The room card, the door sign, the breakfast menu. When the print pieces carry the same tone and craft as your website, guests know they made the right call.",
-      "es": "La tarjeta de bienvenida, la señalética, la carta del desayuno. Cuando el papel habla el mismo idioma que la web, el huésped siente que eligió bien.",
-      "ca": "La targeta de benvinguda, la senyalètica, la carta d’esmorzar. Quan el paper parla el mateix idioma que el web, l’hoste sent que ha triat bé."
+      "es": "La tarjeta de la habitación, el cartel de la puerta, la carta del desayuno. Si el papel tiene el mismo cuidado que la web, el huésped sabe que acertó.",
+      "ca": "La targeta de l’habitació, el cartell de la porta, la carta de l’esmorzar. Si el paper té la mateixa cura que el web, l’hoste sap que ha encertat."
     },
     {
       "key": "sv5",
@@ -281,8 +281,8 @@
     {
       "key": "wy1p",
       "en": "Your property has evolved and your site hasn’t kept up. For teams needing a fast, well-structured website that ranks clearly and simplifies direct bookings.",
-      "es": "Tu alojamiento ha evolucionado y tu web se ha quedado atrás. Para equipos que necesitan una web rápida, bien estructurada para buscadores y fácil de reservar.",
-      "ca": "El teu allotjament ha evolucionat i el web s’ha quedat enrere. Per a equips que necessiten un web ràpid, ben estructurat per a cercadors i fàcil de reservar."
+      "es": "Tu alojamiento ha cambiado y tu web se ha quedado atrás. Para quien necesita una web rápida, que salga bien en Google y con la que reservar directamente sea fácil.",
+      "ca": "El teu allotjament ha canviat i el web s’ha quedat enrere. Per a qui necessita un web ràpid, que surti bé a Google i amb el qual reservar directament sigui fàcil."
     },
     {
       "key": "wgo",
@@ -299,8 +299,8 @@
     {
       "key": "wy2p",
       "en": "For properties repositioning, opening a new chapter, or struggling to explain why they cost more than the hotel next door.",
-      "es": "Para alojamientos que cambian de etapa, quieren diferenciarse o necesitan justificar mejor su tarifa frente a la competencia.",
-      "ca": "Per a allotjaments que canvien d’etapa, volen diferenciar-se o necessiten justificar millor la seva tarifa davant la competència."
+      "es": "Para alojamientos que cambian de etapa, que quieren distinguirse o a los que les cuesta explicar por qué valen más que el de al lado.",
+      "ca": "Per a allotjaments que canvien d’etapa, que volen distingir-se o als quals costa explicar per què valen més que el del costat."
     },
     {
       "key": "wy3",
@@ -311,8 +311,8 @@
     {
       "key": "wy3p",
       "en": "For new openings or full overhauls, covering everything from first search and booking flow to guest portal and in-room print.",
-      "es": "Para aperturas o replanteamientos integrales: desde la primera búsqueda y el motor de reservas hasta el portal del huésped y la papelería en habitación.",
-      "ca": "Per a obertures o replantejaments integrals: des de la primera cerca i el motor de reserves fins al portal de l’hoste i la papereria a l’habitació."
+      "es": "Para aperturas o para empezar de cero: desde la primera búsqueda y la reserva hasta el portal del huésped y el papel de la habitación.",
+      "ca": "Per a obertures o per començar de zero: des de la primera cerca i la reserva fins al portal de l’hoste i el paper de l’habitació."
     },
     {
       "key": "dml",
@@ -323,14 +323,14 @@
     {
       "key": "dmh",
       "en": "Three fictional properties. <em>One working system.</em>",
-      "es": "Tres alojamientos ficticios. <em>Un sistema que funciona.</em>",
-      "ca": "Tres allotjaments ficticis. <em>Un sistema que funciona.</em>"
+      "es": "Tres hoteles inventados. <em>Todo funciona.</em>",
+      "ca": "Tres hotels inventats. <em>Tot funciona.</em>"
     },
     {
       "key": "dmp",
       "en": "Explore three independent hotel concepts built to show how the five moments work in practice: different styles, same focus on clarity, direct bookings and a calmer guest journey.",
-      "es": "Explora tres conceptos de hotel creados para mostrar cómo se conectan los cinco momentos en la práctica: estilos distintos, un mismo enfoque en claridad, reservas directas y un recorrido de huésped sin fricción.",
-      "ca": "Explora tres conceptes d’hotel creats per mostrar com es connecten els cinc moments a la pràctica: estils diferents, un mateix enfocament en claredat, reserves directes i un recorregut d’hoste sense fricció."
+      "es": "Tres hoteles de concepto, cada uno con su estilo, para que veas los cinco momentos en marcha: webs claras, reserva directa y un huésped que llega tranquilo.",
+      "ca": "Tres hotels de concepte, cadascun amb el seu estil, perquè vegis els cinc moments en marxa: webs clares, reserva directa i un hoste que arriba tranquil."
     },
     {
       "key": "wl",
@@ -395,8 +395,8 @@
     {
       "key": "ah",
       "en": "Hospitality instinct, <em>grounded in digital product.</em>",
-      "es": "Criterio de hospitalidad <em>con base en producto digital.</em>",
-      "ca": "Criteri d’hospitalitat <em>amb base en producte digital.</em>"
+      "es": "Sabemos de hoteles, <em>y de producto digital.</em>",
+      "ca": "Sabem d’hotels, <em>i de producte digital.</em>"
     },
     {
       "key": "aLead",
@@ -413,8 +413,8 @@
     {
       "key": "aP3",
       "en": "Based in Barcelona and working remotely, Enfora Studio is led by Martina Solés. No account managers or handoffs: you work directly with the person auditing your booking funnel, shaping the brand and directing the build.",
-      "es": "Con base en Barcelona y trabajando en remoto, Enfora Studio está dirigido por Martina Solés. Sin gestores de cuentas ni intermediarios: hablas directamente con quien audita tu embudo de reserva, define la marca y dirige el diseño.",
-      "ca": "Amb seu a Barcelona i treballant en remot, Enfora Studio està dirigit per Martina Solés. Sense gestors de comptes ni intermediaris: parles directament amb qui audita el teu embut de reserva, defineix la marca i dirigeix el disseny."
+      "es": "Enfora Studio está en Barcelona, trabaja en remoto y lo dirige Martina Solés. Sin intermediarios: hablas directamente con quien revisa tu reserva, piensa la marca y dirige el diseño.",
+      "ca": "Enfora Studio és a Barcelona, treballa en remot i el dirigeix la Martina Solés. Sense intermediaris: parles directament amb qui revisa la teva reserva, pensa la marca i dirigeix el disseny."
     },
     {
       "key": "audL",
@@ -425,19 +425,19 @@
     {
       "key": "audH",
       "en": "See your website and booking flow <em>the way a guest does.</em>",
-      "es": "Mira tu web y tu reserva <em>con ojos de huésped.</em>",
-      "ca": "Mira el teu web i la teva reserva <em>amb ulls d’hoste.</em>"
+      "es": "Mira tu web <em>como la ve un huésped.</em>",
+      "ca": "Mira el teu web <em>com el veu un hoste.</em>"
     },
     {
       "key": "audP",
       "en": "We walk through your site and booking engine from first click to checkout, then send an email with three concrete fixes to lift direct bookings. Free, personal, no pitch deck attached.",
-      "es": "Recorremos tu web y tu proceso de reserva del primer clic a la confirmación, y te enviamos un correo con tres mejoras concretas para impulsar las reservas directas. Gratuito, personal y sin compromiso.",
-      "ca": "Recorrem el teu web i el teu procés de reserva del primer clic a la confirmació, i t’enviem un correu amb tres millores concretes per impulsar les reserves directes. Gratuït, personal i sense compromís."
+      "es": "Entramos en tu web y hacemos una reserva como lo haría un huésped, del primer clic al pago. Luego te mandamos un email con tres cambios concretos para conseguir más reservas directas. Gratis, personal y sin compromiso.",
+      "ca": "Entrem al teu web i fem una reserva com ho faria un hoste, del primer clic al pagament. Després t’enviem un correu amb tres canvis concrets per aconseguir més reserves directes. Gratuït, personal i sense compromís."
     },
     {
       "key": "audB",
       "en": "Request a free review",
-      "es": "Pedir una revisión gratuita",
+      "es": "Pide una revisión gratis",
       "ca": "Demana una revisió gratuïta"
     },
     {
@@ -449,14 +449,14 @@
     {
       "key": "kp",
       "en": "Tell us where your property is, what makes it worth the trip and where you feel guests are dropping off.",
-      "es": "Cuéntanos dónde está tu alojamiento, qué lo hace especial y dónde notas que se pierden reservas.",
-      "ca": "Explica’ns on és el teu allotjament, què el fa especial i on notes que es perden reserves."
+      "es": "Cuéntanos dónde está tu alojamiento, qué lo hace especial y dónde crees que se te escapan las reservas.",
+      "ca": "Explica’ns on és el teu allotjament, què el fa especial i on creus que se t’escapen les reserves."
     },
     {
       "key": "kst",
       "en": "No formal brief or fixed budget needed yet.",
-      "es": "No hace falta tener un brief cerrado ni presupuesto definido.",
-      "ca": "No cal tenir un brief tancat ni pressupost definit."
+      "es": "No necesitas tener un brief ni un presupuesto cerrado.",
+      "ca": "No cal que tinguis un brief ni un pressupost tancat."
     },
     {
       "key": "fN",
@@ -563,14 +563,14 @@
     {
       "key": "fNote",
       "en": "Martina replies personally.",
-      "es": "Martina responde personalmente.",
-      "ca": "La Martina respon personalment."
+      "es": "Te contesta Martina, en persona.",
+      "ca": "Et contesta la Martina, en persona."
     },
     {
       "key": "fPriv",
       "en": "Your details are only used to answer your message. <a href=\"privacy.html\">Privacy</a>",
-      "es": "Usamos tus datos solo para contestar a tu mensaje. <a href=\"privacy.html\">Privacidad</a>",
-      "ca": "Utilitzem les teves dades només per contestar el teu missatge. <a href=\"privacy.html\">Privacitat</a>"
+      "es": "Solo usamos tus datos para contestarte. <a href=\"privacy.html\">Privacidad</a>",
+      "ca": "Només fem servir les teves dades per respondre’t. <a href=\"privacy.html\">Privacitat</a>"
     }
   ],
   "images": [
