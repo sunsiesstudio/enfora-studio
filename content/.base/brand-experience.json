@@ -1,0 +1,311 @@
+{
+  "title": "Marca y experiencia digital",
+  "file": "brand-experience.html",
+  "texts": [
+    {
+      "key": "nw0",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "nw1",
+      "en": "Brand & Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "nw2",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "lbl",
+      "en": "Working together",
+      "es": "Trabajar juntos",
+      "ca": "Treballar junts"
+    },
+    {
+      "key": "w",
+      "en": "Brand & Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "g",
+      "en": "Who the place is, <em>told the same way everywhere.</em>",
+      "es": "Quién eres, <em>contado igual en todas partes.</em>",
+      "ca": "Qui ets, <em>explicat igual a tot arreu.</em>"
+    },
+    {
+      "key": "in",
+      "en": "For places that have changed, are repositioning, or were never quite told well. We define the brand, design its identity and carry it through the website, the booking and the messages guests receive.",
+      "es": "Para hoteles y espacios que han cambiado, se están reposicionando o nunca se han contado del todo bien. Definimos la marca, diseñamos su identidad y la llevamos a la web, a la reserva y a los mensajes que recibe el huésped.",
+      "ca": "Per a hotels i espais que han canviat, s'estan reposicionant o mai s'han explicat del tot bé. Definim la marca, en dissenyem la identitat i la portem a la web, a la reserva i als missatges que rep l'hoste."
+    },
+    {
+      "key": "mlb",
+      "en": "Covers",
+      "es": "Cubre",
+      "ca": "Cobreix"
+    },
+    {
+      "key": "mo",
+      "en": "From the moment guests discover you to the weeks before they arrive.",
+      "es": "Desde que el huésped te descubre hasta las semanas antes de llegar.",
+      "ca": "Des que l'hoste et descobreix fins a les setmanes abans d'arribar."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Brand strategy",
+      "es": "Estrategia de marca",
+      "ca": "Estratègia de marca"
+    },
+    {
+      "key": "i0p",
+      "en": "Positioning, personality and the story that makes the place singular.",
+      "es": "Posicionamiento, personalidad y la historia que te hace único.",
+      "ca": "Posicionament, personalitat i la història que et fa únic."
+    },
+    {
+      "key": "i1t",
+      "en": "Brand design",
+      "es": "Diseño de marca",
+      "ca": "Disseny de marca"
+    },
+    {
+      "key": "i1p",
+      "en": "Logo, colour, typography and the visual identity, with the rules to use them well.",
+      "es": "Logo, color, tipografía e identidad visual, con las reglas para usarlos bien.",
+      "ca": "Logo, color, tipografia i identitat visual, amb les regles per fer-los servir bé."
+    },
+    {
+      "key": "i2t",
+      "en": "Voice and storytelling",
+      "es": "Voz y relato",
+      "ca": "Veu i relat"
+    },
+    {
+      "key": "i2p",
+      "en": "How the place speaks, from the homepage to the welcome card.",
+      "es": "Cómo hablas, de la home a la tarjeta de bienvenida.",
+      "ca": "Com parles, de la home a la targeta de benvinguda."
+    },
+    {
+      "key": "i3t",
+      "en": "Website and booking",
+      "es": "Web y reserva",
+      "ca": "Web i reserva"
+    },
+    {
+      "key": "i3p",
+      "en": "The digital experience designed around the new brand.",
+      "es": "La experiencia digital diseñada alrededor de la nueva marca.",
+      "ca": "L'experiència digital dissenyada al voltant de la nova marca."
+    },
+    {
+      "key": "i4t",
+      "en": "Before arrival",
+      "es": "Antes de la llegada",
+      "ca": "Abans de l'arribada"
+    },
+    {
+      "key": "i4p",
+      "en": "Emails and the digital invitation, in the same voice.",
+      "es": "Emails e invitación digital, con la misma voz.",
+      "ca": "Emails i invitació digital, amb la mateixa veu."
+    },
+    {
+      "key": "note",
+      "en": "Don't need it all? You can hire us for just one of these, or for a project made to measure.",
+      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes, o pedirnos un proyecto a medida.",
+      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts, o demanar-nos un projecte a mida."
+    },
+    {
+      "key": "h_mom",
+      "en": "The moments it covers",
+      "es": "Los momentos que incluye",
+      "ca": "Els moments que inclou"
+    },
+    {
+      "key": "mm0",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "mp0",
+      "en": "Your website, and being found.",
+      "es": "Tu web, y que te encuentren.",
+      "ca": "La teva web, i que et trobin."
+    },
+    {
+      "key": "mm1",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "mp1",
+      "en": "A brand that is clear and your own.",
+      "es": "Una marca clara y propia.",
+      "ca": "Una marca clara i pròpia."
+    },
+    {
+      "key": "mm2",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "mp2",
+      "en": "Booking direct, without friction.",
+      "es": "Reservar directo, sin fricciones.",
+      "ca": "Reservar directe, sense friccions."
+    },
+    {
+      "key": "mm3",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "mp3",
+      "en": "The weeks before arrival.",
+      "es": "Las semanas antes de llegar.",
+      "ca": "Les setmanes abans d'arribar."
+    },
+    {
+      "key": "hwl",
+      "en": "How we work, step by step",
+      "es": "Cómo trabajamos, paso a paso",
+      "ca": "Com treballem, pas a pas"
+    },
+    {
+      "key": "h_ex",
+      "en": "In practice",
+      "es": "En la práctica",
+      "ca": "A la pràctica"
+    },
+    {
+      "key": "exl",
+      "en": "See the case study",
+      "es": "Ver el caso de estudio",
+      "ca": "Veure el cas d’estudi"
+    },
+    {
+      "key": "cc",
+      "en": "Concept project, not a real client.",
+      "es": "Proyecto conceptual, no un cliente real.",
+      "ca": "Projecte conceptual, no un client real."
+    },
+    {
+      "key": "h_faq",
+      "en": "Frequently asked questions",
+      "es": "Preguntas frecuentes",
+      "ca": "Preguntes freqüents"
+    },
+    {
+      "key": "fq0",
+      "en": "We already have a logo. Why work on the brand?",
+      "es": "Ya tenemos logo. ¿Por qué trabajar la marca?",
+      "ca": "Ja tenim logo. Per què treballar la marca?"
+    },
+    {
+      "key": "fa0",
+      "en": "A brand is more than a logo: it is what makes a guest choose you before comparing prices. Sometimes we refine what you have; sometimes it needs a new direction. We decide together once we understand the place.",
+      "es": "Una marca es más que un logo: es lo que hace que un huésped te elija antes de comparar precios. A veces afinamos lo que tienes; a veces necesita una dirección nueva. Lo decidimos juntos cuando entendemos el lugar.",
+      "ca": "Una marca és més que un logo: és el que fa que un hoste et triï abans de comparar preus. De vegades afinem el que tens; de vegades necessita una direcció nova. Ho decidim junts quan entenem el lloc."
+    },
+    {
+      "key": "fq1",
+      "en": "Will the brand work beyond the website?",
+      "es": "¿La marca funcionará más allá de la web?",
+      "ca": "La marca funcionarà més enllà de la web?"
+    },
+    {
+      "key": "fa1",
+      "en": "Yes. We design it for every touchpoint: website, booking, emails, stationery, signage and amenities, with guidelines your team can follow.",
+      "es": "Sí. La diseñamos para cada punto de contacto: web, reserva, correos, papelería, señalética y amenities, con un manual que tu equipo pueda seguir.",
+      "ca": "Sí. La dissenyem per a cada punt de contacte: web, reserva, correus, papereria, senyalètica i amenities, amb un manual que el teu equip pugui seguir."
+    },
+    {
+      "key": "fq2",
+      "en": "Can we keep our current website?",
+      "es": "¿Podemos mantener nuestra web actual?",
+      "ca": "Podem mantenir la nostra web actual?"
+    },
+    {
+      "key": "fa2",
+      "en": "If it still works, we carry the new brand into it. If it doesn't, we redesign it as part of the project.",
+      "es": "Si todavía funciona, llevamos la nueva marca a ella. Si no, la rediseñamos como parte del proyecto.",
+      "ca": "Si encara funciona, hi portem la nova marca. Si no, la redissenyem com a part del projecte."
+    },
+    {
+      "key": "fq3",
+      "en": "How long does it take?",
+      "es": "¿Cuánto tiempo lleva?",
+      "ca": "Quant de temps es triga?"
+    },
+    {
+      "key": "fa3",
+      "en": "It depends on the scope. We agree a clear calendar in the proposal, with review points along the way so you see the work as it grows.",
+      "es": "Depende del alcance. Acordamos un calendario claro en la propuesta, con puntos de revisión para que veas el trabajo mientras crece.",
+      "ca": "Depèn de l'abast. Acordem un calendari clar a la proposta, amb punts de revisió perquè vegis la feina mentre creix."
+    },
+    {
+      "key": "nx",
+      "en": "Another way to work together",
+      "es": "Otra forma de trabajar juntos",
+      "ca": "Una altra manera de treballar junts"
+    },
+    {
+      "key": "nxw",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/sdm-brand-board2.webp",
+      "alt": "Sol de Mar brand identity board: logo, sun symbol, colours, typography and the logo card"
+    },
+    {
+      "id": "i2",
+      "src": "img/mk-logo-sea.webp",
+      "alt": "Sol de Mar logo on sea blue, a concept brand by Enfora Studio"
+    },
+    {
+      "id": "i3",
+      "src": "img/svc-invite.webp",
+      "alt": "Three phones showing the Sol de Mar invitation by the sea"
+    }
+  ]
+}

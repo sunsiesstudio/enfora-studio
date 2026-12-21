@@ -11,11 +11,14 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 def run():
-    import build_legal, build_blog, build_i18n, seo
+    import build_legal, build_blog, build_i18n, seo, content
+    content.apply()      # edits made in the admin (content/) go into the pages first
     build_legal.run()
     build_blog.main()
     build_i18n.run()
     seo.run()
+    content.export()     # pages → content/, so the admin always shows what is live
+    content.theme()      # colours, fonts and sizes from content/theme.json
 
 if __name__ == "__main__":
     run()

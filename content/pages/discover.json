@@ -1,0 +1,255 @@
+{
+  "title": "Descubrir",
+  "file": "discover.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "lbl",
+      "en": "Website & visibility",
+      "es": "Web y visibilidad",
+      "ca": "Web i visibilitat"
+    },
+    {
+      "key": "w",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "g",
+      "en": "A guest asks where to stay, <em>and finds you.</em>",
+      "es": "Un huésped busca dónde alojarse, <em>y te encuentra.</em>",
+      "ca": "Un hoste busca on allotjar-se, <em>i et troba.</em>"
+    },
+    {
+      "key": "in",
+      "en": "Most guests meet a place on a screen first: in a search, a map or a conversation with an assistant. We design and build the website where that first impression happens, and make sure it can be found and understood.",
+      "es": "La mayoría de huéspedes te conocen primero en una pantalla: en una búsqueda, en un mapa o hablando con un asistente. Diseñamos y desarrollamos la web donde ocurre esa primera impresión, y nos aseguramos de que se encuentre y se entienda.",
+      "ca": "La majoria d'hostes et coneixen primer en una pantalla: en una cerca, en un mapa o parlant amb un assistent. Dissenyem i desenvolupem la web on passa aquesta primera impressió, i ens assegurem que es trobi i s'entengui."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Bespoke website",
+      "es": "Web a medida",
+      "ca": "Web a mida"
+    },
+    {
+      "key": "i0p",
+      "en": "Designed for the place, not adapted from a template. Fast, accessible and easy to update.",
+      "es": "Diseñada a tu medida, no adaptada de una plantilla. Rápida, accesible y fácil de actualizar.",
+      "ca": "Dissenyada a la teva mida, no adaptada d'una plantilla. Ràpida, accessible i fàcil d'actualitzar."
+    },
+    {
+      "key": "i1t",
+      "en": "Content structure",
+      "es": "Estructura de contenido",
+      "ca": "Estructura de contingut"
+    },
+    {
+      "key": "i1p",
+      "en": "Rooms, experiences, location and practical details organised the way guests look for them.",
+      "es": "Habitaciones, experiencias, ubicación y detalles prácticos ordenados como los busca el huésped.",
+      "ca": "Habitacions, experiències, ubicació i detalls pràctics ordenats com els busca l'hoste."
+    },
+    {
+      "key": "i2t",
+      "en": "Technical SEO",
+      "es": "SEO técnico",
+      "ca": "SEO tècnic"
+    },
+    {
+      "key": "i2p",
+      "en": "Clean code, speed, metadata and structured data so search engines read every page correctly.",
+      "es": "Código limpio, velocidad, metadatos y datos estructurados para que los buscadores lean bien cada página.",
+      "ca": "Codi net, velocitat, metadades i dades estructurades perquè els cercadors llegeixin bé cada pàgina."
+    },
+    {
+      "key": "i3t",
+      "en": "GEO: visibility in AI assistants",
+      "es": "GEO: visibilidad en asistentes de IA",
+      "ca": "GEO: visibilitat en assistents d'IA"
+    },
+    {
+      "key": "i3p",
+      "en": "Clear, consistent information that assistants like ChatGPT can understand and cite when a guest asks where to stay.",
+      "es": "Información clara y coherente que asistentes como ChatGPT pueden entender y citar cuando un huésped pregunta dónde alojarse.",
+      "ca": "Informació clara i coherent que assistents com ChatGPT poden entendre i citar quan un hoste pregunta on allotjar-se."
+    },
+    {
+      "key": "i4t",
+      "en": "Multilingual from the start",
+      "es": "Multilingüe desde el inicio",
+      "ca": "Multilingüe des de l'inici"
+    },
+    {
+      "key": "i4p",
+      "en": "English, Spanish and Catalan, or the languages your guests speak.",
+      "es": "Inglés, español y catalán, o los idiomas que hablan tus huéspedes.",
+      "ca": "Anglès, castellà i català, o els idiomes que parlen els teus hostes."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "Every room has its own colour and drawing, so you remember the one you liked.",
+      "es": "Cada habitación tiene su color y su dibujo, para que recuerdes cuál te gustó.",
+      "ca": "Cada habitació té el seu color i el seu dibuix, perquè recordis quina et va agradar."
+    },
+    {
+      "key": "sdm_act",
+      "en": "Visit the website",
+      "es": "Ver la web",
+      "ca": "Veure la web"
+    },
+    {
+      "key": "sdm_rd",
+      "en": "Read the case",
+      "es": "Leer el caso",
+      "ca": "Llegir el cas"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "You see the house, the water and the dates at a glance.",
+      "es": "De un vistazo ves la casa, el agua y las fechas.",
+      "ca": "D’un cop d’ull veus la casa, l’aigua i les dates."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "It opens on the terrace at dusk, and says very little else.",
+      "es": "Se abre con la terraza al atardecer, y poco más.",
+      "ca": "S’obre amb la terrassa al capvespre, i poca cosa més."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "Found on Google and in AI answers, with clear, structured information",
+      "es": "Aparece en Google y en las respuestas de las IA, con información clara y ordenada",
+      "ca": "Apareix a Google i a les respostes de les IA, amb informació clara i ordenada"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "Photos and words that look like what guests will actually find",
+      "es": "Fotos y textos que se parecen a lo que el huésped encontrará",
+      "ca": "Fotos i textos que s'assemblen al que l'hoste trobarà"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "The booking button is always one tap away",
+      "es": "El botón de reservar siempre está a un toque",
+      "ca": "El botó de reservar sempre és a un toc"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Next moment",
+      "es": "Siguiente momento",
+      "ca": "Següent moment"
+    },
+    {
+      "key": "nxw",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-discover.webp",
+      "alt": "Endins website on a laptop and its invitation on a phone, with the hotel terrace behind"
+    },
+    {
+      "id": "i2",
+      "src": "img/en-roomsweb.webp",
+      "alt": "Endins website on a laptop, showing the rooms"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-desk.webp",
+      "alt": "Undone website on a laptop by the lake"
+    },
+    {
+      "id": "i4",
+      "src": "img/svc-web.webp",
+      "alt": "Sol de Mar website on a desktop screen and a phone"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-desire4.webp",
+      "alt": "Endins brand pieces over the hotel entrance: logo card, invitation envelope and digital room card"
+    }
+  ]
+}

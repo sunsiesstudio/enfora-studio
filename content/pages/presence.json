@@ -1,0 +1,287 @@
+{
+  "title": "Presencia digital",
+  "file": "presence.html",
+  "texts": [
+    {
+      "key": "nw0",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "nw1",
+      "en": "Brand & Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "nw2",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "lbl",
+      "en": "Working together",
+      "es": "Trabajar juntos",
+      "ca": "Treballar junts"
+    },
+    {
+      "key": "w",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "g",
+      "en": "A website that looks like the place, <em>and makes booking with you easy.</em>",
+      "es": "Una web que se parece a tu espacio, <em>y facilita que reserven contigo.</em>",
+      "ca": "Una web que s'assembla al teu espai, <em>i facilita que reservin amb tu.</em>"
+    },
+    {
+      "key": "in",
+      "en": "For places with a clear identity and a website that no longer does them justice. We design and build a new site, make sure guests and search engines can find it, and make booking directly the easiest path.",
+      "es": "Para hoteles, spas y espacios con una identidad clara y una web que ya no les hace justicia. Diseñamos y desarrollamos una web nueva, nos aseguramos de que huéspedes y buscadores la encuentren, y hacemos que reservar directo sea el camino más fácil.",
+      "ca": "Per a hotels, spas i espais amb una identitat clara i una web que ja no els fa justícia. Dissenyem i desenvolupem una web nova, ens assegurem que hostes i cercadors la trobin, i fem que reservar directe sigui el camí més fàcil."
+    },
+    {
+      "key": "mlb",
+      "en": "Covers",
+      "es": "Cubre",
+      "ca": "Cobreix"
+    },
+    {
+      "key": "mo",
+      "en": "When guests search for you, and when they book.",
+      "es": "Cuando el huésped te busca y cuando reserva.",
+      "ca": "Quan l'hoste et busca i quan reserva."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Website design and build",
+      "es": "Diseño y desarrollo web",
+      "ca": "Disseny i desenvolupament web"
+    },
+    {
+      "key": "i0p",
+      "en": "Designed for your place, fast, accessible and easy to update.",
+      "es": "Diseñada a tu medida, rápida, accesible y fácil de actualizar.",
+      "ca": "Dissenyada a la teva mida, ràpida, accessible i fàcil d'actualitzar."
+    },
+    {
+      "key": "i1t",
+      "en": "Copywriting and content",
+      "es": "Textos y contenido",
+      "ca": "Textos i contingut"
+    },
+    {
+      "key": "i1p",
+      "en": "We write the website copy, and organise rooms, experiences and practical details the way guests look for them.",
+      "es": "Escribimos los textos de la web y ordenamos habitaciones, experiencias y detalles prácticos como los busca el huésped.",
+      "ca": "Escrivim els textos de la web i ordenem habitacions, experiències i detalls pràctics com els busca l'hoste."
+    },
+    {
+      "key": "i2t",
+      "en": "SEO and GEO",
+      "es": "SEO y GEO",
+      "ca": "SEO i GEO"
+    },
+    {
+      "key": "i2p",
+      "en": "SEO for Google, and GEO so assistants like ChatGPT understand you and can recommend you.",
+      "es": "SEO para Google, y GEO para que asistentes como ChatGPT te entiendan y puedan recomendarte.",
+      "ca": "SEO per a Google, i GEO perquè assistents com ChatGPT t'entenguin i et puguin recomanar."
+    },
+    {
+      "key": "i3t",
+      "en": "Direct booking journey",
+      "es": "Recorrido de reserva directa",
+      "ca": "Recorregut de reserva directa"
+    },
+    {
+      "key": "i3p",
+      "en": "Connected to your booking engine, with a path that feels like the place.",
+      "es": "Conectado a tu motor de reservas, con tu marca hasta el último clic.",
+      "ca": "Connectat al teu motor de reserves, amb la teva marca fins a l'últim clic."
+    },
+    {
+      "key": "i4t",
+      "en": "Multilingual from the start",
+      "es": "Multilingüe desde el inicio",
+      "ca": "Multilingüe des de l'inici"
+    },
+    {
+      "key": "i4p",
+      "en": "In the languages your guests speak.",
+      "es": "Con los idiomas que hablan tus huéspedes.",
+      "ca": "Amb els idiomes que parlen els teus hostes."
+    },
+    {
+      "key": "note",
+      "en": "Don't need it all? You can hire us for just one of these, or for a project made to measure.",
+      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes, o pedirnos un proyecto a medida.",
+      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts, o demanar-nos un projecte a mida."
+    },
+    {
+      "key": "h_mom",
+      "en": "The moments it covers",
+      "es": "Los momentos que incluye",
+      "ca": "Els moments que inclou"
+    },
+    {
+      "key": "mm0",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "mp0",
+      "en": "Your website, and being found.",
+      "es": "Tu web, y que te encuentren.",
+      "ca": "La teva web, i que et trobin."
+    },
+    {
+      "key": "mm2",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "mp2",
+      "en": "Booking direct, without friction.",
+      "es": "Reservar directo, sin fricciones.",
+      "ca": "Reservar directe, sense friccions."
+    },
+    {
+      "key": "hwl",
+      "en": "How we work, step by step",
+      "es": "Cómo trabajamos, paso a paso",
+      "ca": "Com treballem, pas a pas"
+    },
+    {
+      "key": "h_ex",
+      "en": "In practice",
+      "es": "En la práctica",
+      "ca": "A la pràctica"
+    },
+    {
+      "key": "exl",
+      "en": "See the case study",
+      "es": "Ver el caso de estudio",
+      "ca": "Veure el cas d’estudi"
+    },
+    {
+      "key": "cc",
+      "en": "Concept project, not a real client.",
+      "es": "Proyecto conceptual, no un cliente real.",
+      "ca": "Projecte conceptual, no un client real."
+    },
+    {
+      "key": "h_faq",
+      "en": "Frequently asked questions",
+      "es": "Preguntas frecuentes",
+      "ca": "Preguntes freqüents"
+    },
+    {
+      "key": "fq0",
+      "en": "We already have a website. Do we need a new one?",
+      "es": "Ya tenemos web. ¿Necesitamos una nueva?",
+      "ca": "Ja tenim web. En necessitem una de nova?"
+    },
+    {
+      "key": "fa0",
+      "en": "Not always. We start by looking at it the way a guest would. If it only needs better content, SEO or a clearer path to booking, we tell you. If it is holding you back, we propose a new one.",
+      "es": "No siempre. Empezamos mirándola como lo haría un huésped. Si solo necesita mejores textos, SEO o un camino más claro hasta la reserva, te lo decimos. Si te está frenando, te proponemos una nueva.",
+      "ca": "No sempre. Comencem mirant-la com ho faria un hoste. Si només necessita millors textos, SEO o un camí més clar fins a la reserva, t'ho diem. Si t'està frenant, te'n proposem una de nova."
+    },
+    {
+      "key": "fq1",
+      "en": "Will it work with our booking engine?",
+      "es": "¿Funcionará con nuestro motor de reservas?",
+      "ca": "Funcionarà amb el nostre motor de reserves?"
+    },
+    {
+      "key": "fa1",
+      "en": "Yes. Bookings stay in the engine you already use, connected to your PMS and channel manager. We connect your website to it with a direct link, by embedding the engine or, for larger projects, through its API. If you don't have one yet, we help you choose.",
+      "es": "Sí. Las reservas siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Conectamos tu web con un enlace directo, integrando el motor o, en proyectos más grandes, a través de su API. Si aún no tienes uno, te ayudamos a elegirlo.",
+      "ca": "Sí. Les reserves es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. Connectem la teva web amb un enllaç directe, integrant el motor o, en projectes més grans, a través de la seva API. Si encara no en tens, t'ajudem a triar-lo."
+    },
+    {
+      "key": "fq2",
+      "en": "Can we update the website ourselves?",
+      "es": "¿Podremos actualizar la web nosotros?",
+      "ca": "Podrem actualitzar la web nosaltres?"
+    },
+    {
+      "key": "fa2",
+      "en": "Yes. We build it so you can change texts, photos and prices easily, and we show you how. If you prefer, Enfora Care looks after it for you.",
+      "es": "Sí. La construimos para que puedas cambiar textos, fotos y precios con facilidad, y te enseñamos a hacerlo. Si lo prefieres, Enfora Care se encarga por ti.",
+      "ca": "Sí. La construïm perquè puguis canviar textos, fotos i preus amb facilitat, i t'ensenyem a fer-ho. Si ho prefereixes, Enfora Care se n'encarrega per tu."
+    },
+    {
+      "key": "fq3",
+      "en": "What is GEO, and why does it matter for a hotel?",
+      "es": "¿Qué es el GEO y por qué le importa a un hotel?",
+      "ca": "Què és el GEO i per què li importa a un hotel?"
+    },
+    {
+      "key": "fa3",
+      "en": "GEO is visibility in AI assistants such as ChatGPT or Gemini. More and more guests ask them where to stay. Clear, structured information on your website helps them understand your place and recommend it.",
+      "es": "El GEO es la visibilidad en asistentes de IA como ChatGPT o Gemini. Cada vez más huéspedes les preguntan dónde alojarse. Una información clara y ordenada en tu web les ayuda a entender tu lugar y recomendarlo.",
+      "ca": "El GEO és la visibilitat en assistents d'IA com ChatGPT o Gemini. Cada vegada més hostes els pregunten on allotjar-se. Una informació clara i ordenada a la teva web els ajuda a entendre el teu lloc i recomanar-lo."
+    },
+    {
+      "key": "nx",
+      "en": "Another way to work together",
+      "es": "Otra forma de trabajar juntos",
+      "ca": "Una altra manera de treballar junts"
+    },
+    {
+      "key": "nxw",
+      "en": "Brand & Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/svc-web.webp",
+      "alt": "Sol de Mar website on a desktop screen and a phone"
+    },
+    {
+      "id": "i2",
+      "src": "img/svc-web.webp",
+      "alt": "Hotel website on a desktop screen and a phone"
+    },
+    {
+      "id": "i3",
+      "src": "img/svc-brand-sdm.webp",
+      "alt": "Sol de Mar brand identity: stationery, colours and typography"
+    }
+  ]
+}

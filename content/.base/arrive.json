@@ -1,0 +1,255 @@
+{
+  "title": "Llegar",
+  "file": "arrive.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "lbl",
+      "en": "On site",
+      "es": "En persona",
+      "ca": "En persona"
+    },
+    {
+      "key": "w",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "g",
+      "en": "They arrive, <em>and recognise you.</em>",
+      "es": "Llegan, <em>y te reconocen.</em>",
+      "ca": "Arriben, <em>i et reconeixen.</em>"
+    },
+    {
+      "key": "do",
+      "en": "Inside, everything <em>tells the same story.</em>",
+      "es": "Dentro, todo <em>cuenta lo mismo.</em>",
+      "ca": "A dins, tot <em>explica el mateix.</em>"
+    },
+    {
+      "key": "in",
+      "en": "The story should not stop at the door. We design the physical pieces a guest touches during the stay, so the room continues what the screen started.",
+      "es": "La historia no debería detenerse en la puerta. Diseñamos las piezas físicas que el huésped toca durante la estancia, para que la habitación continúe lo que empezó la pantalla.",
+      "ca": "La història no s'hauria d'aturar a la porta. Dissenyem les peces físiques que l'hoste toca durant l'estada, perquè l'habitació continuï el que va començar la pantalla."
+    },
+    {
+      "key": "dc",
+      "en": "Scroll to open",
+      "es": "Desliza para abrir",
+      "ca": "Llisca per obrir"
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Stationery",
+      "es": "Papelería",
+      "ca": "Papereria"
+    },
+    {
+      "key": "i0p",
+      "en": "Welcome cards, letters, menus and envelopes.",
+      "es": "Tarjetas de bienvenida, cartas, menús y sobres.",
+      "ca": "Targetes de benvinguda, cartes, menús i sobres."
+    },
+    {
+      "key": "i1t",
+      "en": "Signage",
+      "es": "Señalética",
+      "ca": "Senyalística"
+    },
+    {
+      "key": "i1p",
+      "en": "Wayfinding and signs that feel part of the architecture.",
+      "es": "Orientación y señales que se sienten parte de la arquitectura.",
+      "ca": "Orientació i senyals que se senten part de l'arquitectura."
+    },
+    {
+      "key": "i2t",
+      "en": "Amenities",
+      "es": "Amenities",
+      "ca": "Amenities"
+    },
+    {
+      "key": "i2p",
+      "en": "Labels and packaging for amenities and products.",
+      "es": "Etiquetas y packaging para amenities y productos.",
+      "ca": "Etiquetes i packaging per a amenities i productes."
+    },
+    {
+      "key": "i3t",
+      "en": "Welcome kits",
+      "es": "Kits de bienvenida",
+      "ca": "Kits de benvinguda"
+    },
+    {
+      "key": "i3p",
+      "en": "Key sleeves, welcome books and small details for special stays.",
+      "es": "Fundas de llave, libros de bienvenida y detalles para estancias especiales.",
+      "ca": "Fundes de clau, llibres de benvinguda i detalls per a estades especials."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "The cat asks for a little more sleep, and the chair says come in.",
+      "es": "El gato pide dormir un poco más y la butaca dice que pases.",
+      "ca": "El gat demana dormir una mica més i la butaca diu que passis."
+    },
+    {
+      "key": "sdm_act",
+      "en": "See the pieces",
+      "es": "Ver las piezas",
+      "ca": "Veure les peces"
+    },
+    {
+      "key": "sdm_rd",
+      "en": "Read the case",
+      "es": "Leer el caso",
+      "ca": "Llegir el cas"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "Breakfast, the room number and the wifi, all tied with the same bow.",
+      "es": "El desayuno, el número de habitación y el wifi, con el mismo lazo.",
+      "ca": "L’esmorzar, el número d’habitació i el wifi, amb el mateix llaç."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "The key sleeve has a code that opens the guide to your stay.",
+      "es": "La funda de la llave lleva un código que abre la guía de tu estancia.",
+      "ca": "La funda de la clau porta un codi que obre la guia de la teva estada."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "Guests recognise the place they chose on screen",
+      "es": "El huésped reconoce el lugar que eligió en la pantalla",
+      "ca": "L'hoste reconeix el lloc que va triar a la pantalla"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "Fewer questions at the front desk: everything is on the key",
+      "es": "Menos preguntas en recepción: todo está en la llave",
+      "ca": "Menys preguntes a recepció: tot és a la clau"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "Photos and reviews that mention the details, not just the room",
+      "es": "Fotos y reseñas que hablan del detalle, no solo de la habitación",
+      "ca": "Fotos i ressenyes que parlen del detall, no només de l'habitació"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Your turn",
+      "es": "Ahora tú",
+      "ca": "Ara tu"
+    },
+    {
+      "key": "nxw",
+      "en": "Free review of your website",
+      "es": "Revisión gratuita de tu web",
+      "ca": "Revisió gratuïta del teu web"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-arrive-door.webp",
+      "alt": "Endins breakfast card, door hanger and key on the breakfast table"
+    },
+    {
+      "id": "i2",
+      "src": "img/en-hang.webp",
+      "alt": "Endins door hangers: still asleep, with a cat, and come on in, with a chair"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-pieces.webp",
+      "alt": "Undone breakfast card, room tag and wifi card on a bed"
+    },
+    {
+      "id": "i4",
+      "src": "img/mk-keysleeve.webp",
+      "alt": "Sol de Mar key sleeve with a QR code"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-discover.webp",
+      "alt": "Endins website on a laptop and its invitation on a phone, with the hotel terrace behind"
+    }
+  ]
+}

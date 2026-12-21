@@ -1,0 +1,243 @@
+{
+  "title": "Desear",
+  "file": "desire.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "lbl",
+      "en": "Brand strategy & design",
+      "es": "Estrategia y diseño de marca",
+      "ca": "Estratègia i disseny de marca"
+    },
+    {
+      "key": "w",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "g",
+      "en": "They see you, <em>and want to be there.</em>",
+      "es": "Te ven, <em>y quieren estar ahí.</em>",
+      "ca": "Et veuen, <em>i hi volen ser.</em>"
+    },
+    {
+      "key": "in",
+      "en": "A brand is what makes a guest choose one place over another before they compare prices. We find what makes yours singular and give it a voice, an identity and an image.",
+      "es": "Una marca es lo que hace que un huésped te elija antes de comparar precios. Encontramos lo que te hace único y le damos voz, identidad e imagen.",
+      "ca": "Una marca és el que fa que un hoste et triï abans de comparar preus. Trobem el que et fa únic i li donem veu, identitat i imatge."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Brand strategy",
+      "es": "Estrategia de marca",
+      "ca": "Estratègia de marca"
+    },
+    {
+      "key": "i0p",
+      "en": "Who you speak to, what you promise and what guests should feel.",
+      "es": "A quién te diriges, qué prometes y qué debe sentir quien llega.",
+      "ca": "A qui t'adreces, què promets i què ha de sentir qui arriba."
+    },
+    {
+      "key": "i1t",
+      "en": "Brand design",
+      "es": "Diseño de marca",
+      "ca": "Disseny de marca"
+    },
+    {
+      "key": "i1p",
+      "en": "Visual identity: logo, colour, typography and the rules to use them well.",
+      "es": "Identidad visual: logo, color, tipografía y las reglas para usarlos bien.",
+      "ca": "Identitat visual: logo, color, tipografia i les regles per fer-los servir bé."
+    },
+    {
+      "key": "i2t",
+      "en": "Storytelling",
+      "es": "Storytelling",
+      "ca": "Storytelling"
+    },
+    {
+      "key": "i2p",
+      "en": "The words of the place: tone of voice, key messages and room and experience descriptions.",
+      "es": "Tus palabras: tono de voz, mensajes clave y descripciones de habitaciones y experiencias.",
+      "ca": "Les teves paraules: to de veu, missatges clau i descripcions d'habitacions i experiències."
+    },
+    {
+      "key": "i3t",
+      "en": "Art direction",
+      "es": "Dirección de arte",
+      "ca": "Direcció d'art"
+    },
+    {
+      "key": "i3p",
+      "en": "Guidance for photography and video so every image feels like the same place.",
+      "es": "Pautas para fotografía y vídeo, para que cada imagen cuente la misma historia.",
+      "ca": "Pautes per a fotografia i vídeo, perquè cada imatge expliqui la mateixa història."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "Bright flat colours, awning stripes and a black cat.",
+      "es": "Colores planos y vivos, rayas de toldo y un gato negro.",
+      "ca": "Colors plans i vius, ratlles de tendal i un gat negre."
+    },
+    {
+      "key": "sdm_act",
+      "en": "See the pieces",
+      "es": "Ver las piezas",
+      "ca": "Veure les peces"
+    },
+    {
+      "key": "sdm_rd",
+      "en": "Read the case",
+      "es": "Leer el caso",
+      "ca": "Llegir el cas"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "A bow about to come undone. It is the logo, and it closes the envelope.",
+      "es": "Un lazo a punto de deshacerse. Es el logo, y también cierra el sobre.",
+      "ca": "Un llaç a punt de desfer-se. És el logo, i també tanca el sobre."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "Deep blue, natural paper and photos with late sun.",
+      "es": "Azul profundo, papel natural y fotos con el último sol.",
+      "ca": "Blau profund, paper natural i fotos amb l’últim sol."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "A reason to choose you that is not the price",
+      "es": "Un motivo para elegirte que no es el precio",
+      "ca": "Un motiu per triar-te que no és el preu"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "Website, paper and amenities read as one house",
+      "es": "La web, el papel y los amenities se leen como una sola casa",
+      "ca": "La web, el paper i els amenities es llegeixen com una sola casa"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "The team knows how to write, which photos to use and what to say",
+      "es": "El equipo sabe cómo escribir, qué fotos usar y qué contar",
+      "ca": "L'equip sap com escriure, quines fotos fer servir i què explicar"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Next moment",
+      "es": "Siguiente momento",
+      "ca": "Següent moment"
+    },
+    {
+      "key": "nxw",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-desire4.webp",
+      "alt": "Endins brand pieces over the hotel entrance: logo card, invitation envelope and digital room card"
+    },
+    {
+      "id": "i2",
+      "src": "img/en-letter.webp",
+      "alt": "Endins letter, striped envelope and blue tag"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-letter.webp",
+      "alt": "Undone letter, envelope and bow-shaped luggage tag"
+    },
+    {
+      "id": "i4",
+      "src": "img/svc-brand-sdm.webp",
+      "alt": "Sol de Mar stationery, moodboard and fabric swatches"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-book.webp",
+      "alt": "Endins booking on two phones: the calendar and the rooms"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Rebuilds the site after every change saved from the admin (enforastudio.com/admin):
+# applies content/, regenerates ES/CA, the Journal and SEO, and commits the result.
+name: Build after admin edits
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "blog/posts/**"
+      - "img/uploads/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: admin-build
+  cancel-in-progress: false
+jobs:
+  build:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright beautifulsoup4 pillow markdown
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/build.py
+      - name: Commit the built site
+        run: |
+          git config user.name "Enfora Studio"
+          git config user.email "hello@enfora.studio"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Build after admin edit [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

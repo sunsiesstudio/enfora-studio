@@ -6,6 +6,7 @@ Post JSON: {slug, date (YYYY-MM-DD), cat, img (file in img/), read (minutes), or
             en|es|ca: {title, dek, body (HTML: p, h2, ul/li, b, a)}}
 """
 import json, glob, os, html, datetime, sys
+import markdown
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo import SITE_URL
 from i18n import relocate, finish, path_for, url_path
@@ -202,6 +203,12 @@ from build_i18n import localize_images
 def main():
     global CUR
     posts = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "blog/posts/*.json"))]
+    posts = [p for p in posts if not p.get("draft")]  # drafts from the admin stay hidden
+    for p in posts:  # bodies may be HTML or Markdown (written in the admin); Markdown leaves HTML untouched
+        for l in L:
+            p[l]["body"] = markdown.markdown(p[l]["body"], extensions=["md_in_html"]).replace("<strong>", "<b>").replace("</strong>", "</b>")
+            if p["img"].startswith("/"): p["img"] = p["img"].lstrip("/")
+            if p["img"].startswith("img/"): p["img"] = p["img"][4:]
     today = datetime.date.today().isoformat()
     posts = [p for p in posts if p["date"] <= today]  # future-dated posts wait for their day
     posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)

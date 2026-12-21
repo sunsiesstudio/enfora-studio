@@ -499,6 +499,7 @@ def sitemap():
 
 ROBOTS = """User-agent: *
 Allow: /
+Disallow: /admin/
 
 # AI crawlers welcome
 User-agent: GPTBot

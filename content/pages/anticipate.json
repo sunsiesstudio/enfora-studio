@@ -1,0 +1,255 @@
+{
+  "title": "Anticipar",
+  "file": "anticipate.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "lbl",
+      "en": "Before arrival",
+      "es": "Antes de llegar",
+      "ca": "Abans d'arribar"
+    },
+    {
+      "key": "w",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "g",
+      "en": "They count <em>the days.</em>",
+      "es": "Cuentan <em>los días.</em>",
+      "ca": "Compten <em>els dies.</em>"
+    },
+    {
+      "key": "in",
+      "en": "Between booking and arrival there are days or weeks when most places say nothing. We turn that silence into anticipation and clarity: what to expect, how to get there, what to book ahead and who to ask.",
+      "es": "Entre la reserva y la llegada hay días o semanas en los que casi nadie le dice nada al huésped. Convertimos ese silencio en ilusión y en claridad: qué le espera, cómo llegar, qué puede reservar antes y a quién preguntar.",
+      "ca": "Entre la reserva i l'arribada hi ha dies o setmanes en què gairebé ningú diu res a l'hoste. Convertim aquest silenci en il·lusió i en claredat: què l'espera, com arribar-hi, què pot reservar abans i a qui preguntar."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Personal invitation",
+      "es": "Invitación personal",
+      "ca": "Invitació personal"
+    },
+    {
+      "key": "i0p",
+      "en": "A digital invitation from the place: a welcome, a countdown, the suite and the days ahead.",
+      "es": "Una invitación digital personal: bienvenida, cuenta atrás, la suite y los días que vienen.",
+      "ca": "Una invitació digital personal: benvinguda, compte enrere, la suite i els dies que vénen."
+    },
+    {
+      "key": "i1t",
+      "en": "Pre-arrival emails",
+      "es": "Emails previos a la llegada",
+      "ca": "Emails abans de l'arribada"
+    },
+    {
+      "key": "i1p",
+      "en": "A short sequence of emails with the right information at the right time.",
+      "es": "Una secuencia breve de emails con la información adecuada en el momento adecuado.",
+      "ca": "Una seqüència breu d'emails amb la informació adequada en el moment adequat."
+    },
+    {
+      "key": "i2t",
+      "en": "Digital guide",
+      "es": "Guía digital",
+      "ca": "Guia digital"
+    },
+    {
+      "key": "i2p",
+      "en": "Practical details, recommendations and how to get there, always at hand.",
+      "es": "Detalles prácticos, recomendaciones y cómo llegar, siempre a mano.",
+      "ca": "Detalls pràctics, recomanacions i com arribar-hi, sempre a mà."
+    },
+    {
+      "key": "i3t",
+      "en": "Experiences and extras",
+      "es": "Experiencias y extras",
+      "ca": "Experiències i extres"
+    },
+    {
+      "key": "i3p",
+      "en": "The natural moment to discover a spa ritual, a dinner or a transfer, while guests are still planning. A chance for extra revenue, and a stay that feels more personal.",
+      "es": "El momento natural para descubrir un ritual de spa, una cena o un traslado, mientras el huésped aún prepara el viaje. Una oportunidad de ingresos extra y una estancia más personal.",
+      "ca": "El moment natural per descobrir un ritual d'spa, un sopar o un trasllat, mentre l'hoste encara prepara el viatge. Una oportunitat d'ingressos extra i una estada més personal."
+    },
+    {
+      "key": "i4t",
+      "en": "Guest portal",
+      "es": "Portal del huésped",
+      "ca": "Portal de l'hoste"
+    },
+    {
+      "key": "i4p",
+      "en": "A private space on the hotel's own website where guests view and change their booking, add extras and cancel if the policy allows. Guests manage things themselves, so your team gets fewer emails and calls. Connected to the PMS when the system allows.",
+      "es": "Un espacio privado en la propia web del hotel donde el huésped ve y modifica su reserva, añade extras y cancela si la política lo permite. El huésped se gestiona solo, y tu equipo recibe menos emails y llamadas. Conectado al PMS cuando el sistema lo permite.",
+      "ca": "Un espai privat a la mateixa web de l'hotel on l'hoste veu i modifica la seva reserva, afegeix extres i cancel·la si la política ho permet. L'hoste es gestiona sol, i el teu equip rep menys emails i trucades. Connectat al PMS quan el sistema ho permet."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "You open a green door. Behind it are your dates, your room and what to do each day.",
+      "es": "Abres una puerta verde. Detrás están tus fechas, tu habitación y qué hacer cada día.",
+      "ca": "Obres una porta verda. Al darrere hi ha les teves dates, l’habitació i què fer cada dia."
+    },
+    {
+      "key": "sdm_act",
+      "en": "Open the invitation",
+      "es": "Abrir la invitación",
+      "ca": "Obrir la invitació"
+    },
+    {
+      "key": "sdm_rd",
+      "en": "Read the case",
+      "es": "Leer el caso",
+      "ca": "Llegir el cas"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "You untie a ribbon, like a present, and your stay by the lake is inside.",
+      "es": "Desatas un lazo, como un regalo, y dentro está tu estancia junto al lago.",
+      "ca": "Deslligues un llaç, com un regal, i a dins hi ha la teva estada al costat del llac."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "A countdown and a handwritten note from the host.",
+      "es": "Una cuenta atrás y una nota a mano de la anfitriona.",
+      "ca": "Un compte enrere i una nota a mà de l’amfitriona."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "Fewer emails and calls for the front desk",
+      "es": "Menos correos y llamadas para recepción",
+      "ca": "Menys correus i trucades per a recepció"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "More extras booked before arrival: dinners, spa, transfers",
+      "es": "Más extras reservados antes de llegar: cenas, spa, traslados",
+      "ca": "Més extres reservats abans d'arribar: sopars, spa, trasllats"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "Check-in already done, with no queue at the door",
+      "es": "El check-in ya está hecho, sin cola en la puerta",
+      "ca": "El check-in ja està fet, sense cua a la porta"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Next moment",
+      "es": "Siguiente momento",
+      "ca": "Següent moment"
+    },
+    {
+      "key": "nxw",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-anticipate3.webp",
+      "alt": "Endins invitation on two phones: the green door to open, and what is waiting inside"
+    },
+    {
+      "id": "i2",
+      "src": "img/en-invite3.webp",
+      "alt": "Endins invitation on three phones: the date, the room and the plan for each day"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-invite3.webp",
+      "alt": "Undone invitation on three phones"
+    },
+    {
+      "id": "i4",
+      "src": "img/svc-invite.webp",
+      "alt": "Sol de Mar invitation on three phones"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-arrive.webp",
+      "alt": "Endins breakfast card, door hanger and key on the breakfast table"
+    }
+  ]
+}

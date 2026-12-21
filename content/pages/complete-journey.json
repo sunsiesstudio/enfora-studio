@@ -1,0 +1,323 @@
+{
+  "title": "El viaje completo",
+  "file": "complete-journey.html",
+  "texts": [
+    {
+      "key": "nw0",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "nw1",
+      "en": "Brand & Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "nw2",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "lbl",
+      "en": "Working together",
+      "es": "Trabajar juntos",
+      "ca": "Treballar junts"
+    },
+    {
+      "key": "w",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "g",
+      "en": "Everything, <em>from the brand to the room.</em>",
+      "es": "Todo, <em>de la marca a la habitación.</em>",
+      "ca": "Tot, <em>de la marca a l'habitació.</em>"
+    },
+    {
+      "key": "in",
+      "en": "For openings, renovations and new chapters that need one experience from beginning to end. We design the five moments together: brand, website, booking, the weeks before arrival and the pieces guests find in the room.",
+      "es": "Para aperturas, reformas y nuevos capítulos que piden una sola experiencia de principio a fin. Diseñamos los cinco momentos juntos: marca, web, reserva, las semanas antes de llegar y las piezas que el huésped encuentra en la habitación.",
+      "ca": "Per a obertures, reformes i nous capítols que demanen una sola experiència de principi a fi. Dissenyem els cinc moments junts: marca, web, reserva, les setmanes abans d'arribar i les peces que l'hoste troba a l'habitació."
+    },
+    {
+      "key": "mlb",
+      "en": "Covers",
+      "es": "Cubre",
+      "ca": "Cobreix"
+    },
+    {
+      "key": "mo",
+      "en": "Everything, from the first search to the room.",
+      "es": "Todo, de la primera búsqueda a la habitación.",
+      "ca": "Tot, de la primera cerca a l'habitació."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Brand strategy and design",
+      "es": "Estrategia y diseño de marca",
+      "ca": "Estratègia i disseny de marca"
+    },
+    {
+      "key": "i0p",
+      "en": "Positioning, identity and voice for the new chapter.",
+      "es": "Posicionamiento, identidad y voz para el nuevo capítulo.",
+      "ca": "Posicionament, identitat i veu per al nou capítol."
+    },
+    {
+      "key": "i1t",
+      "en": "Website and visibility",
+      "es": "Web y visibilidad",
+      "ca": "Web i visibilitat"
+    },
+    {
+      "key": "i1p",
+      "en": "A new site with SEO and GEO, so it can be found on Google and in AI assistants.",
+      "es": "Una web nueva con SEO y GEO, para que te encuentren en Google y en los asistentes de IA.",
+      "ca": "Una web nova amb SEO i GEO, perquè et trobin a Google i als assistents d'IA."
+    },
+    {
+      "key": "i2t",
+      "en": "Direct booking and guest portal",
+      "es": "Reserva directa y portal del huésped",
+      "ca": "Reserva directa i portal de l'hoste"
+    },
+    {
+      "key": "i2p",
+      "en": "A booking path with your brand, and a portal where guests manage their stay themselves, with fewer emails and calls for your team.",
+      "es": "Un camino de reserva con tu marca, y un portal donde el huésped gestiona su estancia solo, con menos emails y llamadas para tu equipo.",
+      "ca": "Un camí de reserva amb la teva marca, i un portal on l'hoste gestiona la seva estada sol, amb menys emails i trucades per al teu equip."
+    },
+    {
+      "key": "i3t",
+      "en": "Before arrival",
+      "es": "Antes de la llegada",
+      "ca": "Abans de l'arribada"
+    },
+    {
+      "key": "i3p",
+      "en": "Pre-arrival emails, the digital invitation and a guide for the stay.",
+      "es": "Emails previos, la invitación digital y una guía para la estancia.",
+      "ca": "Emails previs, la invitació digital i una guia per a l'estada."
+    },
+    {
+      "key": "i4t",
+      "en": "On site",
+      "es": "En persona",
+      "ca": "En persona"
+    },
+    {
+      "key": "i4p",
+      "en": "Stationery, signage and amenities that continue the same story in the room.",
+      "es": "Papelería, señalética y amenities que continúan la misma historia en la habitación.",
+      "ca": "Papereria, senyalística i amenities que continuen la mateixa història a l'habitació."
+    },
+    {
+      "key": "note",
+      "en": "Don't need it all? You can hire us for just one of these, or for a project made to measure.",
+      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes, o pedirnos un proyecto a medida.",
+      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts, o demanar-nos un projecte a mida."
+    },
+    {
+      "key": "h_mom",
+      "en": "The moments it covers",
+      "es": "Los momentos que incluye",
+      "ca": "Els moments que inclou"
+    },
+    {
+      "key": "mm0",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "mp0",
+      "en": "Your website, and being found.",
+      "es": "Tu web, y que te encuentren.",
+      "ca": "La teva web, i que et trobin."
+    },
+    {
+      "key": "mm1",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "mp1",
+      "en": "A brand that is clear and your own.",
+      "es": "Una marca clara y propia.",
+      "ca": "Una marca clara i pròpia."
+    },
+    {
+      "key": "mm2",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "mp2",
+      "en": "Booking direct, without friction.",
+      "es": "Reservar directo, sin fricciones.",
+      "ca": "Reservar directe, sense friccions."
+    },
+    {
+      "key": "mm3",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "mp3",
+      "en": "The weeks before arrival.",
+      "es": "Las semanas antes de llegar.",
+      "ca": "Les setmanes abans d'arribar."
+    },
+    {
+      "key": "mm4",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "mp4",
+      "en": "What guests find in the room.",
+      "es": "Lo que el huésped encuentra en la habitación.",
+      "ca": "El que l'hoste troba a l'habitació."
+    },
+    {
+      "key": "hwl",
+      "en": "How we work, step by step",
+      "es": "Cómo trabajamos, paso a paso",
+      "ca": "Com treballem, pas a pas"
+    },
+    {
+      "key": "h_ex",
+      "en": "In practice",
+      "es": "En la práctica",
+      "ca": "A la pràctica"
+    },
+    {
+      "key": "exl",
+      "en": "See the case study",
+      "es": "Ver el caso de estudio",
+      "ca": "Veure el cas d’estudi"
+    },
+    {
+      "key": "cc",
+      "en": "Concept project, not a real client.",
+      "es": "Proyecto conceptual, no un cliente real.",
+      "ca": "Projecte conceptual, no un client real."
+    },
+    {
+      "key": "h_faq",
+      "en": "Frequently asked questions",
+      "es": "Preguntas frecuentes",
+      "ca": "Preguntes freqüents"
+    },
+    {
+      "key": "fq0",
+      "en": "Is it only for new openings?",
+      "es": "¿Es solo para aperturas?",
+      "ca": "És només per a obertures?"
+    },
+    {
+      "key": "fa0",
+      "en": "No. It suits openings, but also renovations, a change of owner or a repositioning: any moment when the whole guest experience needs to tell the same story.",
+      "es": "No. Encaja en aperturas, pero también en reformas, cambios de propiedad o reposicionamientos: cualquier momento en que toda la experiencia del huésped deba contar la misma historia.",
+      "ca": "No. Encaixa en obertures, però també en reformes, canvis de propietat o reposicionaments: qualsevol moment en què tota l'experiència de l'hoste hagi d'explicar la mateixa història."
+    },
+    {
+      "key": "fq1",
+      "en": "Do we have to do all five moments at once?",
+      "es": "¿Tenemos que hacer los cinco momentos a la vez?",
+      "ca": "Hem de fer els cinc moments alhora?"
+    },
+    {
+      "key": "fa1",
+      "en": "No. We plan them together and can roll them out in phases, starting with what matters most for your season.",
+      "es": "No. Los planificamos juntos y podemos lanzarlos por fases, empezando por lo que más importa para tu temporada.",
+      "ca": "No. Els planifiquem junts i els podem llançar per fases, començant pel que més importa per a la teva temporada."
+    },
+    {
+      "key": "fq2",
+      "en": "Who will we work with?",
+      "es": "¿Con quién trabajaremos?",
+      "ca": "Amb qui treballarem?"
+    },
+    {
+      "key": "fa2",
+      "en": "Directly with Martina Solés, founder of Enfora, who designs your project from the first conversation to launch.",
+      "es": "Directamente con Martina Solés, fundadora de Enfora, que diseña tu proyecto desde la primera conversación hasta el lanzamiento.",
+      "ca": "Directament amb la Martina Solés, fundadora d'Enfora, que dissenya el teu projecte des de la primera conversa fins al llançament."
+    },
+    {
+      "key": "fq3",
+      "en": "How much does it cost?",
+      "es": "¿Cuánto cuesta?",
+      "ca": "Quant costa?"
+    },
+    {
+      "key": "fa3",
+      "en": "Every project is made to measure, so there are no fixed prices. After a first conversation we send a clear proposal with scope, calendar and price.",
+      "es": "Cada proyecto es a medida, así que no hay precios cerrados. Después de una primera conversación te enviamos una propuesta clara con alcance, calendario y precio.",
+      "ca": "Cada projecte és a mida, així que no hi ha preus tancats. Després d'una primera conversa t'enviem una proposta clara amb abast, calendari i preu."
+    },
+    {
+      "key": "nx",
+      "en": "Another way to work together",
+      "es": "Otra forma de trabajar juntos",
+      "ca": "Una altra manera de treballar junts"
+    },
+    {
+      "key": "nxw",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/svc-invite.webp",
+      "alt": "Three phones showing the Sol de Mar invitation by the sea"
+    },
+    {
+      "id": "i2",
+      "src": "img/mk-room-x.webp",
+      "alt": "Welcome card and key sleeve waiting in the room (Sol de Mar concept)"
+    },
+    {
+      "id": "i3",
+      "src": "img/svc-web.webp",
+      "alt": "Sol de Mar website on a desktop screen and a phone"
+    }
+  ]
+}

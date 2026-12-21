@@ -1,0 +1,459 @@
+{
+  "title": "Reservar",
+  "file": "book.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "lbl",
+      "en": "Direct booking",
+      "es": "Reserva directa",
+      "ca": "Reserva directa"
+    },
+    {
+      "key": "w",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "g",
+      "en": "They book, <em>directly with you.</em>",
+      "es": "Reservan, <em>directamente contigo.</em>",
+      "ca": "Reserven, <em>directament amb tu.</em>"
+    },
+    {
+      "key": "in",
+      "en": "OTAs give you reach, but every booking that goes through them carries a commission and only half a relationship with the guest. Many guests find you on your website and still book elsewhere, because it was easier there. We come from designing hotel technology, booking engines included, so we know how they work from the inside. We design the booking journey, connect it to the engine you already use and keep testing it, so booking with you is just as simple.",
+      "es": "Las OTAs te dan visibilidad, pero cada reserva que pasa por ellas tiene una comisión y la relación con el huésped se queda a medias. Muchos te encuentran en tu web y acaban reservando en otra parte porque allí era más fácil. Venimos de diseñar tecnología hotelera, motores de reserva incluidos, así que sabemos cómo funcionan por dentro. Diseñamos el recorrido de reserva, lo conectamos al motor que ya usas y lo seguimos probando para que reservar contigo sea igual de sencillo.",
+      "ca": "Les OTA et donen visibilitat, però cada reserva que hi passa té una comissió i la relació amb l'hoste es queda a mitges. Molts et troben a la teva web i acaben reservant en un altre lloc perquè allà era més fàcil. Venim de dissenyar tecnologia hotelera, motors de reserva inclosos, així que sabem com funcionen per dins. Dissenyem el recorregut de reserva, el connectem al motor que ja fas servir i el continuem provant perquè reservar amb tu sigui igual de senzill."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Booking journey",
+      "es": "Recorrido de reserva",
+      "ca": "Recorregut de reserva"
+    },
+    {
+      "key": "i0p",
+      "en": "From choosing dates to confirmation, with the brand present at every step.",
+      "es": "De elegir fechas a la confirmación, con la marca presente en cada paso.",
+      "ca": "De triar dates a la confirmació, amb la marca present a cada pas."
+    },
+    {
+      "key": "i1t",
+      "en": "Booking engine integration",
+      "es": "Integración con el motor de reservas",
+      "ca": "Integració amb el motor de reserves"
+    },
+    {
+      "key": "i1p",
+      "en": "Connected to the engine you already use, or help choosing one.",
+      "es": "Conectado al motor que ya usas, o ayuda para elegir uno.",
+      "ca": "Connectat al motor que ja fas servir, o ajuda per triar-ne un."
+    },
+    {
+      "key": "i2t",
+      "en": "Reasons to book direct",
+      "es": "Motivos para reservar directo",
+      "ca": "Motius per reservar directe"
+    },
+    {
+      "key": "i2p",
+      "en": "Clear benefits for guests who book with you, shown at the right moment.",
+      "es": "Ventajas claras para quien reserva contigo, mostradas en el momento adecuado.",
+      "ca": "Avantatges clars per a qui reserva amb tu, mostrats en el moment adequat."
+    },
+    {
+      "key": "i3t",
+      "en": "Conversion review",
+      "es": "Revisión de conversión",
+      "ca": "Revisió de conversió"
+    },
+    {
+      "key": "i3p",
+      "en": "A review of where guests drop off today, and what to change first.",
+      "es": "Una revisión de dónde abandonan hoy los huéspedes y qué cambiar primero.",
+      "ca": "Una revisió d'on abandonen avui els hostes i què canviar primer."
+    },
+    {
+      "key": "i4t",
+      "en": "UX research and continuous testing",
+      "es": "UX research y testeo continuo",
+      "ca": "UX research i testeig continu"
+    },
+    {
+      "key": "i4p",
+      "en": "We look at how guests really use your website and booking, test on real devices and follow the data, to remove frustrations and keep conversion improving.",
+      "es": "Analizamos cómo usan de verdad los huéspedes tu web y tu reserva, probamos en dispositivos reales y seguimos los datos, para quitar frustraciones y que la conversión siga mejorando.",
+      "ca": "Analitzem com fan servir de debò els hostes la teva web i la teva reserva, provem en dispositius reals i seguim les dades, per treure frustracions i que la conversió continuï millorant."
+    },
+    {
+      "key": "h_cx",
+      "en": "Three ways to connect your booking engine",
+      "es": "Tres formas de conectar tu motor de reservas",
+      "ca": "Tres maneres de connectar el teu motor de reserves"
+    },
+    {
+      "key": "cx_i",
+      "en": "We don’t replace your booking engine or build one of our own: bookings, availability and payments stay in the engine you already use, connected to your PMS and channel manager. What we design is the way there, and we check first what your provider supports.",
+      "es": "No sustituimos tu motor de reservas ni desarrollamos uno propio: las reservas, la disponibilidad y los pagos siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Lo que diseñamos es el camino hasta ahí, y comprobamos antes qué permite tu proveedor.",
+      "ca": "No substituïm el teu motor de reserves ni en desenvolupem un de propi: les reserves, la disponibilitat i els pagaments es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. El que dissenyem és el camí fins allà, i abans comprovem què permet el teu proveïdor."
+    },
+    {
+      "key": "cx1b",
+      "en": "Direct link",
+      "es": "Enlace directo",
+      "ca": "Enllaç directe"
+    },
+    {
+      "key": "cx1p",
+      "en": "A booking bar on your website sends guests to your engine with dates and room already chosen, and we style the engine with your brand.",
+      "es": "Un buscador en tu web lleva al huésped a tu motor con las fechas y la habitación ya elegidas, y vestimos el motor con tu marca.",
+      "ca": "Un cercador a la teva web porta l'hoste al teu motor amb les dates i l'habitació ja triades, i vestim el motor amb la teva marca."
+    },
+    {
+      "key": "cx2b",
+      "en": "The engine inside your website",
+      "es": "El motor dentro de tu web",
+      "ca": "El motor dins la teva web"
+    },
+    {
+      "key": "cx2p",
+      "en": "If your engine allows it, booking happens inside your website, without the feeling of leaving.",
+      "es": "Si tu motor lo permite, la reserva se hace dentro de tu web, sin sensación de salir.",
+      "ca": "Si el teu motor ho permet, la reserva es fa dins la teva web, sense sensació de sortir."
+    },
+    {
+      "key": "cx3b",
+      "en": "A booking flow of your own",
+      "es": "Un recorrido de reserva propio",
+      "ca": "Un recorregut de reserva propi"
+    },
+    {
+      "key": "cx3p",
+      "en": "For larger projects we connect to your engine's API and design every step, like the Sol de Mar demo. Payments always go through a certified provider.",
+      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en la demo de Sol de Mar. Los pagos siempre pasan por un proveedor certificado.",
+      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a la demo de Sol de Mar. Els pagaments sempre passen per un proveïdor certificat."
+    },
+    {
+      "key": "cx_n",
+      "en": "And we always set up measurement, so you know how many bookings come from your website.",
+      "es": "Y siempre medimos, para que sepas cuántas reservas llegan desde tu web.",
+      "ca": "I sempre mesurem, perquè sàpigues quantes reserves arriben des de la teva web."
+    },
+    {
+      "key": "cc_l",
+      "en": "Direct booking calculator",
+      "es": "Calculadora de reserva directa",
+      "ca": "Calculadora de reserva directa"
+    },
+    {
+      "key": "cc_h",
+      "en": "What would booking direct <em>be worth to you?</em>",
+      "es": "¿Cuánto vale para ti <em>la reserva directa?</em>",
+      "ca": "Quant val per a tu <em>la reserva directa?</em>"
+    },
+    {
+      "key": "cc_i",
+      "en": "Three figures about your place, and you see what you would save if part of what you sell through OTAs came to you directly.",
+      "es": "Tres datos de tu alojamiento y ves cuánto te ahorrarías si parte de lo que vendes por OTA llegara directamente a ti.",
+      "ca": "Tres dades del teu allotjament i veus quant t'estalviaries si part del que vens per OTA t'arribés directament."
+    },
+    {
+      "key": "cc_f1",
+      "en": "Annual room revenue",
+      "es": "Facturación anual de alojamiento",
+      "ca": "Facturació anual d'allotjament"
+    },
+    {
+      "key": "cc_h1",
+      "en": "Accommodation only, before VAT.",
+      "es": "Solo habitaciones, sin IVA.",
+      "ca": "Només habitacions, sense IVA."
+    },
+    {
+      "key": "cc_f2",
+      "en": "Share booked through OTAs",
+      "es": "Parte que llega por OTA",
+      "ca": "Part que arriba per OTA"
+    },
+    {
+      "key": "cc_h2",
+      "en": "Booking platforms such as online travel agencies.",
+      "es": "Agencias de viaje online y plataformas de reserva.",
+      "ca": "Agències de viatges en línia i plataformes de reserva."
+    },
+    {
+      "key": "cc_f4",
+      "en": "Share that could move to direct",
+      "es": "Parte que podría pasar a directo",
+      "ca": "Part que podria passar a directe"
+    },
+    {
+      "key": "cc_sc1",
+      "en": "Conservative",
+      "es": "Conservador",
+      "ca": "Conservador"
+    },
+    {
+      "key": "cc_sc2",
+      "en": "Moderate",
+      "es": "Moderado",
+      "ca": "Moderat"
+    },
+    {
+      "key": "cc_sc3",
+      "en": "Ambitious",
+      "es": "Ambicioso",
+      "ca": "Ambiciós"
+    },
+    {
+      "key": "cc_tt",
+      "en": "Direct booking · estimate per year",
+      "es": "Reserva directa · estimación anual",
+      "ca": "Reserva directa · estimació anual"
+    },
+    {
+      "key": "cc_r1",
+      "en": "Sold through OTAs",
+      "es": "Vendido por OTA",
+      "ca": "Venut per OTA"
+    },
+    {
+      "key": "cc_o1",
+      "en": "Moves to direct",
+      "es": "Pasa a directo",
+      "ca": "Passa a directe"
+    },
+    {
+      "key": "cc_r2",
+      "en": "Commission saved (17 %)",
+      "es": "Comisión ahorrada (17 %)",
+      "ca": "Comissió estalviada (17 %)"
+    },
+    {
+      "key": "cc_r3",
+      "en": "Direct channel cost (4 %)",
+      "es": "Coste canal directo (4 %)",
+      "ca": "Cost canal directe (4 %)"
+    },
+    {
+      "key": "cc_o4",
+      "en": "Net saving per year",
+      "es": "Ahorro neto al año",
+      "ca": "Estalvi net a l’any"
+    },
+    {
+      "key": "cc_n2",
+      "en": "Illustrative estimate, not a promise. It assumes a 17% OTA commission and 4% for the booking engine and payments.",
+      "es": "Estimación orientativa, no una promesa. Supone una comisión OTA del 17 % y un 4 % para el motor de reservas y los pagos.",
+      "ca": "Estimació orientativa, no una promesa. Suposa una comissió OTA del 17 % i un 4 % per al motor de reserves i els pagaments."
+    },
+    {
+      "key": "cc_ty",
+      "en": "Thank you for booking direct",
+      "es": "Gracias por reservar directo",
+      "ca": "Gràcies per reservar directe"
+    },
+    {
+      "key": "cc_g",
+      "en": "How to appear on Google with your own booking link",
+      "es": "Cómo aparecer en Google con tu propio enlace de reserva",
+      "ca": "Com aparèixer a Google amb el teu propi enllaç de reserva"
+    },
+    {
+      "key": "cc_c",
+      "en": "Want to look at it with your real numbers?",
+      "es": "¿Quieres verlo con tus números reales?",
+      "ca": "Vols veure-ho amb els teus números reals?"
+    },
+    {
+      "key": "cc_cl",
+      "en": "Tell us about your place",
+      "es": "Cuéntanos de tu alojamiento",
+      "ca": "Explica'ns el teu allotjament"
+    },
+    {
+      "key": "h_bd",
+      "en": "Try the booking bar",
+      "es": "Prueba el buscador",
+      "ca": "Prova el cercador"
+    },
+    {
+      "key": "bd_p",
+      "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo; on a real website it opens your own engine (Mirai, Mews, Cloudbeds…) with dates and guests already chosen.",
+      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la demo de Sol de Mar; en una web real abre tu propio motor (Mirai, Mews, Cloudbeds…) con las fechas y las personas ya elegidas.",
+      "ca": "És el cercador que podem instal·lar a la teva web. Aquí obre la demo de Sol de Mar; en una web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
+    },
+    {
+      "key": "bd_n",
+      "en": "Sol de Mar is a concept project: no real booking is made.",
+      "es": "Sol de Mar es un proyecto conceptual: no se hace ninguna reserva real.",
+      "ca": "Sol de Mar és un projecte conceptual: no es fa cap reserva real."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "Eight rooms, and the dog can come too.",
+      "es": "Ocho habitaciones, y el perro también puede venir.",
+      "ca": "Vuit habitacions, i el gos també pot venir."
+    },
+    {
+      "key": "sdm_act",
+      "en": "Try the booking",
+      "es": "Probar la reserva",
+      "ca": "Provar la reserva"
+    },
+    {
+      "key": "sdm_rd",
+      "en": "Read the case",
+      "es": "Leer el caso",
+      "ca": "Llegir el cas"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "The stay and the total stay next to you at every step.",
+      "es": "La estancia y el total te acompañan en cada paso.",
+      "ca": "L’estada i el total t’acompanyen a cada pas."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "The suite, dinner and spa in a single booking.",
+      "es": "La suite, la cena y el spa en una sola reserva.",
+      "ca": "La suite, el sopar i l’spa en una sola reserva."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "Booking direct is as easy as on an OTA",
+      "es": "Reservar directo es tan fácil como en una OTA",
+      "ca": "Reservar directe és tan fàcil com en una OTA"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "Price and extras are always in view, with no surprises at the end",
+      "es": "Precio y extras siempre a la vista, sin sorpresas al final",
+      "ca": "Preu i extres sempre a la vista, sense sorpreses al final"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "Fewer commissions, and the guest's details stay with the hotel",
+      "es": "Menos comisiones, y los datos del huésped se quedan en el hotel",
+      "ca": "Menys comissions, i les dades de l'hoste es queden a l'hotel"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Next moment",
+      "es": "Siguiente momento",
+      "ca": "Següent moment"
+    },
+    {
+      "key": "nxw",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-book.webp",
+      "alt": "Endins booking on two phones: the calendar and the rooms"
+    },
+    {
+      "id": "i2",
+      "src": "img/en-book.webp",
+      "alt": "Endins booking on a laptop, choosing a room"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-book.webp",
+      "alt": "Undone booking on a laptop, choosing a room"
+    },
+    {
+      "id": "i4",
+      "src": "img/mk-book-d.webp",
+      "alt": "Sol de Mar booking, choosing a suite"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-anticipate3.webp",
+      "alt": "Endins invitation on two phones: the green door to open, and what is waiting inside"
+    }
+  ]
+}

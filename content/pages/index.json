@@ -1,0 +1,662 @@
+{
+  "title": "Home",
+  "file": "index.html",
+  "texts": [
+    {
+      "key": "skip",
+      "en": "Skip to contact",
+      "es": "Ir al contacto",
+      "ca": "Anar al contacte"
+    },
+    {
+      "key": "nS",
+      "en": "Services",
+      "es": "Servicios",
+      "ca": "Serveis"
+    },
+    {
+      "key": "nW",
+      "en": "Demo projects",
+      "es": "Proyectos demo",
+      "ca": "Projectes demo"
+    },
+    {
+      "key": "nA",
+      "en": "Studio",
+      "es": "Estudio",
+      "ca": "Estudi"
+    },
+    {
+      "key": "nJ",
+      "en": "Journal",
+      "es": "Journal",
+      "ca": "Journal"
+    },
+    {
+      "key": "nAud",
+      "en": "Free review",
+      "es": "Revisión gratuita",
+      "ca": "Revisió gratuïta"
+    },
+    {
+      "key": "nC",
+      "en": "Contact",
+      "es": "Contacto",
+      "ca": "Contacte"
+    },
+    {
+      "key": "h1",
+      "en": "Your guests choose you <em>long before they arrive.</em>",
+      "es": "Tu huésped te elige <em>mucho antes de llegar.</em>",
+      "ca": "Els teus hostes et trien <em>molt abans d'arribar.</em>"
+    },
+    {
+      "key": "hSub",
+      "en": "We bring brand, digital design and hospitality technology together so independent hotels, villas, spas and venues are easier to discover, fall for and book directly.",
+      "es": "Diseñamos marcas, webs y experiencias para que hoteles independientes, villas, spas y espacios para celebrar sean más fáciles de descubrir, desear y reservar directamente.",
+      "ca": "Dissenyem marques, webs i experiències perquè hotels independents, viles, spas i espais per celebrar siguin més fàcils de descobrir, de desitjar i de reservar directament."
+    },
+    {
+      "key": "cta",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la teva revisió gratuïta"
+    },
+    {
+      "key": "hAud",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    },
+    {
+      "key": "vl",
+      "en": "How we work",
+      "es": "Cómo trabajamos",
+      "ca": "Com treballem"
+    },
+    {
+      "key": "vh",
+      "en": "Five moments, <em>one journey.</em>",
+      "es": "Cinco momentos, <em>un solo viaje.</em>",
+      "ca": "Cinc moments, <em>un sol viatge.</em>"
+    },
+    {
+      "key": "vp",
+      "en": "We treat the five moments every guest goes through as one story, from the first search to the moment they open their door.",
+      "es": "Cuidamos los cinco momentos por los que pasa un huésped como una misma historia, desde que te descubre hasta que abre la puerta de su habitación.",
+      "ca": "Cuidem els cinc moments pels quals passa un hoste com una mateixa història, des que et descobreix fins que obre la porta de l'habitació."
+    },
+    {
+      "key": "vone",
+      "en": "One moment or the entire journey. <em>We meet you where you are.</em>",
+      "es": "Un momento o todo el viaje. <em>Empezamos donde estés.</em>",
+      "ca": "Un moment o tot el viatge. <em>Comencem on siguis.</em>"
+    },
+    {
+      "key": "vfor",
+      "en": "For independent boutique hotels, villas, spas and distinctive venues. Always made to measure.",
+      "es": "Para hoteles boutique independientes, villas, spas y espacios singulares para celebrar. Siempre a medida.",
+      "ca": "Per a hotels boutique independents, viles, spas i espais singulars per celebrar. Sempre a mida."
+    },
+    {
+      "key": "s1",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "s2",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "s3",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "s4",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "s5",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "g1",
+      "en": "A guest asks where to stay, <em>and finds you.</em>",
+      "es": "Un huésped busca dónde alojarse, <em>y te encuentra.</em>",
+      "ca": "Un hoste busca on allotjar-se, <em>i et troba.</em>"
+    },
+    {
+      "key": "op1",
+      "en": "Hardly anyone finds you by chance: first they search on Google or Instagram, or ask an AI. We help you show up there clearly, with true-to-life photos.",
+      "es": "Casi nadie llega por casualidad: antes te buscan en Google, en Instagram o en una IA. Te ayudamos a aparecer ahí con claridad y con fotos fieles.",
+      "ca": "Gairebé ningú arriba per casualitat: abans et busquen a Google, a Instagram o en una IA. T'ajudem a sortir-hi amb claredat i amb fotos fidels."
+    },
+    {
+      "key": "wd",
+      "en": "What we do",
+      "es": "Qué hacemos",
+      "ca": "Què fem"
+    },
+    {
+      "key": "sv1",
+      "en": "Website design and build · SEO · Visibility in AI assistants (GEO) · Content",
+      "es": "Diseño y desarrollo web · SEO · Visibilidad en asistentes de IA (GEO) · Contenido",
+      "ca": "Disseny i desenvolupament web · SEO · Visibilitat en assistents d'IA (GEO) · Contingut"
+    },
+    {
+      "key": "sx1",
+      "en": "More about Discover",
+      "es": "Más sobre Descubrir",
+      "ca": "Més sobre Descobrir"
+    },
+    {
+      "key": "g2",
+      "en": "They see you, <em>and want to be there.</em>",
+      "es": "Te ve, <em>y quiere estar ahí.</em>",
+      "ca": "Et veu, <em>i hi vol ser.</em>"
+    },
+    {
+      "key": "op2",
+      "en": "This is where they choose between you and the place next door. The cheapest rarely wins; the one that feels most trustworthy usually does.",
+      "es": "Aquí se decide si eres tú o el sitio de al lado. Pocas veces gana el más barato; suele ganar el que da más confianza.",
+      "ca": "Aquí es decideix si ets tu o el lloc del costat. Poques vegades guanya el més barat; sol guanyar el que dona més confiança."
+    },
+    {
+      "key": "sv2",
+      "en": "Brand strategy · Visual identity · Brand story · Art direction",
+      "es": "Estrategia de marca · Identidad visual · Relato de marca · Dirección de arte",
+      "ca": "Estratègia de marca · Identitat visual · Relat de marca · Direcció d'art"
+    },
+    {
+      "key": "sx2",
+      "en": "More about Desire",
+      "es": "Más sobre Desear",
+      "ca": "Més sobre Desitjar"
+    },
+    {
+      "key": "g3",
+      "en": "They book, <em>directly with you.</em>",
+      "es": "Reserva, <em>directamente contigo.</em>",
+      "ca": "Reserva, <em>directament amb tu.</em>"
+    },
+    {
+      "key": "op3",
+      "en": "Every direct booking saves you commission and keeps the guest relationship with you. We make booking with you clear, reliable and as easy as on an OTA.",
+      "es": "Cada reserva directa te ahorra comisión y te deja la relación con el huésped. Hacemos que reservar contigo sea claro, fiable y tan fácil como en una OTA.",
+      "ca": "Cada reserva directa t'estalvia comissió i et deixa la relació amb l'hoste. Fem que reservar amb tu sigui clar, fiable i tan fàcil com en una OTA."
+    },
+    {
+      "key": "sv3",
+      "en": "Booking experience · Booking engine integration · Conversion review",
+      "es": "Experiencia de reserva · Integración con tu motor de reservas · Revisión de conversión",
+      "ca": "Experiència de reserva · Integració amb el teu motor de reserves · Revisió de conversió"
+    },
+    {
+      "key": "sx3",
+      "en": "More about Book",
+      "es": "Más sobre Reservar",
+      "ca": "Més sobre Reservar"
+    },
+    {
+      "key": "g4",
+      "en": "They count <em>the days.</em>",
+      "es": "Cuenta <em>los días.</em>",
+      "ca": "Compta <em>els dies.</em>"
+    },
+    {
+      "key": "op4",
+      "en": "The stay begins before arrival. Between booking and check-in there are weeks to build anticipation and answer questions, and often only a confirmation arrives.",
+      "es": "La estancia empieza antes de llegar. Entre la reserva y la llegada hay semanas para despertar ilusión y resolver dudas, y a menudo solo llega la confirmación.",
+      "ca": "L'estada comença abans d'arribar. Entre la reserva i l'arribada hi ha setmanes per despertar il·lusió i resoldre dubtes, i sovint només arriba la confirmació."
+    },
+    {
+      "key": "sv4",
+      "en": "Pre-arrival communication · Digital invitations · Guides · Guest portal · Extras",
+      "es": "Comunicación antes de la llegada · Invitaciones digitales · Guías · Portal del huésped · Extras",
+      "ca": "Comunicació abans de l'arribada · Invitacions digitals · Guies · Portal de l'hoste · Extres"
+    },
+    {
+      "key": "sx4",
+      "en": "More about Anticipate",
+      "es": "Más sobre Anticipar",
+      "ca": "Més sobre Anticipar"
+    },
+    {
+      "key": "g5",
+      "en": "They arrive, <em>and recognise you.</em>",
+      "es": "Llega, <em>y te reconoce.</em>",
+      "ca": "Arriba, <em>i et reconeix.</em>"
+    },
+    {
+      "key": "op5",
+      "en": "The card on the pillow, the sign on the door, the breakfast menu. When everything speaks the same language, guests feel they chose well.",
+      "es": "La tarjeta en la almohada, el cartel de la puerta, la carta del desayuno. Cuando todo habla el mismo idioma, el huésped siente que ha elegido bien.",
+      "ca": "La targeta al coixí, el rètol de la porta, la carta de l'esmorzar. Quan tot parla el mateix idioma, l'hoste sent que ha triat bé."
+    },
+    {
+      "key": "sv5",
+      "en": "Stationery · Signage · Amenity design · Welcome kits",
+      "es": "Papelería · Señalética · Diseño de amenities · Kits de bienvenida",
+      "ca": "Papereria · Senyalística · Disseny d'amenities · Kits de benvinguda"
+    },
+    {
+      "key": "sx5",
+      "en": "More about Arrive",
+      "es": "Más sobre Llegar",
+      "ca": "Més sobre Arribar"
+    },
+    {
+      "key": "wyl",
+      "en": "Working together",
+      "es": "Trabajar juntos",
+      "ca": "Treballar junts"
+    },
+    {
+      "key": "wyh",
+      "en": "Three ways <em>to begin.</em>",
+      "es": "Tres maneras <em>de empezar.</em>",
+      "ca": "Tres maneres <em>de començar.</em>"
+    },
+    {
+      "key": "wyp",
+      "en": "We design all five moments, but you don’t have to start with all of them. Each project starts from scratch and from what your place needs now, so your brand and website look like no one else’s.",
+      "es": "Diseñamos los cinco momentos, pero no hace falta empezar por todos. Cada proyecto parte de cero y de lo que tu alojamiento necesita ahora, para que tu marca y tu web no se parezcan a ninguna otra.",
+      "ca": "Dissenyem els cinc moments, però no cal començar per tots. Cada projecte parteix de zero i del que el teu allotjament necessita ara, perquè la teva marca i la teva web no s'assemblin a cap altra."
+    },
+    {
+      "key": "wy1",
+      "en": "Digital Presence",
+      "es": "Presencia digital",
+      "ca": "Presència digital"
+    },
+    {
+      "key": "wy1p",
+      "en": "Your place has moved on, and your website should too: one that reflects the place, is easy to find and makes booking with you simple.",
+      "es": "Tu alojamiento ha evolucionado y tu web debería hacerlo también: que refleje tu espacio, que te encuentren y que reservar contigo sea sencillo.",
+      "ca": "El teu allotjament ha evolucionat i la teva web també ho hauria de fer: que reflecteixi el teu espai, que et trobin i que reservar amb tu sigui senzill."
+    },
+    {
+      "key": "wgo",
+      "en": "See what’s included",
+      "es": "Ver qué incluye",
+      "ca": "Veure què inclou"
+    },
+    {
+      "key": "wy2",
+      "en": "Brand &amp; Digital Experience",
+      "es": "Marca y experiencia digital",
+      "ca": "Marca i experiència digital"
+    },
+    {
+      "key": "wy2p",
+      "en": "A place with character deserves an identity of its own. For places that have changed, want to stand apart or need to tell their story better.",
+      "es": "Un lugar con carácter merece una identidad propia. Para alojamientos que han cambiado, quieren diferenciarse o necesitan contar mejor quiénes son.",
+      "ca": "Un lloc amb caràcter es mereix una identitat pròpia. Per a allotjaments que han canviat, volen diferenciar-se o necessiten explicar millor qui són."
+    },
+    {
+      "key": "wy3",
+      "en": "The Complete Journey",
+      "es": "El viaje completo",
+      "ca": "El viatge complet"
+    },
+    {
+      "key": "wy3p",
+      "en": "A new opening, a new chapter. For building or rethinking the whole guest experience, from the first impression online to the details of the stay.",
+      "es": "Una nueva apertura, una nueva etapa. Para construir o repensar toda la experiencia del huésped, de la primera impresión digital a los detalles de la estancia.",
+      "ca": "Una nova obertura, una nova etapa. Per construir o repensar tota l'experiència de l'hoste, de la primera impressió digital als detalls de l'estada."
+    },
+    {
+      "key": "dmh",
+      "en": "Choose a hotel <em>and step inside.</em>",
+      "es": "Elige un hotel <em>y entra.</em>",
+      "ca": "Tria un hotel <em>i entra.</em>"
+    },
+    {
+      "key": "dmp",
+      "en": "Invented, but you can book, open the invitation and see your stay.",
+      "es": "Son inventados, pero puedes reservar, abrir la invitación y ver tu estancia.",
+      "ca": "Són inventats, però pots reservar, obrir la invitació i veure la teva estada."
+    },
+    {
+      "key": "wl",
+      "en": "Enfora Original Concept — 001",
+      "es": "Concepto original Enfora — 001",
+      "ca": "Concepte original Enfora — 001"
+    },
+    {
+      "key": "wp",
+      "en": "A boutique hotel in Begur, on the Costa Brava, with a spa and weddings facing the sea.",
+      "es": "Un hotel boutique en Begur, en la Costa Brava, con spa y bodas frente al mar.",
+      "ca": "Un hotel boutique a Begur, a la Costa Brava, amb spa i casaments davant del mar."
+    },
+    {
+      "key": "j1a",
+      "en": "Visit the website",
+      "es": "Visitar la web",
+      "ca": "Visitar la web"
+    },
+    {
+      "key": "dall",
+      "en": "See all the pieces in the Journal",
+      "es": "Ver todo el material en el Journal",
+      "ca": "Veure tot el material al Journal"
+    },
+    {
+      "key": "ul",
+      "en": "Enfora Original Concept — 002",
+      "es": "Concepto original Enfora — 002",
+      "ca": "Concepte original Enfora — 002"
+    },
+    {
+      "key": "up",
+      "en": "A small hotel on a quiet lake, with blue rooms, a wooden jetty and weddings on the lawn.",
+      "es": "Un hotel pequeño junto a un lago tranquilo, con habitaciones azules, un embarcadero y bodas en el jardín.",
+      "ca": "Un hotel petit al costat d'un llac tranquil, amb habitacions blaves, un embarcador i casaments al jardí."
+    },
+    {
+      "key": "enl",
+      "en": "Enfora Original Concept — 003",
+      "es": "Concepto original Enfora — 003",
+      "ca": "Concepte original Enfora — 003"
+    },
+    {
+      "key": "enp",
+      "en": "A small hotel in Gràcia, Barcelona, with eight rooms, a spa under the courtyard and a cat who was there first.",
+      "es": "Un hotel pequeño en Gràcia, Barcelona, con ocho habitaciones, un spa debajo del patio y un gato que llegó antes que nadie.",
+      "ca": "Un hotel petit a Gràcia, Barcelona, amb vuit habitacions, un spa a sota del pati i un gat que hi era abans que ningú."
+    },
+    {
+      "key": "who",
+      "en": "Martina Solés · Founder",
+      "es": "Martina Solés · Fundadora",
+      "ca": "Martina Solés · Fundadora"
+    },
+    {
+      "key": "al",
+      "en": "The studio",
+      "es": "El estudio",
+      "ca": "L'estudi"
+    },
+    {
+      "key": "ah",
+      "en": "We understand hospitality. <em>And the technology behind it.</em>",
+      "es": "Entendemos la hospitalidad. <em>También la tecnología que hay detrás.</em>",
+      "ca": "Entenem l'hostaleria. <em>També la tecnologia que hi ha al darrere.</em>"
+    },
+    {
+      "key": "aLead",
+      "en": "Enfora brings together a creative eye and years of designing digital products for hotels. Founder Martina Solés comes from Guestline, where she designed booking engines, guest portals and digital check-in.",
+      "es": "Enfora nace de la mirada creativa y de años diseñando producto digital para hoteles. Su fundadora, Martina Solés, viene de Guestline, donde diseñó motores de reserva, portales del huésped y check-in digital.",
+      "ca": "Enfora neix de la mirada creativa i d'anys dissenyant producte digital per a hotels. La seva fundadora, Martina Solés, ve de Guestline, on va dissenyar motors de reserva, portals de l'hoste i check-in digital."
+    },
+    {
+      "key": "aP1",
+      "en": "An independent studio combining strategy, design and technology with a close, personal way of working.",
+      "es": "Un estudio independiente que combina estrategia, diseño y tecnología con una forma cercana y personal de trabajar.",
+      "ca": "Un estudi independent que combina estratègia, disseny i tecnologia amb una manera de treballar propera i personal."
+    },
+    {
+      "key": "aP3",
+      "en": "You speak directly with the person who thinks through and designs your project.",
+      "es": "Hablas directamente con quien piensa y diseña tu proyecto.",
+      "ca": "Parles directament amb qui pensa i dissenya el teu projecte."
+    },
+    {
+      "key": "audL",
+      "en": "Free review",
+      "es": "Revisión gratuita",
+      "ca": "Revisió gratuïta"
+    },
+    {
+      "key": "audH",
+      "en": "See your website and booking <em>through a guest’s eyes.</em>",
+      "es": "Mira tu web y tu reserva <em>con ojos de huésped.</em>",
+      "ca": "Mira la teva web i la teva reserva <em>amb ulls d'hoste.</em>"
+    },
+    {
+      "key": "audP",
+      "en": "We go through your website and booking process the way someone thinking of staying with you would, and point out three concrete opportunities to improve the experience and encourage direct bookings. We send you our notes by email. Personal, free and with no obligation.",
+      "es": "Recorremos tu web y tu reserva como lo haría alguien que piensa alojarse contigo, y te señalamos tres oportunidades concretas para mejorar la experiencia y favorecer la reserva directa. Te enviamos nuestras observaciones por email. Personalizada, gratuita y sin compromiso.",
+      "ca": "Recorrem la teva web i la teva reserva com ho faria algú que pensa allotjar-s'hi, i t'assenyalem tres oportunitats concretes per millorar l'experiència i afavorir la reserva directa. T'enviem les nostres observacions per correu. Personalitzada, gratuïta i sense compromís."
+    },
+    {
+      "key": "audB",
+      "en": "Request your free review",
+      "es": "Pedir mi revisión gratuita",
+      "ca": "Demana la teva revisió gratuïta"
+    },
+    {
+      "key": "kh",
+      "en": "Tell us about <em style=\"white-space:nowrap\">your project.</em>",
+      "es": "Háblanos de <em style=\"white-space:nowrap\">tu proyecto.</em>",
+      "ca": "Parla'ns del <em style=\"white-space:nowrap\">teu projecte.</em>"
+    },
+    {
+      "key": "kp",
+      "en": "Tell us where it is, what makes it special and what you’d like to improve. We’ll start with a conversation to get to know each other and see how we can help.",
+      "es": "Cuéntanos dónde está, qué lo hace especial y qué te gustaría mejorar. Empezaremos con una conversación para conocernos y ver cómo podemos ayudarte.",
+      "ca": "Explica'ns on és, què el fa especial i què t'agradaria millorar. Començarem amb una conversa per conèixer-nos i veure com et podem ajudar."
+    },
+    {
+      "key": "kst",
+      "en": "You don’t need a brief or a fixed budget yet. No obligation, no set formulas.",
+      "es": "No hace falta que tengas un briefing ni un presupuesto definido. Sin compromiso y sin fórmulas cerradas.",
+      "ca": "No cal que tinguis un briefing ni un pressupost definit. Sense compromís i sense fórmules tancades."
+    },
+    {
+      "key": "fN",
+      "en": "Name",
+      "es": "Nombre",
+      "ca": "Nom"
+    },
+    {
+      "key": "fE",
+      "en": "Email",
+      "es": "Email",
+      "ca": "Email"
+    },
+    {
+      "key": "fP",
+      "en": "Your place",
+      "es": "Tu establecimiento",
+      "ca": "El teu establiment"
+    },
+    {
+      "key": "fU",
+      "en": "Website (optional)",
+      "es": "Web (opcional)",
+      "ca": "Web (opcional)"
+    },
+    {
+      "key": "fW",
+      "en": "What would you like help with?",
+      "es": "¿En qué te podemos ayudar?",
+      "ca": "En què et podem ajudar?"
+    },
+    {
+      "key": "fWh",
+      "en": "Choose as many as you like.",
+      "es": "Puedes elegir varias.",
+      "ca": "Pots triar-ne diverses."
+    },
+    {
+      "key": "o10",
+      "en": "Free review",
+      "es": "Revisión gratuita",
+      "ca": "Revisió gratuïta"
+    },
+    {
+      "key": "o1",
+      "en": "Website",
+      "es": "Web",
+      "ca": "Web"
+    },
+    {
+      "key": "o9",
+      "en": "Google and AI visibility",
+      "es": "Visibilidad en Google e IA",
+      "ca": "Visibilitat a Google i IA"
+    },
+    {
+      "key": "o2",
+      "en": "Brand strategy and design",
+      "es": "Estrategia y diseño de marca",
+      "ca": "Estratègia i disseny de marca"
+    },
+    {
+      "key": "o3",
+      "en": "Direct bookings",
+      "es": "Reservas directas",
+      "ca": "Reserves directes"
+    },
+    {
+      "key": "o4",
+      "en": "Messages before arrival",
+      "es": "Mensajes antes de la llegada",
+      "ca": "Missatges abans de l'arribada"
+    },
+    {
+      "key": "o5",
+      "en": "Stationery and signage",
+      "es": "Papelería y señalética",
+      "ca": "Papereria i senyalística"
+    },
+    {
+      "key": "o8",
+      "en": "Website care",
+      "es": "Mantenimiento",
+      "ca": "Manteniment"
+    },
+    {
+      "key": "o7",
+      "en": "Not sure yet",
+      "es": "Aún no lo sé",
+      "ca": "Encara no ho sé"
+    },
+    {
+      "key": "fM",
+      "en": "Message",
+      "es": "Mensaje",
+      "ca": "Missatge"
+    },
+    {
+      "key": "fS",
+      "en": "Send your message",
+      "es": "Enviar mensaje",
+      "ca": "Envia el missatge"
+    },
+    {
+      "key": "fNote",
+      "en": "Martina will reply personally.",
+      "es": "Te responde Martina en persona.",
+      "ca": "Et respon la Martina personalment."
+    },
+    {
+      "key": "fPriv",
+      "en": "We only use your details to reply to you. <a href=\"privacy.html\">Privacy</a>",
+      "es": "Solo usamos tus datos para responderte. <a href=\"privacy.html\">Privacidad</a>",
+      "ca": "Només fem servir les teves dades per respondre't. <a href=\"privacy.html\">Privacitat</a>"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/undone-lake.webp",
+      "alt": "Wooden jetty with a swimming ladder at Undone, a concept hotel by a lake in Norfolk"
+    },
+    {
+      "id": "i2",
+      "src": "img/undone-home.webp",
+      "alt": ""
+    },
+    {
+      "id": "i3",
+      "src": "img/mo-discover.webp",
+      "alt": "Endins website on a laptop and its invitation on a phone, with the hotel terrace behind"
+    },
+    {
+      "id": "i4",
+      "src": "img/mo-desire4.webp",
+      "alt": "Endins brand pieces over the hotel entrance: logo card, invitation envelope and digital room card"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-book.webp",
+      "alt": "Endins booking on two phones: the calendar and the rooms"
+    },
+    {
+      "id": "i6",
+      "src": "img/mo-anticipate3.webp",
+      "alt": "Endins invitation on two phones: the green door to open, and what is waiting inside"
+    },
+    {
+      "id": "i7",
+      "src": "img/mo-arrive.webp",
+      "alt": "Endins breakfast card, door hanger and key on the breakfast table"
+    },
+    {
+      "id": "i8",
+      "src": "img/svc-web.webp",
+      "alt": "Sol de Mar website on a desktop screen and a phone"
+    },
+    {
+      "id": "i9",
+      "src": "img/sdm-brand-board2.webp",
+      "alt": "Sol de Mar brand identity board: logo, sun symbol, colours, typography and the logo card"
+    },
+    {
+      "id": "i10",
+      "src": "img/svc-invite.webp",
+      "alt": "Three phones showing the Sol de Mar invitation by the sea"
+    },
+    {
+      "id": "i11",
+      "src": "img/demo-undone.webp",
+      "alt": ""
+    },
+    {
+      "id": "i12",
+      "src": "img/demo-sol.webp",
+      "alt": ""
+    },
+    {
+      "id": "i13",
+      "src": "img/demo-endins.webp",
+      "alt": ""
+    },
+    {
+      "id": "i14",
+      "src": "img/svc-web.webp",
+      "alt": "Sol de Mar website on a desktop screen and a phone"
+    },
+    {
+      "id": "i15",
+      "src": "img/undone-devices.webp",
+      "alt": "Undone website on a desktop screen and a phone"
+    },
+    {
+      "id": "i16",
+      "src": "img/endins-devices.webp",
+      "alt": "Endins website on a laptop and a phone"
+    },
+    {
+      "id": "i17",
+      "src": "img/martina-soles-5.webp",
+      "alt": "Martina Solés, founder of Enfora Studio"
+    },
+    {
+      "id": "i18",
+      "src": "img/blog-ia-desk2.webp",
+      "alt": "Boutique hotel front desk with a tablet, a brass bell and an armchair"
+    }
+  ]
+}

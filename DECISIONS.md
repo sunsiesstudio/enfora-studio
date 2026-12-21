@@ -49,3 +49,11 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 ## Peticiones durante la estancia (Sol de Mar, demo)
 - En Mi estancia el huésped pide servicios (lavandería, toallas, desayuno en la habitación, salida tardía, traslado…) sin llamar. La demo enseña cómo le llegaría a recepción por WhatsApp y email, pero no envía nada.
 - Para un hotel real hay dos niveles: básico (se abre el WhatsApp o el email del huésped con el mensaje ya escrito, sin coste) y pro (llega solo a recepción mediante un servicio externo). El pro solo se hace cuando un cliente real lo pida, porque supone coste y datos de huéspedes.
+
+## Admin / CMS (Dec 2026)
+- enforastudio.com/admin runs Sveltia CMS (admin/config.yml), GitHub backend, login with a GitHub token.
+- Editable from the admin: Journal posts (blog/posts/*.json, body in Markdown or HTML), texts and photos of the 9 main pages (content/pages/*.json, keys = data-k, photos = data-ci), and brand colours/fonts/sizes (content/theme.json → `<style id="cms-theme">`).
+- tools/build.py: content.apply() first (only what changed vs content/.base), then the usual build, then content.export() (pages → content/) and content.theme().
+- Admin-edited ES/CA texts live in a `/*cms:start*/…/*cms:end*/` block before `function setLang`; it wins over the page dictionary. If you edit a text by hand that is in that block, change it there too (or in content/pages).
+- .github/workflows/admin-build.yml rebuilds and commits after every admin save (paths content/, blog/posts/, img/uploads/).
+- Brand colours set in theme.json override the per-page CSS vars; change colours there, not in each page.
