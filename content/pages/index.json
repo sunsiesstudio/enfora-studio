@@ -46,7 +46,7 @@
     },
     {
       "key": "h1",
-      "en": "Direct bookings drop off between a nice website <em>and a clunky </em><em>booking</em><em> flow</em>",
+      "en": "Direct bookings drop off between a nice website <em>and a clunky booking flow.</em>",
       "es": "Una web bonita no sirve de mucho <em>si reservar cuesta.</em>",
       "ca": "Un web bonic no serveix de gaire <em>si reservar-hi costa.</em>"
     },
@@ -658,5 +658,6 @@
       "src": "img/blog-ia-desk2.webp",
       "alt": "Boutique hotel front desk with a tablet, a brass bell and an armchair"
     }
-  ]
+  ],
+  "hidden": []
 }
