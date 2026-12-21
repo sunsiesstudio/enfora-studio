@@ -159,7 +159,7 @@ def block(b, sources, ch):
         size = b.get("size", "full")
         sizes = "100vw" if size == "full" else "(max-width: 900px) 100vw, 640px"
         return (f'<figure class="blk fig {e(size)}">{img(b["src"], b.get("src_small"), b["width"], b["height"], b["alt"], sizes)}'
-                f'<figcaption>{e(b.get("caption"))}</figcaption></figure>')
+                '</figure>')
     if t == "quote":
         return (f'<figure class="blk quote"><blockquote><p>{e(b["text"])}</p></blockquote>'
                 f'<figcaption>{e(b.get("cite"))} {kind(b.get("kind"))}</figcaption></figure>')
@@ -341,8 +341,7 @@ def cover(book, revs, editions, day=None):
   <p class="pub">{e(book["publisher"])}</p>
   <h1 id="book-title"><span class="t-lead">{e(book["title_lead"])}</span><span class="t-main">{e(book["title_main"])}</span></h1>
   <p class="sub">{e(book["subtitle"])}</p>
-  <figure class="cover-img">{img(cv["src"], cv.get("src_small"), cv["width"], cv["height"], cv["alt"], "(max-width: 900px) 100vw, 46vw", eager=True)}
-   <figcaption>{e(cv.get("caption"))}</figcaption></figure>
+  <figure class="cover-img">{img(cv["src"], cv.get("src_small"), cv["width"], cv["height"], cv["alt"], "(max-width: 900px) 100vw, 46vw", eager=True)}</figure>
   <dl class="vitals">
    <div><dt>Born on</dt><dd><time datetime="{book["born"]}">{fmt(book["born"], True)}</time></dd></div>
    <div><dt>Alive for</dt><dd data-born="{book["born"]}"{alive_to}>{(lambda n: f"{n} day" + ("" if n == 1 else "s"))((datetime.date.fromisoformat(day) if day else datetime.date.today()).toordinal() - datetime.date.fromisoformat(book["born"]).toordinal() + 1)}</dd></div>
@@ -404,8 +403,7 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
    <p class="op-e">{e(r.get("eyebrow"))}</p>
    <p class="op-d">{e(r.get("dek") or c["dek"])}</p>
   </div>
-  <figure class="op-i">{img(hero["src"], hero.get("src_small"), hero["width"], hero["height"], hero["alt"], "(max-width: 900px) 100vw, 50vw", eager=True)}
-   <figcaption>{e(hero.get("caption"))}</figcaption></figure>
+  <figure class="op-i">{img(hero["src"], hero.get("src_small"), hero["width"], hero["height"], hero["alt"], "(max-width: 900px) 100vw, 50vw", eager=True)}</figure>
   <span class="stamp op-stamp"><span>Last revised</span><time datetime="{r["date"]}">{fmt(r["date"], True)}</time></span>
  </header>
  <section class="revnote" aria-label="Revision note">
