@@ -17,7 +17,8 @@
   // Alive for: always computed, never typed by hand
   document.querySelectorAll("[data-born]").forEach(function (el) {
     var until = el.getAttribute("data-until");
-    var days = Math.round(((until ? utcDay(until) : todayUTC()) - utcDay(el.getAttribute("data-born"))) / DAY);
+    // the day of birth counts as day one
+    var days = Math.round(((until ? utcDay(until) : todayUTC()) - utcDay(el.getAttribute("data-born"))) / DAY) + 1;
     el.textContent = days + (days === 1 ? " day" : " days");
   });
 

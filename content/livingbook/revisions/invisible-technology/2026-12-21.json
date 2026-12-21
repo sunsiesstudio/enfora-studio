@@ -4,31 +4,28 @@
   "status": "published",
   "demo": true,
   "approved_by": "Enfora Studio (demonstration)",
-  "summary": "We no longer treat the AI concierge as the centre of this chapter. The argument moves from what technology can do to where it should stay out of sight.",
-  "changes": [
-    {"block": "previously", "kind": "added", "why": "Our October hypothesis about AI concierges no longer holds; we record how and why it changed.", "sources": []},
-    {"block": "opening", "kind": "revised", "why": "The chapter's central claim was rewritten around presence rather than automation.", "sources": []},
-    {"block": "case-sdm", "kind": "added", "why": "A worked example of the thesis, using an Enfora concept property.", "sources": []},
-    {"block": "observing", "kind": "revised", "why": "One observation was promoted to an open question; another was added.", "sources": []}
-  ],
+  "summary": "First edition of the chapter.",
+  "changes": [],
   "eyebrow": "The disappearing interface.",
   "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
-  "hero": {"src": "img/bed-lamp.webp", "src_small": "img/bed-lamp-800.webp", "width": 1600, "height": 1067, "alt": "A brass wall lamp lit above a made bed in a quiet room", "caption": "Plate III.1 · The best-designed switch is the one a guest never has to look for."},
+  "hero": {
+    "src": "img/bed-lamp.webp",
+    "src_small": "img/bed-lamp-800.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "A brass wall lamp lit above a made bed in a quiet room",
+    "caption": "Plate III.1 · The best-designed switch is the one a guest never has to look for."
+  },
   "blocks": [
     {
       "id": "opening",
       "type": "text",
       "dropcap": true,
       "html": "<p>For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.</p><p>This chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does <em>not</em> happen.</p>",
-      "margin": {"label": "Note", "text": "We use <em>invisible</em> in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."}
-    },
-    {
-      "id": "previously",
-      "type": "previously",
-      "since": "2026-10-05",
-      "before": "AI concierges would become the visible face of the hotel: a named assistant, available in every channel, that guests would seek out.",
-      "now": "The conversation has moved from automation to presence. Guests seem to value AI when it removes friction quietly, and resist it when it stands between them and a person.",
-      "why": "Conversations with hoteliers and our own concept work pointed the same way. This is still an interpretation, not a measured finding."
+      "margin": {
+        "label": "Note",
+        "text": "We use <em>invisible</em> in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."
+      }
     },
     {
       "id": "h1",
@@ -40,7 +37,10 @@
       "id": "features",
       "type": "text",
       "html": "<p>A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.</p><p>In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in.</p>",
-      "margin": {"label": "See also", "text": "Chapter 06, <em>Beyond the Stay</em>, follows the same guest after check-out."}
+      "margin": {
+        "label": "See also",
+        "text": "Chapter 06, <em>Beyond the Stay</em>, follows the same guest after check-out."
+      }
     },
     {
       "id": "plate-olive",
@@ -71,13 +71,37 @@
       "type": "compare",
       "caption": "A working map of the stay. Editorial judgement, to be tested with guests.",
       "kind": "hypothesis",
-      "columns": ["Moment", "Let it be seen", "Let it disappear"],
+      "columns": [
+        "Moment",
+        "Let it be seen",
+        "Let it disappear"
+      ],
       "rows": [
-        ["Searching", "Clear, honest information that assistants can read", "Pop-ups, forced chat windows"],
-        ["Booking", "Price, conditions, what is included", "Account creation before paying"],
-        ["Before arrival", "One message with what truly matters", "Repeated upsell sequences"],
-        ["Arrival", "A person, by name", "Kiosks as the only welcome"],
-        ["In the room", "Light, temperature, a working key", "Tablets that need instructions"]
+        [
+          "Searching",
+          "Clear, honest information that assistants can read",
+          "Pop-ups, forced chat windows"
+        ],
+        [
+          "Booking",
+          "Price, conditions, what is included",
+          "Account creation before paying"
+        ],
+        [
+          "Before arrival",
+          "One message with what truly matters",
+          "Repeated upsell sequences"
+        ],
+        [
+          "Arrival",
+          "A person, by name",
+          "Kiosks as the only welcome"
+        ],
+        [
+          "In the room",
+          "Light, temperature, a working key",
+          "Tablets that need instructions"
+        ]
       ]
     },
     {
@@ -86,9 +110,21 @@
       "demo": true,
       "title": "What we will measure",
       "items": [
-        {"value": "—", "label": "Share of guest questions answered before arrival", "note": "Awaiting data from partner hotels"},
-        {"value": "—", "label": "Messages a guest receives between booking and check-in", "note": "Awaiting data"},
-        {"value": "—", "label": "Minutes from door to room", "note": "Awaiting data"}
+        {
+          "value": "—",
+          "label": "Share of guest questions answered before arrival",
+          "note": "Awaiting data from partner hotels"
+        },
+        {
+          "value": "—",
+          "label": "Messages a guest receives between booking and check-in",
+          "note": "Awaiting data"
+        },
+        {
+          "value": "—",
+          "label": "Minutes from door to room",
+          "note": "Awaiting data"
+        }
       ]
     },
     {
@@ -99,8 +135,74 @@
       "subtitle": "Demonstration figure. The values below are invented to show the component and are not data.",
       "unit": "messages",
       "series": [
-        {"name": "Feature-led stay", "color": "wine", "points": [[2020, 4], [2021, 6], [2022, 7], [2023, 9], [2024, 10], [2025, 11], [2026, 12]]},
-        {"name": "Presence-led stay", "color": "blue", "points": [[2020, 4], [2021, 4], [2022, 3], [2023, 3], [2024, 3], [2025, 2], [2026, 2]]}
+        {
+          "name": "Feature-led stay",
+          "color": "wine",
+          "points": [
+            [
+              2020,
+              4
+            ],
+            [
+              2021,
+              6
+            ],
+            [
+              2022,
+              7
+            ],
+            [
+              2023,
+              9
+            ],
+            [
+              2024,
+              10
+            ],
+            [
+              2025,
+              11
+            ],
+            [
+              2026,
+              12
+            ]
+          ]
+        },
+        {
+          "name": "Presence-led stay",
+          "color": "blue",
+          "points": [
+            [
+              2020,
+              4
+            ],
+            [
+              2021,
+              4
+            ],
+            [
+              2022,
+              3
+            ],
+            [
+              2023,
+              3
+            ],
+            [
+              2024,
+              3
+            ],
+            [
+              2025,
+              2
+            ],
+            [
+              2026,
+              2
+            ]
+          ]
+        }
       ]
     },
     {
@@ -121,33 +223,74 @@
       "height": 1600,
       "alt": "A still pool in a courtyard of pale plastered walls",
       "html": "<p>In our concept for Sol de Mar, the guest portal does one thing before arrival: it asks when the guest expects to arrive and whether anything would make the first hour easier. Everything else the hotel needs is inferred from the booking.</p><p>At the door there is no screen. The receptionist already knows the answer to that one question. The technology did its work two days earlier and then stepped aside.</p>",
-      "facts": [["Type", "Concept boutique hotel"], ["Touchpoints removed", "Pre-arrival forms, in-room tablet"], ["Status", "Design study"]]
+      "facts": [
+        [
+          "Type",
+          "Concept boutique hotel"
+        ],
+        [
+          "Touchpoints removed",
+          "Pre-arrival forms, in-room tablet"
+        ],
+        [
+          "Status",
+          "Design study"
+        ]
+      ]
     },
     {
       "id": "signals",
       "type": "signals",
       "demo": true,
       "items": [
-        {"text": "Example signal: an independent hotel replaces its in-room tablet with a printed card and a single message channel.", "kind": "observation", "source": null},
-        {"text": "Example signal: a hotel group publishes principles on where AI may and may not reply to guests on its behalf.", "kind": "observation", "source": null},
-        {"text": "Example signal: designers describe a preference for low-tech materials and analogue controls in guest rooms.", "kind": "observation", "source": null}
+        {
+          "text": "Example signal: an independent hotel replaces its in-room tablet with a printed card and a single message channel.",
+          "kind": "observation",
+          "source": null
+        },
+        {
+          "text": "Example signal: a hotel group publishes principles on where AI may and may not reply to guests on its behalf.",
+          "kind": "observation",
+          "source": null
+        },
+        {
+          "text": "Example signal: designers describe a preference for low-tech materials and analogue controls in guest rooms.",
+          "kind": "observation",
+          "source": null
+        }
       ]
     },
     {
       "id": "know",
       "type": "know",
       "items": [
-        {"text": "Guests now meet a hotel through several layers of software before they meet a person: search, maps, assistants, booking engines and messaging.", "kind": "fact-pending", "note": "Widely observed; to be documented with sources before this edition is final."},
-        {"text": "Every message, screen and step a hotel adds asks for a share of the guest's attention.", "kind": "interpretation"}
+        {
+          "text": "Guests now meet a hotel through several layers of software before they meet a person: search, maps, assistants, booking engines and messaging.",
+          "kind": "fact-pending",
+          "note": "Widely observed; to be documented with sources before this edition is final."
+        },
+        {
+          "text": "Every message, screen and step a hotel adds asks for a share of the guest's attention.",
+          "kind": "interpretation"
+        }
       ]
     },
     {
       "id": "observing",
       "type": "observing",
       "items": [
-        {"text": "Hotels removing visible technology from the room while investing more in systems behind the scenes.", "kind": "hypothesis"},
-        {"text": "AI being used first by staff, to prepare and remember, before it speaks directly to guests.", "kind": "hypothesis"},
-        {"text": "By 2030, the absence of screens in guest rooms may be read as a sign of quality rather than of under-investment.", "kind": "prediction"}
+        {
+          "text": "Hotels removing visible technology from the room while investing more in systems behind the scenes.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "AI being used first by staff, to prepare and remember, before it speaks directly to guests.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "By 2030, the absence of screens in guest rooms may be read as a sign of quality rather than of under-investment.",
+          "kind": "prediction"
+        }
       ]
     },
     {
@@ -162,7 +305,11 @@
     {
       "id": "sources",
       "type": "sources",
-      "ids": ["un-tourism", "eurostat-tourism", "enfora-interviews"]
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "enfora-interviews"
+      ]
     }
   ]
 }

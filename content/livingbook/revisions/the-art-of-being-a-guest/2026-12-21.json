@@ -1,19 +1,12 @@
 {
   "chapter": "the-art-of-being-a-guest",
-  "date": "2026-11-30",
+  "date": "2026-12-21",
   "status": "published",
   "demo": true,
   "stage": "in-progress",
   "approved_by": "Enfora Studio (demonstration)",
-  "summary": "Added an open question on solo travellers.",
-  "changes": [
-    {
-      "block": "questions",
-      "kind": "revised",
-      "why": "A recurring theme in early conversations with hoteliers.",
-      "sources": []
-    }
-  ],
+  "summary": "First edition of the chapter.",
+  "changes": [],
   "eyebrow": "On being received.",
   "dek": "A guest is not a customer who sleeps over. This chapter studies the expectations, rituals and quiet contracts between the people who arrive and the people who receive them.",
   "hero": {

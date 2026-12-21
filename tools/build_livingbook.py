@@ -345,7 +345,7 @@ def cover(book, revs, editions, day=None):
    <figcaption>{e(cv.get("caption"))}</figcaption></figure>
   <dl class="vitals">
    <div><dt>Born on</dt><dd><time datetime="{book["born"]}">{fmt(book["born"], True)}</time></dd></div>
-   <div><dt>Alive for</dt><dd data-born="{book["born"]}"{alive_to}>{(datetime.date.fromisoformat(day) if day else datetime.date.today()).toordinal() - datetime.date.fromisoformat(book["born"]).toordinal()} days</dd></div>
+   <div><dt>Alive for</dt><dd data-born="{book["born"]}"{alive_to}>{(lambda n: f"{n} day" + ("" if n == 1 else "s"))((datetime.date.fromisoformat(day) if day else datetime.date.today()).toordinal() - datetime.date.fromisoformat(book["born"]).toordinal() + 1)}</dd></div>
    <div class="stamp-w"><dt class="vh">Last revised</dt><dd><span class="stamp"><span>Last revised</span><time datetime="{last}">{fmt(last, True)}</time></span></dd></div>
   </dl>
   <a class="read" href="{first}">Read the book <span aria-hidden="true">→</span></a>

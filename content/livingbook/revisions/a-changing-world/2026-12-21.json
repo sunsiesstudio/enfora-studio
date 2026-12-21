@@ -1,19 +1,12 @@
 {
   "chapter": "a-changing-world",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "status": "published",
   "demo": true,
   "stage": "in-progress",
   "approved_by": "Enfora Studio (demonstration)",
-  "summary": "Added an observation on rail travel.",
-  "changes": [
-    {
-      "block": "observing",
-      "kind": "revised",
-      "why": "Rail as a deliberate travel choice appears repeatedly in our research log.",
-      "sources": []
-    }
-  ],
+  "summary": "First edition of the chapter.",
+  "changes": [],
   "eyebrow": "The season is moving.",
   "dek": "Climate, mobility, demography and the economy are rearranging when, how and why people travel. This chapter tracks the forces that are slower than trends and harder to ignore.",
   "hero": {
