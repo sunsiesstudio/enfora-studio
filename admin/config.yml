@@ -425,3 +425,218 @@ collections:
               - {label: "Subtítulos", name: t-h3, widget: string}
               - {label: "Entradilla", name: t-lead, widget: string}
               - {label: "Texto", name: t-body, widget: string}
+
+  # ── The Living Book of Hospitality (enforastudio.com/livingbook) ──
+  # Se edita un borrador por capítulo. Al guardar con «Publicar» marcado, una GitHub Action lo convierte en una
+  # revisión nueva con fecha de hoy; las revisiones anteriores no se tocan nunca (Read as it was).
+  - name: livingbook
+    label: "Living Book · capítulos"
+    label_singular: "capítulo"
+    description: "Edita el texto de cada capítulo. Los cambios no salen en la web hasta que marcas «Publicar esta revisión» y guardas. En inglés."
+    folder: content/livingbook/drafts
+    format: json
+    extension: json
+    create: false
+    delete: false
+    identifier_field: chapter
+    summary: "{{chapter}}{{publish | ternary(' · se publicará al guardar', '')}}"
+    preview_path: "livingbook/{{chapter}}/"
+    fields:
+      - {label: "Capítulo", name: chapter, widget: hidden}
+      - {label: "Basado en la revisión del", name: based_on, widget: hidden}
+      - label: "Publicar esta revisión al guardar"
+        name: publish
+        widget: boolean
+        default: false
+        hint: "Márcalo solo cuando el capítulo esté listo. Se publica como revisión nueva con fecha de hoy, en un par de minutos."
+      - {label: "Resumen de la revisión (sale en la web)", name: summary, widget: string, required: false, hint: "Una frase: qué cambia y por qué. P. ej. «Added two open questions after interviews with hoteliers.»"}
+      - {label: "Por qué (nota de los cambios)", name: why, widget: string, required: false}
+      - {label: "Marcar el capítulo como terminado (quita «being written»)", name: finished, widget: boolean, default: false, required: false}
+      - {label: "Frase de apertura", name: eyebrow, widget: string, required: false}
+      - {label: "Entradilla", name: dek, widget: text, required: false}
+      - label: "Contenido"
+        name: blocks
+        widget: list
+        typeKey: type
+        summary: "{{type}} · {{title}}{{text}}"
+        types:
+          - label: "Texto"
+            name: text
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Letra capital", name: dropcap, widget: boolean, default: false, required: false}
+              - {label: "Texto", name: text, widget: markdown, modes: [rich_text, raw], buttons: [bold, italic, link]}
+              - {label: "Nota al margen · etiqueta", name: margin_label, widget: string, required: false, hint: "Note, See also…"}
+              - {label: "Nota al margen · texto", name: margin_text, widget: text, required: false}
+          - label: "Intertítulo"
+            name: heading
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Número (I, II, III…)", name: numeral, widget: string, required: false}
+              - {label: "Título", name: title, widget: string}
+          - label: "Foto grande"
+            name: figure
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Foto", name: src, widget: image, choose_url: false}
+              - {label: "Descripción (para lectores de pantalla)", name: alt, widget: string}
+              - {label: "size", name: size, widget: hidden, required: false}
+              - {label: "width", name: width, widget: hidden, required: false}
+              - {label: "height", name: height, widget: hidden, required: false}
+              - {label: "src_small", name: src_small, widget: hidden, required: false}
+              - {label: "_src_was", name: _src_was, widget: hidden, required: false}
+              - {label: "caption", name: caption, widget: hidden, required: false}
+          - label: "Cita destacada"
+            name: quote
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Cita", name: text, widget: text}
+              - {label: "Autor o fuente", name: cite, widget: string, required: false}
+              - {label: "Tipo", name: kind, widget: select, required: false, options: [{label: "Hecho", value: fact}, {label: "Interpretación", value: interpretation}, {label: "Hipótesis", value: hypothesis}, {label: "Predicción", value: prediction}]}
+          - label: "Previously, we believed…"
+            name: previously
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Desde (fecha de la idea anterior)", name: since, widget: datetime, format: "YYYY-MM-DD", time_format: false}
+              - {label: "Lo que pensábamos", name: before, widget: text}
+              - {label: "Lo que pensamos ahora", name: now, widget: text}
+              - {label: "Por qué cambió", name: why, widget: text, required: false}
+          - label: "Tabla comparativa"
+            name: compare
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Columnas", name: columns, widget: list, field: {label: "Columna", name: col, widget: string}}
+              - label: "Filas"
+                name: rows
+                widget: list
+                fields:
+                  - {label: "Celdas (en el orden de las columnas)", name: cells, widget: list, field: {label: "Celda", name: cell, widget: string}}
+              - {label: "Pie de tabla", name: caption, widget: string, required: false}
+              - {label: "Tipo", name: kind, widget: select, required: false, options: [{label: "Hecho", value: fact}, {label: "Interpretación", value: interpretation}, {label: "Hipótesis", value: hypothesis}, {label: "Predicción", value: prediction}]}
+          - label: "Signals from the world"
+            name: signals
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - label: "Señales"
+                name: items
+                widget: list
+                fields:
+                  - {label: "Señal", name: text, widget: text}
+                  - {label: "Fuente (id del registro de fuentes)", name: source, widget: string, required: false}
+                  - {label: "kind", name: kind, widget: hidden, required: false}
+          - label: "What we know"
+            name: know
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - label: "Afirmaciones"
+                name: items
+                widget: list
+                fields:
+                  - {label: "Texto", name: text, widget: text}
+                  - {label: "Tipo", name: kind, widget: select, options: [{label: "Hecho", value: fact}, {label: "Hecho · fuente pendiente", value: fact-pending}, {label: "Interpretación", value: interpretation}]}
+                  - {label: "Nota", name: note, widget: string, required: false}
+          - label: "What we are observing"
+            name: observing
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - label: "Observaciones"
+                name: items
+                widget: list
+                fields:
+                  - {label: "Texto", name: text, widget: text}
+                  - {label: "Tipo", name: kind, widget: select, options: [{label: "Hipótesis", value: hypothesis}, {label: "Predicción", value: prediction}, {label: "Interpretación", value: interpretation}]}
+          - label: "Open questions"
+            name: questions
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - label: "Preguntas"
+                name: items
+                widget: list
+                fields:
+                  - {label: "Pregunta", name: text, widget: string}
+          - label: "Sources & references"
+            name: sources
+            widget: object
+            fields:
+              - {label: "id", name: id, widget: hidden, required: false}
+              - {label: "Fuentes (ids del registro)", name: ids, widget: list, field: {label: "id", name: id, widget: string}}
+
+  - name: livingbook-index
+    label: "Living Book · índice"
+    description: "Títulos, entradillas, fotos y colores de los capítulos. La URL (slug) de un capítulo no se cambia nunca."
+    files:
+      - name: book
+        label: "Índice del libro"
+        file: content/livingbook/book.json
+        format: json
+        fields:
+          - {label: "Título", name: title, widget: hidden}
+          - {label: "Título · primera línea", name: title_lead, widget: hidden}
+          - {label: "Título · segunda línea", name: title_main, widget: hidden}
+          - {label: "Subtítulo", name: subtitle, widget: string}
+          - {label: "Lema", name: tagline, widget: string}
+          - {label: "Editorial", name: publisher, widget: hidden}
+          - {label: "Enlace editorial", name: publisher_url, widget: hidden}
+          - {label: "Ruta", name: path, widget: hidden}
+          - {label: "Nacido el", name: born, widget: hidden}
+          - {label: "Edición de prototipo (franja arriba)", name: demo, widget: boolean}
+          - {label: "Texto de la franja de prototipo", name: demo_note, widget: string, required: false}
+          - label: "Foto de portada"
+            name: cover
+            widget: object
+            fields:
+              - {label: "Foto", name: src, widget: image, choose_url: false}
+              - {label: "src_small", name: src_small, widget: hidden, required: false}
+              - {label: "width", name: width, widget: hidden, required: false}
+              - {label: "height", name: height, widget: hidden, required: false}
+              - {label: "Descripción (para lectores de pantalla)", name: alt, widget: string}
+              - {label: "caption", name: caption, widget: hidden, required: false}
+          - label: "Capítulos"
+            name: chapters
+            widget: list
+            summary: "{{n}} · {{title}}"
+            hint: "Un capítulo nuevo va siempre al final, con el número siguiente. Escríbele después el contenido en «Living Book · capítulos». Para cerrar uno, rellena «Cerrado el»; no se borran."
+            fields:
+              - {label: "Número", name: n, widget: string, hint: "01, 02… El nuevo, el siguiente."}
+              - {label: "Slug (URL, no se cambia nunca)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', "Solo minúsculas, números y guiones"]}
+              - {label: "Título", name: title, widget: string, hint: "Si lo cambias, el anterior se guarda solo y el capítulo mostrará «Formerly titled…»."}
+              - {label: "Entradilla del índice", name: dek, widget: text}
+              - {label: "Color", name: color, widget: select, options: [{label: "Rojo", value: "#D23A22"}, {label: "Mostaza", value: "#F2C230"}, {label: "Azul", value: "#2C57C9"}, {label: "Oliva", value: "#5E6B1E"}, {label: "Lavanda", value: "#93A6DE"}, {label: "Rosa", value: "#F3C6C9"}, {label: "Verde menta", value: "#C9DCCB"}, {label: "Granate", value: "#B72B1D"}]}
+              - {label: "Texto sobre el color", name: tone, widget: select, options: [{label: "Claro (para colores oscuros)", value: dark}, {label: "Oscuro (para colores claros)", value: light}]}
+              - label: "Foto"
+                name: image
+                widget: object
+                fields:
+                  - {label: "Foto", name: src, widget: image, choose_url: false}
+                  - {label: "src_small", name: src_small, widget: hidden, required: false}
+                  - {label: "width", name: width, widget: hidden, required: false}
+                  - {label: "height", name: height, widget: hidden, required: false}
+                  - {label: "Descripción (para lectores de pantalla)", name: alt, widget: string}
+                  - {label: "caption", name: caption, widget: hidden, required: false}
+              - label: "Cerrado"
+                name: closed
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - {label: "Cerrado el", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, required: false}
+                  - {label: "Nota", name: note, widget: string, required: false}
+              - label: "Títulos anteriores"
+                name: titles
+                widget: list
+                required: false
+                collapsed: true
+                fields:
+                  - {label: "Hasta", name: until, widget: datetime, format: "YYYY-MM-DD", time_format: false}
+                  - {label: "Título", name: title, widget: string}
+              - {label: "_title_was", name: _title_was, widget: hidden, required: false}

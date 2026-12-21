@@ -74,6 +74,17 @@ Cada revisión guarda el capítulo **entero**, no solo los cambios. Así cualqui
 
 Una revisión publicada **no se edita nunca**: el workflow falla si alguien lo intenta. Las erratas o correcciones van en una revisión nueva, explicándolo en `changes`.
 
+## Editar desde el admin (enforastudio.com/admin)
+
+Dos secciones en el admin, solo para el libro de Enfora (la configuración de los clientes es otra):
+
+- **Living Book · capítulos**: un borrador por capítulo (`content/livingbook/drafts/`). Se editan la frase de apertura, la entradilla y los bloques: texto (con cursiva, negrita y enlaces), intertítulos, fotos, citas, *Previously, we believed…*, tabla, señales, *What we know*, *What we are observing*, *Open questions* y fuentes. Guardar sin marcar nada **no publica**: el borrador se queda esperando.
+  Para publicar: escribir el **resumen de la revisión** (sale en la web), marcar **Publicar esta revisión al guardar** y guardar. En un par de minutos la Action `Living Book` crea la revisión con fecha de hoy, calcula qué bloques cambiaron (para «Show what changed»), vuelve a generar el libro y deja el borrador listo para la siguiente. Las revisiones anteriores no se tocan.
+  Si mientras tanto se aprueba una propuesta del motor, el borrador se actualiza solo si no lo habías tocado; si lo estabas editando, se respeta tu borrador.
+- **Living Book · índice**: subtítulo, lema, franja de prototipo (casilla para quitarla), foto de portada y la lista de capítulos (título, entradilla, color, foto). Al cambiar un título, el anterior se guarda solo en «Títulos anteriores». Para añadir un capítulo: al final de la lista, con el número siguiente y un slug nuevo; luego aparece su borrador en *capítulos*. Para cerrar uno: «Cerrado el» y una nota.
+
+Script: `tools/livingbook_drafts.py` (se ejecuta antes de `build_livingbook.py`).
+
 ## Índice: capítulos nuevos, títulos y capítulos cerrados
 
 Todo se hace en `content/livingbook/book.json`, y solo lo decide la editora (el motor diario puede sugerirlo en su PR, nunca lo cambia).

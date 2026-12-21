@@ -1,0 +1,162 @@
+{
+  "chapter": "invisible-technology",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "The disappearing interface.",
+  "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.\n\nThis chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does *not* happen.",
+      "margin_label": "Note",
+      "margin_text": "We use *invisible* in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."
+    },
+    {
+      "id": "h1",
+      "type": "heading",
+      "numeral": "I",
+      "title": "From features to presence"
+    },
+    {
+      "id": "features",
+      "type": "text",
+      "text": "A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.\n\nIn practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in.",
+      "margin_label": "See also",
+      "margin_text": "Chapter 06, *Beyond the Stay*, follows the same guest after check-out."
+    },
+    {
+      "id": "plate-olive",
+      "type": "figure",
+      "size": "full",
+      "src": "/img/olive-sea.webp",
+      "src_small": "img/olive-sea-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "An olive branch in the foreground with white parasols and the sea out of focus behind",
+      "caption": "Plate III.2 · Attention is the scarce resource of a holiday. Technology either protects it or spends it.",
+      "_src_was": "/img/olive-sea.webp"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The guest should feel the hotel thinking ahead, not the software working.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "h2",
+      "type": "heading",
+      "numeral": "II",
+      "title": "Where technology should be felt, and where it should disappear"
+    },
+    {
+      "id": "compare",
+      "type": "compare",
+      "caption": "A working map of the stay. Editorial judgement, to be tested with guests.",
+      "kind": "hypothesis",
+      "columns": [
+        "Moment",
+        "Let it be seen",
+        "Let it disappear"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Searching",
+            "Clear, honest information that assistants can read",
+            "Pop-ups, forced chat windows"
+          ]
+        },
+        {
+          "cells": [
+            "Booking",
+            "Price, conditions, what is included",
+            "Account creation before paying"
+          ]
+        },
+        {
+          "cells": [
+            "Before arrival",
+            "One message with what truly matters",
+            "Repeated upsell sequences"
+          ]
+        },
+        {
+          "cells": [
+            "Arrival",
+            "A person, by name",
+            "Kiosks as the only welcome"
+          ]
+        },
+        {
+          "cells": [
+            "In the room",
+            "Light, temperature, a working key",
+            "Tablets that need instructions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "type": "know",
+      "items": [
+        {
+          "text": "Guests now meet a hotel through several layers of software before they meet a person: search, maps, assistants, booking engines and messaging.",
+          "kind": "fact-pending",
+          "note": "Widely observed; to be documented with sources before this edition is final."
+        },
+        {
+          "text": "Every message, screen and step a hotel adds asks for a share of the guest's attention.",
+          "kind": "interpretation"
+        }
+      ]
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Hotels removing visible technology from the room while investing more in systems behind the scenes.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "AI being used first by staff, to prepare and remember, before it speaks directly to guests.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "By 2030, the absence of screens in guest rooms may be read as a sign of quality rather than of under-investment.",
+          "kind": "prediction"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "When an assistant answers on a hotel's behalf, whose voice is the guest hearing?"
+        },
+        {
+          "text": "Can a small hotel afford invisible technology, or only the visible kind?"
+        },
+        {
+          "text": "What do guests consent to when service becomes predictive?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "enfora-interviews"
+      ]
+    }
+  ]
+}

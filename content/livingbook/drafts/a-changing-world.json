@@ -1,0 +1,59 @@
+{
+  "chapter": "a-changing-world",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "The season is moving.",
+  "dek": "Climate, mobility, demography and the economy are rearranging when, how and why people travel. This chapter tracks the forces that are slower than trends and harder to ignore.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather.\n\nThis chapter will hold the hard data of the book. Until our sources are verified, it states its questions and holds back its numbers."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "A hotel's real neighbour is the climate it will have in twenty years.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Shoulder seasons gaining weight against peak summer in Southern Europe.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Rail travel chosen as part of the experience, not only as transport.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "How will summer heat change demand for Mediterranean coastal hotels?"
+        },
+        {
+          "text": "Who will the travellers of 2040 be, and where will they come from?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "chapter": "the-art-of-being-a-guest",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "On being received.",
+  "dek": "A guest is not a customer who sleeps over. This chapter studies the expectations, rituals and quiet contracts between the people who arrive and the people who receive them.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures.\n\nThis chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "A guest remembers how they were received long after they forget the room.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Guests describing a good stay in terms of people they met rather than facilities.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "Which rituals of welcome survive when arrival becomes self-service?"
+        },
+        {
+          "text": "Do guests want to be recognised, or to be left alone, and how does a host tell the difference?"
+        },
+        {
+          "text": "How does hospitality change for the guest who travels alone?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "chapter": "beyond-the-stay",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "After the door closes.",
+  "dek": "A stay does not begin at check-in or end at check-out. This chapter follows the guest before, during and long after, and asks what a lasting relationship with a place looks like.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season.\n\nWe study that thread here, and how loyalty might work without points."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "Loyalty is a memory that someone took the trouble to keep.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Independent hotels replacing points with personal correspondence.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "What does a guest want to hear from a hotel after leaving, if anything?"
+        },
+        {
+          "text": "Can a relationship be kept without collecting more data?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

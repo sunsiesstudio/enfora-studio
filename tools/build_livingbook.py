@@ -102,6 +102,7 @@ def fmt(d, short=False):
 # ───────────────────────── blocks ─────────────────────────
 
 def img(src, small, w, h, alt, sizes, eager=False):
+    src, small = src.lstrip("/"), (small or "").lstrip("/") or None
     s = "/" + src
     ss = f' srcset="/{small} 800w, {s} {w}w"' if small else ""
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
@@ -278,7 +279,7 @@ def visible(book, revs, day=None):
 
 def closed(c, day=None):
     k = c.get("closed")
-    return k if k and (not day or k["date"] <= day) else None
+    return k if k and k.get("date") and (not day or k["date"] <= day) else None
 
 
 def accent(c):

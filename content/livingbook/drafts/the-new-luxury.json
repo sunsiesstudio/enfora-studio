@@ -1,0 +1,59 @@
+{
+  "chapter": "the-new-luxury",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "Less, chosen well.",
+  "dek": "Luxury used to be measured in marble and thread count. This chapter follows its slow migration towards time, privacy, attention and the feeling of somewhere real.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local.\n\nWe follow that shift carefully: not every change in language is a change in what guests actually pay for."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The rarest thing a hotel can offer is an hour that belongs to nobody else.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Wellbeing moving from the spa into the whole stay: sleep, food, pace.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Privacy becoming a design brief rather than a room category.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "Is authenticity still a luxury once every hotel claims it?"
+        },
+        {
+          "text": "What does luxury mean to a guest who works while travelling?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

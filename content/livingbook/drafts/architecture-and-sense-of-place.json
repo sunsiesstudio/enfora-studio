@@ -1,0 +1,55 @@
+{
+  "chapter": "architecture-and-sense-of-place",
+  "based_on": "2026-12-21",
+  "publish": false,
+  "summary": "",
+  "why": "",
+  "eyebrow": "Built from where it stands.",
+  "dek": "Some hotels could be anywhere. This chapter studies the ones that could only be where they are: their materials, their light, their relationship with the town around them.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "text": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning.\n\nWe collect those decisions here, chapter by chapter, and ask which of them guests actually feel."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "Architecture is the first thing a hotel says, and the last thing it can change.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Renovation of existing buildings preferred over new construction in historic centres.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        {
+          "text": "Can a sense of place be designed for a building that has none?"
+        },
+        {
+          "text": "How much local identity can a hotel borrow before it becomes a costume?"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}
