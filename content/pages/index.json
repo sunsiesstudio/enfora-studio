@@ -190,9 +190,9 @@
     },
     {
       "key": "op3",
-      "en": "Every direct booking saves OTA commission and keeps the guest relationship in-house. We tighten the path from room selection to confirmation so booking with you feels as straightforward as Booking.com.",
-      "es": "Cada reserva directa es una comisión menos para la OTA y un huésped que sigue siendo tuyo. Simplificamos el camino de elegir habitación a pagar para que reservar contigo sea tan fácil como en Booking.",
-      "ca": "Cada reserva directa és una comissió menys per a l’OTA i un hoste que continua sent teu. Simplifiquem el camí d’escollir habitació a pagar perquè reservar amb tu sigui tan fàcil com a Booking."
+      "en": "Every direct booking saves OTA commission and keeps the guest relationship in-house. We tighten the path from room selection to confirmation so booking with you feels as straightforward as on the big booking platforms.",
+      "es": "Cada reserva directa es una comisión menos para la OTA y un huésped que sigue siendo tuyo. Simplificamos el camino de elegir habitación a pagar para que reservar contigo sea tan fácil como en las grandes plataformas.",
+      "ca": "Cada reserva directa és una comissió menys per a l’OTA i un hoste que continua sent teu. Simplifiquem el camí d’escollir habitació a pagar perquè reservar amb tu sigui tan fàcil com a les grans plataformes."
     },
     {
       "key": "sv3",
@@ -233,8 +233,8 @@
     {
       "key": "g5",
       "en": "The physical details <em>match what they saw online.</em>",
-      "es": "Lo que encuentran <em>se parece a lo que vieron.</em>",
-      "ca": "El que troben <em>s’assembla al que van veure.</em>"
+      "es": "Lo que encuentran <em>está en sintonía con lo que vieron.</em>",
+      "ca": "El que troben <em>està en sintonia amb el que van veure.</em>"
     },
     {
       "key": "op5",
@@ -322,15 +322,15 @@
     },
     {
       "key": "dmh",
-      "en": "Three fictional properties. <em>One working system.</em>",
-      "es": "Tres hoteles inventados. <em>Todo funciona.</em>",
-      "ca": "Tres hotels inventats. <em>Tot funciona.</em>"
+      "en": "Three demo hotels, <em>so you can picture yours.</em>",
+      "es": "Tres hoteles de demo, <em>para que imagines el tuyo.</em>",
+      "ca": "Tres hotels de demo, <em>perquè imaginis el teu.</em>"
     },
     {
       "key": "dmp",
-      "en": "Explore three independent hotel concepts built to show how the five moments work in practice: different styles, same focus on clarity, direct bookings and a calmer guest journey.",
-      "es": "Tres hoteles de concepto, cada uno con su estilo, para que veas los cinco momentos en marcha: webs claras, reserva directa y un huésped que llega tranquilo.",
-      "ca": "Tres hotels de concepte, cadascun amb el seu estil, perquè vegis els cinc moments en marxa: webs clares, reserva directa i un hoste que arriba tranquil."
+      "en": "We created three hotel concepts in demo mode so you can see how it would look with yours: each with its own style, and all five moments working, from the website to the room.",
+      "es": "Hemos creado tres conceptos de hotel en modo demo para que veas cómo sería con el tuyo: cada uno con su estilo y los cinco momentos en marcha, de la web a la habitación.",
+      "ca": "Hem creat tres conceptes d'hotel en mode demo perquè vegis com seria amb el teu: cadascun amb el seu estil i els cinc moments en marxa, de la web a l'habitació."
     },
     {
       "key": "wl",

@@ -127,7 +127,7 @@ function slotsUI(){
   <label>Imagen<input type="file" accept="image/*" data-f="img"></label>
   <div class="row"><label>Momento<select data-f="mo">${t.mo.map((m,k)=>`<option value="${k}"${k==s.mo?' selected':''}>${m}</option>`).join('')}</select></label>
   <label>Título<input data-f="title" value="${esc(s.title)}" placeholder="Google no te muestra"></label></div>
-  ${[0,1,2].map(n=>`<label>Nota ${n+1}<textarea data-f="note" data-n="${n}" placeholder="${['En la lista de precios sale Booking, pero no vuestra web.','Reservar desde el móvil son 7 toques; en Booking, 3.','La foto de la terraza al atardecer debería ser la primera.'][n]}">${esc(s.notes[n])}</textarea></label>`).join('')}
+  ${[0,1,2].map(n=>`<label>Nota ${n+1}<textarea data-f="note" data-n="${n}" placeholder="${['En la lista de precios sale una OTA, pero no vuestra web.','Reservar desde el móvil son 7 toques; en una OTA, 3.','La foto de la terraza al atardecer debería ser la primera.'][n]}">${esc(s.notes[n])}</textarea></label>`).join('')}
   <div class="btns"><button class="small" type="button" data-f="clearpins">Quitar números</button></div></fieldset>`).join('');
 }
 function sheet(){
