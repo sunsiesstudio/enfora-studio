@@ -193,6 +193,56 @@ FONTS = {
     "Karla": 'Karla,system-ui,sans-serif',
 }
 
+# Google Fonts offered in the admin (Branding). The build downloads them once into fonts/g/ and serves
+# them from the site itself, so visitors never load anything from Google.
+GOOGLE = {
+    # titles
+    "Playfair Display": "serif", "DM Serif Display": "serif", "Fraunces": "serif", "Libre Caslon Display": "serif",
+    "Bodoni Moda": "serif", "EB Garamond": "serif", "Italiana": "serif", "Marcellus": "serif", "Newsreader": "serif",
+    "Cormorant": "serif", "Young Serif": "serif", "Gloock": "serif",
+    # text
+    "Inter": "sans", "DM Sans": "sans", "Work Sans": "sans", "Manrope": "sans", "Jost": "sans", "Outfit": "sans",
+    "Figtree": "sans", "IBM Plex Mono": "mono", "Space Mono": "mono", "JetBrains Mono": "mono", "Lora": "serif", "Source Serif 4": "serif",
+}
+FALLBACK = {"serif": "Georgia,serif", "sans": "system-ui,sans-serif", "mono": "ui-monospace,monospace"}
+
+def gfont(name):
+    """Self-host a Google font (latin subset) and return its @font-face css, or '' if it can't be fetched."""
+    import urllib.request
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    cache = os.path.join(ROOT, "fonts", "g", slug + ".css")
+    if os.path.exists(cache): return read(cache)
+    ua = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
+    fam = name.replace(" ", "+")
+    css = ""
+    for spec in (":ital,wght@0,300;0,400;0,500;1,400", ":ital,wght@0,400;1,400", ":wght@300;400;500", ""):
+        try:
+            css = urllib.request.urlopen(urllib.request.Request(f"https://fonts.googleapis.com/css2?family={fam}{spec}&display=swap", headers=ua), timeout=20).read().decode()
+            break
+        except Exception:
+            continue
+    if not css: return ""
+    blocks = re.findall(r"/\* latin \*/\s*(@font-face\s*{.*?})", css, re.S) or re.findall(r"(@font-face\s*{.*?})", css, re.S)
+    os.makedirs(os.path.join(ROOT, "fonts", "g", slug), exist_ok=True)
+    out = []
+    for i, b in enumerate(blocks):
+        m = re.search(r"url\((https://[^)]+)\)", b)
+        if not m: continue
+        fn = f"{i}.woff2"
+        data = urllib.request.urlopen(urllib.request.Request(m.group(1), headers=ua), timeout=30).read()
+        open(os.path.join(ROOT, "fonts", "g", slug, fn), "wb").write(data)
+        out.append(b.replace(m.group(1), f"/fonts/g/{slug}/{fn}"))
+    res = "\n".join(out)
+    if res: write(cache, res)
+    return res
+
+def font_var(name, role):
+    if name in FONTS: return FONTS[name], ""
+    if name in GOOGLE:
+        face = gfont(name)
+        if face: return f'"{name}",' + FALLBACK[GOOGLE[name]], face
+    return None, ""
+
 def theme():
     tp = os.path.join(ROOT, "content", "theme.json")
     if not os.path.exists(tp): return
@@ -201,11 +251,13 @@ def theme():
     for k, v in (t.get("colors") or {}).items():
         if v: css.append(f"--{k}:{v}")
     f = t.get("fonts") or {}
-    if f.get("serif") in FONTS: css.append("--serif:" + FONTS[f["serif"]])
-    if f.get("sans") in FONTS: css.append("--sans:" + FONTS[f["sans"]])
+    faces = ""
+    for role in ("serif", "sans"):
+        val, face = font_var(f.get(role), role)
+        if val: css.append(f"--{role}:" + val); faces += face
     for k, v in (t.get("sizes") or {}).items():
         if v: css.append(f"--{k}:{v}")
-    style = '<style id="cms-theme">:root{' + ";".join(css) + "}</style>"
+    style = '<style id="cms-theme">' + faces.replace("\n", "") + ':root{' + ";".join(css) + "}</style>"
     files = []
     for lang in ("", "es/", "ca/"):
         files += [os.path.join(ROOT, lang + r) for r in PAGES]
