@@ -384,7 +384,8 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
     if r.get("_prev") and r.get("changes"):
         compare = (f'<button type="button" class="cmp" aria-pressed="false" data-compare>'
                    f'Show what changed since {fmt(r["_prev"]["date"], True)}</button>')
-    hero = r.get("hero") or c["image"]
+    # photographs are presentation: the chapter's plate in book.json wins over the one a revision was written with
+    hero = c.get("image") or r.get("hero")
     stage = ('<p class="stage">This chapter is being written. Its argument will grow as evidence arrives.</p>'
              if r.get("stage") == "in-progress" else "")
     pager = '<nav class="pager" aria-label="Chapters">'

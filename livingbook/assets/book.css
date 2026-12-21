@@ -530,7 +530,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
 .foot .foot-tag { font: 500 24px/1.1 var(--text); letter-spacing: -.03em; color: var(--cream); margin-bottom: 6px; }
 .foot a { color: var(--cream); }
 .foot-word { font: 480 21vw/.74 var(--display); letter-spacing: -.055em; color: var(--cream); white-space: nowrap; text-align: center; padding: .16em 0 .06em; margin: 0 -.02em; }
-.cover h1 { padding-bottom: .12em; }
+.cover h1 { padding-bottom: .2em; }
 .foot-word { font-size: 27vw; padding-bottom: .1em; }
 @media (max-width: 720px) {
   .bar { flex-direction: column; align-items: stretch; gap: 6px; padding: 12px var(--g); }
@@ -539,3 +539,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
   .bar nav a { font-size: 15.5px; }
   .bar nav a.bar-pub { padding: 8px 12px; }
 }
+
+/* film photographs */
+.cover-img img { object-position: 50% 62%; }
+@media (min-width: 1000px) { .cover-img img { aspect-ratio: 4 / 3; max-height: 56vh; } }

@@ -11,12 +11,12 @@
   "demo": true,
   "demo_note": "Prototype edition. Dates, revisions, figures and case studies in this edition are demonstrations, not published research.",
   "cover": {
-    "src": "img/lemon-table.webp",
-    "src_small": "img/lemon-table-800.webp",
-    "width": 1536,
-    "height": 1024,
-    "alt": "A long table laid for lunch on a stone terrace above the sea, with candles and dark red flowers",
-    "caption": "Plate I. A table set before anyone arrives."
+    "src": "img/lb-tray.webp",
+    "src_small": "img/lb-tray-800.webp",
+    "width": 864,
+    "height": 1152,
+    "alt": "A room-service tray on an unmade white bed: a silver cloche, a linen napkin, a red flower in a small vase and a brass key",
+    "caption": "Plate I. Breakfast, before anyone is awake."
   },
   "chapters": [
     {
@@ -27,11 +27,12 @@
       "color": "#D23A22",
       "tone": "dark",
       "image": {
-        "src": "img/envelopes.webp",
-        "src_small": "img/envelopes-560.webp",
-        "width": 1086,
-        "height": 1448,
-        "alt": "Cream envelopes sealed with dark red wax among anthurium flowers"
+        "src": "img/lb-bell.webp",
+        "src_small": "img/lb-bell-800.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "A brass reception bell and an old brass key with a dark red leather fob on a white linen sheet",
+        "caption": "Plate I.1 · Before the room, there is the welcome."
       }
     },
     {
@@ -42,11 +43,12 @@
       "color": "#F2C230",
       "tone": "light",
       "image": {
-        "src": "img/bench-sea.webp",
-        "src_small": "img/bench-sea-800.webp",
-        "width": 1448,
-        "height": 1086,
-        "alt": "A stone bench with linen cushions on a terrace facing the sea"
+        "src": "img/lb-lounger.webp",
+        "src_small": "img/lb-lounger-800.webp",
+        "width": 1248,
+        "height": 832,
+        "alt": "An empty blue and white striped lounger by a pool at night, a folded towel and a glass of lemonade on the stone edge",
+        "caption": "Plate II.1 · The luxury of an hour that belongs to nobody else."
       }
     },
     {
@@ -57,11 +59,12 @@
       "color": "#2C57C9",
       "tone": "dark",
       "image": {
-        "src": "img/bed-lamp.webp",
-        "src_small": "img/bed-lamp-800.webp",
-        "width": 1600,
-        "height": 1067,
-        "alt": "A brass wall lamp lit above a made bed in a quiet room"
+        "src": "img/lb-telephone.webp",
+        "src_small": "img/lb-telephone-800.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "A cream rotary telephone lying on a rumpled white bed, its coiled cord loose",
+        "caption": "Plate III.1 · The best technology answers before it rings."
       }
     },
     {
@@ -72,11 +75,12 @@
       "color": "#5E6B1E",
       "tone": "dark",
       "image": {
-        "src": "img/suite-arches.webp",
-        "src_small": "img/suite-arches-800.webp",
-        "width": 1536,
-        "height": 1024,
-        "alt": "A suite of plastered stone arches in warm evening light"
+        "src": "img/lb-tiles.webp",
+        "src_small": "img/lb-tiles-800.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "Patterned hydraulic floor tiles in terracotta, cream and blue, crossed by the shadow of an arch, with a pair of leather sandals",
+        "caption": "Plate IV.1 · A floor that could only be here."
       }
     },
     {
@@ -87,11 +91,12 @@
       "color": "#93A6DE",
       "tone": "light",
       "image": {
-        "src": "img/sunset-cove.webp",
-        "src_small": "img/sunset-cove-800.webp",
-        "width": 1600,
-        "height": 1067,
-        "alt": "A calm Mediterranean cove at dusk with a few small boats"
+        "src": "img/lb-timetable.webp",
+        "src_small": "img/lb-timetable-800.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "A marble café table seen from above with a folded train timetable, tortoiseshell sunglasses, an espresso and a sprig of olive",
+        "caption": "Plate V.1 · The season moves; so do the trains."
       }
     },
     {
@@ -102,11 +107,12 @@
       "color": "#F3C6C9",
       "tone": "light",
       "image": {
-        "src": "img/card-table.webp",
-        "src_small": "img/card-table-560.webp",
-        "width": 1086,
-        "height": 1448,
-        "alt": "A handwritten card resting on a table beside dark red flowers"
+        "src": "img/lb-postcard.webp",
+        "src_small": "img/lb-postcard-800.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "A handwritten postcard, an envelope sealed with dark red wax and a pressed daisy on a hotel pillow",
+        "caption": "Plate VI.1 · What a guest takes home."
       }
     }
   ]
