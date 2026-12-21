@@ -8,7 +8,7 @@ Website of Enfora Studio, an independent brand and digital experience studio for
 - `2027/`: New Year campaign landing
 - `sol-de-mar/`: concept hotel project
 - `undone/`: second concept hotel (small hotel by a lake), with room pages and the same simulated booking
-- `thelivingbookofhospitality/`: The Living Book of Hospitality, a living editorial publication. Content in `content/livingbook/`, build with `python3 tools/build_livingbook.py`. See [docs/living-book.md](docs/living-book.md)
+- `livingbook/`: The Living Book of Hospitality, a living editorial publication. Content in `content/livingbook/`, build with `python3 tools/build_livingbook.py`. See [docs/living-book.md](docs/living-book.md)
 - `llms.txt`, `robots.txt`: readable by AI assistants
 
 Static site, no build step. Works on GitHub Pages.

@@ -1,6 +1,6 @@
 # The Living Book of Hospitality
 
-Publicación de Enfora Studio en `enforastudio.com/thelivingbookofhospitality/`. Un libro con índice fijo cuyos capítulos se revisan, nunca se republican. Cada revisión publicada se conserva tal cual y se puede leer desde la web (*Read as it was*).
+Publicación de Enfora Studio en `enforastudio.com/livingbook/`. Un libro con índice fijo cuyos capítulos se revisan, nunca se republican. Cada revisión publicada se conserva tal cual y se puede leer desde la web (*Read as it was*).
 
 Estado: **prototipo**. Todo el contenido, las fechas y el historial son de demostración (ver "Antes del lanzamiento").
 
@@ -9,9 +9,9 @@ Estado: **prototipo**. Todo el contenido, las fechas y el historial son de demos
 Lo mismo que el resto de la web: estática, en GitHub Pages, sin base de datos ni backend.
 
 - **Contenido** en JSON, en `content/livingbook/`.
-- **Generador**: `tools/build_livingbook.py`. Python estándar, sin dependencias. Genera HTML estático en `thelivingbookofhospitality/`.
+- **Generador**: `tools/build_livingbook.py`. Python estándar, sin dependencias. Genera HTML estático en `livingbook/`.
 - **Vista libro**: `assets/flip.js` pagina cada capítulo en el navegador (doble página en desktop, una en móvil) y pasa las páginas con un giro 3D en CSS (solo `transform`, sin librerías). Flechas, teclado, clic en la página y deslizar con el dedo. `#p5` abre la página 5. Al pasar de la última página va al capítulo siguiente. El botón *Scroll* vuelve a la lectura continua (se recuerda en el navegador) y con *reduced motion* las páginas cambian sin animación.
-- **Diseño**: `thelivingbookofhospitality/assets/book.css` y `book.js`. Se escriben a mano y el generador no los toca. El JS solo mejora la experiencia (contador, fechas relativas, comparar y viajar en el tiempo). Todas las páginas funcionan sin él.
+- **Diseño**: `livingbook/assets/book.css` y `book.js`. Se escriben a mano y el generador no los toca. El JS solo mejora la experiencia (contador, fechas relativas, comparar y viajar en el tiempo). Todas las páginas funcionan sin él.
 - **Versionado**: Git y un registro de huellas (`ledger.json`) que impide editar o borrar una revisión publicada.
 - **Aprobación editorial**: pull request. Revisar el PR es la revisión editorial y fusionarlo es la aprobación.
 - **Automatización**: `.github/workflows/living-book.yml`. En cada PR comprueba el historial y, en `main`, reconstruye y sella.
@@ -26,7 +26,7 @@ content/livingbook/
   evidence/*.json                 diario de investigación (no se publica)
   ledger.json                     sha256 de cada revisión publicada (lo escribe el generador)
 tools/build_livingbook.py
-thelivingbookofhospitality/
+livingbook/
   assets/book.css, book.js        a mano
   index.html                      portada + índice (generado)
   <capítulo>/index.html           versión actual

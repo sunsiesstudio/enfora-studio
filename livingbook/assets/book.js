@@ -1,7 +1,7 @@
 /* The Living Book of Hospitality · small enhancements. Every page works without this file. */
 (function () {
   "use strict";
-  var BASE = "/thelivingbookofhospitality/";
+  var BASE = "/livingbook/";
   var data = {};
   try { data = JSON.parse(document.body.getAttribute("data-book") || "{}"); } catch (e) {}
   var DAY = 864e5;

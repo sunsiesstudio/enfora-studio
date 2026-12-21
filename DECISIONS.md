@@ -59,7 +59,7 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 - Brand colours set in theme.json override the per-page CSS vars; change colours there, not in each page.
 
 ## 21 dic 2026 · The Living Book of Hospitality
-- Vive en `enforastudio.com/thelivingbookofhospitality/`, dentro de este repo y con la identidad de Enfora (Instrument Serif, DM Mono, vino y crema). Cada capítulo tiene su color, como las pestañas del recorrido.
+- Vive en `enforastudio.com/livingbook/`, dentro de este repo y con la identidad de Enfora (Instrument Serif, DM Mono, vino y crema). Cada capítulo tiene su color, como las pestañas del recorrido.
 - Estático, con contenido en JSON y generador en Python. Sin Astro, base de datos ni backend.
 - Una revisión publicada no se edita ni se borra: se añade otra. Aprobación por pull request.
 - La IA podrá proponer revisiones por PR, nunca publicarlas sola.

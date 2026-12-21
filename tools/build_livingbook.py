@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build The Living Book of Hospitality (enforastudio.com/thelivingbookofhospitality/).
+"""Build The Living Book of Hospitality (enforastudio.com/livingbook/).
 
 Run from anywhere:
     python3 tools/build_livingbook.py          build the book and seal newly published revisions
@@ -23,7 +23,7 @@ except Exception:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "content", "livingbook")
-OUTNAME = "thelivingbookofhospitality"
+OUTNAME = "livingbook"
 OUT = os.path.join(ROOT, OUTNAME)
 BASE = "/" + OUTNAME + "/"
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
@@ -515,7 +515,30 @@ def run(check=False):
     sm = "".join(f"<url><loc>{SITE_URL.rstrip('/')}{u}</loc><lastmod>{editions[-1] if editions else today}</lastmod></url>" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     n = sum(1 for _ in glob.glob(os.path.join(OUT, "**", "index.html"), recursive=True))
+    redirects()
     print(f"living book: {n} pages, {len(editions)} editions" + (f", sealed {len(added)} revision(s)" if added else ""))
+
+
+OLD_PATHS = ["thelivingbookofhospitality"]  # earlier addresses of the book; their links keep working
+
+
+def redirects():
+    """Mirror every page at the book's old addresses as a redirect to its current one."""
+    for old in OLD_PATHS:
+        root = os.path.join(ROOT, old)
+        shutil.rmtree(root, ignore_errors=True)
+        for p in glob.glob(os.path.join(OUT, "**", "index.html"), recursive=True):
+            rel = os.path.relpath(os.path.dirname(p), OUT).replace(os.sep, "/")
+            to = BASE + ("" if rel == "." else rel + "/")
+            url = SITE_URL.rstrip("/") + to
+            d = os.path.join(root, "" if rel == "." else rel)
+            os.makedirs(d, exist_ok=True)
+            open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
+                f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Living Book of Hospitality</title>'
+                f'<link rel="canonical" href="{url}"><meta name="robots" content="noindex">'
+                f'<meta http-equiv="refresh" content="0; url={to}">'
+                f'<script>location.replace("{to}" + location.search + location.hash)</script></head>'
+                f'<body><p>The book has moved to <a href="{to}">{url}</a>.</p></body></html>\n')
 
 
 if __name__ == "__main__":
