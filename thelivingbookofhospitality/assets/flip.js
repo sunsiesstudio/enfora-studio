@@ -249,7 +249,7 @@
     var leaf = document.createElement("div");
     var under = document.createElement("div");
     under.className = "lf-under";
-    leaf.className = "leaf " + (dir > 0 ? "lf-fwd" : "lf-bwd") + (spread ? "" : " lf-one");
+    leaf.className = "bk-leaf " + (dir > 0 ? "lf-fwd" : "lf-bwd") + (spread ? "" : " lf-one");
     if (spread) {
       if (dir > 0) {
         leaf.appendChild(face(pages[cur + 1], false));

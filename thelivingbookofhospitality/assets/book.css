@@ -430,8 +430,8 @@ body.bookmode .book { display: flex; flex-direction: column; align-items: center
 .end-hint { font: 400 12px var(--mono); color: var(--taupe); }
 
 /* the leaf that turns */
-.leaf { position: absolute; top: 0; z-index: 4; width: var(--pw); height: var(--ph); transform-style: preserve-3d; transition: transform .78s cubic-bezier(.4, .06, .22, 1); will-change: transform; }
-.bk-single .leaf { transition-duration: .62s; }
+.bk-leaf { position: absolute; top: 0; z-index: 4; width: var(--pw); height: var(--ph); transform-style: preserve-3d; transition: transform .78s cubic-bezier(.4, .06, .22, 1); will-change: transform; }
+.bk-single .bk-leaf { transition-duration: .62s; }
 .lf-fwd { left: 50%; transform-origin: left center; }
 .lf-fwd.go { transform: rotateY(-180deg); }
 .lf-bwd { left: 0; transform-origin: right center; }
@@ -447,8 +447,8 @@ body.bookmode .book { display: flex; flex-direction: column; align-items: center
 .lf-back .lf-shade { opacity: 1; background: linear-gradient(to right, rgba(46, 31, 26, .32), rgba(46, 31, 26, .04) 70%); }
 .lf-bwd .lf-front .lf-shade { background: linear-gradient(to right, rgba(46, 31, 26, .32), rgba(46, 31, 26, .04) 70%); }
 .lf-bwd .lf-back .lf-shade { background: linear-gradient(to left, rgba(46, 31, 26, .32), rgba(46, 31, 26, .04) 70%); }
-.leaf.go .lf-front .lf-shade { opacity: 1; }
-.leaf.go .lf-back .lf-shade { opacity: 0; }
+.bk-leaf.go .lf-front .lf-shade { opacity: 1; }
+.bk-leaf.go .lf-back .lf-shade { opacity: 0; }
 .lf-under { position: absolute; top: 0; z-index: 3; width: var(--pw); height: var(--ph); pointer-events: none; opacity: 1; transition: opacity .78s ease; }
 .t-fwd .lf-under { left: 50%; background: linear-gradient(to right, rgba(46, 31, 26, .28), transparent 55%); }
 .t-bwd .lf-under { left: 0; background: linear-gradient(to left, rgba(46, 31, 26, .28), transparent 55%); }

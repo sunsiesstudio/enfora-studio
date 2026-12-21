@@ -271,10 +271,15 @@ def head(book, title, desc, url, image=None, noindex=False):
 <link rel="icon" href="/img/sello.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/files/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="{BASE}assets/book.css">
-<script src="{BASE}assets/book.js" defer></script>
-<script src="{BASE}assets/flip.js" defer></script>
+<link rel="stylesheet" href="{BASE}assets/book.css?v={ver("book.css")}">
+<script src="{BASE}assets/book.js?v={ver("book.js")}" defer></script>
+<script src="{BASE}assets/flip.js?v={ver("flip.js")}" defer></script>
 </head>"""
+
+
+def ver(name):
+    """Short content hash, so browsers fetch an asset again whenever it changes."""
+    return hashlib.sha256(open(os.path.join(OUT, "assets", name), "rb").read()).hexdigest()[:8]
 
 
 def demo_strip(book):
