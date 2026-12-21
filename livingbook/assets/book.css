@@ -553,3 +553,17 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
   .ix-i { display: block; }
   .ix-h { font-size: 38px; }
 }
+
+/* numbered lists: numbers sit on the first line of their item, in one tidy column */
+.l-questions ul { counter-reset: q; }
+.l-questions li { display: grid; grid-template-columns: 2.4em minmax(0, 1fr); align-items: baseline; gap: 0; }
+.l-questions li::before { content: counter(q, decimal-leading-zero); font: 600 15px/1 var(--text); font-variant-numeric: tabular-nums; color: var(--taupe); min-width: 0; }
+.signals li { align-items: baseline; }
+.sg-n { font: 600 15px/1 var(--text); font-variant-numeric: tabular-nums; }
+.ledger li { align-items: flex-start; }
+@media (max-width: 720px) {
+  .l-questions li { font-size: 19px; line-height: 1.25; }
+  .ledger .lbl-i { font-size: 44px; }
+}
+/* what changed: a clean rule, never over the text */
+.show-changes .chg-added > .blk, .show-changes .chg-revised > .blk { box-shadow: none; border-left: 3px solid var(--red); padding-left: 14px; }
