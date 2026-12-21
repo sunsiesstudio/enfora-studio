@@ -328,7 +328,7 @@ def cover(book, revs, editions, day=None):
         href = f'{base}{c["slug"]}/'
         rows += (f'<li class="ix ix-{c["tone"]}" style="--c:{c["color"]}"><a href="{href}">'
                  f'<span class="ix-n">{c["n"]}</span>'
-                 f'<span class="ix-i">{img(im.get("src_small") or im["src"], None, 240, 160, "", "160px")}</span>'
+                 f'<span class="ix-i">{img(im.get("src_small") or im["src"], None, 600, 800, "", "170px")}</span>'
                  f'<span class="ix-t"><span class="ix-h">{e(c["title"])}</span><span class="ix-p">{e(c["dek"])}</span></span>'
                  f'{when}<span class="ix-a" aria-hidden="true">→</span></a></li>')
     cv = book["cover"]

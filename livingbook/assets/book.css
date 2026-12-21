@@ -543,3 +543,13 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
 /* film photographs */
 .cover-img img { object-position: 50% 62%; }
 @media (min-width: 1000px) { .cover-img img { aspect-ratio: 4 / 3; max-height: 56vh; } }
+
+/* contents: the chapter photographs, upright like the film they were shot on */
+.ix a { grid-template-columns: minmax(0, 1fr) clamp(120px, 11vw, 170px); grid-template-areas: "n n" "t i" "d i"; }
+.ix-i { display: block; align-self: start; }
+.ix-i img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+@media (max-width: 720px) {
+  .ix a { grid-template-columns: minmax(0, 1fr) 104px; grid-template-areas: "n n" "t i" "d i"; column-gap: 14px; }
+  .ix-i { display: block; }
+  .ix-h { font-size: 38px; }
+}
