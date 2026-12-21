@@ -315,16 +315,22 @@
       "ca": "Per a obertures o replantejaments integrals: des de la primera cerca i el motor de reserves fins al portal de l’hoste i la papereria a l’habitació."
     },
     {
+      "key": "dml",
+      "en": "Concepts &amp; demos",
+      "es": "Conceptos y demos",
+      "ca": "Conceptes i demos"
+    },
+    {
       "key": "dmh",
-      "en": "Choose a hotel <em>and step inside.</em>",
-      "es": "Elige un hotel <em>y entra.</em>",
-      "ca": "Tria un hotel <em>i entra.</em>"
+      "en": "Three fictional properties. <em>One working system.</em>",
+      "es": "Tres alojamientos ficticios. <em>Un sistema que funciona.</em>",
+      "ca": "Tres allotjaments ficticis. <em>Un sistema que funciona.</em>"
     },
     {
       "key": "dmp",
-      "en": "Invented, but you can book, open the invitation and see your stay.",
-      "es": "Son inventados, pero puedes reservar, abrir la invitación y ver tu estancia.",
-      "ca": "Són inventats, però pots reservar, obrir la invitació i veure la teva estada."
+      "en": "Explore three independent hotel concepts built to show how the five moments work in practice: different styles, same focus on clarity, direct bookings and a calmer guest journey.",
+      "es": "Explora tres conceptos de hotel creados para mostrar cómo se conectan los cinco momentos en la práctica: estilos distintos, un mismo enfoque en claridad, reservas directas y un recorrido de huésped sin fricción.",
+      "ca": "Explora tres conceptes d’hotel creats per mostrar com es connecten els cinc moments a la pràctica: estils diferents, un mateix enfocament en claredat, reserves directes i un recorregut d’hoste sense fricció."
     },
     {
       "key": "wl",
