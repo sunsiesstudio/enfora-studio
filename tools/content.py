@@ -160,7 +160,15 @@ def apply():
             alt = im.get("alt")
             if alt is not None:
                 tag2 = re.sub(r'alt="[^"]*"', 'alt="' + H.escape(alt, quote=True) + '"', tag, count=1)
-                b = b.replace(tag, tag2)
+                b = b.replace(tag, tag2); tag = tag2
+            pos = im.get("pos")
+            if pos and re.fullmatch(r"\d{1,3}% \d{1,3}%", pos):
+                # framing chosen in the admin: which part of the photo stays visible when it is cropped
+                st = re.search(r'\sstyle="([^"]*)"', tag)
+                rest = re.sub(r"object-position:[^;]*;?", "", st.group(1)).strip() if st else ""
+                newst = (rest + (";" if rest and not rest.endswith(";") else "") + "object-position:" + pos)
+                tag2 = re.sub(r'\sstyle="[^"]*"', f' style="{newst}"', tag, count=1) if st else tag.replace("<img ", f'<img style="{newst}" ', 1)
+                b = b.replace(tag, tag2); tag = tag2
         # sections hidden from the admin (content JSON "hidden": [section ids])
         hidden = set(json.load(open(cp, encoding="utf-8")).get("hidden") or [])
         b = re.sub(r'(<section\b[^>]*?)\sdata-off(?:="")?', r"\1", b)
