@@ -66,7 +66,7 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  rooms:R.map(r=>{const ok=this.fits(r);return {n:r[0],p:this.gbp(r[1]),t:ok?r[3]:s.dog&&r[0]!=='Button'?'Dogs stay in the Button rooms':'Sleeps '+r[2],img:r[4],off:!ok,on:r[0]===s.room,cls:'opw'+(r[0]===s.room?' on':''),pick:()=>this.setState({room:r[0],err:''}),open:s.info===r[0],il:s.info===r[0]?'Close':'About this room',ila:(s.info===r[0]?'Close: ':'About this room: ')+r[0],info:()=>this.setState({info:s.info===r[0]?'':r[0]}),...this.about(r[0])}}),
  extras:X.map(x=>({n:x[1],p:'+ '+this.gbp(x[2]),t:x[3],img:x[4],on:!!s.xs[x[0]],cls:'op'+(s.xs[x[0]]?' on':''),pick:()=>this.setState(q=>({xs:{...q.xs,[x[0]]:!q.xs[x[0]]}}))})),
  name:s.name,name2:s.name2,email:s.email,req:s.req,setName:set('name'),setName2:set('name2'),setEmail:set('email'),setReq:set('req'),err:s.err,
- back:()=>{this.setState({step:s.step-1,err:''});this.top()},next:()=>this.next(),lines,total:cur?this.gbp(cur[1]*n+xs.reduce((a,x)=>a+x[2],0)+dog):'',hasRoom:!!cur,guest:two?who+' and '+two:who,okText:s.room+', '+this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt+'. Breakfast is in the restaurant from 8, and the lake is at the end of the garden.'}}
+ back:()=>{this.setState({step:s.step-1,err:''});this.top()},next:()=>this.next(),lines,total:cur?this.gbp(cur[1]*n+xs.reduce((a,x)=>a+x[2],0)+dog):'',hasRoom:!!cur,guest:two?who+' and '+two:who,okText:s.room+', '+this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt+'. Breakfast is in the restaurant from 8, and the lake is at the end of the garden. This is a demo: nothing has been booked and no email has been sent.'}}
 }
 const HOLE = /\{\{\s*([\w.]+)\s*\}\}/g, ONE = /^\s*\{\{\s*([\w.]+)\s*\}\}\s*$/;
 const get = (s, p) => p.split('.').reduce((o, k) => o == null ? o : o[k], s);

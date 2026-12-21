@@ -31,7 +31,7 @@ window.enforaForm=function(f,opt){
     fd.append('language',document.documentElement.lang);fd.append('page',location.href);
     const label=btn.innerHTML;btn.disabled=true;btn.innerHTML=T().fSending;
     try{
-      const r=await fetch(cfg.endpoint,{method:'POST',body:fd,headers:{Accept:'application/json'}});
+      const r=await fetch(cfg.endpoint,{method:'POST',body:new URLSearchParams(fd),headers:{Accept:'application/json'}});
       if(!r.ok)throw new Error(r.status);
       f.querySelectorAll('input:not([type=checkbox]):not([type=hidden]),textarea').forEach(i=>i.value='');
       f.querySelectorAll('input[type=checkbox]').forEach(i=>i.checked=false);

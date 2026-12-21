@@ -4,6 +4,6 @@
    3. Add the email address you want to show as a fallback.
    While endpoint is empty, the forms say honestly that nothing has been sent. */
 window.ENFORA_FORM = {
-  endpoint: "",
+  endpoint: "https://europe-west1-enfora-admin-ce4f3.cloudfunctions.net/contact",
   email: "hola@enforastudio.com"
 };
