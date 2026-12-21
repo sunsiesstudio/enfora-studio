@@ -1,0 +1,42 @@
+# The Living Book of Hospitality · daily research
+# Every morning it searches news and reports for two chapters (they rotate) and, if it finds something,
+# opens a pull request with the proposed revision. Nothing is published until the pull request is merged.
+# Needs: the ANTHROPIC_API_KEY secret, and "Allow GitHub Actions to create and approve pull requests"
+# (Settings → Actions → General → Workflow permissions).
+name: Living Book research
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 06:17 in Madrid (winter), 07:17 in summer
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: living-book-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Research and propose
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tools/research_livingbook.py
+      - name: Open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f pr-body.md ] || { echo "Nothing to propose today."; exit 0; }
+          day=$(date -u +%F)
+          branch="research/$day"
+          git config user.name "Enfora Studio research"
+          git config user.email "hola@enforastudio.com"
+          git checkout -b "$branch"
+          git add content/livingbook
+          git commit -m "Living Book: proposed revision $day"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" --title "Living Book · propuesta del $day" --body-file pr-body.md

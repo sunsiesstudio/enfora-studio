@@ -13,7 +13,7 @@ Content lives in content/livingbook/ (see docs/living-book.md):
     evidence/*.json                   research log (not rendered)
     ledger.json                       sha256 of every published revision; published files are immutable
 """
-import datetime, glob, hashlib, html, json, os, shutil, sys
+import datetime, glob, hashlib, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
@@ -191,7 +191,8 @@ def block(b, sources, ch):
                 f'<div class="prose">{b["html"]}</div><dl>{facts}</dl></div></section>')
     if t == "signals":
         li = "".join(f'<li><span class="sg-n">{i+1:02d}</span><span class="sg-t">{e(s["text"])}'
-                     + (f'<span class="sg-s">{e(sources[s["source"]]["publisher"])}</span>' if s.get("source") in sources else "")
+                     + (f'<span class="sg-s">' + (f'<a href="{e(sources[s["source"]]["url"])}" rel="noopener">{e(sources[s["source"]]["publisher"])}</a>' if sources[s["source"]].get("url") else e(sources[s["source"]]["publisher"]))
+                        + (f' · {fmt(sources[s["source"]]["published"], True)}' if sources[s["source"]].get("published") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(sources[s["source"]]["published"])) else "") + "</span>" if s.get("source") in sources else "")
                      + "</span></li>" for i, s in enumerate(b["items"]))
         tag = '<p class="demo-tag">Example signals · not yet verified</p>' if b.get("demo") else ""
         return f'<section class="blk signals wide" aria-labelledby="sg-{e(ch)}"><h3 class="lbl" id="sg-{e(ch)}">Signals from the world</h3>{tag}<ol>{li}</ol></section>'
@@ -211,6 +212,7 @@ def block(b, sources, ch):
                 continue
             link = f'<a href="{e(s["url"])}" rel="noopener">{e(s["title"])}</a>' if s.get("url") else e(s["title"])
             status = {"verified": f'Consulted {fmt(s["accessed"])}' if s.get("accessed") else "Verified",
+                      "cited": f'Consulted {fmt(s["accessed"])}' if s.get("accessed") else "Consulted",
                       "to-consult": "To consult · not yet cited"}.get(s.get("status"), s.get("status"))
             li += f'<li><span class="src-p">{e(s["publisher"])}</span> {link}<span class="src-s">{e(status)}</span></li>'
         return f'<section class="blk sources wide" aria-labelledby="src-{e(ch)}"><h3 class="lbl" id="src-{e(ch)}">Sources &amp; references</h3><ol>{li}</ol></section>'

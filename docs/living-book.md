@@ -70,28 +70,31 @@ Cada revisión guarda el capítulo **entero**, no solo los cambios. Así cualqui
 
 1. Crear una rama y añadir `revisions/<capítulo>/<fecha-nueva>.json`. Se copia la revisión anterior, se cambian los bloques necesarios y se rellenan `summary` y `changes`. Hasta aprobarla, `status: "proposed"`.
 2. Abrir el PR. La revisión se lee en el diff (bloque a bloque) y en local con `python3 tools/build_livingbook.py`, sirviendo el repo (`python3 -m http.server`).
-3. Al aprobar, cambiar a `status: "published"`, rellenar `approved_by` y fusionar el PR.
+3. Al aprobar, fusionar el PR (las propuestas del motor ya llevan `status: "published"`: el PR es la puerta).
 4. GitHub Actions reconstruye el libro, sella la revisión en `ledger.json` y publica. La versión anterior queda en `as-of/` y en el registro del archivo.
 
 Una revisión publicada **no se edita nunca**: el workflow falla si alguien lo intenta. Las erratas o correcciones van en una revisión nueva, explicándolo en `changes`.
 
-## Motor de investigación (siguiente fase)
+## Motor de investigación (activo)
 
-Flujo previsto: Research → Evidence collection → Relevance assessment → Chapter matching → Proposed revision → Human approval → Publication → Archive.
+`tools/research_livingbook.py` + `.github/workflows/living-book-research.yml`.
 
-Cómo conectarlo sin romper nada:
-
-- Un workflow programado (`schedule`, por ejemplo diario) ejecuta un script `tools/research_livingbook.py` con la clave de API como **secreto de GitHub**, nunca en el frontend ni en el repo.
-- El script lee las fuentes de `sources.json`, guarda cada hallazgo en `evidence/` y descarta duplicados por URL y título. También descarta fuentes que no estén en la lista de calidad y noticias sueltas que no confirma ninguna otra fuente.
-- Compara cada evidencia con el capítulo actual y solo propone una revisión cuando cambia o enriquece de forma significativa lo que dice (`significance: high`, o varias evidencias medias que apuntan a lo mismo).
-- La propuesta se abre como **pull request**, con `status: "proposed"`, las evidencias enlazadas y el porqué. Nunca publica por su cuenta. La investigación puede ser diaria y la publicación, cuando tú decidas.
-- Reglas para el agente: no inventar cifras, estudios, citas ni referencias. Cada cifra va con su fuente, URL, fecha de publicación y fecha de consulta. Se sintetiza en la narrativa del capítulo, no se añaden noticias fechadas.
+- **Cuándo**: cada día a las 06:17 (hora de Madrid en invierno). También se lanza a mano desde GitHub → Actions → *Living Book research* → *Run workflow*.
+- **Qué hace**: investiga 2 capítulos al día, que van rotando, con Claude (`claude-sonnet-5-6`) y búsqueda web (máx. 5 búsquedas por capítulo). Guarda cada hallazgo en `evidence/` con URL, fecha, resumen y relevancia, añade la fuente a `sources.json` y descarta las URLs ya vistas.
+- **Qué propone**: siempre actualiza *Signals from the world* con lo nuevo (máx. 5, enlazadas a la fuente). Solo toca conclusiones, hipótesis, preguntas o texto si la evidencia lo justifica, y entonces añade un *Previously, we believed…*. Nunca toca imágenes, gráficos ni casos de estudio. El HTML que escribe se limpia.
+- **Cómo lo revisas**: abre un pull request «Living Book · propuesta del …», con un resumen en español, la lista de cambios y las fuentes. Desde la app de GitHub en el móvil: **Merge** publica la revisión y **Close** la descarta. Si un día no encuentra nada relevante, no abre nada.
+- **Reglas del agente** (en el propio prompt): no inventar cifras, estudios, citas ni referencias; copiar las cifras exactas con unidad, año y alcance; sintetizar en la narrativa, no escribir noticias fechadas; una sola noticia nunca cambia una conclusión.
+- **Para activarlo** hay que hacer dos cosas una sola vez:
+  1. En GitHub → Settings → Secrets and variables → Actions, crear el secreto `ANTHROPIC_API_KEY` (la clave se crea en console.anthropic.com).
+  2. En GitHub → Settings → Actions → General → Workflow permissions, marcar *Allow GitHub Actions to create and approve pull requests*.
+  Sin la clave, el workflow se ejecuta y no hace nada.
+- **Ajustes** (variables de entorno): `LB_MODEL`, `LB_CHAPTERS`, `LB_MAX_SEARCHES`.
 
 ## Costes y dependencias
 
 - Hosting, build y workflows: **0 €** (GitHub Pages y Actions dentro del plan gratuito).
 - Sin Node, sin frameworks, sin base de datos y sin servicios externos.
-- El único coste futuro es la API del motor de investigación. Para controlarlo: una ejecución al día, pocas fuentes y un límite de tokens en el script.
+- El único coste es la API del motor de investigación: unos 10 búsquedas al día (10 $ por cada 1.000) más los tokens. Calcula del orden de 5–15 € al mes. Se controla con `LB_CHAPTERS` y `LB_MAX_SEARCHES`, y poniendo un límite de gasto en console.anthropic.com.
 - Generar una copia del libro por cada fecha de edición es barato: cada edición son unos 50 KB de HTML.
 
 ## Antes del lanzamiento
