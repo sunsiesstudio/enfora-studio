@@ -30,18 +30,19 @@
   });
 
   // Show what changed in this revision
-  var cmp = document.querySelector("[data-compare]");
-  if (cmp) {
-    cmp.addEventListener("click", function () {
-      var on = cmp.getAttribute("aria-pressed") !== "true";
-      cmp.setAttribute("aria-pressed", String(on));
-      document.body.classList.toggle("show-changes", on);
-      if (on) {
-        var first = document.querySelector(".chg");
-        if (first) first.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-      }
-    });
-  }
+  // (delegated, because in book view the button lives inside a page that is rebuilt)
+  document.addEventListener("click", function (ev) {
+    var cmp = ev.target.closest && ev.target.closest("[data-compare]");
+    if (!cmp) return;
+    var on = !document.body.classList.contains("show-changes");
+    document.querySelectorAll("[data-compare]").forEach(function (b) { b.setAttribute("aria-pressed", String(on)); });
+    document.body.classList.toggle("show-changes", on);
+    document.dispatchEvent(new CustomEvent("lb:changes", { detail: on }));
+    if (on && !document.body.classList.contains("bookmode")) {
+      var first = document.querySelector(".chg");
+      if (first) first.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    }
+  });
 
   // Read as it was: open the book on any date
   var form = document.querySelector("[data-timemachine]");

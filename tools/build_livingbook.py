@@ -273,6 +273,7 @@ def head(book, title, desc, url, image=None, noindex=False):
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="{BASE}assets/book.css">
 <script src="{BASE}assets/book.js" defer></script>
+<script src="{BASE}assets/flip.js" defer></script>
 </head>"""
 
 
