@@ -24,7 +24,7 @@ var P=[
 [/^(.*\d.*), from (\d+ [ap]m)$/,function(m){return m[1]+L(', a partir de las ',', a partir de les ')+ti(m[2])}],
 [/^(.*\d.*), by (\d+ [ap]m)$/,function(m){return m[1]+L(', hasta las ',', fins a les ')+ti(m[2])}],
 [/^Breakfast from 8 to 11, then check-out by (.+)\.$/,function(m){return L('Desayuno de 8 a 11 y salida hasta las ','Esmorzar de 8 a 11 i sortida fins a les ')+ti(m[1])+'.'}],
-[/^(\w+), (.*\d.*) to (.*\d.*), (\d+) nights?\. (Breakfast .*)$/,function(m){return m[1]+', '+m[2]+' a '+m[3]+', '+n1(m[4])+'. '+(T(m[5])||m[5])}],
+[/^(\w+), (.*\d.*) to (.*\d.*), (\d+) nights?\. (Breakfast .*)$/,function(m){return m[1]+', '+m[2]+' a '+m[3]+', '+n1(m[4])+'. '+m[5].split(/(?<=\.) /).map(function(x){return T(x)||x}).join(' ')}],
 [/^Updated\. (.*) to (.*), (\d+) nights?\.$/,function(m){return L('Cambiado. ','Canviat. ')+m[1]+' a '+m[2]+', '+n1(m[3])+'.'}],
 [/^(.*\d.*) to (.*\d.*|\.\.\.), (\d+) nights?$/,function(m){return m[1]+' a '+m[2]+', '+n1(m[3])}],
 [/^(\S*\s?\d.*) to (\S*\s?\d.*|\.\.\.)$/,function(m){return m[1]+' a '+m[2]}],
