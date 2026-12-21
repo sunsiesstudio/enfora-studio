@@ -561,12 +561,6 @@
       "ca": "Envia el missatge"
     },
     {
-      "key": "fNote",
-      "en": "Martina replies personally.",
-      "es": "Te contesta Martina, en persona.",
-      "ca": "Et contesta la Martina, en persona."
-    },
-    {
       "key": "fPriv",
       "en": "Your details are only used to answer your message. <a href=\"privacy.html\">Privacy</a>",
       "es": "Solo usamos tus datos para contestarte. <a href=\"privacy.html\">Privacidad</a>",
