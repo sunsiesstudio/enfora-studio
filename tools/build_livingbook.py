@@ -406,13 +406,12 @@ def cover(book, revs, editions, day=None, sources=None):
   <p class="pub">{e(book["publisher"])}</p>
   <h1 id="book-title"><span class="t-lead">{e(book["title_lead"])}</span><span class="t-main">{e(book["title_main"])}</span></h1>
   <p class="sub">{e(book["subtitle"])}</p>
-  <figure class="cover-img">{img(cv["src"], cv.get("src_small"), cv["width"], cv["height"], cv["alt"], "(max-width: 900px) 100vw, 46vw", eager=True)}</figure>
+  <figure class="cover-img">{img(cv["src"], cv.get("src_small"), cv["width"], cv["height"], cv["alt"], "(max-width: 900px) 100vw, 46vw", eager=True)}
+   <p class="cover-stamp"><span class="stamp"><span>Last revised</span><time datetime="{last}">{fmt(last, True)}</time></span></p></figure>
   <dl class="vitals">
    <div><dt>Born on</dt><dd><time datetime="{book["born"]}">{fmt(book["born"], True)}</time></dd></div>
    <div><dt>Alive for</dt><dd data-born="{book["born"]}"{alive_to}>{(lambda n: f"{n} day" + ("" if n == 1 else "s"))((datetime.date.fromisoformat(day) if day else datetime.date.today()).toordinal() - datetime.date.fromisoformat(book["born"]).toordinal() + 1)}</dd></div>
-   <div class="stamp-w"><dt class="vh">Last revised</dt><dd><span class="stamp"><span>Last revised</span><time datetime="{last}">{fmt(last, True)}</time></span></dd></div>
   </dl>
-  <a class="read" href="{first}">Read the book <span aria-hidden="true">→</span></a>
  </section>
  <section class="leaf contents" id="contents" aria-labelledby="contents-h">
   <div class="contents-top"><h2 id="contents-h" class="lbl">Contents</h2>

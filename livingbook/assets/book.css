@@ -601,3 +601,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
 .formerly em { font-style: italic; }
 .closed-note { background: var(--ink); color: var(--cream); padding: 14px 16px; font: 450 16px/1.4 var(--text); }
 .state .blk.wide, .state-cols > .blk { grid-column: auto; }
+
+/* "Last revised" stamped on the cover photograph, in white */
+.cover-img { position: relative; }
+.cover-stamp { position: absolute; right: clamp(12px, 2vw, 24px); bottom: clamp(12px, 2vw, 24px); margin: 0; }
+.cover-stamp .stamp, .vitals .cover-stamp .stamp { color: #FBF8F0; border-color: #FBF8F0; outline-color: #FBF8F0; text-shadow: 0 1px 6px rgba(34, 22, 19, .45); box-shadow: 0 0 10px rgba(34, 22, 19, .18), inset 0 0 10px rgba(34, 22, 19, .18); }
+.vitals { grid-template-columns: 1fr 1fr; }
+@media (max-width: 720px) { .cover-stamp .stamp { width: 116px; height: 72px; } }
+.cover-stamp .stamp { background: rgba(34, 22, 19, .34); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
