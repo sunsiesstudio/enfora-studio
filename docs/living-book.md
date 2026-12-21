@@ -38,7 +38,7 @@ Las URLs de los capítulos no cambian nunca. Las de `as-of/` son permanentes, se
 
 ## Modelo de contenido
 
-**Capítulo** (`book.json → chapters`): `n`, `slug` (la URL, que no se cambia), `title`, `dek`, `color` y `tone` (`dark`/`light`, como las pestañas del recorrido de la home) e `image`.
+**Capítulo** (`book.json → chapters`): `n`, `slug` (la URL, que no se cambia), `title`, `titles` (títulos anteriores), `closed`, `dek`, `color`, `tone` (`dark`/`light`) e `image`.
 
 **Revisión** (`revisions/<slug>/<YYYY-MM-DD>.json`):
 
@@ -73,6 +73,25 @@ Cada revisión guarda el capítulo **entero**, no solo los cambios. Así cualqui
 4. GitHub Actions reconstruye el libro, sella la revisión en `ledger.json` y publica. La versión anterior queda en `as-of/` y en el registro del archivo.
 
 Una revisión publicada **no se edita nunca**: el workflow falla si alguien lo intenta. Las erratas o correcciones van en una revisión nueva, explicándolo en `changes`.
+
+## Índice: capítulos nuevos, títulos y capítulos cerrados
+
+Todo se hace en `content/livingbook/book.json`, y solo lo decide la editora (el motor diario puede sugerirlo en su PR, nunca lo cambia).
+
+- **Capítulo nuevo**: se añade al final con el número siguiente (`"n": "07"`), un `slug` nuevo (será su URL para siempre), color, tono e imagen, y se escribe su primera edición en `revisions/<slug>/<fecha>.json`. Nace ese día: en fechas anteriores no aparece, ni en el índice ni en *Read as it was*.
+- **Cambiar un título**: se cambia `title` y se añade el anterior a `titles`, con la fecha del último día en que estuvo vigente:
+  `"titles": [{"until": "2027-03-01", "title": "The New Luxury"}]`
+  La URL no cambia. El capítulo muestra «Formerly titled…» y las ediciones antiguas conservan el título que tenían. Conviene acompañarlo de una revisión que explique el porqué.
+- **Cerrar un capítulo** (nunca se borra): `"closed": {"date": "2027-06-01", "note": "Continued in chapter 07."}`. Sigue legible, con una nota, y en el índice aparece como «Closed on…».
+- No se reordenan ni se renumeran capítulos.
+
+## Portada: Latest signals
+
+La portada reúne las últimas señales (*Signals from the world*) de todos los capítulos, con fecha, fuente y capítulo, para que se vea que el libro se mueve. Se alimenta sola de las revisiones que apruebas. Mientras no haya ninguna, muestra un texto de espera.
+
+## Cierre de cada capítulo
+
+*What we know*, *What we are observing* y *Open questions* se agrupan al final en una sola sección, «The state of the question» (tres columnas en escritorio), seguida de las fuentes.
 
 ## Motor de investigación (activo)
 

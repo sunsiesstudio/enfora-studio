@@ -46,6 +46,7 @@ Answer with ONE JSON object and nothing else:
 {{
  "evidence": [{{"url": "...", "publisher": "...", "title": "...", "published": "YYYY-MM-DD or null", "summary": "2 sentences in your own words", "claims": [{{"text": "exact claim with figure", "kind": "fact"}}], "relevance": "why it matters for this chapter", "significance": "low|medium|high"}}],
  "signals": [{{"text": "one sentence, our words", "evidence": 0}}],
+ "editor_note": null or "Only if the evidence suggests that this topic deserves a chapter of its own, or that the chapter's title no longer fits: one or two sentences in Spanish for the editor. Never otherwise.",
  "proposal": null or {{
    "summary": "one sentence: what changed in the chapter and why",
    "summary_es": "the same in Spanish, for the editor",
@@ -110,7 +111,7 @@ def main():
     chs = book["chapters"]
     start = datetime.date.today().toordinal() * PER_RUN % len(chs)
     todo = [chs[(start + i) % len(chs)] for i in range(min(PER_RUN, len(chs)))]
-    report = []
+    report, notes = [], []
     for c in todo:
         revs = sorted(glob.glob(os.path.join(SRC, "revisions", c["slug"], "*.json")))
         cur = [json.load(open(p, encoding="utf-8")) for p in revs]
@@ -141,6 +142,9 @@ def main():
                                        "type": "web", "status": "cited", "published": e.get("published"), "accessed": TODAY})
             seen.add(url)
             ids.append(sid)
+        note = out.get("editor_note")
+        if note:
+            notes.append((c, str(note)))
         if not any(ids):
             continue
         # build the new revision
@@ -201,7 +205,11 @@ def main():
         json.dump(new, open(os.path.join(SRC, "revisions", c["slug"], TODAY + ".json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
         report.append((c, new, prop.get("summary_es") or "", [x for x in sources["sources"] if x["id"] in ids]))
     json.dump(sources, open(src_path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
-    if report:
+    if notes and not report:
+        # nothing to revise, but a suggestion about the contents is still worth a pull request
+        open(os.path.join(SRC, "evidence", f"{TODAY}-editor-note.json"), "w", encoding="utf-8").write(
+            json.dumps({"date": TODAY, "notes": [{"chapter": c["slug"], "note": n} for c, n in notes]}, indent=2, ensure_ascii=False))
+    if report or notes:
         lines = [f"## Propuesta de revisión · {TODAY}", "",
                  "Revisa los cambios y las fuentes. **Fusionar este PR publica la revisión**; cerrarlo la descarta.", ""]
         for c, new, es, srcs in report:
@@ -209,6 +217,10 @@ def main():
             for ch in new["changes"]:
                 lines.append(f"- **{ch['kind']}** `{ch['block']}`: {ch['why']}")
             lines += ["", "Fuentes nuevas:"] + [f"- [{s['publisher']}: {s['title']}]({s['url']})" for s in srcs] + [""]
+        if notes:
+            lines += ["### Sugerencias para el índice", "",
+                      "El motor no cambia títulos ni capítulos: solo te lo sugiere. Si estás de acuerdo, se hace a mano (ver docs/living-book.md).", ""]
+            lines += [f"- **{c['n']} · {c['title']}**: {n}" for c, n in notes] + [""]
         open(os.path.join(ROOT, "pr-body.md"), "w", encoding="utf-8").write("\n".join(lines))
     print(f"research: {len(report)} chapter revision(s) proposed")
 

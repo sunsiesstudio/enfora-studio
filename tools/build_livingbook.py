@@ -233,7 +233,17 @@ def render_blocks(r, sources):
                 was = f'<div class="was" hidden><span class="was-l">As it read on {fmt(r["_prev"]["date"])}</span>{block(old, sources, r["chapter"]+"-was")}</div>'
             label = {"added": "Added", "revised": "Revised", "removed": "Removed"}.get(c["kind"], c["kind"].title())
             h = (f'<div class="chg chg-{e(c["kind"])}" data-chg><p class="chg-m" hidden><span>{label} on {fmt(r["date"])}</span> {e(c["why"])}</p>{h}{was}</div>')
-        out.append(h)
+        out.append((b["type"], h))
+    # What we know / observing / open questions / sources close the chapter together
+    STATE = ("know", "observing", "questions", "sources")
+    body, state = [h for t, h in out if t not in STATE], [(t, h) for t, h in out if t in STATE]
+    if state:
+        cols = "".join(h for t, h in state if t != "sources")
+        src = "".join(h for t, h in state if t == "sources")
+        body.append(f'<section class="blk state wide" aria-labelledby="st-{e(r["chapter"])}">'
+                    f'<h2 class="state-h" id="st-{e(r["chapter"])}">The state of the question</h2>'
+                    f'<div class="state-cols">{cols}</div>{src}</section>')
+    out = body
     if r.get("_prev"):
         ids = {b["id"] for b in r["blocks"]}
         for b in r["_prev"]["blocks"]:
@@ -241,6 +251,35 @@ def render_blocks(r, sources):
                 out.append(f'<div class="chg chg-removed" data-chg hidden><p class="chg-m"><span>Removed on {fmt(r["date"])}</span></p>'
                            f'<div class="was"><span class="was-l">As it read on {fmt(r["_prev"]["date"])}</span>{block(b, sources, r["chapter"]+"-was")}</div></div>')
     return "".join(out)
+
+def title_at(c, day=None):
+    """A chapter's title on a given day. Earlier titles live in book.json as
+    "titles": [{"until": "YYYY-MM-DD", "title": "..."}] (oldest first), so past editions keep the title they had."""
+    for t in c.get("titles", []):
+        if day and day <= t["until"]:
+            return t["title"]
+    return c["title"]
+
+
+def formerly(c, day=None):
+    """Earlier titles of a chapter, as of a day, for a discreet 'Formerly' line."""
+    return [t for t in c.get("titles", []) if not day or t["until"] < day]
+
+
+def visible(book, revs, day=None):
+    """Chapters that existed on a given day (current edition: all that have been written)."""
+    out = []
+    for c in book["chapters"]:
+        r = at(revs[c["slug"]], day) if day else (revs[c["slug"]][-1] if revs[c["slug"]] else None)
+        if r:
+            out.append((c, r))
+    return out
+
+
+def closed(c, day=None):
+    k = c.get("closed")
+    return k if k and (not day or k["date"] <= day) else None
+
 
 def accent(c):
     """Chapter colour for lines and figures on cream; light chapters fall back to wine."""
@@ -313,25 +352,51 @@ def page(headhtml, body, data):
 
 # ───────────────────────── pages ─────────────────────────
 
-def cover(book, revs, editions, day=None):
+def latest_signals(vis, sources, base, limit=6):
+    """The newest signals across the book, so the cover shows the research moving."""
+    items = []
+    for c, r in vis:
+        for b in r["blocks"]:
+            if b["type"] == "signals" and not b.get("demo"):
+                for i, s in enumerate(b["items"]):
+                    items.append((r["date"], -i, c, s))
+    items.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    if not items:
+        return ('<section class="latest" aria-labelledby="ls-h"><h2 class="lbl" id="ls-h">Latest signals</h2>'
+                '<p class="latest-empty">The daily research starts here. New evidence will appear as it is reviewed and added to the book.</p></section>')
+    li = ""
+    for d, _, c, s in items[:limit]:
+        src = sources.get(s.get("source")) or {}
+        link = (f'<a href="{e(src["url"])}" rel="noopener">{e(src.get("publisher") or "Source")}</a>' if src.get("url") else e(src.get("publisher", "")))
+        li += (f'<li style="--c:{c["color"]}" class="ls-{c["tone"]}"><span class="ls-m"><span class="ls-c">{c["n"]}</span>'
+               f'<time datetime="{d}">{fmt(d, True)}</time></span><span class="ls-t">{e(s["text"])}</span>'
+               f'<span class="ls-s">{link}{" · " if link else ""}<a href="{base}{c["slug"]}/">{e(c["title"])}</a></span></li>')
+    return (f'<section class="latest" aria-labelledby="ls-h"><h2 class="lbl" id="ls-h">Latest signals</h2><ol>{li}</ol></section>')
+
+
+def cover(book, revs, editions, day=None, sources=None):
     """Cover + contents. day=None is the current edition; otherwise the book as it was on that day."""
+    sources = sources or {}
     base = BASE if not day else f"{BASE}as-of/{day}/"
-    state = {c["slug"]: (at(revs[c["slug"]], day) if day else (revs[c["slug"]][-1] if revs[c["slug"]] else None)) for c in book["chapters"]}
-    last = max((r["date"] for r in state.values() if r), default=book["born"])
+    vis = visible(book, revs, day)
+    last = max((r["date"] for _, r in vis), default=book["born"])
     rows = ""
-    for c in book["chapters"]:
-        r = state[c["slug"]]
+    for c, r in vis:
         im = c["image"]
-        when = (f'<span class="ix-d" data-rel="{r["date"]}" data-today="{day or ""}">Revised {fmt(r["date"], True)}</span>' if r
-                else '<span class="ix-d">Not yet written</span>')
+        k = closed(c, day)
+        when = (f'<span class="ix-d">Closed on {fmt(k["date"], True)}</span>' if k else
+                f'<span class="ix-d" data-rel="{r["date"]}" data-today="{day or ""}">Revised {fmt(r["date"], True)}</span>')
         href = f'{base}{c["slug"]}/'
         rows += (f'<li class="ix ix-{c["tone"]}" style="--c:{c["color"]}"><a href="{href}">'
                  f'<span class="ix-n">{c["n"]}</span>'
                  f'<span class="ix-i">{img(im.get("src_small") or im["src"], None, 600, 800, "", "170px")}</span>'
-                 f'<span class="ix-t"><span class="ix-h">{e(c["title"])}</span><span class="ix-p">{e(c["dek"])}</span></span>'
+                 f'<span class="ix-t"><span class="ix-h">{e(title_at(c, day))}</span><span class="ix-p">{e(c["dek"])}</span></span>'
                  f'{when}<span class="ix-a" aria-hidden="true">→</span></a></li>')
     cv = book["cover"]
-    first = f'{base}{book["chapters"][0]["slug"]}/'
+    first = f'{base}{vis[0][0]["slug"]}/' if vis else base
+    n_ch = len(vis)
+    words = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
+    n_txt = (words[n_ch] if n_ch < len(words) else str(n_ch)) + (" chapter" if n_ch == 1 else " chapters")
     alive_to = f' data-until="{day}"' if day else ""
     body = f"""{demo_strip(book)}
 {asof_banner(day) if day else ""}
@@ -350,8 +415,9 @@ def cover(book, revs, editions, day=None):
  </section>
  <section class="leaf contents" id="contents" aria-labelledby="contents-h">
   <div class="contents-top"><h2 id="contents-h" class="lbl">Contents</h2>
-   <p class="contents-n">Six chapters, revised as the world changes. No new editions: the same book, kept true.</p></div>
+   <p class="contents-n">{n_txt}, revised as the world changes. No new editions: the same book, kept true.</p></div>
   <ol class="ix-list">{rows}</ol>
+  {latest_signals(vis, sources, base)}
   <div class="contents-foot">
    <a class="arch-link" href="{BASE}archive/"><span class="lbl">Read as it was</span><span>Open the book on any past date, and see what has changed and why.</span></a>
   </div>
@@ -366,9 +432,16 @@ def cover(book, revs, editions, day=None):
 
 def chapter_page(book, c, r, revs, sources, editions, day=None):
     base = BASE if not day else f"{BASE}as-of/{day}/"
-    idx = [x["slug"] for x in book["chapters"]].index(c["slug"])
-    prv = book["chapters"][idx - 1] if idx else None
-    nxt = book["chapters"][idx + 1] if idx + 1 < len(book["chapters"]) else None
+    vis = [x for x, _ in visible(book, revs, day)]
+    idx = [x["slug"] for x in vis].index(c["slug"])
+    prv = vis[idx - 1] if idx else None
+    nxt = vis[idx + 1] if idx + 1 < len(vis) else None
+    t_now = title_at(c, day)
+    was = formerly(c, day)
+    fmr = (f'<p class="formerly">Formerly titled ' + ", then ".join(f'<em>{e(t["title"])}</em>' for t in was)
+           + f' (until {fmt(was[-1]["until"], True)})</p>') if was else ""
+    k = closed(c, day)
+    kn = (f'<p class="closed-note"><strong>This chapter was closed on {fmt(k["date"])}.</strong> {e(k.get("note", ""))}</p>') if k else ""
     all_revs = revs[c["slug"]]
     latest = all_revs[-1]
     vers = ""
@@ -386,8 +459,8 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
     stage = ('<p class="stage">This chapter is being written. Its argument will grow as evidence arrives.</p>'
              if r.get("stage") == "in-progress" else "")
     pager = '<nav class="pager" aria-label="Chapters">'
-    pager += (f'<a class="pg-p" href="{base}{prv["slug"]}/"><span class="lbl">Chapter {prv["n"]}</span>{e(prv["title"])}</a>' if prv else "<span></span>")
-    pager += (f'<a class="pg-n" href="{base}{nxt["slug"]}/"><span class="lbl">Chapter {nxt["n"]}</span>{e(nxt["title"])}</a>' if nxt else
+    pager += (f'<a class="pg-p" href="{base}{prv["slug"]}/"><span class="lbl">Chapter {prv["n"]}</span>{e(title_at(prv, day))}</a>' if prv else "<span></span>")
+    pager += (f'<a class="pg-n" href="{base}{nxt["slug"]}/"><span class="lbl">Chapter {nxt["n"]}</span>{e(title_at(nxt, day))}</a>' if nxt else
               f'<a class="pg-n" href="{base}#contents"><span class="lbl">The end, for now</span>Back to the contents</a>')
     pager += "</nav>"
     body = f"""{demo_strip(book)}
@@ -397,7 +470,8 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
  <header class="opening op-{c["tone"]}">
   <div class="op-t">
    <p class="cap"><span>The Living Book</span><span>Chapter</span><span>{c["n"]}</span></p>
-   <h1>{e(c["title"])}</h1>
+   <h1>{e(t_now)}</h1>
+   {fmr}
    <p class="op-e">{e(r.get("eyebrow"))}</p>
    <p class="op-d">{e(r.get("dek") or c["dek"])}</p>
   </div>
@@ -410,15 +484,15 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
   <div class="rv-a">{compare}
    <details class="versions"><summary>View as it was</summary><ol>{vers}</ol></details></div>
  </section>
- <article class="reading" aria-label="{e(c["title"])}">
-  {stage}
+ <article class="reading" aria-label="{e(t_now)}">
+  {kn}{stage}
   {render_blocks(r, sources)}
  </article>
  {pager}
 </main>
 {footer(book, base)}"""
     url = SITE_URL.rstrip("/") + base + c["slug"] + "/"
-    title = f'{c["title"]} · {book["title"]}' + (f" · as of {fmt(day)}" if day else "")
+    title = f'{t_now} · {book["title"]}' + (f" · as of {fmt(day)}" if day else "")
     return page(head(book, title, r.get("dek") or c["dek"], url, hero["src"], noindex=bool(day)), body,
                 {"editions": editions, "born": book["born"], "day": day, "chapter": c["slug"]})
 
@@ -438,7 +512,7 @@ def archive_page(book, revs, editions):
             link = f'{BASE}{c["slug"]}/' if r is revs[c["slug"]][-1] else f'{BASE}as-of/{d}/{c["slug"]}/'
             kindtxt = "First edition" if r["_n"] == 1 else f"Revision {r['_n']}"
             ent += (f'<li style="--c:{c["color"]}" class="rg-e rg-{c["tone"]}"><span class="rg-n">{c["n"]}</span>'
-                    f'<span class="rg-b"><a href="{link}">{e(c["title"])}</a><span class="rg-k">{kindtxt}</span>'
+                    f'<span class="rg-b"><a href="{link}">{e(title_at(c, d))}</a><span class="rg-k">{kindtxt}</span>'
                     f'<span class="rg-s">{e(r["summary"])}</span></span></li>')
         book_link = BASE if d == latest else f"{BASE}as-of/{d}/"
         reg += (f'<li class="rg"><div class="rg-d"><time datetime="{d}">{fmt(d)}</time>'
@@ -449,7 +523,7 @@ def archive_page(book, revs, editions):
             for b in r["blocks"]:
                 if b["type"] == "previously" and r is items[-1]:
                     c = ch[slug]
-                    beliefs += (f'<li style="--c:{c["color"]};--ca:{accent(c)}"><span class="lbl">Chapter {c["n"]} · {e(c["title"])}</span>'
+                    beliefs += (f'<li style="--c:{c["color"]};--ca:{accent(c)}"><span class="lbl">Chapter {c["n"]} · {e(title_at(c))}</span>'
                                 f'<p class="pv-was"><span class="pv-x">{e(b["before"])}</span></p><p class="pv-now">{e(b["now"])}</p>'
                                 f'<a href="{BASE}{slug}/">Read the chapter</a></li>')
     body = f"""{demo_strip(book)}
@@ -495,7 +569,7 @@ def run(check=False):
         if name != "assets":
             p = os.path.join(OUT, name)
             shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
-    write("index.html", cover(book, revs, editions))
+    write("index.html", cover(book, revs, editions, sources=sources))
     urls = [BASE]
     for c in book["chapters"]:
         if revs[c["slug"]]:
@@ -504,7 +578,7 @@ def run(check=False):
     write("archive/index.html", archive_page(book, revs, editions))
     urls.append(BASE + "archive/")
     for d in editions[:-1]:
-        write(f"as-of/{d}/index.html", cover(book, revs, editions, d))
+        write(f"as-of/{d}/index.html", cover(book, revs, editions, d, sources))
         for c in book["chapters"]:
             r = at(revs[c["slug"]], d)
             if r:
