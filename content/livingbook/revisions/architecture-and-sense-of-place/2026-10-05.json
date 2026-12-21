@@ -1,0 +1,62 @@
+{
+  "chapter": "architecture-and-sense-of-place",
+  "date": "2026-10-05",
+  "status": "published",
+  "demo": true,
+  "stage": "in-progress",
+  "approved_by": "Enfora Studio (demonstration)",
+  "summary": "First edition of the chapter.",
+  "changes": [],
+  "eyebrow": "Built from where it stands.",
+  "dek": "Some hotels could be anywhere. This chapter studies the ones that could only be where they are: their materials, their light, their relationship with the town around them.",
+  "hero": {
+    "src": "img/suite-arches.webp",
+    "src_small": "img/suite-arches-800.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "A suite of plastered stone arches in warm evening light",
+    "caption": "Plate IV.1"
+  },
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning.</p><p>We collect those decisions here, chapter by chapter, and ask which of them guests actually feel.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "Architecture is the first thing a hotel says, and the last thing it can change.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Renovation of existing buildings preferred over new construction in historic centres.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "Can a sense of place be designed for a building that has none?",
+        "How much local identity can a hotel borrow before it becomes a costume?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

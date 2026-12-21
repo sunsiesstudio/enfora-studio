@@ -1,0 +1,66 @@
+{
+  "chapter": "the-new-luxury",
+  "date": "2026-10-05",
+  "status": "published",
+  "demo": true,
+  "stage": "in-progress",
+  "approved_by": "Enfora Studio (demonstration)",
+  "summary": "First edition of the chapter.",
+  "changes": [],
+  "eyebrow": "Less, chosen well.",
+  "dek": "Luxury used to be measured in marble and thread count. This chapter follows its slow migration towards time, privacy, attention and the feeling of somewhere real.",
+  "hero": {
+    "src": "img/bench-sea.webp",
+    "src_small": "img/bench-sea-800.webp",
+    "width": 1448,
+    "height": 1086,
+    "alt": "A stone bench with linen cushions on a terrace facing the sea",
+    "caption": "Plate II.1"
+  },
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local.</p><p>We follow that shift carefully: not every change in language is a change in what guests actually pay for.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The rarest thing a hotel can offer is an hour that belongs to nobody else.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Wellbeing moving from the spa into the whole stay: sleep, food, pace.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Privacy becoming a design brief rather than a room category.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "Is authenticity still a luxury once every hotel claims it?",
+        "What does luxury mean to a guest who works while travelling?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

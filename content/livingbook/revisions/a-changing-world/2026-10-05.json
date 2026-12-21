@@ -1,0 +1,62 @@
+{
+  "chapter": "a-changing-world",
+  "date": "2026-10-05",
+  "status": "published",
+  "demo": true,
+  "stage": "in-progress",
+  "approved_by": "Enfora Studio (demonstration)",
+  "summary": "First edition of the chapter.",
+  "changes": [],
+  "eyebrow": "The season is moving.",
+  "dek": "Climate, mobility, demography and the economy are rearranging when, how and why people travel. This chapter tracks the forces that are slower than trends and harder to ignore.",
+  "hero": {
+    "src": "img/sunset-cove.webp",
+    "src_small": "img/sunset-cove-800.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "A calm Mediterranean cove at dusk with a few small boats",
+    "caption": "Plate V.1"
+  },
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather.</p><p>This chapter will hold the hard data of the book. Until our sources are verified, it states its questions and holds back its numbers.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "A hotel's real neighbour is the climate it will have in twenty years.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Shoulder seasons gaining weight against peak summer in Southern Europe.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "How will summer heat change demand for Mediterranean coastal hotels?",
+        "Who will the travellers of 2040 be, and where will they come from?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es"
+      ]
+    }
+  ]
+}

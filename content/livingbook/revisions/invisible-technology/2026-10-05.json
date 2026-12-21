@@ -1,0 +1,107 @@
+{
+  "chapter": "invisible-technology",
+  "date": "2026-10-05",
+  "status": "published",
+  "demo": true,
+  "approved_by": "Enfora Studio (demonstration)",
+  "summary": "First edition of the chapter.",
+  "changes": [],
+  "eyebrow": "The helpful machine.",
+  "dek": "Artificial intelligence is arriving at the front desk. This chapter follows what it promises guests, and what it asks of them.",
+  "hero": {
+    "src": "img/bed-lamp.webp",
+    "src_small": "img/bed-lamp-800.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "A brass wall lamp lit above a made bed in a quiet room",
+    "caption": "Plate III.1 · The best-designed switch is the one a guest never has to look for."
+  },
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate.</p><p>A new layer is arriving now. AI assistants promise to answer any question, in any language, at any hour. We expect the AI concierge to become the visible face of many hotels: named, recognisable and available in every channel.</p>",
+      "margin": {
+        "label": "Note",
+        "text": "Concierge here means any assistant that speaks to guests on the hotel's behalf."
+      }
+    },
+    {
+      "id": "h1",
+      "type": "heading",
+      "numeral": "I",
+      "title": "From features to presence"
+    },
+    {
+      "id": "features",
+      "type": "text",
+      "html": "<p>A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.</p><p>In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in.</p>",
+      "margin": {
+        "label": "See also",
+        "text": "Chapter 06, <em>Beyond the Stay</em>, follows the same guest after check-out."
+      }
+    },
+    {
+      "id": "plate-olive",
+      "type": "figure",
+      "size": "full",
+      "src": "img/olive-sea.webp",
+      "src_small": "img/olive-sea-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "An olive branch in the foreground with white parasols and the sea out of focus behind",
+      "caption": "Plate III.2 · Attention is the scarce resource of a holiday. Technology either protects it or spends it."
+    },
+    {
+      "id": "stats",
+      "type": "stats",
+      "demo": true,
+      "title": "What we will measure",
+      "items": [
+        {
+          "value": "—",
+          "label": "Share of guest questions answered before arrival",
+          "note": "Awaiting data from partner hotels"
+        },
+        {
+          "value": "—",
+          "label": "Messages a guest receives between booking and check-in",
+          "note": "Awaiting data"
+        },
+        {
+          "value": "—",
+          "label": "Minutes from door to room",
+          "note": "Awaiting data"
+        }
+      ]
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Hotels giving their AI assistant a name and personality, as a brand character.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "When an assistant answers on a hotel's behalf, whose voice is the guest hearing?",
+        "Can a small hotel afford invisible technology, or only the visible kind?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "enfora-interviews"
+      ]
+    }
+  ]
+}

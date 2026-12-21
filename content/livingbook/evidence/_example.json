@@ -1,0 +1,18 @@
+{
+  "_note": "Example of an evidence record written by the research engine. Files starting with _ are ignored. Status: new → assessed → matched → used | rejected.",
+  "id": "2027-01-15-un-tourism-barometer-january",
+  "collected": "2027-01-15",
+  "source": "un-tourism",
+  "url": "https://www.unwto.org/",
+  "published": null,
+  "title": "Title of the report, study or announcement, as published",
+  "summary": "Two or three sentences in our own words. No figures that are not in the source.",
+  "chapter": "a-changing-world",
+  "relevance": "Why this changes or enriches what the chapter says, not just that it is related.",
+  "significance": "low | medium | high",
+  "claims": [
+    {"text": "A claim taken from the source, with the exact figure and unit", "page": null, "kind": "fact"}
+  ],
+  "status": "new",
+  "duplicate_of": null
+}

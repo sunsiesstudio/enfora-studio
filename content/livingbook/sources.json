@@ -1,0 +1,45 @@
+{
+  "_note": "Source registry. A source is only cited for a claim once its status is 'verified' (read, dated and checked). 'to-consult' sources are part of the research plan and are never used as evidence for a claim.",
+  "sources": [
+    {
+      "id": "un-tourism",
+      "publisher": "UN Tourism",
+      "title": "Tourism data and the World Tourism Barometer",
+      "url": "https://www.unwto.org/",
+      "type": "international-organisation",
+      "status": "to-consult",
+      "published": null,
+      "accessed": null
+    },
+    {
+      "id": "eurostat-tourism",
+      "publisher": "Eurostat",
+      "title": "Tourism statistics",
+      "url": "https://ec.europa.eu/eurostat/web/tourism",
+      "type": "statistics-office",
+      "status": "to-consult",
+      "published": null,
+      "accessed": null
+    },
+    {
+      "id": "ine-es",
+      "publisher": "Instituto Nacional de Estadística (INE)",
+      "title": "Hotel occupancy and tourist movement statistics",
+      "url": "https://www.ine.es/",
+      "type": "statistics-office",
+      "status": "to-consult",
+      "published": null,
+      "accessed": null
+    },
+    {
+      "id": "enfora-interviews",
+      "publisher": "Enfora Studio",
+      "title": "Interviews with hoteliers and guests (programme in preparation)",
+      "url": null,
+      "type": "own-interview",
+      "status": "to-consult",
+      "published": null,
+      "accessed": null
+    }
+  ]
+}

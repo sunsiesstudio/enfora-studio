@@ -1,0 +1,77 @@
+{
+  "title": "The Living Book of Hospitality",
+  "title_lead": "The Living Book of",
+  "title_main": "Hospitality",
+  "subtitle": "An ever-evolving exploration of the art of welcoming.",
+  "tagline": "Never finished. Always worth reading.",
+  "publisher": "Enfora Studio",
+  "publisher_url": "/",
+  "path": "/thelivingbookofhospitality/",
+  "born": "2026-10-05",
+  "demo": true,
+  "demo_note": "Prototype edition. Dates, revisions, figures and case studies in this edition are demonstrations, not published research.",
+  "cover": {
+    "src": "img/lemon-table.webp",
+    "src_small": "img/lemon-table-800.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "A long table laid for lunch on a stone terrace above the sea, with candles and dark red flowers",
+    "caption": "Plate I. A table set before anyone arrives."
+  },
+  "chapters": [
+    {
+      "n": "01",
+      "slug": "the-art-of-being-a-guest",
+      "title": "The Art of Being a Guest",
+      "dek": "How expectations, rituals and relationships between guests and hosts are evolving.",
+      "color": "#4A1422",
+      "tone": "dark",
+      "image": {"src": "img/envelopes.webp", "src_small": "img/envelopes-560.webp", "width": 1086, "height": 1448, "alt": "Cream envelopes sealed with dark red wax among anthurium flowers"}
+    },
+    {
+      "n": "02",
+      "slug": "the-new-luxury",
+      "title": "The New Luxury",
+      "dek": "What luxury means in a world that values time, attention and authenticity.",
+      "color": "#9E4829",
+      "tone": "dark",
+      "image": {"src": "img/bench-sea.webp", "src_small": "img/bench-sea-800.webp", "width": 1448, "height": 1086, "alt": "A stone bench with linen cushions on a terrace facing the sea"}
+    },
+    {
+      "n": "03",
+      "slug": "invisible-technology",
+      "title": "Invisible Technology",
+      "dek": "The role of technology when its greatest achievement is to disappear.",
+      "color": "#EFB7AE",
+      "tone": "light",
+      "image": {"src": "img/bed-lamp.webp", "src_small": "img/bed-lamp-800.webp", "width": 1600, "height": 1067, "alt": "A brass wall lamp lit above a made bed in a quiet room"}
+    },
+    {
+      "n": "04",
+      "slug": "architecture-and-sense-of-place",
+      "title": "Architecture & Sense of Place",
+      "dek": "How spaces, materials and local context create more meaningful stays.",
+      "color": "#681E30",
+      "tone": "dark",
+      "image": {"src": "img/suite-arches.webp", "src_small": "img/suite-arches-800.webp", "width": 1536, "height": 1024, "alt": "A suite of plastered stone arches in warm evening light"}
+    },
+    {
+      "n": "05",
+      "slug": "a-changing-world",
+      "title": "A Changing World",
+      "dek": "Climate, mobility and new travel patterns reshaping hospitality.",
+      "color": "#2F5468",
+      "tone": "dark",
+      "image": {"src": "img/sunset-cove.webp", "src_small": "img/sunset-cove-800.webp", "width": 1600, "height": 1067, "alt": "A calm Mediterranean cove at dusk with a few small boats"}
+    },
+    {
+      "n": "06",
+      "slug": "beyond-the-stay",
+      "title": "Beyond the Stay",
+      "dek": "The relationship between guest and hotel before, during and after the trip.",
+      "color": "#EEE9A8",
+      "tone": "light",
+      "image": {"src": "img/card-table.webp", "src_small": "img/card-table-560.webp", "width": 1086, "height": 1448, "alt": "A handwritten card resting on a table beside dark red flowers"}
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# The Living Book of Hospitality
+# - On every pull request that touches the book: check that no published revision was edited or deleted.
+#   The pull request is the editorial review; merging it is the approval.
+# - On main: rebuild the book, seal the new revisions in the ledger and commit the result.
+# The research engine is not connected yet (see docs/living-book.md). Nothing here calls an AI or an API.
+name: Living Book
+on:
+  pull_request:
+    paths:
+      - "content/livingbook/**"
+      - "tools/build_livingbook.py"
+  push:
+    branches: [main]
+    paths:
+      - "content/livingbook/**"
+      - "tools/build_livingbook.py"
+      - "thelivingbookofhospitality/assets/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: living-book
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/build_livingbook.py --check
+  build:
+    if: github.event_name != 'pull_request' && !contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/build_livingbook.py
+      - name: Commit the built book
+        run: |
+          git config user.name "Enfora Studio"
+          git config user.email "hola@enforastudio.com"
+          git add -A thelivingbookofhospitality content/livingbook/ledger.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Living Book: build [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main
