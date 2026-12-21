@@ -415,7 +415,7 @@ def cover(book, revs, editions, day=None, sources=None):
  </section>
  <section class="leaf contents" id="contents" aria-labelledby="contents-h">
   <div class="contents-top"><h2 id="contents-h" class="lbl">Contents</h2>
-   <p class="contents-n">{n_txt}, revised as the world changes. No new editions: the same book, kept true.</p></div>
+   <p class="contents-n">{n_txt}, revised as the world changes.</p></div>
   <ol class="ix-list">{rows}</ol>
   {latest_signals(vis, sources, base)}
   <div class="contents-foot">
