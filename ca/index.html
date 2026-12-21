@@ -76,7 +76,8 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
  .top.open .ln{display:flex;flex-direction:column;align-items:flex-start;position:absolute;top:80px;left:0;right:0;background:var(--cream);padding:var(--s3) var(--pad) var(--s5);gap:var(--s2);border-bottom:1px solid var(--line)}
  .top.open .ln a{font:400 40px var(--serif);text-transform:none}
  .top.open .ln>a{line-height:1.1;padding:7px 0;margin:0}.top.open .ln{gap:0!important}
- .top.open .ln .lang{margin-top:var(--s4);margin-left:0;gap:30px}.top.open .ln .lang a{font-size:26px;letter-spacing:.04em;min-width:0;padding:0}
+ .top.open .ln .lang{margin-top:var(--s4);margin-left:0;gap:30px}
+ .top.open .ln{padding-bottom:0!important}.top.open .ln .lang{margin-top:auto;padding-top:var(--s5);padding-bottom:calc(var(--s3) + env(safe-area-inset-bottom))}.top.open .ln .lang a{font-size:26px;letter-spacing:.04em;min-width:0;padding:0}
  .top.open::after{content:"";position:fixed;left:0;right:0;bottom:0;top:80px;z-index:-1;background:rgba(29,13,16,.45)}}
 .top .ln .lang{margin-left:var(--s3)}
 footer .lang{color:var(--cream);margin-left:-8px}
