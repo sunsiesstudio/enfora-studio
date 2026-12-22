@@ -118,9 +118,9 @@
     },
     {
       "key": "i4p",
-      "en": "A private space on the hotel's own website where guests view and change their booking, add extras and cancel if the policy allows. Guests manage things themselves, so your team gets fewer emails and calls. Connected to the PMS when the system allows.",
-      "es": "Un espacio privado en la propia web del hotel donde el huésped ve y modifica su reserva, añade extras y cancela si la política lo permite. El huésped se gestiona solo, y tu equipo recibe menos emails y llamadas. Conectado al PMS cuando el sistema lo permite.",
-      "ca": "Un espai privat a la mateixa web de l'hotel on l'hoste veu i modifica la seva reserva, afegeix extres i cancel·la si la política ho permet. L'hoste es gestiona sol, i el teu equip rep menys emails i trucades. Connectat al PMS quan el sistema ho permet."
+      "en": "A private space on the hotel's own website where guests view and change their booking, add extras and cancel if the policy allows. After the stay it stays open: invoices to download and past stays, with an easy way to come back. Guests manage things themselves, so your team gets fewer emails and calls. Connected to the PMS when the system allows.",
+      "es": "Un espacio privado en la propia web del hotel donde el huésped ve y modifica su reserva, añade extras y cancela si la política lo permite. Después de la estancia sigue abierto: facturas para descargar y estancias anteriores, con una forma fácil de volver. El huésped se gestiona solo, y tu equipo recibe menos emails y llamadas. Conectado al PMS cuando el sistema lo permite.",
+      "ca": "Un espai privat a la mateixa web de l'hotel on l'hoste veu i modifica la seva reserva, afegeix extres i cancel·la si la política ho permet. Després de l'estada continua obert: factures per descarregar i estades anteriors, amb una manera fàcil de tornar. L'hoste es gestiona sol, i el teu equip rep menys emails i trucades. Connectat al PMS quan el sistema ho permet."
     },
     {
       "key": "sdm_lbl",
