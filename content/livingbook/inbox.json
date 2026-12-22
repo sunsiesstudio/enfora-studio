@@ -16,7 +16,13 @@
         "note": "Abierta la nota oficial: cifras global, Europa y T3 coinciden. Oriente Medio aparece como -14,8% y -15% en la misma nota."
       },
       "why": "El crecimiento global se frena (1,3%) mientras Europa sigue al 3%; la nota cita el petróleo caro y la inflación como riesgos. Contexto duro para el capítulo.",
-      "status": "pending"
+      "status": "pending",
+      "headline": "El turismo internacional crece solo un 1,3% en 2026; Europa, un 3%",
+      "place": {
+        "block": "opening",
+        "before": "This chapter will hold the hard data of the report. Until our sources are verified, it states its questions and holds back its numbers.",
+        "after": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Where our sources are not yet verified, it states its questions and holds back its numbers."
+      }
     },
     {
       "id": "rs-beyond-the-stay-20261222-1",
@@ -33,7 +39,13 @@
         "note": "PDF abierto: 9,0K respuestas, 115 países, socios GHA. Fecha = artículo patrocinado en Skift (7-dic); el PDF no la indica."
       },
       "why": "Contrapunto a la hipótesis de 'lealtad sin puntos': los socios de un programa dicen que pesa. Muestra sesgada (solo socios, con incentivo) y estudio de parte.",
-      "status": "pending"
+      "status": "pending",
+      "headline": "Global Hotel Alliance: el 91% de sus socios dice que la fidelización pesa al elegir hotel",
+      "place": {
+        "block": "opening",
+        "before": "We study that thread here, and how loyalty might work without points.",
+        "after": "We study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a loyalty programme sways their choice of hotel, a measure taken among people already inside the scheme."
+      }
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261222-1",
@@ -50,7 +62,13 @@
         "note": "Nota oficial abierta: frase literal 16%→23%. Muestra pequeña (716) y solo suscriptores de Minor Hotels; países no indicados."
       },
       "why": "El viajero solo pasa de uno de cada seis a casi uno de cada cuatro en la muestra de Minor. Alimenta la pregunta del capítulo sobre quien viaja solo.",
-      "status": "pending"
+      "status": "pending",
+      "headline": "Minor Hotels: viajar solo pasa del 16% al 23% en un año",
+      "place": {
+        "block": "opening",
+        "before": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone.",
+        "after": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. It also asks who is arriving: among 716 people surveyed by Minor Hotels in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year."
+      }
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261222-2",
@@ -67,7 +85,13 @@
         "note": "Frase comprobada en la nota ('22 percent more common'). Es asociación, no causa; misma muestra de 716 suscriptores."
       },
       "why": "Dato que apoya la observación de que una buena estancia se cuenta por las personas: el anfitrión local aparece ligado a sentirse conectado.",
-      "status": "pending"
+      "status": "pending",
+      "headline": "Minor Hotels: quien conecta con el destino trata más con anfitriones locales",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Some of the old rituals still seem to count. In a survey of 716 of its subscribers, Minor Hotels found that guests who felt genuinely connected to a destination were 22% more likely to have spent time with a local host or guide: a connection, not yet a cause."
+      }
     },
     {
       "id": "rs-the-new-luxury-20261222-1",
@@ -84,7 +108,13 @@
         "note": "Nota de prensa oficial abierta: €533 mil M (+2–4%), €367 mil M y base 330→315 M coinciden. Son previsiones para 2026."
       },
       "why": "Bain ve el gasto de lujo desplazándose de los objetos a las experiencias y la hotelería, con mejor NPS. Cifra el giro que describe el capítulo.",
-      "status": "pending"
+      "status": "pending",
+      "headline": "Bain: el lujo de experiencias, 533.000 M€, ya supera al de objetos",
+      "place": {
+        "block": "opening",
+        "before": "We follow that shift carefully: not every change in language is a change in what guests actually pay for.",
+        "after": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company puts luxury experiences, hospitality among them, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
+      }
     }
   ]
 }
