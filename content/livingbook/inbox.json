@@ -34,6 +34,57 @@
       },
       "why": "Contrapunto a la hipótesis de 'lealtad sin puntos': los socios de un programa dicen que pesa. Muestra sesgada (solo socios, con incentivo) y estudio de parte.",
       "status": "pending"
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261222-1",
+      "from": "Investigación",
+      "received": "2026-12-22",
+      "chapter": "the-art-of-being-a-guest",
+      "text": "Among 716 people on Minor Hotels' mailing list surveyed in August and September 2026, plans to travel alone rose seven points in a year, from 16% to 23%.",
+      "source": {
+        "publisher": "Minor Hotels (vía Hospitality Net)",
+        "title": "From More to Better: Minor Hotels Travel Trends Report 2027 Charts the Rise of the Deliberate Traveller",
+        "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
+        "published": "2026-11-30",
+        "verified": true,
+        "note": "Nota oficial abierta: frase literal 16%→23%. Muestra pequeña (716) y solo suscriptores de Minor Hotels; países no indicados."
+      },
+      "why": "El viajero solo pasa de uno de cada seis a casi uno de cada cuatro en la muestra de Minor. Alimenta la pregunta del capítulo sobre quien viaja solo.",
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261222-2",
+      "from": "Investigación",
+      "received": "2026-12-22",
+      "chapter": "the-art-of-being-a-guest",
+      "text": "In the same Minor Hotels survey, respondents who felt genuinely connected to a destination were 22% more likely to have engaged with a local host or guide.",
+      "source": {
+        "publisher": "Minor Hotels (vía Hospitality Net)",
+        "title": "From More to Better: Minor Hotels Travel Trends Report 2027 Charts the Rise of the Deliberate Traveller",
+        "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
+        "published": "2026-11-30",
+        "verified": true,
+        "note": "Frase comprobada en la nota ('22 percent more common'). Es asociación, no causa; misma muestra de 716 suscriptores."
+      },
+      "why": "Dato que apoya la observación de que una buena estancia se cuenta por las personas: el anfitrión local aparece ligado a sentirse conectado.",
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-new-luxury-20261222-1",
+      "from": "Investigación",
+      "received": "2026-12-22",
+      "chapter": "the-new-luxury",
+      "text": "Bain & Company puts luxury experiences, hospitality among them, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods, whose customer base it expects to shrink from 330 million to 315 million.",
+      "source": {
+        "publisher": "Bain & Company",
+        "title": "Global luxury holds steady at €1.5 trillion as experiences and new consumer priorities reshape growth",
+        "url": "https://www.bain.com/about/media-center/press-releases/2026/global-luxury-holds-steady-at-1.5-trillion-as-experiences-and-new-consumer-priorities-reshape-growth-bain-company",
+        "published": "2026-11-18",
+        "verified": true,
+        "note": "Nota de prensa oficial abierta: €533 mil M (+2–4%), €367 mil M y base 330→315 M coinciden. Son previsiones para 2026."
+      },
+      "why": "Bain ve el gasto de lujo desplazándose de los objetos a las experiencias y la hotelería, con mejor NPS. Cifra el giro que describe el capítulo.",
+      "status": "pending"
     }
   ]
 }
