@@ -40,6 +40,16 @@
       "status": "to-consult",
       "published": null,
       "accessed": null
+    },
+    {
+      "id": "un-tourism-international-tourism-grew-1-3",
+      "publisher": "UN Tourism",
+      "title": "International tourism grew 1.3% in the first nine months of 2026, amid challenging geopolitical environment",
+      "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-07",
+      "accessed": "2026-12-22"
     }
   ]
 }
