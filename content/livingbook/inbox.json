@@ -16,13 +16,15 @@
         "note": "Abierta la nota oficial: cifras global, Europa y T3 coinciden. Oriente Medio aparece como -14,8% y -15% en la misma nota."
       },
       "why": "El crecimiento global se frena (1,3%) mientras Europa sigue al 3%; la nota cita el petróleo caro y la inflación como riesgos. Contexto duro para el capítulo.",
-      "status": "pending",
+      "status": "accepted",
       "headline": "El turismo internacional crece solo un 1,3% en 2026; Europa, un 3%",
       "place": {
         "block": "opening",
         "before": "This chapter will hold the hard data of the report. Until our sources are verified, it states its questions and holds back its numbers.",
         "after": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Where our sources are not yet verified, it states its questions and holds back its numbers."
-      }
+      },
+      "decided": "2026-12-22",
+      "accepted_text": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Where our sources are not yet verified, it states its questions and holds back its numbers."
     },
     {
       "id": "rs-beyond-the-stay-20261222-1",
