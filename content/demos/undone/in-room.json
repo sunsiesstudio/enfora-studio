@@ -1,0 +1,139 @@
+{
+  "title": "Undone · in-room",
+  "demo": "undone",
+  "file": "undone/in-room.html",
+  "texts": [
+    {
+      "key": "u1",
+      "en": "Invitation",
+      "es": "Invitación",
+      "ca": "Invitació"
+    },
+    {
+      "key": "u2",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u3",
+      "en": "In the room",
+      "es": "En la habitación",
+      "ca": "A l’habitació"
+    },
+    {
+      "key": "u4",
+      "en": "In the room",
+      "es": "En la habitación",
+      "ca": "A l’habitació"
+    },
+    {
+      "key": "u5",
+      "en": "Everything on paper, from the key to the soap. One bow, five colours.",
+      "es": "Todo en papel, de la llave al jabón. Un lazo y cinco colores.",
+      "ca": "Tot en paper, de la clau al sabó. Un llaç i cinc colors."
+    },
+    {
+      "key": "u6",
+      "en": "Welcome card and parcel",
+      "es": "Tarjeta de bienvenida y paquete",
+      "ca": "Targeta de benvinguda i paquet"
+    },
+    {
+      "key": "u7",
+      "en": "On the bed when you arrive",
+      "es": "Sobre la cama cuando llegas",
+      "ca": "Sobre el llit quan arribes"
+    },
+    {
+      "key": "u8",
+      "en": "Door hanger",
+      "es": "Colgador de puerta",
+      "ca": "Penjador de porta"
+    },
+    {
+      "key": "u9",
+      "en": "Two sides",
+      "es": "Dos caras",
+      "ca": "Dues cares"
+    },
+    {
+      "key": "u10",
+      "en": "Key",
+      "es": "Llave",
+      "ca": "Clau"
+    },
+    {
+      "key": "u11",
+      "en": "Sleeve and fob",
+      "es": "Funda y llavero",
+      "ca": "Funda i clauer"
+    },
+    {
+      "key": "u12",
+      "en": "Breakfast card",
+      "es": "Carta de desayuno",
+      "ca": "Carta d’esmorzar"
+    },
+    {
+      "key": "u13",
+      "en": "Changes with the season",
+      "es": "Cambia con la temporada",
+      "ca": "Canvia amb la temporada"
+    },
+    {
+      "key": "u14",
+      "en": "Wi-Fi card",
+      "es": "Tarjeta del wifi",
+      "ca": "Targeta del wifi"
+    },
+    {
+      "key": "u15",
+      "en": "Also a bookmark",
+      "es": "También es un punto de libro",
+      "ca": "També és un punt de llibre"
+    },
+    {
+      "key": "u16",
+      "en": "In the bathroom",
+      "es": "En el baño",
+      "ca": "Al bany"
+    },
+    {
+      "key": "u17",
+      "en": "Refilled, never thrown away",
+      "es": "Se rellenan, nunca se tiran",
+      "ca": "S’omplen de nou, no es llencen mai"
+    },
+    {
+      "key": "u18",
+      "en": "Letter, envelope and bag tag",
+      "es": "Carta, sobre y etiqueta de maleta",
+      "ca": "Carta, sobre i etiqueta de maleta"
+    },
+    {
+      "key": "u19",
+      "en": "For the desk and the luggage",
+      "es": "Para el escritorio y el equipaje",
+      "ca": "Per a l’escriptori i l’equipatge"
+    },
+    {
+      "key": "u20",
+      "en": "The Broads, Norfolk",
+      "es": "Norfolk Broads",
+      "ca": "Norfolk Broads"
+    }
+  ],
+  "images": [
+    {
+      "id": "u1",
+      "src": "undone/img/inroom-bath2.webp",
+      "alt": "Three refillable bottles with a bow label and a wrapped soap on the bathroom counter"
+    },
+    {
+      "id": "u2",
+      "src": "undone/img/inroom-letters2.webp",
+      "alt": "Letter, envelope with a bow seal and a bow-shaped luggage tag on the bed"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "title": "Endins · vila",
+  "demo": "endins",
+  "file": "endins/vila.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Habitacions",
+      "es": "Habitaciones",
+      "en": "Rooms"
+    },
+    {
+      "key": "e4",
+      "ca": "La casa",
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "key": "e5",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e6",
+      "ca": "On som",
+      "es": "Dónde estamos",
+      "en": "Find us"
+    },
+    {
+      "key": "e7",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e8",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e9",
+      "ca": "Habitació",
+      "es": "Habitación",
+      "en": "Room"
+    },
+    {
+      "key": "e10",
+      "ca": "La més gran, amb catifa de colors, butaca verda i banyera.",
+      "es": "La más grande, con alfombra de colores, butaca verde y bañera.",
+      "en": "The biggest one, with a colourful rug, a green armchair and a bathtub."
+    },
+    {
+      "key": "e11",
+      "ca": "la nit, amb esmorzar",
+      "es": "la noche, con desayuno",
+      "en": "a night, with breakfast"
+    },
+    {
+      "key": "e12",
+      "ca": "Arribada",
+      "es": "Llegada",
+      "en": "Arriving"
+    },
+    {
+      "key": "e13",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Leaving"
+    },
+    {
+      "key": "e14",
+      "ca": "Hostes",
+      "es": "Huéspedes",
+      "en": "Guests"
+    },
+    {
+      "key": "e15",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e16",
+      "ca": "L’habitació",
+      "es": "La habitación",
+      "en": "The room"
+    },
+    {
+      "key": "e17",
+      "ca": "Mida",
+      "es": "Tamaño",
+      "en": "Size"
+    },
+    {
+      "key": "e18",
+      "ca": "30 m²",
+      "es": "30 m²",
+      "en": "30 m²"
+    },
+    {
+      "key": "e19",
+      "ca": "Llit",
+      "es": "Cama",
+      "en": "Bed"
+    },
+    {
+      "key": "e20",
+      "ca": "Llit king",
+      "es": "Cama king",
+      "en": "King-size bed"
+    },
+    {
+      "key": "e21",
+      "ca": "Places",
+      "es": "Plazas",
+      "en": "Sleeps"
+    },
+    {
+      "key": "e22",
+      "ca": "3",
+      "es": "3",
+      "en": "3"
+    },
+    {
+      "key": "e23",
+      "ca": "Bany",
+      "es": "Baño",
+      "en": "Bathroom"
+    },
+    {
+      "key": "e24",
+      "ca": "Amb banyera",
+      "es": "Con bañera",
+      "en": "With a bathtub"
+    },
+    {
+      "key": "e25",
+      "ca": "Vistes",
+      "es": "Vistas",
+      "en": "View"
+    },
+    {
+      "key": "e26",
+      "ca": "Balcó al carrer",
+      "es": "Balcón a la calle",
+      "en": "Balcony over the street"
+    },
+    {
+      "key": "e27",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e28",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e29",
+      "ca": "Entrada",
+      "es": "Entrada",
+      "en": "Check-in"
+    },
+    {
+      "key": "e30",
+      "ca": "A partir de les 15 h",
+      "es": "A partir de las 15 h",
+      "en": "From 3 pm"
+    },
+    {
+      "key": "e31",
+      "ca": "Anterior",
+      "es": "Anterior",
+      "en": "Previous"
+    },
+    {
+      "key": "e32",
+      "ca": "Següent",
+      "es": "Siguiente",
+      "en": "Next"
+    },
+    {
+      "key": "e33",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e34",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e35",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": [
+    {
+      "id": "e1",
+      "src": "endins/img/vila.webp",
+      "alt": "Habitació gran amb catifa de colors i butaca verda"
+    },
+    {
+      "id": "e2",
+      "src": "endins/img/banyera.webp",
+      "alt": "Bany amb banyera, mimosa i portes verdes"
+    },
+    {
+      "id": "e3",
+      "src": "endins/img/llibertat.webp",
+      "alt": "Habitació petita amb capçal de ratlles granat i balcó"
+    },
+    {
+      "id": "e4",
+      "src": "endins/img/virreina.webp",
+      "alt": "Habitació amb butaca de mostassa, llum taronja i balcó verd"
+    }
+  ]
+}

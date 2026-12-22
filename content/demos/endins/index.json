@@ -1,0 +1,570 @@
+{
+  "title": "Endins · index",
+  "demo": "endins",
+  "file": "endins/index.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Habitacions",
+      "es": "Habitaciones",
+      "en": "Rooms"
+    },
+    {
+      "key": "e4",
+      "ca": "La casa",
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "key": "e5",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e6",
+      "ca": "On som",
+      "es": "Dónde estamos",
+      "en": "Find us"
+    },
+    {
+      "key": "e7",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e8",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e9",
+      "ca": "Hotel petit",
+      "es": "Hotel pequeño",
+      "en": "Small hotel"
+    },
+    {
+      "key": "e10",
+      "ca": "8 habitacions",
+      "es": "8 habitaciones",
+      "en": "8 rooms"
+    },
+    {
+      "key": "e11",
+      "ca": "Arribada",
+      "es": "Llegada",
+      "en": "Arriving"
+    },
+    {
+      "key": "e12",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Leaving"
+    },
+    {
+      "key": "e13",
+      "ca": "Hostes",
+      "es": "Huéspedes",
+      "en": "Guests"
+    },
+    {
+      "key": "e14",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e15",
+      "ca": "L’hotel",
+      "es": "El hotel",
+      "en": "The hotel"
+    },
+    {
+      "key": "e16",
+      "ca": "Una casa de Gràcia amb vuit habitacions, un pati i un petit spa. Des del carrer només es veu una porta verda.",
+      "es": "Una casa de Gràcia con ocho habitaciones, un patio y un pequeño spa. Desde la calle solo se ve una puerta verde.",
+      "en": "A house in Gràcia with eight rooms, a courtyard and a small spa. From the street, all you see is a green door."
+    },
+    {
+      "key": "e17",
+      "ca": "Bona nit,<br>bon gat",
+      "es": "Buenas noches,<br>buen gato",
+      "en": "Good night,<br>good cat"
+    },
+    {
+      "key": "e18",
+      "ca": "Habitacions",
+      "es": "Habitaciones",
+      "en": "Rooms"
+    },
+    {
+      "key": "e19",
+      "ca": "Cada una té el nom d’una plaça del barri, els seus colors i el seu dibuix a la clau.",
+      "es": "Cada una lleva el nombre de una plaza del barrio, sus colores y su dibujo en la llave.",
+      "en": "Each one has the name of a square in the neighbourhood, its own colours and its own drawing on the key."
+    },
+    {
+      "key": "e20",
+      "ca": "Llit gran",
+      "es": "Cama grande",
+      "en": "Queen-size bed"
+    },
+    {
+      "key": "e21",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e22",
+      "ca": "Llit gran",
+      "es": "Cama grande",
+      "en": "Queen-size bed"
+    },
+    {
+      "key": "e23",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e24",
+      "ca": "Llit gran",
+      "es": "Cama grande",
+      "en": "Queen-size bed"
+    },
+    {
+      "key": "e25",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e26",
+      "ca": "Llit king",
+      "es": "Cama king",
+      "en": "King-size bed"
+    },
+    {
+      "key": "e27",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e28",
+      "ca": "Llit king",
+      "es": "Cama king",
+      "en": "King-size bed"
+    },
+    {
+      "key": "e29",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e30",
+      "ca": "Llit king",
+      "es": "Cama king",
+      "en": "King-size bed"
+    },
+    {
+      "key": "e31",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e32",
+      "ca": "Llit de matrimoni",
+      "es": "Cama de matrimonio",
+      "en": "Double bed"
+    },
+    {
+      "key": "e33",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e34",
+      "ca": "Llit king",
+      "es": "Cama king",
+      "en": "King-size bed"
+    },
+    {
+      "key": "e35",
+      "ca": "la nit",
+      "es": "la noche",
+      "en": "a night"
+    },
+    {
+      "key": "e36",
+      "ca": "La casa",
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "key": "e37",
+      "ca": "Per a tothom",
+      "es": "Para todos",
+      "en": "For everyone"
+    },
+    {
+      "key": "e38",
+      "ca": "Posa el disc<br>que vulguis",
+      "es": "Pon el disco<br>que quieras",
+      "en": "Put on any<br>record you like"
+    },
+    {
+      "key": "e39",
+      "ca": "Seu una<br>estona",
+      "es": "Siéntate<br>un rato",
+      "en": "Sit down<br>for a while"
+    },
+    {
+      "key": "e40",
+      "ca": "El pati",
+      "es": "El patio",
+      "en": "The courtyard"
+    },
+    {
+      "key": "e41",
+      "ca": "Un llimoner, una font amb un cigne i taules a l’ombra. Des d’aquí gairebé no se sent el carrer.",
+      "es": "Un limonero, una fuente con un cisne y mesas a la sombra. Desde aquí casi no se oye la calle.",
+      "en": "A lemon tree, a fountain with a swan and tables in the shade. You can hardly hear the street from here."
+    },
+    {
+      "key": "e42",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e43",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e44",
+      "ca": "Pa amb tomàquet, embotit, fruita i cafè. A la taula llarga, o al pati si fa sol.",
+      "es": "Pan con tomate, embutido, fruta y café. En la mesa larga, o en el patio si hace sol.",
+      "en": "Bread with tomato, cured meats, fruit and coffee. At the long table, or in the courtyard if it’s sunny."
+    },
+    {
+      "key": "e45",
+      "ca": "El terrat",
+      "es": "La azotea",
+      "en": "The roof terrace"
+    },
+    {
+      "key": "e46",
+      "ca": "Fins a les 23 h",
+      "es": "Hasta las 23 h",
+      "en": "Until 11 pm"
+    },
+    {
+      "key": "e47",
+      "ca": "Puja a veure<br>com es fa fosc",
+      "es": "Sube a ver<br>cómo anochece",
+      "en": "Come up and<br>watch it get dark"
+    },
+    {
+      "key": "e48",
+      "ca": "Fins a les 21 h",
+      "es": "Hasta las 21 h",
+      "en": "Until 9 pm"
+    },
+    {
+      "key": "e49",
+      "ca": "Baixa a<br>la piscina",
+      "es": "Baja a<br>la piscina",
+      "en": "Come down<br>to the pool"
+    },
+    {
+      "key": "e50",
+      "ca": "L’spa",
+      "es": "El spa",
+      "en": "The spa"
+    },
+    {
+      "key": "e51",
+      "ca": "A sota del pati, a l’antic celler. Entres del carrer i en deu minuts ja no saps quina hora és.",
+      "es": "Debajo del patio, en la antigua bodega. Entras de la calle y en diez minutos ya no sabes qué hora es.",
+      "en": "Under the courtyard, in the old cellar. You come in from the street and ten minutes later you’ve lost track of time."
+    },
+    {
+      "key": "e52",
+      "ca": "Piscina i hammam",
+      "es": "Piscina y hammam",
+      "en": "Pool and hammam"
+    },
+    {
+      "key": "e53",
+      "ca": "45 min, 30 €",
+      "es": "45 min, 30 €",
+      "en": "45 min, €30"
+    },
+    {
+      "key": "e54",
+      "ca": "Massatge",
+      "es": "Masaje",
+      "en": "Massage"
+    },
+    {
+      "key": "e55",
+      "ca": "60 min, 75 €",
+      "es": "60 min, 75 €",
+      "en": "60 min, €75"
+    },
+    {
+      "key": "e56",
+      "ca": "Horari",
+      "es": "Horario",
+      "en": "Hours"
+    },
+    {
+      "key": "e57",
+      "ca": "De 10 a 21 h",
+      "es": "De 10 a 21 h",
+      "en": "10 am to 9 pm"
+    },
+    {
+      "key": "e58",
+      "ca": "Veïns",
+      "es": "Vecinos",
+      "en": "Locals"
+    },
+    {
+      "key": "e59",
+      "ca": "Hi pots venir encara que no dormis aquí",
+      "es": "Puedes venir aunque no duermas aquí",
+      "en": "Come along even if you’re not staying"
+    },
+    {
+      "key": "e60",
+      "ca": "La sala de massatge",
+      "es": "La sala de masaje",
+      "en": "The massage room"
+    },
+    {
+      "key": "e61",
+      "ca": "Una sola llitera, perquè ningú no tingui pressa.",
+      "es": "Una sola camilla, para que nadie tenga prisa.",
+      "en": "Just one bed, so nobody is in a hurry."
+    },
+    {
+      "key": "e62",
+      "ca": "Per quedar-s’hi una estona",
+      "es": "Para quedarse un rato",
+      "en": "Stay a while"
+    },
+    {
+      "key": "e63",
+      "ca": "Te, taronja i dos divans. Un acostuma a estar ocupat pel gat.",
+      "es": "Té, naranja y dos divanes. Uno suele estar ocupado por el gato.",
+      "en": "Tea, orange and two daybeds. The cat usually has one of them."
+    },
+    {
+      "key": "e64",
+      "ca": "On som",
+      "es": "Dónde estamos",
+      "en": "Find us"
+    },
+    {
+      "key": "e65",
+      "ca": "Al barri de Gràcia, en un carrer estret amb poc trànsit. Places, botigues petites i terrasses a quatre passes.",
+      "es": "En el barrio de Gràcia, en una calle estrecha con poco tráfico. Plazas, tiendas pequeñas y terrazas a cuatro pasos.",
+      "en": "In Gràcia, on a narrow street with little traffic. Squares, small shops and terraces a short walk away."
+    },
+    {
+      "key": "e66",
+      "ca": "Adreça",
+      "es": "Dirección",
+      "en": "Address"
+    },
+    {
+      "key": "e67",
+      "ca": "Metro",
+      "es": "Metro",
+      "en": "Metro"
+    },
+    {
+      "key": "e68",
+      "ca": "Entrada",
+      "es": "Entrada",
+      "en": "Check-in"
+    },
+    {
+      "key": "e69",
+      "ca": "A partir de les 15 h",
+      "es": "A partir de las 15 h",
+      "en": "From 3 pm"
+    },
+    {
+      "key": "e70",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Check-out"
+    },
+    {
+      "key": "e71",
+      "ca": "Fins a les 11 h",
+      "es": "Hasta las 11 h",
+      "en": "By 11 am"
+    },
+    {
+      "key": "e72",
+      "ca": "Gossos",
+      "es": "Perros",
+      "en": "Dogs"
+    },
+    {
+      "key": "e73",
+      "ca": "Benvinguts, 15 € la nit",
+      "es": "Bienvenidos, 15 € la noche",
+      "en": "Welcome, €15 a night"
+    },
+    {
+      "key": "e74",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e75",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e76",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": [
+    {
+      "id": "e1",
+      "src": "endins/img/entrada.webp",
+      "alt": "Entrada de la casa amb el terra de mosaic i les portes verdes obertes al pati del llimoner"
+    },
+    {
+      "id": "e2",
+      "src": "endins/img/facana.webp",
+      "alt": "Façana ocre amb porticons verds, balcons amb plantes i la porta entreoberta amb llum a dins"
+    },
+    {
+      "id": "e3",
+      "src": "endins/img/virreina.webp",
+      "alt": "Habitació amb butaca de mostassa, llum taronja i balcó verd"
+    },
+    {
+      "id": "e4",
+      "src": "endins/img/sol.webp",
+      "alt": "Habitació amb manta groga i cortina vermella"
+    },
+    {
+      "id": "e5",
+      "src": "endins/img/nord.webp",
+      "alt": "Habitació amb capçal de ratlles i manta blau marí"
+    },
+    {
+      "id": "e6",
+      "src": "endins/img/revolucio.webp",
+      "alt": "Habitació amb manta vermella i catifa de quadres"
+    },
+    {
+      "id": "e7",
+      "src": "endins/img/rovira.webp",
+      "alt": "Habitació amb butaca groga i balcó verd"
+    },
+    {
+      "id": "e8",
+      "src": "endins/img/diamant.webp",
+      "alt": "Habitació amb butaca de vellut blau i llit ample"
+    },
+    {
+      "id": "e9",
+      "src": "endins/img/llibertat.webp",
+      "alt": "Habitació petita amb capçal de ratlles granat i balcó"
+    },
+    {
+      "id": "e10",
+      "src": "endins/img/vila.webp",
+      "alt": "Habitació gran amb catifa de colors i butaca verda"
+    },
+    {
+      "id": "e11",
+      "src": "endins/img/saleta.webp",
+      "alt": "Sala d’estar amb sofà clar, butaques de fusta i portes verdes obertes al pati"
+    },
+    {
+      "id": "e12",
+      "src": "endins/img/sala.webp",
+      "alt": "Sala amb sofà de vellut granat, tulipes i el llimoner al pati"
+    },
+    {
+      "id": "e13",
+      "src": "endins/img/menjador.webp",
+      "alt": "Menjador amb una taula llarga de fusta, cadires de boga i el pati al fons"
+    },
+    {
+      "id": "e14",
+      "src": "endins/img/pati.webp",
+      "alt": "Pati amb font de pedra i un cigne, hortènsies, tendal de ratlles granat i portes verdes"
+    },
+    {
+      "id": "e15",
+      "src": "endins/img/esmorzar.webp",
+      "alt": "Pa amb tomàquet, embotit, formatge, taronja i cafè en una taula de fusta davant del pati"
+    },
+    {
+      "id": "e16",
+      "src": "endins/img/terrat.webp",
+      "alt": "Terrat amb tendal de ratlles, dues butaques grogues, geranis i els terrats de Barcelona al vespre"
+    },
+    {
+      "id": "e17",
+      "src": "endins/img/piscina.webp",
+      "alt": "Piscina petita sota una volta de maó, amb rajoles granat i crema, vapor i llums rodons"
+    },
+    {
+      "id": "e18",
+      "src": "endins/img/hammam.webp",
+      "alt": "Hammam amb rajola verda, una pica de coure, vapor i mimosa"
+    },
+    {
+      "id": "e19",
+      "src": "endins/img/massatge.webp",
+      "alt": "Sala de massatge sota una volta de maó, amb llençol blanc, manta mostassa i mimosa"
+    },
+    {
+      "id": "e20",
+      "src": "endins/img/descans.webp",
+      "alt": "Zona de descans amb divans de vellut granat, te, taronja i un gat negre adormit"
+    },
+    {
+      "id": "e21",
+      "src": "endins/img/facana.webp",
+      "alt": "Façana ocre de la casa a Gràcia, amb porticons verds i la porta entreoberta"
+    }
+  ]
+}

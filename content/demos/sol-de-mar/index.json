@@ -1,0 +1,523 @@
+{
+  "title": "Sol de Mar · index",
+  "demo": "sol-de-mar",
+  "file": "sol-de-mar/index.html",
+  "texts": [
+    {
+      "key": "concept",
+      "en": "Concept project by Enfora Studio. A fictional hotel: nothing here can be booked.",
+      "es": "Proyecto conceptual de Enfora Studio. Un hotel ficticio: aquí no se puede reservar nada.",
+      "ca": "Projecte conceptual d'Enfora Studio. Un hotel fictici: aquí no es pot reservar res."
+    },
+    {
+      "key": "conceptS",
+      "en": "Concept by Enfora Studio · Fictional hotel",
+      "es": "Concepto de Enfora Studio · Hotel ficticio",
+      "ca": "Concepte d'Enfora Studio · Hotel fictici"
+    },
+    {
+      "key": "nS",
+      "en": "Suites",
+      "es": "Suites",
+      "ca": "Suites"
+    },
+    {
+      "key": "nW",
+      "en": "Weddings",
+      "es": "Bodas",
+      "ca": "Casaments"
+    },
+    {
+      "key": "nE",
+      "en": "Table",
+      "es": "Mesa",
+      "ca": "Taula"
+    },
+    {
+      "key": "bookShort",
+      "en": "Reserve",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "h1",
+      "en": "A house of light <em>by the sea.</em>",
+      "es": "Una casa de luz <em>junto al mar.</em>",
+      "ca": "Una casa de llum <em>vora el mar.</em>"
+    },
+    {
+      "key": "lIn",
+      "en": "Arrival",
+      "es": "Llegada",
+      "ca": "Arribada"
+    },
+    {
+      "key": "lOut",
+      "en": "Departure",
+      "es": "Salida",
+      "ca": "Sortida"
+    },
+    {
+      "key": "lGuests",
+      "en": "Guests",
+      "es": "Huéspedes",
+      "ca": "Hostes"
+    },
+    {
+      "key": "check",
+      "en": "Check availability",
+      "es": "Ver disponibilidad",
+      "ca": "Veure disponibilitat"
+    },
+    {
+      "key": "iBig",
+      "en": "An old summer house among the pines, opened to the sea <em>and to a few guests at a time.</em>",
+      "es": "Una antigua casa de veraneo entre pinos, abierta al mar <em>y a pocos huéspedes a la vez.</em>",
+      "ca": "Una antiga casa d'estiueig entre pins, oberta al mar <em>i a pocs hostes alhora.</em>"
+    },
+    {
+      "key": "mLine",
+      "en": "Fourteen suites · A salt-water spa",
+      "es": "Catorce suites · Un spa de agua salada",
+      "ca": "Catorze suites · Un spa d'aigua salada"
+    },
+    {
+      "key": "iK",
+      "en": "The house",
+      "es": "La casa",
+      "ca": "La casa"
+    },
+    {
+      "key": "aT",
+      "en": "You arrive <em>through the bougainvillea.</em>",
+      "es": "Se llega <em>entre buganvillas.</em>",
+      "ca": "S'hi arriba <em>entre buguenvíl·lees.</em>"
+    },
+    {
+      "key": "iP",
+      "en": "White walls, terracotta floors and shutters that open onto the cove. Breakfast is served on the terrace until late, the spa uses water from the bay and every suite has its own way of looking at the sea.",
+      "es": "Paredes blancas, suelos de barro y contraventanas que se abren a la cala. El desayuno se sirve en la terraza hasta tarde, el spa usa agua de la bahía y cada suite tiene su manera de mirar el mar.",
+      "ca": "Parets blanques, terres de fang i finestrons que s'obren a la cala. L'esmorzar se serveix a la terrassa fins tard, l'spa fa servir aigua de la badia i cada suite té la seva manera de mirar el mar."
+    },
+    {
+      "key": "hl",
+      "en": "The living room, with the fire lit from October",
+      "es": "The living room, with the fire lit from October",
+      "ca": "The living room, with the fire lit from October"
+    },
+    {
+      "key": "sT",
+      "en": "Suites <em>facing the sea</em>",
+      "es": "Suites <em>frente al mar</em>",
+      "ca": "Suites <em>davant del mar</em>"
+    },
+    {
+      "key": "spK",
+      "en": "Unwind",
+      "es": "Descanso",
+      "ca": "Descans"
+    },
+    {
+      "key": "spT",
+      "en": "The <em>salt</em> spa",
+      "es": "El spa <em>de sal</em>",
+      "ca": "L'spa <em>de sal</em>"
+    },
+    {
+      "key": "spP",
+      "en": "Three treatment rooms carved into the rock, a warm salt-water pool and rituals made with olive, rosemary and sea salt from the coast.",
+      "es": "Tres cabinas excavadas en la roca, una piscina templada de agua salada y rituales con olivo, romero y sal de la costa.",
+      "ca": "Tres cabines excavades a la roca, una piscina temperada d'aigua salada i rituals amb olivera, romaní i sal de la costa."
+    },
+    {
+      "key": "spL",
+      "en": "<li data-xp=\"salt\"><span>Sea salt ritual</span><span>90 min</span></li><li data-xp=\"olive\"><span>Olive and rosemary massage</span><span>60 min</span></li><li data-xp=\"spa\"><span>Ritual for two at sunset</span><span>120 min</span></li>",
+      "es": "<li data-xp=\"salt\"><span>Ritual de sal marina</span><span>90 min</span></li><li data-xp=\"olive\"><span>Masaje de olivo y romero</span><span>60 min</span></li><li data-xp=\"spa\"><span>Ritual para dos al atardecer</span><span>120 min</span></li>",
+      "ca": "<li data-xp=\"salt\"><span>Ritual de sal marina</span><span>90 min</span></li><li data-xp=\"olive\"><span>Massatge d'olivera i romaní</span><span>60 min</span></li><li data-xp=\"spa\"><span>Ritual per a dos a la posta de sol</span><span>120 min</span></li>"
+    },
+    {
+      "key": "spB",
+      "en": "Add to your stay",
+      "es": "Añadir a tu estancia",
+      "ca": "Afegir a la teva estada"
+    },
+    {
+      "key": "g1",
+      "en": "The room for two",
+      "es": "La sala para dos",
+      "ca": "La sala per a dos"
+    },
+    {
+      "key": "g3",
+      "en": "The garden pool",
+      "es": "La piscina del jardín",
+      "ca": "La piscina del jardí"
+    },
+    {
+      "key": "g4",
+      "en": "Tea after the ritual",
+      "es": "Té después del ritual",
+      "ca": "Te després del ritual"
+    },
+    {
+      "key": "wK",
+      "en": "Celebrate",
+      "es": "Celebrar",
+      "ca": "Celebrar"
+    },
+    {
+      "key": "wT",
+      "en": "Weddings <em>on the cliff</em>",
+      "es": "Bodas <em>en el acantilado</em>",
+      "ca": "Casaments <em>al penya-segat</em>"
+    },
+    {
+      "key": "wS",
+      "en": "The whole house, <em>for you two</em>",
+      "es": "The whole house, <em>for you two</em>",
+      "ca": "The whole house, <em>for you two</em>"
+    },
+    {
+      "key": "wP1",
+      "en": "A ceremony above the cove, dinner under the pergola and the whole house for you and up to eighty guests.",
+      "es": "Una ceremonia sobre la cala, la cena bajo la pérgola y toda la casa para vosotros y hasta ochenta invitados.",
+      "ca": "Una cerimònia sobre la cala, el sopar sota la pèrgola i tota la casa per a vosaltres i fins a vuitanta convidats."
+    },
+    {
+      "key": "wP2",
+      "en": "Every couple receives a digital invitation for their guests, with the program, the rooms and the small details of the weekend.",
+      "es": "Cada pareja recibe una invitación digital para sus invitados, con el programa, las habitaciones y los pequeños detalles del fin de semana.",
+      "ca": "Cada parella rep una invitació digital per als convidats, amb el programa, les habitacions i els petits detalls del cap de setmana."
+    },
+    {
+      "key": "wL",
+      "en": "<li><span>Ceremony</span><span>Terrace over the sea</span></li><li><span>Guests</span><span>Up to 80</span></li><li><span>Rooms</span><span>14 suites</span></li><li><span>The day after</span><span>Spa and a late breakfast</span></li>",
+      "es": "<li><span>Ceremony</span><span>Terrace over the sea</span></li><li><span>Guests</span><span>Up to 80</span></li><li><span>Rooms</span><span>14 suites</span></li><li><span>The day after</span><span>Spa and a late breakfast</span></li>",
+      "ca": "<li><span>Ceremony</span><span>Terrace over the sea</span></li><li><span>Guests</span><span>Up to 80</span></li><li><span>Rooms</span><span>14 suites</span></li><li><span>The day after</span><span>Spa and a late breakfast</span></li>"
+    },
+    {
+      "key": "wB",
+      "en": "Plan your wedding",
+      "es": "Planea tu boda",
+      "ca": "Planifica el teu casament"
+    },
+    {
+      "key": "wMsg",
+      "en": "In this concept, enquiries are not sent.",
+      "es": "En este concepto, las consultas no se envían.",
+      "ca": "En aquest concepte, les consultes no s'envien."
+    },
+    {
+      "key": "wg1",
+      "en": "Dinner under the pergola",
+      "es": "Dinner under the pergola",
+      "ca": "Dinner under the pergola"
+    },
+    {
+      "key": "wg2",
+      "en": "The table by the pool",
+      "es": "The table by the pool",
+      "ca": "The table by the pool"
+    },
+    {
+      "key": "wg3",
+      "en": "Linen, stone and a velvet ribbon",
+      "es": "Linen, stone and a velvet ribbon",
+      "ca": "Linen, stone and a velvet ribbon"
+    },
+    {
+      "key": "eK",
+      "en": "Experiences",
+      "es": "Experiencias",
+      "ca": "Experiències"
+    },
+    {
+      "key": "eT",
+      "en": "Days that <em>ask for nothing</em>",
+      "es": "Días que <em>no piden nada</em>",
+      "ca": "Dies que <em>no demanen res</em>"
+    },
+    {
+      "key": "eP",
+      "en": "Small plans to add to your stay, for two or for the whole family.",
+      "es": "Pequeños planes para añadir a tu estancia, en pareja o en familia.",
+      "ca": "Petits plans per afegir a la teva estada, en parella o en família."
+    },
+    {
+      "key": "e2",
+      "en": "Lunch under the lemon tree",
+      "es": "Comida bajo el limonero",
+      "ca": "Dinar sota el llimoner"
+    },
+    {
+      "key": "e2p",
+      "en": "A long table on the terrace, fish from the port and the afternoon ahead of you.",
+      "es": "Una mesa larga en la terraza, pescado del puerto y toda la tarde por delante.",
+      "ca": "Una taula llarga a la terrassa, peix del port i tota la tarda per endavant."
+    },
+    {
+      "key": "e1",
+      "en": "Sunset sail",
+      "es": "Velero al atardecer",
+      "ca": "Veler a la posta de sol"
+    },
+    {
+      "key": "e1p",
+      "en": "Two hours along the coves on a wooden boat, with cava and something to nibble.",
+      "es": "Dos horas recorriendo las calas en un barco de madera, con cava y algo para picar.",
+      "ca": "Dues hores recorrent les cales en un vaixell de fusta, amb cava i alguna cosa per picar."
+    },
+    {
+      "key": "e3",
+      "en": "Dinner under the pines",
+      "es": "Cena bajo los pinos",
+      "ca": "Sopar sota els pins"
+    },
+    {
+      "key": "e3p",
+      "en": "A private table at the end of the garden, just for two, when the light turns gold.",
+      "es": "Una mesa privada al final del jardín, solo para dos, cuando la luz se vuelve dorada.",
+      "ca": "Una taula privada al final del jardí, només per a dos, quan la llum es torna daurada."
+    },
+    {
+      "key": "lT",
+      "en": "The sea <em>is waiting.</em>",
+      "es": "El mar <em>te espera.</em>",
+      "ca": "El mar <em>t'espera.</em>"
+    },
+    {
+      "key": "lP",
+      "en": "Ninety minutes from Barcelona, three minutes from the water.",
+      "es": "A noventa minutos de Barcelona, a tres minutos del agua.",
+      "ca": "A noranta minuts de Barcelona, a tres minuts de l'aigua."
+    },
+    {
+      "key": "lB",
+      "en": "Reserve your stay",
+      "es": "Reserva tu estancia",
+      "ca": "Reserva la teva estada"
+    },
+    {
+      "key": "fAddr",
+      "en": "Camí del Far, 14 · 17255 Begur",
+      "es": "Camí del Far, 14 · 17255 Begur",
+      "ca": "Camí del Far, 14 · 17255 Begur"
+    },
+    {
+      "key": "fStay",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "fGuide",
+      "en": "House guide",
+      "es": "Guía de la casa",
+      "ca": "House guide"
+    },
+    {
+      "key": "fNote",
+      "en": "Fictional hotel. Concept designed by Enfora Studio to show a complete guest journey.",
+      "es": "Hotel ficticio. Concepto diseñado por Enfora Studio para mostrar un recorrido completo del huésped.",
+      "ca": "Hotel fictici. Concepte dissenyat per Enfora Studio per mostrar un recorregut complet de l'hoste."
+    },
+    {
+      "key": "fPhotos",
+      "en": "Photos: Enfora Studio &amp; Unsplash",
+      "es": "Fotos: Enfora Studio y Unsplash",
+      "ca": "Photos: Enfora Studio &amp; Unsplash"
+    },
+    {
+      "key": "yStay",
+      "en": "Your stay",
+      "es": "Tu estancia",
+      "ca": "La teva estada"
+    },
+    {
+      "key": "simNote",
+      "en": "Simulated booking with fictional prices. No reservation is made and no payment is taken.",
+      "es": "Reserva simulada con precios ficticios. No se hace ninguna reserva ni se cobra nada.",
+      "ca": "Reserva simulada amb preus ficticis. No es fa cap reserva ni es cobra res."
+    },
+    {
+      "key": "tap",
+      "en": "Tap the seal",
+      "es": "Toca el sello",
+      "ca": "Toca el segell"
+    },
+    {
+      "key": "seeArr",
+      "en": "See your arrival",
+      "es": "Ver tu llegada",
+      "ca": "Veure la teva arribada"
+    },
+    {
+      "key": "close",
+      "en": "Close",
+      "es": "Cerrar",
+      "ca": "Tancar"
+    },
+    {
+      "key": "arrK",
+      "en": "On arrival",
+      "es": "A tu llegada",
+      "ca": "A la teva arribada"
+    },
+    {
+      "key": "arrT",
+      "en": "The story continues in the room.",
+      "es": "La historia continúa en la habitación.",
+      "ca": "La història continua a l'habitació."
+    },
+    {
+      "key": "arrP",
+      "en": "A printed card picks up the words of the invitation, and the key sleeve brings the invitation back as a guide for the stay.",
+      "es": "Una tarjeta impresa retoma las palabras de la invitación, y la funda de la llave vuelve a abrirla como guía de la estancia.",
+      "ca": "Una targeta impresa recupera les paraules de la invitació, i la funda de la clau la torna a obrir com a guia de l'estada."
+    },
+    {
+      "key": "cap1",
+      "en": "Welcome card, 148 × 105 mm, waiting in the room.",
+      "es": "Tarjeta de bienvenida, 148 × 105 mm, esperando en la habitación.",
+      "ca": "Targeta de benvinguda, 148 × 105 mm, esperant a l'habitació."
+    },
+    {
+      "key": "cap2",
+      "en": "Key sleeve with a QR that reopens the invitation.",
+      "es": "Funda de llave con un QR que vuelve a abrir la invitación.",
+      "ca": "Funda de clau amb un QR que torna a obrir la invitació."
+    }
+  ],
+  "images": [
+    {
+      "id": "s1",
+      "src": "sol-de-mar/img/house-sunset.webp",
+      "alt": "Stone house with bougainvillea and a pool at sunset"
+    },
+    {
+      "id": "s2",
+      "src": "sol-de-mar/img/alley.webp",
+      "alt": "Stone alley with bougainvillea leading to a blue door"
+    },
+    {
+      "id": "s3",
+      "src": "sol-de-mar/img/salon.webp",
+      "alt": "Stone living room with a fireplace, linen sofas and an arch open to the terrace and the sea"
+    },
+    {
+      "id": "s4",
+      "src": "sol-de-mar/img/spa-pool.webp",
+      "alt": "Warm indoor pool under stone vaults"
+    },
+    {
+      "id": "s5",
+      "src": "sol-de-mar/img/spa-duo.webp",
+      "alt": "Treatment room for two with an arched window onto the garden"
+    },
+    {
+      "id": "s6",
+      "src": "sol-de-mar/img/spa-garden.webp",
+      "alt": "Arched shower opening onto a garden pool"
+    },
+    {
+      "id": "s7",
+      "src": "sol-de-mar/img/spa-lounge.webp",
+      "alt": "Relaxation lounge with tea and figs"
+    },
+    {
+      "id": "s8",
+      "src": "sol-de-mar/img/wedding-ceremony.webp",
+      "alt": "Rattan chairs on the terrace facing the sea at sunset, with burgundy anthuriums along the aisle"
+    },
+    {
+      "id": "s9",
+      "src": "sol-de-mar/img/wedding-couple.webp",
+      "alt": "Bride and groom from behind, walking hand in hand towards the sea"
+    },
+    {
+      "id": "s10",
+      "src": "sol-de-mar/img/wedding-dinner.webp",
+      "alt": "Wedding dinner under a lit pergola beside the pool at dusk"
+    },
+    {
+      "id": "s11",
+      "src": "sol-de-mar/img/wedding-sunset.webp",
+      "alt": "Long table with burgundy flowers and candles by an infinity pool at sunset"
+    },
+    {
+      "id": "s12",
+      "src": "sol-de-mar/img/wedding-plate.webp",
+      "alt": "Place setting on a stone table, with a burgundy ribbon tied around the linen napkin"
+    },
+    {
+      "id": "s13",
+      "src": "sol-de-mar/img/lemon-table.webp",
+      "alt": "Table under a lemon tree on a terrace over the sea"
+    },
+    {
+      "id": "s14",
+      "src": "sol-de-mar/img/sail.webp",
+      "alt": "Wooden sailboat at sunset"
+    },
+    {
+      "id": "s15",
+      "src": "sol-de-mar/img/dinner-sunset.webp",
+      "alt": "Candlelit table under an olive tree facing the sea"
+    },
+    {
+      "id": "s16",
+      "src": "sol-de-mar/img/cove.webp",
+      "alt": "Calm cove at sunset"
+    },
+    {
+      "id": "s17",
+      "src": "sol-de-mar/img/envelopes.webp",
+      "alt": ""
+    },
+    {
+      "id": "s18",
+      "src": "sol-de-mar/img/card-table.webp",
+      "alt": "Welcome card and envelope on a stone table beside burgundy flowers"
+    },
+    {
+      "id": "s19",
+      "src": "sol-de-mar/img/${s.img}.webp",
+      "alt": "${s[lang][0]}"
+    },
+    {
+      "id": "s20",
+      "src": "sol-de-mar/img/${im}.webp",
+      "alt": "${i?'':s[lang][0]}"
+    },
+    {
+      "id": "s21",
+      "src": "sol-de-mar/img/${s.img}.webp",
+      "alt": ""
+    },
+    {
+      "id": "s22",
+      "src": "sol-de-mar/img/${m}-800.webp",
+      "alt": ""
+    },
+    {
+      "id": "s23",
+      "src": "sol-de-mar/img/${x.img}.webp",
+      "alt": ""
+    },
+    {
+      "id": "s24",
+      "src": "sol-de-mar/img/house-sunset.webp",
+      "alt": ""
+    },
+    {
+      "id": "s25",
+      "src": "sol-de-mar/img/${s.img}.webp",
+      "alt": ""
+    },
+    {
+      "id": "s26",
+      "src": "sol-de-mar/img/${x.img}.webp",
+      "alt": ""
+    }
+  ]
+}

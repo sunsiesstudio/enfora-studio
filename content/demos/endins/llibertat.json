@@ -1,0 +1,239 @@
+{
+  "title": "Endins · llibertat",
+  "demo": "endins",
+  "file": "endins/llibertat.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Habitacions",
+      "es": "Habitaciones",
+      "en": "Rooms"
+    },
+    {
+      "key": "e4",
+      "ca": "La casa",
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "key": "e5",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e6",
+      "ca": "On som",
+      "es": "Dónde estamos",
+      "en": "Find us"
+    },
+    {
+      "key": "e7",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e8",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e9",
+      "ca": "Habitació",
+      "es": "Habitación",
+      "en": "Room"
+    },
+    {
+      "key": "e10",
+      "ca": "La més petita. Els arbres del carrer arriben al balcó.",
+      "es": "La más pequeña. Los árboles de la calle llegan al balcón.",
+      "en": "The smallest one. The trees on the street reach the balcony."
+    },
+    {
+      "key": "e11",
+      "ca": "la nit, amb esmorzar",
+      "es": "la noche, con desayuno",
+      "en": "a night, with breakfast"
+    },
+    {
+      "key": "e12",
+      "ca": "Arribada",
+      "es": "Llegada",
+      "en": "Arriving"
+    },
+    {
+      "key": "e13",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Leaving"
+    },
+    {
+      "key": "e14",
+      "ca": "Hostes",
+      "es": "Huéspedes",
+      "en": "Guests"
+    },
+    {
+      "key": "e15",
+      "ca": "Reserva",
+      "es": "Reservar",
+      "en": "Book"
+    },
+    {
+      "key": "e16",
+      "ca": "L’habitació",
+      "es": "La habitación",
+      "en": "The room"
+    },
+    {
+      "key": "e17",
+      "ca": "Mida",
+      "es": "Tamaño",
+      "en": "Size"
+    },
+    {
+      "key": "e18",
+      "ca": "18 m²",
+      "es": "18 m²",
+      "en": "18 m²"
+    },
+    {
+      "key": "e19",
+      "ca": "Llit",
+      "es": "Cama",
+      "en": "Bed"
+    },
+    {
+      "key": "e20",
+      "ca": "Llit de matrimoni",
+      "es": "Cama de matrimonio",
+      "en": "Double bed"
+    },
+    {
+      "key": "e21",
+      "ca": "Places",
+      "es": "Plazas",
+      "en": "Sleeps"
+    },
+    {
+      "key": "e22",
+      "ca": "2",
+      "es": "2",
+      "en": "2"
+    },
+    {
+      "key": "e23",
+      "ca": "Bany",
+      "es": "Baño",
+      "en": "Bathroom"
+    },
+    {
+      "key": "e24",
+      "ca": "Amb dutxa",
+      "es": "Con ducha",
+      "en": "With a shower"
+    },
+    {
+      "key": "e25",
+      "ca": "Vistes",
+      "es": "Vistas",
+      "en": "View"
+    },
+    {
+      "key": "e26",
+      "ca": "Balcó al carrer",
+      "es": "Balcón a la calle",
+      "en": "Balcony over the street"
+    },
+    {
+      "key": "e27",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e28",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e29",
+      "ca": "Entrada",
+      "es": "Entrada",
+      "en": "Check-in"
+    },
+    {
+      "key": "e30",
+      "ca": "A partir de les 15 h",
+      "es": "A partir de las 15 h",
+      "en": "From 3 pm"
+    },
+    {
+      "key": "e31",
+      "ca": "Anterior",
+      "es": "Anterior",
+      "en": "Previous"
+    },
+    {
+      "key": "e32",
+      "ca": "Següent",
+      "es": "Siguiente",
+      "en": "Next"
+    },
+    {
+      "key": "e33",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e34",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e35",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": [
+    {
+      "id": "e1",
+      "src": "endins/img/llibertat.webp",
+      "alt": "Habitació petita amb capçal de ratlles granat i balcó"
+    },
+    {
+      "id": "e2",
+      "src": "endins/img/vermell.webp",
+      "alt": "Bany amb rajoles granat i dutxa de rajola vermella"
+    },
+    {
+      "id": "e3",
+      "src": "endins/img/diamant.webp",
+      "alt": "Habitació amb butaca de vellut blau i llit ample"
+    },
+    {
+      "id": "e4",
+      "src": "endins/img/vila.webp",
+      "alt": "Habitació gran amb catifa de colors i butaca verda"
+    }
+  ]
+}

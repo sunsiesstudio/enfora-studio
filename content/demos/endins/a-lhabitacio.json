@@ -1,0 +1,356 @@
+{
+  "title": "Endins · a-lhabitacio",
+  "demo": "endins",
+  "file": "endins/a-lhabitacio.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Hotel",
+      "es": "Hotel",
+      "en": "Hotel"
+    },
+    {
+      "key": "e4",
+      "ca": "Invitació",
+      "es": "Invitación",
+      "en": "Invitation"
+    },
+    {
+      "key": "e5",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e6",
+      "ca": "A l’habitació",
+      "es": "En la habitación",
+      "en": "In the room"
+    },
+    {
+      "key": "e7",
+      "ca": "El que trobes quan obres la porta.",
+      "es": "Lo que encuentras al abrir la puerta.",
+      "en": "What you find when you open the door."
+    },
+    {
+      "key": "e8",
+      "ca": "Ja ets",
+      "es": "Ya estás",
+      "en": "You’re"
+    },
+    {
+      "key": "e9",
+      "ca": "endins",
+      "es": "dentro",
+      "en": "inside"
+    },
+    {
+      "key": "e10",
+      "ca": "Marina i Pau, del 12 al 15 de gener",
+      "es": "Marina y Pau, del 12 al 15 de enero",
+      "en": "Marina and Pau, 12 to 15 January"
+    },
+    {
+      "key": "e11",
+      "ca": "per al cafè",
+      "es": "para el café",
+      "en": "for your coffee"
+    },
+    {
+      "key": "e12",
+      "ca": "La benvinguda",
+      "es": "La bienvenida",
+      "en": "The welcome"
+    },
+    {
+      "key": "e13",
+      "ca": "Una targeta amb el teu nom i una capsa de carquinyolis per al cafè.",
+      "es": "Una tarjeta con tu nombre y una caja de carquinyolis para el café.",
+      "en": "A card with your name and a box of almond biscuits for your coffee."
+    },
+    {
+      "key": "e14",
+      "ca": "Habitació 2",
+      "es": "Habitación 2",
+      "en": "Room 2"
+    },
+    {
+      "key": "e15",
+      "ca": "La clau",
+      "es": "La llave",
+      "en": "The key"
+    },
+    {
+      "key": "e16",
+      "ca": "El gat vermell perquè no es perdi, i el dibuix de la teva habitació.",
+      "es": "El gato rojo para que no se pierda, y el dibujo de tu habitación.",
+      "en": "The red cat so it doesn’t get lost, and your room’s own drawing."
+    },
+    {
+      "key": "e17",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e18",
+      "ca": "Pa amb tomàquet",
+      "es": "Pan con tomate",
+      "en": "Tomato bread"
+    },
+    {
+      "key": "e19",
+      "ca": "oli nou",
+      "es": "aceite nuevo",
+      "en": "new olive oil"
+    },
+    {
+      "key": "e20",
+      "ca": "Embotit",
+      "es": "Embutido",
+      "en": "Cured meats"
+    },
+    {
+      "key": "e21",
+      "ca": "fuet i llonganissa",
+      "es": "fuet y longaniza",
+      "en": "fuet and llonganissa"
+    },
+    {
+      "key": "e22",
+      "ca": "Formatge",
+      "es": "Queso",
+      "en": "Cheese"
+    },
+    {
+      "key": "e23",
+      "ca": "de cabra",
+      "es": "de cabra",
+      "en": "goat’s"
+    },
+    {
+      "key": "e24",
+      "ca": "Ous",
+      "es": "Huevos",
+      "en": "Eggs"
+    },
+    {
+      "key": "e25",
+      "ca": "ferrats o remenats",
+      "es": "fritos o revueltos",
+      "en": "fried or scrambled"
+    },
+    {
+      "key": "e26",
+      "ca": "Fruita",
+      "es": "Fruta",
+      "en": "Fruit"
+    },
+    {
+      "key": "e27",
+      "ca": "del mercat",
+      "es": "del mercado",
+      "en": "from the market"
+    },
+    {
+      "key": "e28",
+      "ca": "Coca de sucre",
+      "es": "Coca de azúcar",
+      "en": "Sugar coca"
+    },
+    {
+      "key": "e29",
+      "ca": "feta aquí",
+      "es": "hecha aquí",
+      "en": "baked here"
+    },
+    {
+      "key": "e30",
+      "ca": "Cada dia, de 8 a 11",
+      "es": "Cada día, de 8 a 11",
+      "en": "Every day, 8 to 11"
+    },
+    {
+      "key": "e31",
+      "ca": "L’esmorzar",
+      "es": "El desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e32",
+      "ca": "Canvia quan canvia el mercat.",
+      "es": "Cambia cuando cambia el mercado.",
+      "en": "It changes when the market does."
+    },
+    {
+      "key": "e33",
+      "ca": "Encara",
+      "es": "Aún",
+      "en": "Still"
+    },
+    {
+      "key": "e34",
+      "ca": "dormo",
+      "es": "duermo",
+      "en": "asleep"
+    },
+    {
+      "key": "e35",
+      "ca": "Passa,",
+      "es": "Pasa,",
+      "en": "Come"
+    },
+    {
+      "key": "e36",
+      "ca": "passa",
+      "es": "pasa",
+      "en": "on in"
+    },
+    {
+      "key": "e37",
+      "ca": "El penjador",
+      "es": "El colgador",
+      "en": "The door hanger"
+    },
+    {
+      "key": "e38",
+      "ca": "D’un costat, encara dormo. De l’altre, passa, passa.",
+      "es": "Por un lado, aún duermo. Por el otro, pasa, pasa.",
+      "en": "One side says I’m still asleep. The other, come on in."
+    },
+    {
+      "key": "e39",
+      "ca": "Marina i Pau",
+      "es": "Marina y Pau",
+      "en": "Marina and Pau"
+    },
+    {
+      "key": "e40",
+      "ca": "Habitació Sol",
+      "es": "Habitación Sol",
+      "en": "Room Sol"
+    },
+    {
+      "key": "e41",
+      "ca": "La carta",
+      "es": "La carta",
+      "en": "The letter"
+    },
+    {
+      "key": "e42",
+      "ca": "Paper, sobre amb folre de ratlles, com els tendals, i una etiqueta per a la maleta.",
+      "es": "Papel, sobre con forro de rayas, como los toldos, y una etiqueta para la maleta.",
+      "en": "Paper, an envelope lined with awning stripes, and a tag for your bag."
+    },
+    {
+      "key": "e43",
+      "ca": "Wifi",
+      "es": "Wifi",
+      "en": "Wi-Fi"
+    },
+    {
+      "key": "e44",
+      "ca": "Xarxa",
+      "es": "Red",
+      "en": "Network"
+    },
+    {
+      "key": "e45",
+      "ca": "Contrasenya",
+      "es": "Contraseña",
+      "en": "Password"
+    },
+    {
+      "key": "e46",
+      "ca": "El wifi",
+      "es": "El wifi",
+      "en": "The Wi-Fi"
+    },
+    {
+      "key": "e47",
+      "ca": "La contrasenya s’aprèn a la primera.",
+      "es": "La contraseña se aprende a la primera.",
+      "en": "A password you only need to read once."
+    },
+    {
+      "key": "e48",
+      "ca": "Mans",
+      "es": "Manos",
+      "en": "Hands"
+    },
+    {
+      "key": "e49",
+      "ca": "Cos",
+      "es": "Cuerpo",
+      "en": "Body"
+    },
+    {
+      "key": "e50",
+      "ca": "Cabells",
+      "es": "Pelo",
+      "en": "Hair"
+    },
+    {
+      "key": "e51",
+      "ca": "Sabó",
+      "es": "Jabón",
+      "en": "Soap"
+    },
+    {
+      "key": "e52",
+      "ca": "El bany",
+      "es": "El baño",
+      "en": "The bathroom"
+    },
+    {
+      "key": "e53",
+      "ca": "Ampolles que s’omplen de nou i un sabó vestit com les rajoles.",
+      "es": "Botellas que se rellenan y un jabón vestido como los azulejos.",
+      "en": "Bottles we refill, and a soap dressed like the tiles."
+    },
+    {
+      "key": "e54",
+      "ca": "Els posagots",
+      "es": "Los posavasos",
+      "en": "The coasters"
+    },
+    {
+      "key": "e55",
+      "ca": "Un dibuix per habitació. Al terrat es barregen tots.",
+      "es": "Un dibujo por habitación. En la azotea se mezclan todos.",
+      "en": "One drawing per room. They all get mixed up on the roof."
+    },
+    {
+      "key": "e56",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e57",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e58",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": []
+}

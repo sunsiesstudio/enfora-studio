@@ -1,0 +1,410 @@
+{
+  "title": "Undone · my-stay",
+  "demo": "undone",
+  "file": "undone/my-stay.html",
+  "texts": [
+    {
+      "key": "u1",
+      "en": "Invitation",
+      "es": "Invitación",
+      "ca": "Invitació"
+    },
+    {
+      "key": "u2",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u3",
+      "en": "In the room",
+      "es": "En la habitación",
+      "ca": "A l’habitació"
+    },
+    {
+      "key": "u4",
+      "en": "Booked",
+      "es": "Reservado",
+      "ca": "Reservat"
+    },
+    {
+      "key": "u5",
+      "en": "Your booking",
+      "es": "Tu reserva",
+      "ca": "La teva reserva"
+    },
+    {
+      "key": "u6",
+      "en": "Extras",
+      "es": "Extras",
+      "ca": "Extres"
+    },
+    {
+      "key": "u7",
+      "en": "During your stay",
+      "es": "Durante tu estancia",
+      "ca": "Durant l’estada"
+    },
+    {
+      "key": "u8",
+      "en": "Check-in",
+      "es": "Check-in",
+      "ca": "Check-in"
+    },
+    {
+      "key": "u9",
+      "en": "House rules",
+      "es": "Normas de la casa",
+      "ca": "Normes de la casa"
+    },
+    {
+      "key": "u10",
+      "en": "Your booking",
+      "es": "Tu reserva",
+      "ca": "La teva reserva"
+    },
+    {
+      "key": "u11",
+      "en": "Change your dates or the number of guests.",
+      "es": "Cambia las fechas o el número de huéspedes.",
+      "ca": "Canvia les dates o el nombre d’hostes."
+    },
+    {
+      "key": "u12",
+      "en": "Change booking",
+      "es": "Cambiar la reserva",
+      "ca": "Canviar la reserva"
+    },
+    {
+      "key": "u13",
+      "en": "Extras",
+      "es": "Extras",
+      "ca": "Extres"
+    },
+    {
+      "key": "u14",
+      "en": "During your stay",
+      "es": "Durante tu estancia",
+      "ca": "Durant l’estada"
+    },
+    {
+      "key": "u15",
+      "en": "Open what you need, choose a time and reception gets it. No need to call.",
+      "es": "Abre lo que necesites, elige hora y le llega a recepción. No hace falta llamar.",
+      "ca": "Obre el que necessitis, tria hora i arriba a recepció. No cal trucar."
+    },
+    {
+      "key": "u16",
+      "en": "Extra towels and robes",
+      "es": "Toallas y albornoces extra",
+      "ca": "Tovalloles i barnussos extra"
+    },
+    {
+      "key": "u17",
+      "en": "Included",
+      "es": "Incluido",
+      "ca": "Inclòs"
+    },
+    {
+      "key": "u18",
+      "en": "At your door within the hour.",
+      "es": "En tu puerta en menos de una hora.",
+      "ca": "A la porta en menys d’una hora."
+    },
+    {
+      "key": "u19",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u20",
+      "en": "Breakfast in your room",
+      "es": "Desayuno en la habitación",
+      "ca": "Esmorzar a l’habitació"
+    },
+    {
+      "key": "u21",
+      "en": "Eggs, sourdough, fruit and coffee, on a tray.",
+      "es": "Huevos, pan de masa madre, fruta y café, en una bandeja.",
+      "ca": "Ous, pa de massa mare, fruita i cafè, en una safata."
+    },
+    {
+      "key": "u22",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u23",
+      "en": "A flask for the boat",
+      "es": "Un termo para la barca",
+      "ca": "Un termo per a la barca"
+    },
+    {
+      "key": "u24",
+      "en": "Included",
+      "es": "Incluido",
+      "ca": "Inclòs"
+    },
+    {
+      "key": "u25",
+      "en": "Coffee or soup. Tell us which in the note.",
+      "es": "Café o sopa. Dinos cuál en la nota.",
+      "ca": "Cafè o sopa. Digue’ns quin a la nota."
+    },
+    {
+      "key": "u26",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u27",
+      "en": "Room made up later",
+      "es": "Hacer la habitación más tarde",
+      "ca": "Fer l’habitació més tard"
+    },
+    {
+      "key": "u28",
+      "en": "Included",
+      "es": "Incluido",
+      "ca": "Inclòs"
+    },
+    {
+      "key": "u29",
+      "en": "Choose a time, or skip it today.",
+      "es": "Elige una hora, o sáltatelo hoy.",
+      "ca": "Tria una hora, o salta-t’ho avui."
+    },
+    {
+      "key": "u30",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u31",
+      "en": "Laundry",
+      "es": "Lavandería",
+      "ca": "Bugada"
+    },
+    {
+      "key": "u32",
+      "en": "From £15",
+      "es": "Desde 15 £",
+      "ca": "Des de 15 £"
+    },
+    {
+      "key": "u33",
+      "en": "Leave the bag on the bed before 10. Back the next day, folded.",
+      "es": "Deja la bolsa sobre la cama antes de las 10. Vuelve al día siguiente, doblada.",
+      "ca": "Deixa la bossa sobre el llit abans de les 10. Torna l’endemà, plegada."
+    },
+    {
+      "key": "u34",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u35",
+      "en": "A lift from Norwich station",
+      "es": "Recogida en la estación de Norwich",
+      "ca": "Recollida a l’estació de Norwich"
+    },
+    {
+      "key": "u36",
+      "en": "For up to four people, with luggage.",
+      "es": "Para cuatro personas como máximo, con maletas.",
+      "ca": "Per a quatre persones com a màxim, amb maletes."
+    },
+    {
+      "key": "u37",
+      "en": "Send request",
+      "es": "Enviar la petición",
+      "ca": "Enviar la petició"
+    },
+    {
+      "key": "u38",
+      "en": "Check in online",
+      "es": "Check-in online",
+      "ca": "Check-in en línia"
+    },
+    {
+      "key": "u39",
+      "en": "It takes a minute, and your key will be ready at the desk.",
+      "es": "Es un minuto, y la llave te esperará en recepción.",
+      "ca": "És un minut, i la clau t’esperarà a recepció."
+    },
+    {
+      "key": "u40",
+      "en": "Check in",
+      "es": "Hacer el check-in",
+      "ca": "Fer el check-in"
+    },
+    {
+      "key": "u41",
+      "en": "House rules",
+      "es": "Normas de la casa",
+      "ca": "Normes de la casa"
+    },
+    {
+      "key": "u42",
+      "en": "Arriving",
+      "es": "Llegada",
+      "ca": "Arribada"
+    },
+    {
+      "key": "u43",
+      "en": "From 3 pm",
+      "es": "A partir de las 15 h",
+      "ca": "A partir de les 15 h"
+    },
+    {
+      "key": "u44",
+      "en": "Leaving",
+      "es": "Salida",
+      "ca": "Sortida"
+    },
+    {
+      "key": "u45",
+      "en": "By 11 am, or 2 pm with late check-out",
+      "es": "Hasta las 11 h, o las 14 h con salida tardía",
+      "ca": "Fins a les 11 h, o les 14 h amb sortida tardana"
+    },
+    {
+      "key": "u46",
+      "en": "Breakfast",
+      "es": "Desayuno",
+      "ca": "Esmorzar"
+    },
+    {
+      "key": "u47",
+      "en": "8 to 11, in the restaurant",
+      "es": "De 8 a 11, en el restaurante",
+      "ca": "De 8 a 11, al restaurant"
+    },
+    {
+      "key": "u48",
+      "en": "Quiet hours",
+      "es": "Horas de silencio",
+      "ca": "Hores de silenci"
+    },
+    {
+      "key": "u49",
+      "en": "10 pm to 8 am",
+      "es": "De 22 a 8 h",
+      "ca": "De 22 a 8 h"
+    },
+    {
+      "key": "u50",
+      "en": "Dogs",
+      "es": "Perros",
+      "ca": "Gossos"
+    },
+    {
+      "key": "u51",
+      "en": "In the Button rooms, up to two",
+      "es": "En las habitaciones Button, hasta dos",
+      "ca": "A les habitacions Button, fins a dos"
+    },
+    {
+      "key": "u52",
+      "en": "Boats",
+      "es": "Barcas",
+      "ca": "Barques"
+    },
+    {
+      "key": "u53",
+      "en": "In daylight, with a life jacket",
+      "es": "De día y con chaleco salvavidas",
+      "ca": "De dia i amb armilla salvavides"
+    },
+    {
+      "key": "u54",
+      "en": "Smoking",
+      "es": "Fumar",
+      "ca": "Fumar"
+    },
+    {
+      "key": "u55",
+      "en": "Outside only",
+      "es": "Solo fuera",
+      "ca": "Només a fora"
+    },
+    {
+      "key": "u56",
+      "en": "Cancel",
+      "es": "Cancelar",
+      "ca": "Cancel·lar"
+    },
+    {
+      "key": "u57",
+      "en": "Your stay",
+      "es": "Tu estancia",
+      "ca": "La teva estada"
+    },
+    {
+      "key": "u58",
+      "en": "Open your invitation",
+      "es": "Abrir la invitación",
+      "ca": "Obrir la invitació"
+    },
+    {
+      "key": "u59",
+      "en": "The Broads, Norfolk",
+      "es": "Norfolk Broads",
+      "ca": "Norfolk Broads"
+    },
+    {
+      "key": "u60",
+      "en": "Total",
+      "es": "Total",
+      "ca": "Total"
+    },
+    {
+      "key": "u61",
+      "en": "Undo",
+      "es": "Deshacer",
+      "ca": "Desfer"
+    },
+    {
+      "key": "u62",
+      "en": "Cancel booking",
+      "es": "Cancelar la reserva",
+      "ca": "Cancel·lar la reserva"
+    },
+    {
+      "key": "u63",
+      "en": "Asked",
+      "es": "Pedido",
+      "ca": "Demanat"
+    },
+    {
+      "key": "u64",
+      "en": "Undo",
+      "es": "Deshacer",
+      "ca": "Desfer"
+    },
+    {
+      "key": "u65",
+      "en": "Yes, cancel it",
+      "es": "Sí, cancelarla",
+      "ca": "Sí, cancel·la-la"
+    },
+    {
+      "key": "u66",
+      "en": "Keep it",
+      "es": "No, mantenerla",
+      "ca": "No, mantenir-la"
+    }
+  ],
+  "images": [
+    {
+      "id": "u1",
+      "src": "undone/img/wide.webp",
+      "alt": "Your room"
+    }
+  ]
+}

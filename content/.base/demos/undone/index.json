@@ -1,0 +1,967 @@
+{
+  "title": "Undone · index",
+  "demo": "undone",
+  "file": "undone/index.html",
+  "texts": [
+    {
+      "key": "u1",
+      "en": "Rooms",
+      "es": "Habitaciones",
+      "ca": "Habitacions"
+    },
+    {
+      "key": "u2",
+      "en": "Food",
+      "es": "Comer",
+      "ca": "Menjar"
+    },
+    {
+      "key": "u3",
+      "en": "The lake",
+      "es": "El lago",
+      "ca": "El llac"
+    },
+    {
+      "key": "u4",
+      "en": "Weddings",
+      "es": "Bodas",
+      "ca": "Casaments"
+    },
+    {
+      "key": "u5",
+      "en": "Find us",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "u6",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u7",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "u8",
+      "en": "A small hotel on the water",
+      "es": "Un hotel pequeño junto al agua",
+      "ca": "Un hotel petit vora l’aigua"
+    },
+    {
+      "key": "u9",
+      "en": "Arriving",
+      "es": "Llegada",
+      "ca": "Arribada"
+    },
+    {
+      "key": "u10",
+      "en": "Leaving",
+      "es": "Salida",
+      "ca": "Sortida"
+    },
+    {
+      "key": "u11",
+      "en": "Guests",
+      "es": "Huéspedes",
+      "ca": "Hostes"
+    },
+    {
+      "key": "u12",
+      "en": "Book a room",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "u13",
+      "en": "Nine blue rooms, a restaurant and a wooden jetty, on a quiet edge of the Norfolk Broads.",
+      "es": "Nueve habitaciones azules, un restaurante y un embarcadero de madera, en una orilla tranquila de los Norfolk Broads.",
+      "ca": "Nou habitacions blaves, un restaurant i un embarcador de fusta, en una riba tranquil·la dels Broads de Norfolk."
+    },
+    {
+      "key": "u14",
+      "en": "Come for a night or for a week. Breakfast is included, the rowing boats are free to use, and the lake starts at the end of the garden.",
+      "es": "Ven una noche o una semana. El desayuno está incluido, las barcas son de uso libre y el lago empieza al final del jardín.",
+      "ca": "Vine una nit o una setmana. L’esmorzar està inclòs, les barques són d’ús lliure i el llac comença al final del jardí."
+    },
+    {
+      "key": "u15",
+      "en": "Rooms",
+      "es": "Habitaciones",
+      "ca": "Habitacions"
+    },
+    {
+      "key": "u16",
+      "en": "Nine in all, painted blue, and every one faces the water.",
+      "es": "Nueve en total, pintadas de azul, y todas miran al agua.",
+      "ca": "Nou en total, pintades de blau, i totes miren a l’aigua."
+    },
+    {
+      "key": "u17",
+      "en": "Rooms 1 to 4",
+      "es": "Habitaciones 1 a 4",
+      "ca": "Habitacions 1 a 4"
+    },
+    {
+      "key": "u18",
+      "en": "A double bed by the window. Good for one, cosy for two.",
+      "es": "Una cama doble junto a la ventana. Perfecta para uno, acogedora para dos.",
+      "ca": "Un llit doble vora la finestra. Perfecta per a un, acollidora per a dos."
+    },
+    {
+      "key": "u19",
+      "en": "Double bed",
+      "es": "Cama doble",
+      "ca": "Llit doble"
+    },
+    {
+      "key": "u20",
+      "en": "Shower",
+      "es": "Ducha",
+      "ca": "Dutxa"
+    },
+    {
+      "key": "u21",
+      "en": "See the room",
+      "es": "Ver la habitación",
+      "ca": "Veure l’habitació"
+    },
+    {
+      "key": "u22",
+      "en": "Rooms 5 to 8",
+      "es": "Habitaciones 5 a 8",
+      "ca": "Habitacions 5 a 8"
+    },
+    {
+      "key": "u23",
+      "en": "More space, a king-size bed and the widest view of the water.",
+      "es": "Más espacio, cama king size y la vista más amplia del agua.",
+      "ca": "Més espai, llit king size i la vista més àmplia de l’aigua."
+    },
+    {
+      "key": "u24",
+      "en": "King-size bed",
+      "es": "Cama king size",
+      "ca": "Llit king size"
+    },
+    {
+      "key": "u25",
+      "en": "Shower",
+      "es": "Ducha",
+      "ca": "Dutxa"
+    },
+    {
+      "key": "u26",
+      "en": "See the room",
+      "es": "Ver la habitación",
+      "ca": "Veure l’habitació"
+    },
+    {
+      "key": "u27",
+      "en": "Room 9",
+      "es": "Habitación 9",
+      "ca": "Habitació 9"
+    },
+    {
+      "key": "u28",
+      "en": "Our biggest room, upstairs, with a sofa and two windows over the lake.",
+      "es": "Nuestra habitación más grande, en el piso de arriba, con sofá y dos ventanas al lago.",
+      "ca": "La nostra habitació més gran, al pis de dalt, amb sofà i dues finestres al llac."
+    },
+    {
+      "key": "u29",
+      "en": "King-size bed and sofa bed",
+      "es": "Cama king size y sofá cama",
+      "ca": "Llit king size i sofà llit"
+    },
+    {
+      "key": "u30",
+      "en": "Shower",
+      "es": "Ducha",
+      "ca": "Dutxa"
+    },
+    {
+      "key": "u31",
+      "en": "See the room",
+      "es": "Ver la habitación",
+      "ca": "Veure l’habitació"
+    },
+    {
+      "key": "u32",
+      "en": "In every room",
+      "es": "En todas las habitaciones",
+      "ca": "A totes les habitacions"
+    },
+    {
+      "key": "u33",
+      "en": "Bathroom",
+      "es": "Baño",
+      "ca": "Bany"
+    },
+    {
+      "key": "u34",
+      "en": "Stone, with a walk-in shower",
+      "es": "De piedra, con ducha a ras de suelo",
+      "ca": "De pedra, amb dutxa arran de terra"
+    },
+    {
+      "key": "u35",
+      "en": "Bed",
+      "es": "Cama",
+      "ca": "Llit"
+    },
+    {
+      "key": "u36",
+      "en": "Linen sheets and a wool blanket",
+      "es": "Sábanas de lino y manta de lana",
+      "ca": "Llençols de lli i manta de llana"
+    },
+    {
+      "key": "u37",
+      "en": "View",
+      "es": "Vistas",
+      "ca": "Vistes"
+    },
+    {
+      "key": "u38",
+      "en": "The lake",
+      "es": "El lago",
+      "ca": "El llac"
+    },
+    {
+      "key": "u39",
+      "en": "To drink",
+      "es": "Para beber",
+      "ca": "Per beure"
+    },
+    {
+      "key": "u40",
+      "en": "Coffee and tea",
+      "es": "Café y té",
+      "ca": "Cafè i te"
+    },
+    {
+      "key": "u41",
+      "en": "Breakfast",
+      "es": "Desayuno",
+      "ca": "Esmorzar"
+    },
+    {
+      "key": "u42",
+      "en": "Eggs",
+      "es": "Huevos",
+      "ca": "Ous"
+    },
+    {
+      "key": "u43",
+      "en": "soft, fried or scrambled",
+      "es": "pasados por agua, fritos o revueltos",
+      "ca": "passats per aigua, ferrats o remenats"
+    },
+    {
+      "key": "u44",
+      "en": "Sourdough",
+      "es": "Pan de masa madre",
+      "ca": "Pa de massa mare"
+    },
+    {
+      "key": "u45",
+      "en": "butter and jam",
+      "es": "mantequilla y mermelada",
+      "ca": "mantega i melmelada"
+    },
+    {
+      "key": "u46",
+      "en": "Smoked trout",
+      "es": "Trucha ahumada",
+      "ca": "Truita de riu fumada"
+    },
+    {
+      "key": "u47",
+      "en": "rye bread, dill",
+      "es": "pan de centeno, eneldo",
+      "ca": "pa de sègol, anet"
+    },
+    {
+      "key": "u48",
+      "en": "Porridge",
+      "es": "Gachas",
+      "ca": "Farinetes"
+    },
+    {
+      "key": "u49",
+      "en": "brown sugar, cream",
+      "es": "azúcar moreno, nata",
+      "ca": "sucre morè, nata"
+    },
+    {
+      "key": "u50",
+      "en": "Yoghurt",
+      "es": "Yogur",
+      "ca": "Iogurt"
+    },
+    {
+      "key": "u51",
+      "en": "stewed plums",
+      "es": "compota de ciruelas",
+      "ca": "compota de prunes"
+    },
+    {
+      "key": "u52",
+      "en": "Cinnamon bun",
+      "es": "Bollo de canela",
+      "ca": "Pasta de canyella"
+    },
+    {
+      "key": "u53",
+      "en": "baked here",
+      "es": "hecho aquí",
+      "ca": "feta aquí"
+    },
+    {
+      "key": "u54",
+      "en": "Coffee or tea",
+      "es": "Café o té",
+      "ca": "Cafè o te"
+    },
+    {
+      "key": "u55",
+      "en": "Every day, 8 to 11",
+      "es": "Cada día, de 8 a 11",
+      "ca": "Cada dia, de 8 a 11"
+    },
+    {
+      "key": "u56",
+      "en": "Food",
+      "es": "Comer",
+      "ca": "Menjar"
+    },
+    {
+      "key": "u57",
+      "en": "The restaurant is on the ground floor. We cook simple things well: eggs, bread, fish from the coast and vegetables from the farm next door.",
+      "es": "El restaurante está en la planta baja. Cocinamos bien cosas sencillas: huevos, pan, pescado de la costa y verduras de la granja de al lado.",
+      "ca": "El restaurant és a la planta baixa. Cuinem bé coses senzilles: ous, pa, peix de la costa i verdures de la granja del costat."
+    },
+    {
+      "key": "u58",
+      "en": "Breakfast",
+      "es": "Desayuno",
+      "ca": "Esmorzar"
+    },
+    {
+      "key": "u59",
+      "en": "Included, 8 to 11",
+      "es": "Incluido, de 8 a 11",
+      "ca": "Inclòs, de 8 a 11"
+    },
+    {
+      "key": "u60",
+      "en": "Lunch",
+      "es": "Comida",
+      "ca": "Dinar"
+    },
+    {
+      "key": "u61",
+      "en": "Sandwiches and soup, 12 to 3",
+      "es": "Bocadillos y sopa, de 12 a 15 h",
+      "ca": "Entrepans i sopa, de 12 a 15 h"
+    },
+    {
+      "key": "u62",
+      "en": "Supper",
+      "es": "Cena",
+      "ca": "Sopar"
+    },
+    {
+      "key": "u63",
+      "en": "Thursday to Sunday, from 7",
+      "es": "De jueves a domingo, desde las 19 h",
+      "ca": "De dijous a diumenge, des de les 19 h"
+    },
+    {
+      "key": "u64",
+      "en": "The lake",
+      "es": "El lago",
+      "ca": "El llac"
+    },
+    {
+      "key": "u65",
+      "en": "Swim",
+      "es": "Nadar",
+      "ca": "Nedar"
+    },
+    {
+      "key": "u66",
+      "en": "From the jetty, all year if you are brave. We keep towels, robes and a warm shower by the door.",
+      "es": "Desde el embarcadero, todo el año si te atreves. Tenemos toallas, albornoces y una ducha caliente junto a la puerta.",
+      "ca": "Des de l’embarcador, tot l’any si t’hi atreveixes. Tenim tovalloles, barnussos i una dutxa calenta vora la porta."
+    },
+    {
+      "key": "u67",
+      "en": "Row",
+      "es": "Remar",
+      "ca": "Remar"
+    },
+    {
+      "key": "u68",
+      "en": "Two wooden boats, free for guests. Take a map and a flask from the kitchen.",
+      "es": "Dos barcas de madera, gratis para los huéspedes. Coge un mapa y un termo de la cocina.",
+      "ca": "Dues barques de fusta, gratis per als hostes. Agafa un mapa i un termo de la cuina."
+    },
+    {
+      "key": "u69",
+      "en": "Walk",
+      "es": "Pasear",
+      "ca": "Passejar"
+    },
+    {
+      "key": "u70",
+      "en": "A flat path goes round the water in about two hours. There is a pub halfway.",
+      "es": "Un camino llano rodea el agua en unas dos horas. A mitad de camino hay un pub.",
+      "ca": "Un camí pla envolta l’aigua en unes dues hores. A mig camí hi ha un pub."
+    },
+    {
+      "key": "u71",
+      "en": "Sun",
+      "es": "Tomar el sol",
+      "ca": "Prendre el sol"
+    },
+    {
+      "key": "u72",
+      "en": "Yes, we have sunny days too. Last year we counted several.",
+      "es": "Sí, también hay días de sol. El año pasado contamos varios.",
+      "ca": "Sí, també hi ha dies de sol. L’any passat en vam comptar uns quants."
+    },
+    {
+      "key": "u73",
+      "en": "Weddings",
+      "es": "Bodas",
+      "ca": "Casaments"
+    },
+    {
+      "key": "u74",
+      "en": "You marry by the water and have dinner on the lawn",
+      "es": "Te casas junto al agua y cenas en el jardín",
+      "ca": "Et cases vora l’aigua i sopes al jardí"
+    },
+    {
+      "key": "u75",
+      "en": "The nine rooms are yours for the weekend. We tie the bows, you bring the people.",
+      "es": "Las nueve habitaciones son vuestras todo el fin de semana. Nosotros ponemos los lazos y vosotros, la gente.",
+      "ca": "Les nou habitacions són vostres tot el cap de setmana. Nosaltres hi posem els llaços i vosaltres, la gent."
+    },
+    {
+      "key": "u76",
+      "en": "Wedding guests",
+      "es": "Invitados",
+      "ca": "Convidats"
+    },
+    {
+      "key": "u77",
+      "en": "Up to 60",
+      "es": "Hasta 60",
+      "ca": "Fins a 60"
+    },
+    {
+      "key": "u78",
+      "en": "Season",
+      "es": "Temporada",
+      "ca": "Temporada"
+    },
+    {
+      "key": "u79",
+      "en": "May to September",
+      "es": "De mayo a septiembre",
+      "ca": "De maig a setembre"
+    },
+    {
+      "key": "u80",
+      "en": "Dinner",
+      "es": "Cena",
+      "ca": "Sopar"
+    },
+    {
+      "key": "u81",
+      "en": "One long table",
+      "es": "Una mesa larga",
+      "ca": "Una taula llarga"
+    },
+    {
+      "key": "u82",
+      "en": "Invitations",
+      "es": "Invitaciones",
+      "ca": "Invitacions"
+    },
+    {
+      "key": "u83",
+      "en": "One for each guest, with a ribbon to untie",
+      "es": "Una para cada invitado, con un lazo que desatar",
+      "ca": "Una per a cada convidat, amb un llaç per deslligar"
+    },
+    {
+      "key": "u84",
+      "en": "Ask for a date",
+      "es": "Preguntar por una fecha",
+      "ca": "Preguntar per una data"
+    },
+    {
+      "key": "u85",
+      "en": "This hotel is fictional, so nothing is sent.",
+      "es": "Este hotel es ficticio, así que no se envía nada.",
+      "ca": "Aquest hotel és fictici, així que no s’envia res."
+    },
+    {
+      "key": "u86",
+      "en": "Good to know",
+      "es": "Bueno saberlo",
+      "ca": "Bo de saber"
+    },
+    {
+      "key": "u87",
+      "en": "Check-in",
+      "es": "Check-in",
+      "ca": "Check-in"
+    },
+    {
+      "key": "u88",
+      "en": "From 3 pm",
+      "es": "A partir de las 15 h",
+      "ca": "A partir de les 15 h"
+    },
+    {
+      "key": "u89",
+      "en": "Check-out",
+      "es": "Check-out",
+      "ca": "Check-out"
+    },
+    {
+      "key": "u90",
+      "en": "By 11 am",
+      "es": "Hasta las 11 h",
+      "ca": "Fins a les 11 h"
+    },
+    {
+      "key": "u91",
+      "en": "Dogs",
+      "es": "Perros",
+      "ca": "Gossos"
+    },
+    {
+      "key": "u92",
+      "en": "Welcome in rooms 1 to 4",
+      "es": "Bienvenidos en las habitaciones 1 a 4",
+      "ca": "Benvinguts a les habitacions 1 a 4"
+    },
+    {
+      "key": "u93",
+      "en": "Children",
+      "es": "Niños",
+      "ca": "Nens"
+    },
+    {
+      "key": "u94",
+      "en": "Welcome, cots available",
+      "es": "Bienvenidos, hay cunas",
+      "ca": "Benvinguts, hi ha bressols"
+    },
+    {
+      "key": "u95",
+      "en": "Parking",
+      "es": "Parking",
+      "ca": "Aparcament"
+    },
+    {
+      "key": "u96",
+      "en": "Free",
+      "es": "Gratis",
+      "ca": "Gratis"
+    },
+    {
+      "key": "u97",
+      "en": "Wi-Fi",
+      "es": "Wifi",
+      "ca": "Wifi"
+    },
+    {
+      "key": "u98",
+      "en": "Everywhere",
+      "es": "En todo el hotel",
+      "ca": "A tot l’hotel"
+    },
+    {
+      "key": "u99",
+      "en": "Thank you",
+      "es": "Gracias",
+      "ca": "Gràcies"
+    },
+    {
+      "key": "u100",
+      "en": "Find us",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "u101",
+      "en": "We are on the Norfolk Broads, east of Norwich and not far from the coast.",
+      "es": "Estamos en los Norfolk Broads, al este de Norwich y cerca de la costa.",
+      "ca": "Som als Broads de Norfolk, a l’est de Norwich i a prop de la costa."
+    },
+    {
+      "key": "u102",
+      "en": "Address",
+      "es": "Dirección",
+      "ca": "Adreça"
+    },
+    {
+      "key": "u103",
+      "en": "By train",
+      "es": "En tren",
+      "ca": "En tren"
+    },
+    {
+      "key": "u104",
+      "en": "To Norwich. We can collect you",
+      "es": "Hasta Norwich. Podemos recogerte",
+      "ca": "Fins a Norwich. Et podem recollir"
+    },
+    {
+      "key": "u105",
+      "en": "By car",
+      "es": "En coche",
+      "ca": "En cotxe"
+    },
+    {
+      "key": "u106",
+      "en": "Free parking by the house",
+      "es": "Parking gratis junto a la casa",
+      "ca": "Aparcament gratis vora la casa"
+    },
+    {
+      "key": "u107",
+      "en": "By boat",
+      "es": "En barca",
+      "ca": "En barca"
+    },
+    {
+      "key": "u108",
+      "en": "Moor at our jetty",
+      "es": "Amarra en nuestro embarcadero",
+      "ca": "Amarra al nostre embarcador"
+    },
+    {
+      "key": "u109",
+      "en": "Write to us",
+      "es": "Escríbenos",
+      "ca": "Escriu-nos"
+    },
+    {
+      "key": "u110",
+      "en": "The Broads, Norfolk",
+      "es": "Norfolk Broads",
+      "ca": "Norfolk Broads"
+    },
+    {
+      "key": "u111",
+      "en": "Invitation",
+      "es": "Invitación",
+      "ca": "Invitació"
+    },
+    {
+      "key": "u112",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u113",
+      "en": "In the room",
+      "es": "En la habitación",
+      "ca": "A l’habitació"
+    },
+    {
+      "key": "u114",
+      "en": "Mo",
+      "es": "Lu",
+      "ca": "Dl"
+    },
+    {
+      "key": "u115",
+      "en": "Tu",
+      "es": "Ma",
+      "ca": "Dt"
+    },
+    {
+      "key": "u116",
+      "en": "We",
+      "es": "Mi",
+      "ca": "Dc"
+    },
+    {
+      "key": "u117",
+      "en": "Th",
+      "es": "Ju",
+      "ca": "Dj"
+    },
+    {
+      "key": "u118",
+      "en": "Fr",
+      "es": "Vi",
+      "ca": "Dv"
+    },
+    {
+      "key": "u119",
+      "en": "Sa",
+      "es": "Sá",
+      "ca": "Ds"
+    },
+    {
+      "key": "u120",
+      "en": "Su",
+      "es": "Do",
+      "ca": "Dg"
+    },
+    {
+      "key": "u121",
+      "en": "Done",
+      "es": "Listo",
+      "ca": "Fet"
+    },
+    {
+      "key": "u122",
+      "en": "When are you coming?",
+      "es": "¿Cuándo vienes?",
+      "ca": "Quan vens?"
+    },
+    {
+      "key": "u123",
+      "en": "Mo",
+      "es": "Lu",
+      "ca": "Dl"
+    },
+    {
+      "key": "u124",
+      "en": "Tu",
+      "es": "Ma",
+      "ca": "Dt"
+    },
+    {
+      "key": "u125",
+      "en": "We",
+      "es": "Mi",
+      "ca": "Dc"
+    },
+    {
+      "key": "u126",
+      "en": "Th",
+      "es": "Ju",
+      "ca": "Dj"
+    },
+    {
+      "key": "u127",
+      "en": "Fr",
+      "es": "Vi",
+      "ca": "Dv"
+    },
+    {
+      "key": "u128",
+      "en": "Sa",
+      "es": "Sá",
+      "ca": "Ds"
+    },
+    {
+      "key": "u129",
+      "en": "Su",
+      "es": "Do",
+      "ca": "Dg"
+    },
+    {
+      "key": "u130",
+      "en": "13 and over",
+      "es": "13 años o más",
+      "ca": "13 anys o més"
+    },
+    {
+      "key": "u131",
+      "en": "Up to 12",
+      "es": "Hasta 12 años",
+      "ca": "Fins a 12 anys"
+    },
+    {
+      "key": "u132",
+      "en": "Only in the Button rooms. &#163;15 a night each",
+      "es": "Solo en las habitaciones Button. 15 £ la noche cada uno",
+      "ca": "Només a les habitacions Button. 15 £ la nit cadascun"
+    },
+    {
+      "key": "u133",
+      "en": "Continue",
+      "es": "Continuar",
+      "ca": "Continuar"
+    },
+    {
+      "key": "u134",
+      "en": "Choose your room",
+      "es": "Elige tu habitación",
+      "ca": "Tria l’habitació"
+    },
+    {
+      "key": "u135",
+      "en": "Back",
+      "es": "Atrás",
+      "ca": "Enrere"
+    },
+    {
+      "key": "u136",
+      "en": "Continue",
+      "es": "Continuar",
+      "ca": "Continuar"
+    },
+    {
+      "key": "u137",
+      "en": "Anything else?",
+      "es": "¿Algo más?",
+      "ca": "Alguna cosa més?"
+    },
+    {
+      "key": "u138",
+      "en": "Back",
+      "es": "Atrás",
+      "ca": "Enrere"
+    },
+    {
+      "key": "u139",
+      "en": "Continue",
+      "es": "Continuar",
+      "ca": "Continuar"
+    },
+    {
+      "key": "u140",
+      "en": "Who is coming?",
+      "es": "¿Quién viene?",
+      "ca": "Qui ve?"
+    },
+    {
+      "key": "u141",
+      "en": "Back",
+      "es": "Atrás",
+      "ca": "Enrere"
+    },
+    {
+      "key": "u142",
+      "en": "Confirm booking",
+      "es": "Confirmar la reserva",
+      "ca": "Confirmar la reserva"
+    },
+    {
+      "key": "u143",
+      "en": "This is a demo, so nothing has been reserved and no email has been sent.",
+      "es": "Esto es una demo, así que no se ha reservado nada ni se ha enviado ningún email.",
+      "ca": "Això és una demo, així que no s’ha reservat res ni s’ha enviat cap correu."
+    },
+    {
+      "key": "u144",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u145",
+      "en": "Open your invitation",
+      "es": "Abrir la invitación",
+      "ca": "Obrir la invitació"
+    },
+    {
+      "key": "u146",
+      "en": "Your stay",
+      "es": "Tu estancia",
+      "ca": "La teva estada"
+    },
+    {
+      "key": "u147",
+      "en": "Total",
+      "es": "Total",
+      "ca": "Total"
+    },
+    {
+      "key": "u148",
+      "en": "Simulated booking with fictional prices. No reservation is made and no payment is taken.",
+      "es": "Reserva simulada con precios ficticios. No se reserva ni se cobra nada.",
+      "ca": "Reserva simulada amb preus ficticis. No es reserva ni es cobra res."
+    }
+  ],
+  "images": [
+    {
+      "id": "u1",
+      "src": "undone/img/house.webp",
+      "alt": "The hotel at dusk, a pale house with lit windows beside the lake"
+    },
+    {
+      "id": "u2",
+      "src": "undone/img/room.webp",
+      "alt": "Blue bedroom with a large window over the lake, a feather chair and a curtain tied in a bow"
+    },
+    {
+      "id": "u3",
+      "src": "undone/img/smallbed.webp",
+      "alt": "White bed under a window over the reeds and the lake"
+    },
+    {
+      "id": "u4",
+      "src": "undone/img/wide.webp",
+      "alt": "Blue bedroom with a wide window over the lake and a long curtain tied in a bow"
+    },
+    {
+      "id": "u5",
+      "src": "undone/img/top.webp",
+      "alt": "Large blue bedroom with a sofa and two windows over the lake"
+    },
+    {
+      "id": "u6",
+      "src": "undone/img/bath.webp",
+      "alt": "Stone bathroom with a walk-in shower and white towels, seen through a blue door"
+    },
+    {
+      "id": "u7",
+      "src": "undone/img/food.webp",
+      "alt": "Breakfast by the window: sourdough, butter, jam, a soft-boiled egg and coffee"
+    },
+    {
+      "id": "u8",
+      "src": "undone/img/swim.webp",
+      "alt": "Wooden jetty with a steel ladder into the lake"
+    },
+    {
+      "id": "u9",
+      "src": "undone/img/row.webp",
+      "alt": "Two white rowing boats tied to the jetty"
+    },
+    {
+      "id": "u10",
+      "src": "undone/img/walk.webp",
+      "alt": "Gravel path between birches and reeds beside the lake"
+    },
+    {
+      "id": "u11",
+      "src": "undone/img/sun.webp",
+      "alt": "The same jetty on a bright day, with sun on the water"
+    },
+    {
+      "id": "u12",
+      "src": "undone/img/wedding.webp",
+      "alt": "Long wedding table on the lawn, with a burgundy bow on every chair and the house lit behind"
+    },
+    {
+      "id": "u13",
+      "src": "undone/img/ceremony.webp",
+      "alt": "Chairs on the grass facing the jetty, with two posts and pale blue ribbons in the wind"
+    },
+    {
+      "id": "u14",
+      "src": "undone/img/front.webp",
+      "alt": "Reception with a stone desk, a lamp and a blue wall"
+    }
+  ]
+}

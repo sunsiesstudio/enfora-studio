@@ -1,0 +1,468 @@
+{
+  "title": "Endins · invitacio",
+  "demo": "endins",
+  "file": "endins/invitacio.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Hotel",
+      "es": "Hotel",
+      "en": "Hotel"
+    },
+    {
+      "key": "e4",
+      "ca": "Invitació",
+      "es": "Invitación",
+      "en": "Invitation"
+    },
+    {
+      "key": "e5",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e6",
+      "ca": "Per a",
+      "es": "Para",
+      "en": "For"
+    },
+    {
+      "key": "e7",
+      "ca": "Obre la porta per veure la invitació",
+      "es": "Abre la puerta para ver la invitación",
+      "en": "Open the door to see your invitation"
+    },
+    {
+      "key": "e8",
+      "ca": "Toca el timbre",
+      "es": "Toca el timbre",
+      "en": "Ring the bell"
+    },
+    {
+      "key": "e9",
+      "ca": "Les teves dates",
+      "es": "Tus fechas",
+      "en": "Your dates"
+    },
+    {
+      "key": "e10",
+      "ca": "Falten",
+      "es": "Faltan",
+      "en": "To go"
+    },
+    {
+      "key": "e11",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e12",
+      "ca": "Tot el de la teva reserva, en un sol lloc. Sense correus ni trucades.",
+      "es": "Todo lo de tu reserva, en un solo sitio. Sin correos ni llamadas.",
+      "en": "Everything about your booking, in one place. No emails or calls."
+    },
+    {
+      "key": "e13",
+      "ca": "Canviar dates o persones",
+      "es": "Cambiar fechas o personas",
+      "en": "Change dates or guests"
+    },
+    {
+      "key": "e14",
+      "ca": "Ho confirmem amb la casa",
+      "es": "Lo confirmamos con la casa",
+      "en": "We confirm it with the house"
+    },
+    {
+      "key": "e15",
+      "ca": "Afegir extres",
+      "es": "Añadir extras",
+      "en": "Add extras"
+    },
+    {
+      "key": "e16",
+      "ca": "Esmorzar, flors, una ampolla…",
+      "es": "Desayuno, flores, una botella…",
+      "en": "Breakfast, flowers, a bottle…"
+    },
+    {
+      "key": "e17",
+      "ca": "Fer una petició",
+      "es": "Hacer una petición",
+      "en": "Make a request"
+    },
+    {
+      "key": "e18",
+      "ca": "Tovalloles, taxi, bugaderia…",
+      "es": "Toallas, taxi, lavandería…",
+      "en": "Towels, taxi, laundry…"
+    },
+    {
+      "key": "e19",
+      "ca": "Check-in en línia",
+      "es": "Check-in online",
+      "en": "Online check-in"
+    },
+    {
+      "key": "e20",
+      "ca": "I arribes directe a l’habitació",
+      "es": "Y llegas directo a la habitación",
+      "en": "And go straight to your room"
+    },
+    {
+      "key": "e21",
+      "ca": "Obre la meva estada",
+      "es": "Abrir mi estancia",
+      "en": "Open my stay"
+    },
+    {
+      "key": "e22",
+      "ca": "A l’habitació",
+      "es": "En la habitación",
+      "en": "In your room"
+    },
+    {
+      "key": "e23",
+      "ca": "Els teus dies",
+      "es": "Tus días",
+      "en": "Your days"
+    },
+    {
+      "key": "e24",
+      "ca": "La casa",
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "key": "e25",
+      "ca": "Tot això també és teu mentre hi siguis.",
+      "es": "Todo esto también es tuyo mientras estés.",
+      "en": "All of this is yours too while you’re here."
+    },
+    {
+      "key": "e26",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e27",
+      "ca": "De 8 a 11 h",
+      "es": "De 8 a 11 h",
+      "en": "8 to 11 am"
+    },
+    {
+      "key": "e28",
+      "ca": "Pa amb tomàquet, embotit, fruita i cafè. Inclòs cada dia.",
+      "es": "Pan con tomate, embutido, fruta y café. Incluido cada día.",
+      "en": "Bread with tomato, cured meats, fruit and coffee. Included every day."
+    },
+    {
+      "key": "e29",
+      "ca": "El pati",
+      "es": "El patio",
+      "en": "The courtyard"
+    },
+    {
+      "key": "e30",
+      "ca": "Tot el dia",
+      "es": "Todo el día",
+      "en": "All day"
+    },
+    {
+      "key": "e31",
+      "ca": "Un llimoner, una font i taules a l’ombra. En veu baixa a partir de les 22 h.",
+      "es": "Un limonero, una fuente y mesas a la sombra. En voz baja a partir de las 22 h.",
+      "en": "A lemon tree, a fountain and tables in the shade. Quiet voices after 10 pm."
+    },
+    {
+      "key": "e32",
+      "ca": "De 10 a 21 h",
+      "es": "De 10 a 21 h",
+      "en": "10 am to 9 pm"
+    },
+    {
+      "key": "e33",
+      "ca": "Piscina, hammam i massatges a sota del pati. Reserva l’hora a recepció.",
+      "es": "Piscina, hammam y masajes debajo del patio. Reserva la hora en recepción.",
+      "en": "Pool, hammam and massages under the courtyard. Book a time at reception."
+    },
+    {
+      "key": "e34",
+      "ca": "La sala",
+      "es": "El salón",
+      "en": "The living room"
+    },
+    {
+      "key": "e35",
+      "ca": "Tot el dia",
+      "es": "Todo el día",
+      "en": "All day"
+    },
+    {
+      "key": "e36",
+      "ca": "Llibres, un sofà de vellut i un tocadiscos. Posa el disc que vulguis.",
+      "es": "Libros, un sofá de terciopelo y un tocadiscos. Pon el disco que quieras.",
+      "en": "Books, a velvet sofa and a record player. Put on any record you like."
+    },
+    {
+      "key": "e37",
+      "ca": "El terrat",
+      "es": "La azotea",
+      "en": "The roof terrace"
+    },
+    {
+      "key": "e38",
+      "ca": "Fins a les 23 h",
+      "es": "Hasta las 23 h",
+      "en": "Until 11 pm"
+    },
+    {
+      "key": "e39",
+      "ca": "Dues butaques grogues, geranis i els terrats del barri.",
+      "es": "Dos butacas amarillas, geranios y los tejados del barrio.",
+      "en": "Two yellow armchairs, geraniums and the rooftops of Gràcia."
+    },
+    {
+      "key": "e40",
+      "ca": "La taula llarga",
+      "es": "La mesa larga",
+      "en": "The long table"
+    },
+    {
+      "key": "e41",
+      "ca": "Tot el dia",
+      "es": "Todo el día",
+      "en": "All day"
+    },
+    {
+      "key": "e42",
+      "ca": "Per esmorzar en companyia o treballar una estona.",
+      "es": "Para desayunar en compañía o trabajar un rato.",
+      "en": "For breakfast with company, or an hour of work."
+    },
+    {
+      "key": "e43",
+      "ca": "Vols afegir res més?",
+      "es": "¿Quieres añadir algo más?",
+      "en": "Anything else?"
+    },
+    {
+      "key": "e44",
+      "ca": "El barri",
+      "es": "El barrio",
+      "en": "The area"
+    },
+    {
+      "key": "e45",
+      "ca": "Un vermut",
+      "es": "Un vermut",
+      "en": "A vermouth"
+    },
+    {
+      "key": "e46",
+      "ca": "Plaça de la Virreina, a les taules de davant de l’església",
+      "es": "Plaça de la Virreina, en las mesas de delante de la iglesia",
+      "en": "Plaça de la Virreina, at the tables facing the church"
+    },
+    {
+      "key": "e47",
+      "ca": "El mercat",
+      "es": "El mercado",
+      "en": "The market"
+    },
+    {
+      "key": "e48",
+      "ca": "Mercat de la Llibertat, millor al matí",
+      "es": "Mercat de la Llibertat, mejor por la mañana",
+      "en": "Mercat de la Llibertat, best in the morning"
+    },
+    {
+      "key": "e49",
+      "ca": "Gaudí",
+      "es": "Gaudí",
+      "en": "Gaudí"
+    },
+    {
+      "key": "e50",
+      "ca": "Casa Vicens, la primera casa que va fer",
+      "es": "Casa Vicens, la primera casa que hizo",
+      "en": "Casa Vicens, the first house he built"
+    },
+    {
+      "key": "e51",
+      "ca": "Una pel·li",
+      "es": "Una peli",
+      "en": "A film"
+    },
+    {
+      "key": "e52",
+      "ca": "Cines Verdi, en versió original",
+      "es": "Cines Verdi, en versión original",
+      "en": "Cines Verdi, in the original language"
+    },
+    {
+      "key": "e53",
+      "ca": "De nit",
+      "es": "De noche",
+      "en": "At night"
+    },
+    {
+      "key": "e54",
+      "ca": "Plaça del Sol, si vols ambient",
+      "es": "Plaça del Sol, si quieres ambiente",
+      "en": "Plaça del Sol, if you want a crowd"
+    },
+    {
+      "key": "e55",
+      "ca": "Com arribar",
+      "es": "Cómo llegar",
+      "en": "Getting here"
+    },
+    {
+      "key": "e56",
+      "ca": "Adreça",
+      "es": "Dirección",
+      "en": "Address"
+    },
+    {
+      "key": "e57",
+      "ca": "Metro",
+      "es": "Metro",
+      "en": "Metro"
+    },
+    {
+      "key": "e58",
+      "ca": "Aeroport",
+      "es": "Aeropuerto",
+      "en": "Airport"
+    },
+    {
+      "key": "e59",
+      "ca": "Mitja hora en taxi",
+      "es": "Media hora en taxi",
+      "en": "Half an hour by taxi"
+    },
+    {
+      "key": "e60",
+      "ca": "Cotxe",
+      "es": "Coche",
+      "en": "Car"
+    },
+    {
+      "key": "e61",
+      "ca": "Pàrquing a cinc minuts a peu",
+      "es": "Parking a cinco minutos a pie",
+      "en": "Car park five minutes’ walk away"
+    },
+    {
+      "key": "e62",
+      "ca": "La porta",
+      "es": "La puerta",
+      "en": "The door"
+    },
+    {
+      "key": "e63",
+      "ca": "És la verda",
+      "es": "Es la verde",
+      "en": "It’s the green one"
+    },
+    {
+      "key": "e64",
+      "ca": "Fins<br>aviat",
+      "es": "Hasta<br>pronto",
+      "en": "See you<br>soon"
+    },
+    {
+      "key": "e65",
+      "ca": "Afegeix al calendari",
+      "es": "Añadir al calendario",
+      "en": "Add to calendar"
+    },
+    {
+      "key": "e66",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e67",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e68",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e69",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": [
+    {
+      "id": "e1",
+      "src": "endins/img/pati-900.webp",
+      "alt": ""
+    },
+    {
+      "id": "e2",
+      "src": "endins/img/pati.webp",
+      "alt": "Pati amb font de pedra, hortènsies i portes verdes"
+    },
+    {
+      "id": "e3",
+      "src": "endins/img/esmorzar.webp",
+      "alt": ""
+    },
+    {
+      "id": "e4",
+      "src": "endins/img/pati.webp",
+      "alt": ""
+    },
+    {
+      "id": "e5",
+      "src": "endins/img/piscina.webp",
+      "alt": ""
+    },
+    {
+      "id": "e6",
+      "src": "endins/img/sala.webp",
+      "alt": ""
+    },
+    {
+      "id": "e7",
+      "src": "endins/img/terrat.webp",
+      "alt": ""
+    },
+    {
+      "id": "e8",
+      "src": "endins/img/menjador.webp",
+      "alt": ""
+    },
+    {
+      "id": "e9",
+      "src": "endins/img/facana.webp",
+      "alt": "Façana ocre amb porticons verds i la porta entreoberta"
+    }
+  ]
+}

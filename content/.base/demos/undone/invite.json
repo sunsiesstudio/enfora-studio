@@ -1,0 +1,175 @@
+{
+  "title": "Undone · invite",
+  "demo": "undone",
+  "file": "undone/invite.html",
+  "texts": [
+    {
+      "key": "u1",
+      "en": "Untie the bow",
+      "es": "Desata el lazo",
+      "ca": "Desfés el llaç"
+    },
+    {
+      "key": "u2",
+      "en": "Invitation",
+      "es": "Invitación",
+      "ca": "Invitació"
+    },
+    {
+      "key": "u3",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u4",
+      "en": "In the room",
+      "es": "En la habitación",
+      "ca": "A l’habitació"
+    },
+    {
+      "key": "u5",
+      "en": "Your room is booked and the lake is calm this time of year. Here is everything you need before you come.",
+      "es": "Tu habitación está reservada y el lago está tranquilo en esta época. Aquí tienes todo lo que necesitas antes de venir.",
+      "ca": "L’habitació està reservada i el llac està tranquil en aquesta època. Aquí tens tot el que necessites abans de venir."
+    },
+    {
+      "key": "u6",
+      "en": "Your dates",
+      "es": "Tus fechas",
+      "ca": "Les teves dates"
+    },
+    {
+      "key": "u7",
+      "en": "Arrive",
+      "es": "Llegada",
+      "ca": "Arribada"
+    },
+    {
+      "key": "u8",
+      "en": "Leave",
+      "es": "Salida",
+      "ca": "Sortida"
+    },
+    {
+      "key": "u9",
+      "en": "Guests",
+      "es": "Huéspedes",
+      "ca": "Hostes"
+    },
+    {
+      "key": "u10",
+      "en": "Days to go",
+      "es": "Días que faltan",
+      "ca": "Dies que falten"
+    },
+    {
+      "key": "u11",
+      "en": "Your room",
+      "es": "Tu habitación",
+      "ca": "La teva habitació"
+    },
+    {
+      "key": "u12",
+      "en": "Your days",
+      "es": "Tus días",
+      "ca": "Els teus dies"
+    },
+    {
+      "key": "u13",
+      "en": "Add something",
+      "es": "Añade algo",
+      "ca": "Afegeix alguna cosa"
+    },
+    {
+      "key": "u14",
+      "en": "Getting here",
+      "es": "Cómo llegar",
+      "ca": "Com arribar"
+    },
+    {
+      "key": "u15",
+      "en": "By train",
+      "es": "En tren",
+      "ca": "En tren"
+    },
+    {
+      "key": "u16",
+      "en": "To Norwich. We can collect you",
+      "es": "Hasta Norwich. Podemos recogerte",
+      "ca": "Fins a Norwich. Et podem recollir"
+    },
+    {
+      "key": "u17",
+      "en": "By car",
+      "es": "En coche",
+      "ca": "En cotxe"
+    },
+    {
+      "key": "u18",
+      "en": "Free parking by the house",
+      "es": "Parking gratis junto a la casa",
+      "ca": "Aparcament gratis vora la casa"
+    },
+    {
+      "key": "u19",
+      "en": "By boat",
+      "es": "En barca",
+      "ca": "En barca"
+    },
+    {
+      "key": "u20",
+      "en": "Moor at our jetty",
+      "es": "Amarra en nuestro embarcadero",
+      "ca": "Amarra al nostre embarcador"
+    },
+    {
+      "key": "u21",
+      "en": "See you soon",
+      "es": "Hasta pronto",
+      "ca": "Fins aviat"
+    },
+    {
+      "key": "u22",
+      "en": "Add to calendar",
+      "es": "Añadir al calendario",
+      "ca": "Afegir al calendari"
+    },
+    {
+      "key": "u23",
+      "en": "My stay",
+      "es": "Mi estancia",
+      "ca": "La meva estada"
+    },
+    {
+      "key": "u24",
+      "en": "The Broads, Norfolk",
+      "es": "Norfolk Broads",
+      "ca": "Norfolk Broads"
+    },
+    {
+      "key": "u25",
+      "en": "Supper",
+      "es": "Cena",
+      "ca": "Sopar"
+    },
+    {
+      "key": "u26",
+      "en": "The kitchen is open Thursday to Sunday, so we will find another evening with you.",
+      "es": "La cocina abre de jueves a domingo, así que buscaremos otra noche contigo.",
+      "ca": "La cuina obre de dijous a diumenge, així que buscarem una altra nit amb tu."
+    }
+  ],
+  "images": [
+    {
+      "id": "u1",
+      "src": "undone/img/house.webp",
+      "alt": "The hotel at dusk, a pale house with lit windows beside the lake"
+    },
+    {
+      "id": "u2",
+      "src": "undone/img/wide.webp",
+      "alt": "Your room, blue walls and a window over the lake"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "title": "Endins · la-meva-estada",
+  "demo": "endins",
+  "file": "endins/la-meva-estada.html",
+  "texts": [
+    {
+      "key": "e1",
+      "ca": "Projecte conceptual d’",
+      "es": "Proyecto conceptual de ",
+      "en": "Concept project by "
+    },
+    {
+      "key": "e2",
+      "ca": "Hotel fictici",
+      "es": "Hotel ficticio",
+      "en": "Fictional hotel"
+    },
+    {
+      "key": "e3",
+      "ca": "Hotel",
+      "es": "Hotel",
+      "en": "Hotel"
+    },
+    {
+      "key": "e4",
+      "ca": "Invitació",
+      "es": "Invitación",
+      "en": "Invitation"
+    },
+    {
+      "key": "e5",
+      "ca": "La meva estada",
+      "es": "Mi estancia",
+      "en": "My stay"
+    },
+    {
+      "key": "e6",
+      "ca": "Hola,",
+      "es": "Hola,",
+      "en": "Hello,"
+    },
+    {
+      "key": "e7",
+      "ca": "Reserva",
+      "es": "Reserva",
+      "en": "Booking"
+    },
+    {
+      "key": "e8",
+      "ca": "Extres",
+      "es": "Extras",
+      "en": "Extras"
+    },
+    {
+      "key": "e9",
+      "ca": "Durant l’estada",
+      "es": "Durante la estancia",
+      "en": "During your stay"
+    },
+    {
+      "key": "e10",
+      "ca": "Check-in",
+      "es": "Check-in",
+      "en": "Check-in"
+    },
+    {
+      "key": "e11",
+      "ca": "Normes de la casa",
+      "es": "Normas de la casa",
+      "en": "House rules"
+    },
+    {
+      "key": "e12",
+      "ca": "Després",
+      "es": "Después",
+      "en": "After your stay"
+    },
+    {
+      "key": "e13",
+      "ca": "La teva reserva",
+      "es": "Tu reserva",
+      "en": "Your booking"
+    },
+    {
+      "key": "e14",
+      "ca": "Canvia les dates o els hostes.",
+      "es": "Cambia las fechas o los huéspedes.",
+      "en": "Change your dates or the number of guests."
+    },
+    {
+      "key": "e15",
+      "ca": "Arribada",
+      "es": "Llegada",
+      "en": "Arriving"
+    },
+    {
+      "key": "e16",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Leaving"
+    },
+    {
+      "key": "e17",
+      "ca": "Hostes",
+      "es": "Huéspedes",
+      "en": "Guests"
+    },
+    {
+      "key": "e18",
+      "ca": "Canvia la reserva",
+      "es": "Cambiar la reserva",
+      "en": "Change booking"
+    },
+    {
+      "key": "e19",
+      "ca": "Extres",
+      "es": "Extras",
+      "en": "Extras"
+    },
+    {
+      "key": "e20",
+      "ca": "Durant l’estada",
+      "es": "Durante la estancia",
+      "en": "During your stay"
+    },
+    {
+      "key": "e21",
+      "ca": "Obre el que necessitis, tria hora i ens arriba a recepció.",
+      "es": "Abre lo que necesites, elige hora y nos llega a recepción.",
+      "en": "Open what you need, choose a time and reception gets it."
+    },
+    {
+      "key": "e22",
+      "ca": "Tovalloles o coixins",
+      "es": "Toallas o almohadas",
+      "en": "Towels or pillows"
+    },
+    {
+      "key": "e23",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e24",
+      "ca": "A la porta en menys d’una hora.",
+      "es": "En la puerta en menos de una hora.",
+      "en": "At your door within the hour."
+    },
+    {
+      "key": "e25",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e26",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e27",
+      "ca": "Esmorzar a l’habitació",
+      "es": "Desayuno en la habitación",
+      "en": "Breakfast in your room"
+    },
+    {
+      "key": "e28",
+      "ca": "6 € per persona",
+      "es": "6 € por persona",
+      "en": "€6 each"
+    },
+    {
+      "key": "e29",
+      "ca": "Pa amb tomàquet, embotit, fruita i cafè, en una safata.",
+      "es": "Pan con tomate, embutido, fruta y café, en una bandeja.",
+      "en": "Bread with tomato, cured meats, fruit and coffee, on a tray."
+    },
+    {
+      "key": "e30",
+      "ca": "Hora",
+      "es": "Hora",
+      "en": "Time"
+    },
+    {
+      "key": "e31",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e32",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e33",
+      "ca": "Un tocadiscos",
+      "es": "Un tocadiscos",
+      "en": "A record player"
+    },
+    {
+      "key": "e34",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e35",
+      "ca": "Te’l pugem amb tres discos. A la nota, digues què t’agrada.",
+      "es": "Te lo subimos con tres discos. En la nota, di qué te gusta.",
+      "en": "We bring it up with three records. Tell us what you like in the note."
+    },
+    {
+      "key": "e36",
+      "ca": "Hora",
+      "es": "Hora",
+      "en": "Time"
+    },
+    {
+      "key": "e37",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e38",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e39",
+      "ca": "Fer l’habitació més tard",
+      "es": "Hacer la habitación más tarde",
+      "en": "Room made up later"
+    },
+    {
+      "key": "e40",
+      "ca": "Inclòs",
+      "es": "Incluido",
+      "en": "Included"
+    },
+    {
+      "key": "e41",
+      "ca": "Tria una hora, o salta-t’ho avui.",
+      "es": "Elige una hora, o sáltatelo hoy.",
+      "en": "Choose a time, or skip it today."
+    },
+    {
+      "key": "e42",
+      "ca": "Hora",
+      "es": "Hora",
+      "en": "Time"
+    },
+    {
+      "key": "e43",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e44",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e45",
+      "ca": "Bugada",
+      "es": "Lavandería",
+      "en": "Laundry"
+    },
+    {
+      "key": "e46",
+      "ca": "Des de 15 €",
+      "es": "Desde 15 €",
+      "en": "From €15"
+    },
+    {
+      "key": "e47",
+      "ca": "Deixa la bossa sobre el llit abans de les 10. Torna l’endemà, plegada.",
+      "es": "Deja la bolsa sobre la cama antes de las 10. Vuelve al día siguiente, doblada.",
+      "en": "Leave the bag on the bed before 10. Back the next day, folded."
+    },
+    {
+      "key": "e48",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e49",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e50",
+      "ca": "Taxi a l’aeroport",
+      "es": "Taxi al aeropuerto",
+      "en": "Taxi to the airport"
+    },
+    {
+      "key": "e51",
+      "ca": "39 €",
+      "es": "39 €",
+      "en": "€39"
+    },
+    {
+      "key": "e52",
+      "ca": "Per a quatre persones, amb maletes.",
+      "es": "Para cuatro personas, con maletas.",
+      "en": "For up to four people, with luggage."
+    },
+    {
+      "key": "e53",
+      "ca": "Hora",
+      "es": "Hora",
+      "en": "Time"
+    },
+    {
+      "key": "e54",
+      "ca": "Nota (opcional)",
+      "es": "Nota (opcional)",
+      "en": "Note (optional)"
+    },
+    {
+      "key": "e55",
+      "ca": "Envia la petició",
+      "es": "Enviar la petición",
+      "en": "Send request"
+    },
+    {
+      "key": "e56",
+      "ca": "És un minut, i la clau t’esperarà a l’entrada.",
+      "es": "Es un minuto, y la llave te esperará en la entrada.",
+      "en": "It takes a minute, and your key will be waiting in the hall."
+    },
+    {
+      "key": "e57",
+      "ca": "Nom i cognoms",
+      "es": "Nombre y apellidos",
+      "en": "Full name"
+    },
+    {
+      "key": "e58",
+      "ca": "Hora d’arribada",
+      "es": "Hora de llegada",
+      "en": "Arrival time"
+    },
+    {
+      "key": "e59",
+      "ca": "Alguna cosa que hàgim de saber?",
+      "es": "¿Algo que debamos saber?",
+      "en": "Anything we should know?"
+    },
+    {
+      "key": "e60",
+      "ca": "Fes el check-in",
+      "es": "Hacer el check-in",
+      "en": "Check in"
+    },
+    {
+      "key": "e61",
+      "ca": "Normes de la casa",
+      "es": "Normas de la casa",
+      "en": "House rules"
+    },
+    {
+      "key": "e62",
+      "ca": "Arribada",
+      "es": "Llegada",
+      "en": "Arriving"
+    },
+    {
+      "key": "e63",
+      "ca": "A partir de les 15 h",
+      "es": "A partir de las 15 h",
+      "en": "From 3 pm"
+    },
+    {
+      "key": "e64",
+      "ca": "Sortida",
+      "es": "Salida",
+      "en": "Leaving"
+    },
+    {
+      "key": "e65",
+      "ca": "Fins a les 11 h, o les 14 h amb l’extra",
+      "es": "Hasta las 11 h, o las 14 h con el extra",
+      "en": "By 11 am, or 2 pm with the extra"
+    },
+    {
+      "key": "e66",
+      "ca": "Esmorzar",
+      "es": "Desayuno",
+      "en": "Breakfast"
+    },
+    {
+      "key": "e67",
+      "ca": "De 8 a 11, a la taula llarga",
+      "es": "De 8 a 11, en la mesa larga",
+      "en": "8 to 11, at the long table"
+    },
+    {
+      "key": "e68",
+      "ca": "El pati",
+      "es": "El patio",
+      "en": "The courtyard"
+    },
+    {
+      "key": "e69",
+      "ca": "En veu baixa a partir de les 22 h",
+      "es": "En voz baja a partir de las 22 h",
+      "en": "Quiet voices after 10 pm"
+    },
+    {
+      "key": "e70",
+      "ca": "El terrat",
+      "es": "La azotea",
+      "en": "The roof terrace"
+    },
+    {
+      "key": "e71",
+      "ca": "Fins a les 23 h",
+      "es": "Hasta las 23 h",
+      "en": "Until 11 pm"
+    },
+    {
+      "key": "e72",
+      "ca": "Gossos",
+      "es": "Perros",
+      "en": "Dogs"
+    },
+    {
+      "key": "e73",
+      "ca": "Fins a dos, 15 € la nit cadascun",
+      "es": "Hasta dos, 15 € la noche cada uno",
+      "en": "Up to two, €15 a night each"
+    },
+    {
+      "key": "e74",
+      "ca": "El gat",
+      "es": "El gato",
+      "en": "The cat"
+    },
+    {
+      "key": "e75",
+      "ca": "Viu aquí. No li donis pernil",
+      "es": "Vive aquí. No le des jamón",
+      "en": "Lives here. No ham, please"
+    },
+    {
+      "key": "e76",
+      "ca": "Fumar",
+      "es": "Fumar",
+      "en": "Smoking"
+    },
+    {
+      "key": "e77",
+      "ca": "Només al terrat",
+      "es": "Solo en la azotea",
+      "en": "On the roof terrace only"
+    },
+    {
+      "key": "e78",
+      "ca": "Després de l’estada",
+      "es": "Después de la estancia",
+      "en": "After your stay"
+    },
+    {
+      "key": "e79",
+      "ca": "Les teves factures i estades anteriors, sempre que les necessitis.",
+      "es": "Tus facturas y estancias anteriores, siempre que las necesites.",
+      "en": "Your invoices and past stays, whenever you need them."
+    },
+    {
+      "key": "e80",
+      "ca": "Aquesta estada",
+      "es": "Esta estancia",
+      "en": "This stay"
+    },
+    {
+      "key": "e81",
+      "ca": "La factura apareixerà aquí l’endemà de la sortida.",
+      "es": "La factura aparecerá aquí el día después de la salida.",
+      "en": "Your invoice will appear here the day after check-out."
+    },
+    {
+      "key": "e82",
+      "ca": "Estades anteriors",
+      "es": "Estancias anteriores",
+      "en": "Past stays"
+    },
+    {
+      "key": "e83",
+      "ca": "Habitació Sol",
+      "es": "Habitación Sol",
+      "en": "Room Sol"
+    },
+    {
+      "key": "e84",
+      "ca": "7–9 nov 2026 · 2 nits · 372 €",
+      "es": "7–9 nov 2026 · 2 noches · 372 €",
+      "en": "7–9 Nov 2026 · 2 nights · €372"
+    },
+    {
+      "key": "e85",
+      "ca": "Descarrega la factura",
+      "es": "Descargar la factura",
+      "en": "Download invoice"
+    },
+    {
+      "key": "e86",
+      "ca": "Habitació Virreina",
+      "es": "Habitación Virreina",
+      "en": "Room Virreina"
+    },
+    {
+      "key": "e87",
+      "ca": "14–16 març 2026 · 2 nits · 350 €",
+      "es": "14–16 mar 2026 · 2 noches · 350 €",
+      "en": "14–16 Mar 2026 · 2 nights · €350"
+    },
+    {
+      "key": "e88",
+      "ca": "Descarrega la factura",
+      "es": "Descargar la factura",
+      "en": "Download invoice"
+    },
+    {
+      "key": "e89",
+      "ca": "Torna en una altra temporada",
+      "es": "Volver en otra temporada",
+      "en": "Come back in another season"
+    },
+    {
+      "key": "e90",
+      "ca": "Factures d’exemple: Endins és un hotel fictici.",
+      "es": "Facturas de ejemplo: Endins es un hotel ficticio.",
+      "en": "Sample invoices: Endins is a fictional hotel."
+    },
+    {
+      "key": "e91",
+      "ca": "Cancel·lar",
+      "es": "Cancelar",
+      "en": "Cancel"
+    },
+    {
+      "key": "e92",
+      "ca": "La teva estada",
+      "es": "Tu estancia",
+      "en": "Your stay"
+    },
+    {
+      "key": "e93",
+      "ca": "Obre la invitació",
+      "es": "Abrir la invitación",
+      "en": "Open your invitation"
+    },
+    {
+      "key": "e94",
+      "ca": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "es": "Carrer del Llimoner, 12 · Gràcia, Barcelona",
+      "en": "Carrer del Llimoner, 12 · Gràcia, Barcelona"
+    },
+    {
+      "key": "e95",
+      "ca": "Un concepte d’",
+      "es": "Un concepto de ",
+      "en": "A concept by "
+    },
+    {
+      "key": "e96",
+      "ca": "L’hotel és fictici.",
+      "es": "El hotel es ficticio.",
+      "en": "The hotel is fictional."
+    }
+  ],
+  "images": []
+}
