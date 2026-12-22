@@ -4,9 +4,9 @@
 # Needs: the ANTHROPIC_API_KEY secret, and "Allow GitHub Actions to create and approve pull requests"
 # (Settings → Actions → General → Workflow permissions).
 name: Living Book research
+# Paused: the daily research now runs as a Claude scheduled task that fills the admin inbox
+# (content/livingbook/inbox.json). It can still be run by hand.
 on:
-  schedule:
-    - cron: "17 5 * * *"   # 06:17 in Madrid (winter), 07:17 in summer
   workflow_dispatch:
 permissions:
   contents: write
