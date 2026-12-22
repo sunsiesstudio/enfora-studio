@@ -450,7 +450,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
 .quote { grid-column: main-start / side-end; background: var(--c); padding: clamp(18px, 2vw, 28px); display: flex; flex-direction: column; gap: 30px; min-height: 360px; justify-content: space-between; }
 .t-dark .quote { color: var(--white); }
 .t-light .quote { color: var(--ink); }
-.quote::before { content: "From the book"; display: block; border-top: 2px solid currentColor; padding-top: 8px; font: 500 16px var(--text); }
+.quote::before { content: "From the report"; display: block; border-top: 2px solid currentColor; padding-top: 8px; font: 500 16px var(--text); }
 .quote p { font: 480 clamp(50px, 6vw, 104px)/.86 var(--display); letter-spacing: -.045em; color: inherit; text-indent: 0; font-style: normal; }
 .quote p::before, .quote p::after { content: ""; }
 .quote figcaption { color: inherit; font: 500 15px var(--text); }
@@ -609,3 +609,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 480; letter-spacing: -.04
 .vitals { grid-template-columns: 1fr 1fr; }
 @media (max-width: 720px) { .cover-stamp .stamp { width: 116px; height: 72px; } }
 .cover-stamp .stamp { background: rgba(34, 22, 19, .34); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+/* reading: paragraphs separated by space, no indent or hyphen breaks; drop cap sits tight to the text */
+.prose p { hyphens: manual; -webkit-hyphens: manual; }
+.prose p + p { text-indent: 0; margin-top: .9em; }
+.dropcap .prose > p:first-child::first-letter { font-size: 4.35em; line-height: .78; padding: 0 .07em 0 0; margin: .1em 0 0 -.02em; }
