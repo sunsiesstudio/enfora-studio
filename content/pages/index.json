@@ -52,9 +52,9 @@
     },
     {
       "key": "h1",
-      "en": "Direct bookings drop off between a nice website <em>and a clunky booking flow.</em>",
-      "es": "Una web bonita no sirve de mucho <em>si reservar cuesta.</em>",
-      "ca": "Un web bonic no serveix de gaire <em>si reservar-hi costa.</em>"
+      "en": "Hotels with character, <em>on screen too.</em>",
+      "es": "Hoteles con carácter, <em>también en la pantalla.</em>",
+      "ca": "Hotels amb caràcter, <em>també a la pantalla.</em>"
     },
     {
       "key": "hSub",
@@ -576,13 +576,8 @@
   "images": [
     {
       "id": "i1",
-      "src": "img/undone-lake.webp",
-      "alt": "Wooden jetty with a swimming ladder at Undone, a concept hotel by a lake in Norfolk"
-    },
-    {
-      "id": "i2",
-      "src": "img/undone-home.webp",
-      "alt": ""
+      "src": "img/endins-entrada.webp",
+      "alt": "Entrance of Endins, a concept hotel in Gràcia: mosaic floor and green doors open to a lemon-tree courtyard"
     },
     {
       "id": "i3",
