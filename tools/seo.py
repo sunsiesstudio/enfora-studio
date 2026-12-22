@@ -514,7 +514,7 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: {SITE}sitemap.xml
-Sitemap: {SITE}livingbook/sitemap.xml
+Sitemap: {SITE}livingreport/sitemap.xml
 """
 
 def run():

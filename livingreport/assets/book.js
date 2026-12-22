@@ -1,4 +1,4 @@
-/* The Living Book of Hospitality · small enhancements. Every page works without this file. */
+/* The Living Report of Hospitality · small enhancements. Every page works without this file. */
 (function () {
   "use strict";
   var BASE = "/livingbook/";
@@ -8,7 +8,7 @@
 
   function utcDay(iso) { var p = iso.split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
   function todayUTC() {
-    // the book lives in Europe; count days on the reader's own calendar
+    // the report lives in Europe; count days on the reader's own calendar
     var n = new Date();
     return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
   }
@@ -45,7 +45,7 @@
     }
   });
 
-  // Read as it was: open the book on any date
+  // Read as it was: open the report on any date
   var form = document.querySelector("[data-timemachine]");
   if (form) {
     var input = form.querySelector("input");
@@ -55,7 +55,7 @@
       ev.preventDefault();
       var d = input.value, ed = (data.editions || []).slice().sort();
       if (!d) return;
-      if (d < data.born) { msg.textContent = "The book was not yet born on that date. It was first published on " + data.born + "."; input.focus(); return; }
+      if (d < data.born) { msg.textContent = "The report was not yet born on that date. It was first published on " + data.born + "."; input.focus(); return; }
       var pick = null;
       ed.forEach(function (x) { if (x <= d) pick = x; });
       var latest = ed[ed.length - 1];

@@ -14,7 +14,7 @@ on:
     paths:
       - "content/livingbook/**"
       - "tools/build_livingbook.py"
-      - "livingbook/assets/**"
+      - "livingreport/assets/**"
   workflow_dispatch:
 permissions:
   contents: write
@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "Enfora Studio"
           git config user.email "hola@enforastudio.com"
-          git add -A livingbook thelivingbookofhospitality content/livingbook
+          git add -A livingreport livingbook thelivingbookofhospitality content/livingbook
           git diff --cached --quiet && exit 0
           git commit -m "Living Book: build [skip ci]"
           git pull --rebase origin main

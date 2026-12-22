@@ -426,11 +426,11 @@ collections:
               - {label: "Entradilla", name: t-lead, widget: string}
               - {label: "Texto", name: t-body, widget: string}
 
-  # ── The Living Book of Hospitality (enforastudio.com/livingbook) ──
+  # ── The Living Report of Hospitality (enforastudio.com/livingreport) ──
   # Se edita un borrador por capítulo. Al guardar con «Publicar» marcado, una GitHub Action lo convierte en una
   # revisión nueva con fecha de hoy; las revisiones anteriores no se tocan nunca (Read as it was).
   - name: livingbook
-    label: "Living Book · capítulos"
+    label: "Living Report · capítulos"
     label_singular: "capítulo"
     description: "Edita el texto de cada capítulo. Los cambios no salen en la web hasta que marcas «Publicar esta revisión» y guardas. En inglés."
     folder: content/livingbook/drafts
@@ -440,7 +440,7 @@ collections:
     delete: false
     identifier_field: chapter
     summary: "{{chapter}}{{publish | ternary(' · se publicará al guardar', '')}}"
-    preview_path: "livingbook/{{chapter}}/"
+    preview_path: "livingreport/{{chapter}}/"
     fields:
       - {label: "Capítulo", name: chapter, widget: hidden}
       - {label: "Basado en la revisión del", name: based_on, widget: hidden}
@@ -572,7 +572,7 @@ collections:
               - {label: "Fuentes (ids del registro)", name: ids, widget: list, field: {label: "id", name: id, widget: string}}
 
   - name: livingbook-index
-    label: "Living Book · índice"
+    label: "Living Report · índice"
     description: "Títulos, entradillas, fotos y colores de los capítulos. La URL (slug) de un capítulo no se cambia nunca."
     files:
       - name: book
@@ -605,7 +605,7 @@ collections:
             name: chapters
             widget: list
             summary: "{{n}} · {{title}}"
-            hint: "Un capítulo nuevo va siempre al final, con el número siguiente. Escríbele después el contenido en «Living Book · capítulos». Para cerrar uno, rellena «Cerrado el»; no se borran."
+            hint: "Un capítulo nuevo va siempre al final, con el número siguiente. Escríbele después el contenido en «Living Report · capítulos». Para cerrar uno, rellena «Cerrado el»; no se borran."
             fields:
               - {label: "Número", name: n, widget: string, hint: "01, 02… El nuevo, el siguiente."}
               - {label: "Slug (URL, no se cambia nunca)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', "Solo minúsculas, números y guiones"]}

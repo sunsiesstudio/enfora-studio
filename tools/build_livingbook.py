@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build The Living Book of Hospitality (enforastudio.com/livingbook/).
+"""Build The Living Report of Hospitality (enforastudio.com/livingreport/).
 
 Run from anywhere:
-    python3 tools/build_livingbook.py          build the book and seal newly published revisions
+    python3 tools/build_livingbook.py          build the report and seal newly published revisions
     python3 tools/build_livingbook.py --check  verify only (used in pull requests): fails if a published
                                                revision was edited or deleted; writes nothing
 
@@ -23,7 +23,7 @@ except Exception:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "content", "livingbook")
-OUTNAME = "livingbook"
+OUTNAME = "livingreport"
 OUT = os.path.join(ROOT, OUTNAME)
 BASE = "/" + OUTNAME + "/"
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
@@ -48,7 +48,7 @@ def load():
             r = json.load(open(p, encoding="utf-8"))
             r["_path"] = os.path.relpath(p, ROOT).replace(os.sep, "/")
             if r.get("chapter") != c["slug"]:
-                sys.exit(f"living book: {r['_path']} says chapter {r.get('chapter')!r}")
+                sys.exit(f"living report: {r['_path']} says chapter {r.get('chapter')!r}")
             if r.get("status") == "published":
                 items.append(r)
         items.sort(key=lambda r: r["date"])
@@ -78,7 +78,7 @@ def ledger(revs, check):
             added.append(p)
             led[p] = h
     if errors:
-        sys.exit("living book: history check failed\n  " + "\n  ".join(errors))
+        sys.exit("living report: history check failed\n  " + "\n  ".join(errors))
     if added and not check:
         json.dump(dict(sorted(led.items())), open(path, "w", encoding="utf-8"), indent=2)
         open(path, "a").write("\n")
@@ -337,14 +337,14 @@ def topbar(book, base, asof):
 def asof_banner(day, slug=None, latest=None):
     cur = BASE + (f"{slug}/" if slug else "")
     return (f'<div class="asof" role="note"><span class="asof-s">Archive</span>'
-            f'<p>You are reading the book as it was on <strong>{fmt(day)}</strong>.</p>'
+            f'<p>You are reading the report as it was on <strong>{fmt(day)}</strong>.</p>'
             f'<a href="{cur}">Return to the current edition</a></div>')
 
 
 def footer(book, base):
     return (f'<footer class="foot"><div class="foot-t"><p class="foot-tag">{e(book["tagline"])}</p>'
             f'<p>Published by <a href="{e(book["publisher_url"])}">{e(book["publisher"])}</a></p></div>'
-            f'<p class="foot-word" aria-hidden="true">Living Book</p></footer>')
+            f'<p class="foot-word" aria-hidden="true">Living Report</p></footer>')
 
 
 def page(headhtml, body, data):
@@ -354,7 +354,7 @@ def page(headhtml, body, data):
 # ───────────────────────── pages ─────────────────────────
 
 def latest_signals(vis, sources, base, limit=6):
-    """The newest signals across the book, so the cover shows the research moving."""
+    """The newest signals across the report, so the cover shows the research moving."""
     items = []
     for c, r in vis:
         for b in r["blocks"]:
@@ -364,7 +364,7 @@ def latest_signals(vis, sources, base, limit=6):
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     if not items:
         return ('<section class="latest" aria-labelledby="ls-h"><h2 class="lbl" id="ls-h">Latest signals</h2>'
-                '<p class="latest-empty">The daily research starts here. New evidence will appear as it is reviewed and added to the book.</p></section>')
+                '<p class="latest-empty">The daily research starts here. New evidence will appear as it is reviewed and added to the report.</p></section>')
     li = ""
     for d, _, c, s in items[:limit]:
         src = sources.get(s.get("source")) or {}
@@ -376,7 +376,7 @@ def latest_signals(vis, sources, base, limit=6):
 
 
 def cover(book, revs, editions, day=None, sources=None):
-    """Cover + contents. day=None is the current edition; otherwise the book as it was on that day."""
+    """Cover + contents. day=None is the current edition; otherwise the report as it was on that day."""
     sources = sources or {}
     base = BASE if not day else f"{BASE}as-of/{day}/"
     vis = visible(book, revs, day)
@@ -419,7 +419,7 @@ def cover(book, revs, editions, day=None, sources=None):
   <ol class="ix-list">{rows}</ol>
   {latest_signals(vis, sources, base)}
   <div class="contents-foot">
-   <a class="arch-link" href="{BASE}archive/"><span class="lbl">Read as it was</span><span>Open the book on any past date, and see what has changed and why.</span></a>
+   <a class="arch-link" href="{BASE}archive/"><span class="lbl">Read as it was</span><span>Open the report on any past date, and see what has changed and why.</span></a>
   </div>
  </section>
 </main>
@@ -469,7 +469,7 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
 <main id="main" class="chapter t-{c["tone"]}" style="--c:{c["color"]};--ca:{accent(c)}">
  <header class="opening op-{c["tone"]}">
   <div class="op-t">
-   <p class="cap"><span>The Living Book</span><span>Chapter</span><span>{c["n"]}</span></p>
+   <p class="cap"><span>The Living Report</span><span>Chapter</span><span>{c["n"]}</span></p>
    <h1>{e(t_now)}</h1>
    {fmr}
    <p class="op-e">{e(r.get("eyebrow"))}</p>
@@ -516,7 +516,7 @@ def archive_page(book, revs, editions):
                     f'<span class="rg-s">{e(r["summary"])}</span></span></li>')
         book_link = BASE if d == latest else f"{BASE}as-of/{d}/"
         reg += (f'<li class="rg"><div class="rg-d"><time datetime="{d}">{fmt(d)}</time>'
-                f'<a href="{book_link}">Open the book as it was</a></div><ol>{ent}</ol></li>')
+                f'<a href="{book_link}">Open the report as it was</a></div><ol>{ent}</ol></li>')
     beliefs = ""
     for slug, items in revs.items():
         for r in items:
@@ -532,9 +532,9 @@ def archive_page(book, revs, editions):
  <header class="ar-h">
   <p class="lbl">The archive</p>
   <h1>Read as it was</h1>
-  <p class="ar-d">Every published revision of this book is kept exactly as it was. Choose a date to read the book as it stood that day, or follow the register to see what changed and why.</p>
+  <p class="ar-d">Every published revision of this report is kept exactly as it was. Choose a date to read the report as it stood that day, or follow the register to see what changed and why.</p>
   <form class="tm" data-timemachine>
-   <label for="tm-d">Open the book on</label>
+   <label for="tm-d">Open the report on</label>
    <input id="tm-d" name="d" type="date" min="{book["born"]}" max="{datetime.date.today().isoformat()}" value="{editions[0] if editions else book["born"]}" required>
    <button type="submit">Open</button>
    <p class="tm-msg" role="status" aria-live="polite"></p>
@@ -544,7 +544,7 @@ def archive_page(book, revs, editions):
  <section class="register" aria-labelledby="rg-h"><h2 id="rg-h" class="lbl">The register of revisions</h2><ol>{reg}</ol></section>
 </main>
 {footer(book, BASE)}"""
-    return page(head(book, f'Read as it was · {book["title"]}', "Every published revision of The Living Book of Hospitality, kept as it was.",
+    return page(head(book, f'Read as it was · {book["title"]}', "Every published revision of The Living Report of Hospitality, kept as it was.",
                      SITE_URL.rstrip("/") + BASE + "archive/"), body,
                 {"editions": editions, "born": book["born"], "day": None, "chapter": None})
 
@@ -561,7 +561,7 @@ def run(check=False):
     book, sources, revs = load()
     added = ledger(revs, check)
     if check:
-        print(f"living book: history intact ({sum(len(v) for v in revs.values())} published revisions, {len(added)} new)")
+        print(f"living report: history intact ({sum(len(v) for v in revs.values())} published revisions, {len(added)} new)")
         return
     editions = sorted({r["date"] for items in revs.values() for r in items})
     # generated pages are rebuilt from scratch; assets/ is hand-written and kept
@@ -588,14 +588,14 @@ def run(check=False):
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     n = sum(1 for _ in glob.glob(os.path.join(OUT, "**", "index.html"), recursive=True))
     redirects()
-    print(f"living book: {n} pages, {len(editions)} editions" + (f", sealed {len(added)} revision(s)" if added else ""))
+    print(f"living report: {n} pages, {len(editions)} editions" + (f", sealed {len(added)} revision(s)" if added else ""))
 
 
-OLD_PATHS = ["thelivingbookofhospitality"]  # earlier addresses of the book; their links keep working
+OLD_PATHS = ["thelivingbookofhospitality", "livingbook"]  # earlier addresses of the report; their links keep working
 
 
 def redirects():
-    """Mirror every page at the book's old addresses as a redirect to its current one."""
+    """Mirror every page at the report's old addresses as a redirect to its current one."""
     for old in OLD_PATHS:
         root = os.path.join(ROOT, old)
         shutil.rmtree(root, ignore_errors=True)
@@ -606,11 +606,11 @@ def redirects():
             d = os.path.join(root, "" if rel == "." else rel)
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
-                f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Living Book of Hospitality</title>'
+                f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Living Report of Hospitality</title>'
                 f'<link rel="canonical" href="{url}"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={to}">'
                 f'<script>location.replace("{to}" + location.search + location.hash)</script></head>'
-                f'<body><p>The book has moved to <a href="{to}">{url}</a>.</p></body></html>\n')
+                f'<body><p>The report has moved to <a href="{to}">{url}</a>.</p></body></html>\n')
 
 
 if __name__ == "__main__":
