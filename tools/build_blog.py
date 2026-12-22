@@ -139,7 +139,7 @@ def head(title, desc, url, img, extra="", date=None):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">{f'<meta property="article:published_time" content="{date}">' if date else ""}<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}img/{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Enfora Journal" href="{BASE}blog/feed.xml">
-<link rel="icon" href="../img/sello.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link href="../fonts/fonts.css" rel="stylesheet">
 {extra}<style>{CSS}</style></head><body>"""
 
