@@ -46,8 +46,10 @@ def _shift(value, src_rel, loc):
     if not path:
         return value
     target = posixpath.normpath(posixpath.join(posixpath.dirname(src_rel), path))
-    if target.endswith("/") or path.endswith("/"):
-        target = target.rstrip("/") + "/index.html"
+    if target == ".":  # the home page, linked as ./ or ../
+        target = "index.html"
+    elif path.endswith("/"):
+        target = target + "/index.html"
     if target in loc or (target + "/index.html") in loc:
         return value  # same structure inside es/ and ca/
     return "../" + value

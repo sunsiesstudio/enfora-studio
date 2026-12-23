@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script id="clean-url">/index\.html$/.test(location.pathname)&&/^http/.test(location.protocol)&&history.replaceState(history.state,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sol de Mar website · Concept by Enfora Studio</title>
 <meta name="description" content="Sol de Mar website — interactive demo of Sol de Mar, a fictional boutique hotel. Conceptual project by Enfora Studio, not a real hotel.">
@@ -898,7 +899,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 <script id="enfora-link" data-base="../">(function(){
 var L=function(){var l='en';try{l=localStorage.getItem('soldemar-lang')||localStorage.getItem('enfora-lang')||document.documentElement.lang||'en'}catch(e){}l=(l||'en').slice(0,2);return l==='es'||l==='ca'?l:'en'};
 var cs=document.currentScript,base=cs&&cs.dataset.base!=null?cs.dataset.base:'../';
-function href(){var l=L();return base+(l==='en'?'':l+'/')+'index.html'}
+function href(){var l=L();return (base+(l==='en'?'':l+'/'))||'./'}
 var busy=false;
 function run(){if(busy)return;busy=true;var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(n.nodeValue.indexOf('Enfora Studio')<0)return 2;for(var p=n.parentNode;p&&p!==document.body;p=p.parentNode){var t=p.nodeName;if(t==='A'||t==='SCRIPT'||t==='STYLE'||t==='TITLE'||t==='BUTTON'||t==='TEXTAREA'||t==='OPTION'||t==='SVG'||t==='text'||(p.namespaceURI&&p.namespaceURI.indexOf('svg')>-1))return 2}return 1}}),list=[],n;
 while(n=w.nextNode())list.push(n);

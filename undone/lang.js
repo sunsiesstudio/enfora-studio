@@ -52,7 +52,7 @@ if(lang!=='en'){
  new MutationObserver(function(M){M.forEach(function(m){if(m.type==='childList')m.addedNodes.forEach(walk);else if(m.type==='characterData')text(m.target);else el(m.target)})}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:AT});
 }
 document.addEventListener('DOMContentLoaded',function(){
- if(lang!=='en'){document.title=T(document.title)||document.title;document.querySelectorAll('a.en').forEach(function(a){a.href='../'+lang+'/index.html'})}
+ if(lang!=='en'){document.title=T(document.title)||document.title;document.querySelectorAll('a.en').forEach(function(a){a.href='../'+lang+'/'})}
  var c=document.querySelector('.concept');if(!c)return;var g=document.createElement('span');g.className='lg';g.setAttribute('role','group');g.setAttribute('aria-label',lang==='en'?'Language':'Idioma');
  g.innerHTML=['en','es','ca'].map(function(l){return '<button type="button" data-l="'+l+'" aria-pressed="'+(l===lang)+'">'+l.toUpperCase()+'</button>'}).join('');c.appendChild(g);
  g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;LS('enfora-lang',b.dataset.l);location.href=location.pathname+(location.search?'':'')+location.hash.replace('#book','');if(location.hash||!location.search)location.reload()})});
