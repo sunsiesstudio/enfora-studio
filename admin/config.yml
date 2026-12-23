@@ -280,6 +280,41 @@ collections:
               - {label: "Id", name: id, widget: hidden}
               - {label: "Foto", name: src, widget: image, choose_url: false}
               - {label: "Descripción (alt, en inglés)", name: alt, widget: string, required: false}
+      - name: return
+        label: "Volver"
+        file: content/pages/return.json
+        format: json
+        preview_path: "es/return.html"
+        fields:
+          - {label: "Página", name: title, widget: hidden}
+          - {label: "Archivo", name: file, widget: hidden}
+          - label: "Textos"
+            name: texts
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.es}}"
+            hint: "Cada bloque es un texto de la página en inglés, castellano y catalán. <em>…</em> pone la cursiva, <br> es un salto de línea."
+            fields:
+              - {label: "Clave", name: key, widget: hidden}
+              - {label: "English", name: en, widget: text}
+              - {label: "Castellano", name: es, widget: text}
+              - {label: "Català", name: ca, widget: text}
+          - label: "Fotos"
+            name: images
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.alt}}"
+            hint: "Sube una foto nueva para cambiarla. Se crean solas las versiones web y móvil."
+            fields:
+              - {label: "Id", name: id, widget: hidden}
+              - {label: "Foto", name: src, widget: image, choose_url: false}
+              - {label: "Descripción (alt, en inglés)", name: alt, widget: string, required: false}
       - name: presence
         label: "Presencia digital"
         file: content/pages/presence.json

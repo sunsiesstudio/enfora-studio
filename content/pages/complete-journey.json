@@ -40,9 +40,9 @@
     },
     {
       "key": "in",
-      "en": "For openings, renovations and new chapters that need one experience from beginning to end. We design the five moments together: brand, website, booking, the weeks before arrival and the pieces guests find in the room.",
-      "es": "Para aperturas, reformas y nuevos capítulos que piden una sola experiencia de principio a fin. Diseñamos los cinco momentos juntos: marca, web, reserva, las semanas antes de llegar y las piezas que el huésped encuentra en la habitación.",
-      "ca": "Per a obertures, reformes i nous capítols que demanen una sola experiència de principi a fi. Dissenyem els cinc moments junts: marca, web, reserva, les setmanes abans d'arribar i les peces que l'hoste troba a l'habitació."
+      "en": "For openings, renovations and new chapters that need one experience from beginning to end. We design the six moments together: brand, website, booking, the weeks before arrival, the pieces in the room and what guests receive once they are home.",
+      "es": "Para aperturas, reformas y nuevos capítulos que piden una sola experiencia de principio a fin. Diseñamos los seis momentos juntos: marca, web, reserva, las semanas antes de llegar, las piezas de la habitación y lo que el huésped recibe al volver a casa.",
+      "ca": "Per a obertures, reformes i nous capítols que demanen una sola experiència de principi a fi. Dissenyem els sis moments junts: marca, web, reserva, les setmanes abans d'arribar, les peces de l'habitació i el que l'hoste rep quan torna a casa."
     },
     {
       "key": "mlb",
@@ -52,9 +52,9 @@
     },
     {
       "key": "mo",
-      "en": "Everything, from the first search to the room.",
-      "es": "Todo, de la primera búsqueda a la habitación.",
-      "ca": "Tot, de la primera cerca a l'habitació."
+      "en": "Everything, from the first search to the next stay.",
+      "es": "Todo, de la primera búsqueda a la próxima estancia.",
+      "ca": "Tot, de la primera cerca a la pròxima estada."
     },
     {
       "key": "h_inc",
@@ -121,6 +121,18 @@
       "en": "Stationery, signage and amenities that continue the same story in the room.",
       "es": "Papelería, señalética y amenities que continúan la misma historia en la habitación.",
       "ca": "Papereria, senyalística i amenities que continuen la mateixa història a l'habitació."
+    },
+    {
+      "key": "i5t",
+      "en": "After the stay",
+      "es": "Después de la estancia",
+      "ca": "Després de l’estada"
+    },
+    {
+      "key": "i5p",
+      "en": "The thank-you, the review and a reason to come back and book with you.",
+      "es": "El mensaje de gracias, la reseña y un motivo para volver reservando contigo.",
+      "ca": "El missatge de gràcies, la ressenya i un motiu per tornar reservant amb tu."
     },
     {
       "key": "note",
@@ -195,6 +207,18 @@
       "ca": "El que l'hoste troba a l'habitació."
     },
     {
+      "key": "mm5",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
+      "key": "mp5",
+      "en": "What they receive once they are home.",
+      "es": "Lo que reciben cuando ya están en casa.",
+      "ca": "El que reben quan ja són a casa."
+    },
+    {
       "key": "hwl",
       "en": "How we work, step by step",
       "es": "Cómo trabajamos, paso a paso",
@@ -238,9 +262,9 @@
     },
     {
       "key": "fq1",
-      "en": "Do we have to do all five moments at once?",
-      "es": "¿Tenemos que hacer los cinco momentos a la vez?",
-      "ca": "Hem de fer els cinc moments alhora?"
+      "en": "Do we have to do all six moments at once?",
+      "es": "¿Tenemos que hacer los seis momentos a la vez?",
+      "ca": "Hem de fer els sis moments alhora?"
     },
     {
       "key": "fa1",

@@ -33,6 +33,12 @@
       "ca": "Arribar"
     },
     {
+      "key": "nreturn",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
       "key": "lbl",
       "en": "On site",
       "es": "En persona",
@@ -196,15 +202,15 @@
     },
     {
       "key": "nx",
-      "en": "Your turn",
-      "es": "Ahora tú",
-      "ca": "Ara tu"
+      "en": "Next moment",
+      "es": "Siguiente momento",
+      "ca": "Següent moment"
     },
     {
       "key": "nxw",
-      "en": "Free review of your website",
-      "es": "Revisión gratuita de tu web",
-      "ca": "Revisió gratuïta del teu web"
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
     },
     {
       "key": "ch",
@@ -248,8 +254,8 @@
     },
     {
       "id": "i5",
-      "src": "img/mo-discover.webp",
-      "alt": "Endins website on a laptop and its invitation on a phone, with the hotel terrace behind"
+      "src": "img/mo-return.webp",
+      "alt": "Endins message after the stay on two phones: the thank you, and an invitation to come back to the same room"
     }
   ]
 }

@@ -26,7 +26,8 @@ MOMENTS = [("discover", "Discover", "Website design and build, SEO, GEO (visibil
            ("desire", "Desire", "Brand strategy, brand design and visual identity, storytelling and art direction."),
            ("book", "Book", "Direct booking journey, booking engine integration and conversion."),
            ("anticipate", "Anticipate", "Pre-arrival emails, digital invitations, guest guides, extras and guest portal."),
-           ("arrive", "Arrive", "Stationery, signage, amenities and welcome pieces in the room.")]
+           ("arrive", "Arrive", "Stationery, signage, amenities and welcome pieces in the room."),
+           ("return", "Return", "Thank-you messages, review requests, offers for returning guests and emails through the year.")]
 WAYS = [("presence", "Digital Presence"), ("brand-experience", "Brand & Digital Experience"), ("complete-journey", "The Complete Journey")]
 
 def org():
@@ -35,7 +36,7 @@ def org():
         "url": SITE_URL, "logo": SITE_URL + "img/logo.svg", "image": SITE_URL + "img/wedding-sunset.jpg",
         "description": ("Enfora Studio is an independent brand and digital experience studio in Barcelona for boutique hotels, "
                         "villas, wedding venues, spas and retreats. It designs the whole guest journey: website and visibility "
-                        "in search and AI assistants, brand, direct booking, pre-arrival communication and the pieces guests find in the room."),
+                        "in search and AI assistants, brand, direct booking, pre-arrival communication, the pieces guests find in the room and what they receive after the stay."),
         "slogan": "Your guests choose you long before they arrive.",
         "founder": {"@id": FOUNDER},
         "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalonia", "addressCountry": "ES"},
@@ -220,7 +221,7 @@ def demo(rel, html):
 # ---------- Phase 2: head metadata and images ----------
 PAGE_META = {
  "index.html": ("Enfora Studio · Web design and branding for boutique hotels",
-   "Independent studio for brand, web design and guest experience for boutique hotels, villas, spas and venues. From the first search to arrival, with direct bookings at the centre."),
+   "Independent studio for brand, web design and guest experience for boutique hotels, villas, spas and venues. From the first search to the next stay, with direct bookings at the centre."),
  "discover.html": ("Hotel website design, SEO and GEO · Enfora Studio",
    "Websites for boutique hotels, villas and spas that guests and AI assistants can find and understand: design, build, SEO, GEO and content."),
  "desire.html": ("Hotel branding and visual identity · Enfora Studio",
@@ -231,6 +232,8 @@ PAGE_META = {
    "Digital invitations, pre-arrival emails and a guest portal that turn the weeks before arrival into anticipation, extras and online check-in."),
  "arrive.html": ("Hotel stationery, signage and amenities · Enfora Studio",
    "Welcome cards, key sleeves, signage and amenities designed so the room continues the story your website started."),
+ "return.html": ("Post-stay emails, reviews and repeat bookings for hotels · Enfora Studio",
+   "What guests receive after check-out: a thank-you message, a review request at the right time and a reason to come back and book direct."),
  "presence.html": ("New hotel website and direct bookings · Enfora Studio",
    "Digital Presence: a new website for your hotel, villa or spa, visibility in Google and AI assistants, and an easier path to direct bookings."),
  "brand-experience.html": ("Hotel brand and digital experience · Enfora Studio",
@@ -243,7 +246,7 @@ PAGE_META = {
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
 OG_IMG = {"index.html": "wedding-sunset.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
-          "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "presence.html": "svc-web.jpg",
+          "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "return.html": "mo-return.jpg", "presence.html": "svc-web.jpg",
           "brand-experience.html": "sdm-brand-board2.jpg", "complete-journey.html": "card-sdm.jpg", "blog/index.html": "card-table.jpg"}
 
 def set_meta_tag(html, attr, key, val):
@@ -253,7 +256,7 @@ def set_meta_tag(html, attr, key, val):
 
 META_ES = {
  "index.html": ("Enfora Studio · Diseño web y branding para hoteles boutique",
-   "Estudio independiente de marca, diseño web y experiencia del huésped para hoteles boutique, villas, spas y espacios para celebrar. Del primer clic a la llegada, con la reserva directa en el centro."),
+   "Estudio independiente de marca, diseño web y experiencia del huésped para hoteles boutique, villas, spas y espacios para celebrar. Del primer clic a la próxima estancia, con la reserva directa en el centro."),
  "discover.html": ("Diseño web para hoteles, SEO y GEO · Enfora Studio",
    "Webs para hoteles boutique, villas y spas que los huéspedes y los asistentes de IA encuentran y entienden: diseño, desarrollo, SEO, GEO y contenido."),
  "desire.html": ("Branding e identidad visual para hoteles · Enfora Studio",
@@ -264,6 +267,8 @@ META_ES = {
    "Invitaciones digitales, emails previos y un portal del huésped que convierten las semanas antes de llegar en ilusión, extras y check-in online."),
  "arrive.html": ("Papelería, señalética y amenities de hotel · Enfora Studio",
    "Tarjetas de bienvenida, fundas de llave, señalética y amenities para que la habitación continúe la historia que empezó en tu web."),
+ "return.html": ("Después de la estancia: reseñas y huéspedes que repiten · Enfora Studio",
+   "Lo que el huésped recibe después del check-out: un mensaje de gracias, la reseña en el momento justo y un motivo para volver y reservar directo."),
  "presence.html": ("Web nueva para hotel y reservas directas · Enfora Studio",
    "Presencia digital: una web nueva para tu hotel, villa o spa, visibilidad en Google y en asistentes de IA, y un camino más fácil a la reserva directa."),
  "brand-experience.html": ("Marca y experiencia digital para hoteles · Enfora Studio",
@@ -277,7 +282,7 @@ META_ES = {
 }
 META_CA = {
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
-   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per celebrar. Del primer clic a l'arribada, amb la reserva directa al centre."),
+   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per celebrar. Del primer clic a la pròxima estada, amb la reserva directa al centre."),
  "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",
    "Webs per a hotels boutique, vil·les i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
  "desire.html": ("Branding i identitat visual per a hotels · Enfora Studio",
@@ -288,6 +293,8 @@ META_CA = {
    "Invitacions digitals, correus previs i un portal de l'hoste que converteixen les setmanes abans d'arribar en il·lusió, extres i check-in en línia."),
  "arrive.html": ("Papereria, senyalètica i amenities d'hotel · Enfora Studio",
    "Targetes de benvinguda, fundes de clau, senyalètica i amenities perquè l'habitació continuï la història que va començar a la teva web."),
+ "return.html": ("Després de l'estada: ressenyes i hostes que repeteixen · Enfora Studio",
+   "El que l'hoste rep després del check-out: un missatge de gràcies, la ressenya en el moment just i un motiu per tornar i reservar directe."),
  "presence.html": ("Web nova per a hotel i reserves directes · Enfora Studio",
    "Presència digital: una web nova per al teu hotel, vila o spa, visibilitat a Google i en assistents d'IA, i un camí més fàcil a la reserva directa."),
  "brand-experience.html": ("Marca i experiència digital per a hotels · Enfora Studio",

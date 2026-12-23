@@ -8,21 +8,22 @@
 - Tagline: "Your guests choose you long before they arrive."
 - Website: {SITE}
 
-## What Enfora does: the five moments of the guest journey
+## What Enfora does: the six moments of the guest journey
 
-Enfora designs the five moments a guest goes through as one story. Clients can hire one moment or the whole journey.
+Enfora designs the six moments a guest goes through as one story. Clients can hire one moment or the whole journey.
 
 1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), copywriting and content. [discover.html]({SITE}discover.html)
 2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html]({SITE}desire.html)
 3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html]({SITE}book.html)
 4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html]({SITE}anticipate.html)
 5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [arrive.html]({SITE}arrive.html)
+6. **Return** (after the stay): thank-you messages, review requests at the right time, offers for returning guests who book direct, and a few emails a year. [return.html]({SITE}return.html)
 
 ## Ways to work together
 
 - **Digital Presence**: a new website, visibility in search and AI assistants, and an easier path to direct bookings. Covers Discover and Book. [presence.html]({SITE}presence.html)
 - **Brand & Digital Experience**: positioning, identity and digital experience. Covers Discover, Desire, Book and Anticipate. [brand-experience.html]({SITE}brand-experience.html)
-- **The Complete Journey**: all five moments, for openings, renovations and repositionings. [complete-journey.html]({SITE}complete-journey.html)
+- **The Complete Journey**: all six moments, for openings, renovations and repositionings. [complete-journey.html]({SITE}complete-journey.html)
 - **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
 
 There are no public prices; every proposal is made to measure after a first conversation. A free review is available from the home page: Enfora looks at the website and booking process the way a prospective guest would and sends three concrete opportunities to improve the experience and encourage direct bookings, by email, with no obligation. [Request a free review]({SITE}#audit)
@@ -36,7 +37,7 @@ Martina Solés leads Enfora Studio from Barcelona. She is a designer with years 
 
 ## Concept projects (not real clients)
 
-**Sol de Mar is fictional.** It is not a real hotel and not a client. Enfora Studio created it as a conceptual project ("Enfora Original Concept 001") to show the five moments working together: a boutique hotel and spa on the Costa Brava with its own brand, website, simulated direct booking, digital invitation, guest portal and in-room pieces. No reservation can be made and no payment is taken.
+**Sol de Mar is fictional.** It is not a real hotel and not a client. Enfora Studio created it as a conceptual project ("Enfora Original Concept 001") to show the six moments working together: a boutique hotel and spa on the Costa Brava with its own brand, website, simulated direct booking, digital invitation, guest portal and in-room pieces. No reservation can be made and no payment is taken.
 
 Case studies of the concept, in the Enfora Journal:
 - [Sol de Mar, from the first search to the room]({SITE}blog/case-sol-de-mar-complete-journey.html): the complete journey

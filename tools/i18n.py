@@ -8,7 +8,7 @@ import glob, os, posixpath, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "es", "ca"]
-MAIN = ["index.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html",
+MAIN = ["index.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
         "presence.html", "brand-experience.html", "complete-journey.html",
         "legal.html", "privacy.html"]
 NAMES = {"en": "English", "es": "Español", "ca": "Català"}

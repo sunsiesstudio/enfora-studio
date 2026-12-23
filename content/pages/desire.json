@@ -33,6 +33,12 @@
       "ca": "Arribar"
     },
     {
+      "key": "nreturn",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
       "key": "lbl",
       "en": "Brand strategy & design",
       "es": "Estrategia y diseño de marca",

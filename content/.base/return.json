@@ -1,0 +1,255 @@
+{
+  "title": "Volver",
+  "file": "return.html",
+  "texts": [
+    {
+      "key": "ndiscover",
+      "en": "Discover",
+      "es": "Descubrir",
+      "ca": "Descobrir"
+    },
+    {
+      "key": "ndesire",
+      "en": "Desire",
+      "es": "Desear",
+      "ca": "Desitjar"
+    },
+    {
+      "key": "nbook",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
+      "key": "nanticipate",
+      "en": "Anticipate",
+      "es": "Anticipar",
+      "ca": "Anticipar"
+    },
+    {
+      "key": "narrive",
+      "en": "Arrive",
+      "es": "Llegar",
+      "ca": "Arribar"
+    },
+    {
+      "key": "nreturn",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
+      "key": "lbl",
+      "en": "After the stay",
+      "es": "Después de la estancia",
+      "ca": "Després de l’estada"
+    },
+    {
+      "key": "w",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
+      "key": "g",
+      "en": "The guest goes home. <em>Don’t let them forget you.</em>",
+      "es": "El huésped se va. <em>Que no se olvide de ti.</em>",
+      "ca": "L’hoste marxa. <em>Que no s’oblidi de tu.</em>"
+    },
+    {
+      "key": "in",
+      "en": "After check-out, many hotels only send the invoice. We design what comes next: a thank-you message, an easy way to leave a review and a reason to come back and book with you.",
+      "es": "Después del check-out, muchos hoteles solo mandan la factura. Diseñamos lo que viene después: un mensaje de gracias, una forma fácil de dejar la reseña y un motivo para volver reservando contigo.",
+      "ca": "Després del check-out, molts hotels només envien la factura. Dissenyem el que ve després: un missatge de gràcies, una manera fàcil de deixar la ressenya i un motiu per tornar reservant amb tu."
+    },
+    {
+      "key": "h_inc",
+      "en": "What it includes",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
+    },
+    {
+      "key": "i0t",
+      "en": "Thank-you message",
+      "es": "Mensaje de gracias",
+      "ca": "Missatge de gràcies"
+    },
+    {
+      "key": "i0p",
+      "en": "In your hotel’s own voice, with their name and something about their stay.",
+      "es": "Con el tono de tu hotel, su nombre y algo de su estancia.",
+      "ca": "Amb el to del teu hotel, el seu nom i alguna cosa de la seva estada."
+    },
+    {
+      "key": "i1t",
+      "en": "Reviews",
+      "es": "Reseñas",
+      "ca": "Ressenyes"
+    },
+    {
+      "key": "i1p",
+      "en": "We ask every guest once they are home, with a direct link to Google. We also write model replies for your team.",
+      "es": "Se la pedimos a todos los huéspedes cuando ya están en casa, con un enlace directo a Google. También escribimos modelos de respuesta para tu equipo.",
+      "ca": "La demanem a tots els hostes quan ja són a casa, amb un enllaç directe a Google. També escrivim models de resposta per al teu equip."
+    },
+    {
+      "key": "i2t",
+      "en": "A reason to come back",
+      "es": "Un motivo para volver",
+      "ca": "Un motiu per tornar"
+    },
+    {
+      "key": "i2p",
+      "en": "Something they only get by booking with you: the same room, a late check-out or a drink on arrival.",
+      "es": "Algo que solo tienen si reservan contigo: la misma habitación, una salida tardía o una copa al llegar.",
+      "ca": "Una cosa que només tenen si reserven amb tu: la mateixa habitació, una sortida tardana o una copa en arribar."
+    },
+    {
+      "key": "i3t",
+      "en": "Emails through the year",
+      "es": "Emails durante el año",
+      "ca": "Correus durant l’any"
+    },
+    {
+      "key": "i3p",
+      "en": "A few a year, when there is something to tell: a season, a new menu, some free dates. Only to guests who have agreed to receive them.",
+      "es": "Unos pocos, cuando hay algo que contar: una temporada, un menú nuevo, unas fechas libres. Solo a quien ha dado permiso.",
+      "ca": "Uns quants, quan hi ha alguna cosa a explicar: una temporada, un menú nou, unes dates lliures. Només a qui ha donat permís."
+    },
+    {
+      "key": "i4t",
+      "en": "Guest portal",
+      "es": "Portal del huésped",
+      "ca": "Portal de l’hoste"
+    },
+    {
+      "key": "i4p",
+      "en": "It stays open after the stay, with their invoices, their past stays and a button to book again.",
+      "es": "Sigue abierto después de la estancia, con sus facturas, sus estancias anteriores y un botón para volver a reservar.",
+      "ca": "Continua obert després de l’estada, amb les seves factures, les estades anteriors i un botó per tornar a reservar."
+    },
+    {
+      "key": "sdm_lbl",
+      "en": "Demo projects",
+      "es": "Hoteles de muestra",
+      "ca": "Hotels de mostra"
+    },
+    {
+      "key": "sdm_h",
+      "en": "One moment, <em>three hotels</em>",
+      "es": "Un mismo momento, <em>tres hoteles</em>",
+      "ca": "Un mateix moment, <em>tres hotels</em>"
+    },
+    {
+      "key": "sdm_t0",
+      "en": "The cat has its chair back. If they return, the vermouth is on the house.",
+      "es": "El gato ha recuperado su silla. Si vuelven, al vermut invita la casa.",
+      "ca": "El gat ha recuperat la cadira. Si tornen, al vermut convida la casa."
+    },
+    {
+      "key": "sdm_act",
+      "en": "See the message",
+      "es": "Ver el mensaje",
+      "ca": "Veure el missatge"
+    },
+    {
+      "key": "sdm_t1",
+      "en": "The boats are back at the jetty. Booking again includes late check-out.",
+      "es": "Las barcas ya están en el embarcadero. Si reservan otra vez, la salida tardía está incluida.",
+      "ca": "Les barques ja són a l’embarcador. Si reserven una altra vegada, la sortida tardana està inclosa."
+    },
+    {
+      "key": "sdm_t2",
+      "en": "An invitation to see the sea in September, with first choice of suite.",
+      "es": "Una invitación a ver el mar en septiembre y a elegir suite antes que nadie.",
+      "ca": "Una invitació a veure el mar al setembre i a triar suite abans que ningú."
+    },
+    {
+      "key": "sdm_ch",
+      "en": "What changes for the hotel",
+      "es": "Qué cambia para el hotel",
+      "ca": "Què canvia per a l'hotel"
+    },
+    {
+      "key": "sdm_c0",
+      "en": "More guests who come back without going through the platforms",
+      "es": "Más huéspedes que repiten sin pasar por las plataformas",
+      "ca": "Més hostes que repeteixen sense passar per les plataformes"
+    },
+    {
+      "key": "sdm_c1",
+      "en": "Recent reviews, asked for at the right time",
+      "es": "Reseñas recientes, pedidas en el momento justo",
+      "ca": "Ressenyes recents, demanades en el moment just"
+    },
+    {
+      "key": "sdm_c2",
+      "en": "A guest list that belongs to you, not to a platform",
+      "es": "Una lista de huéspedes que es tuya, no de una plataforma",
+      "ca": "Una llista d’hostes que és teva, no d’una plataforma"
+    },
+    {
+      "key": "sdm_cc",
+      "en": "Concept projects, not real clients.",
+      "es": "Proyectos conceptuales, no clientes reales.",
+      "ca": "Projectes conceptuals, no clients reals."
+    },
+    {
+      "key": "nx",
+      "en": "Your turn",
+      "es": "Ahora tú",
+      "ca": "Ara tu"
+    },
+    {
+      "key": "nxw",
+      "en": "Free review of your website",
+      "es": "Revisión gratuita de tu web",
+      "ca": "Revisió gratuïta del teu web"
+    },
+    {
+      "key": "ch",
+      "en": "Tell us about <em>your project.</em>",
+      "es": "Háblanos de <em>tu proyecto.</em>",
+      "ca": "Parla'ns del <em>teu projecte.</em>"
+    },
+    {
+      "key": "cb",
+      "en": "Request your free review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "cb2",
+      "en": "Or let’s talk about your project →",
+      "es": "O hablemos de tu proyecto →",
+      "ca": "O parlem del teu projecte →"
+    }
+  ],
+  "images": [
+    {
+      "id": "i1",
+      "src": "img/mo-return.webp",
+      "alt": "Endins message after the stay on two phones: the thank you, and an invitation to come back to the same room"
+    },
+    {
+      "id": "i2",
+      "src": "img/mo-return.webp",
+      "alt": "Endins message after the stay on two phones: the thank you, and an invitation to come back to the same room"
+    },
+    {
+      "id": "i3",
+      "src": "img/un-return.webp",
+      "alt": "Undone message after the stay on two phones"
+    },
+    {
+      "id": "i4",
+      "src": "img/sd-return.webp",
+      "alt": "Sol de Mar message after the stay on two phones"
+    },
+    {
+      "id": "i5",
+      "src": "img/mo-discover.webp",
+      "alt": "Endins website on a laptop and its invitation on a phone, with the hotel terrace behind"
+    }
+  ]
+}

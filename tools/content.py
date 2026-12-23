@@ -22,6 +22,7 @@ PAGES = {
     "book.html": "Reservar",
     "anticipate.html": "Anticipar",
     "arrive.html": "Llegar",
+    "return.html": "Volver",
     "presence.html": "Presencia digital",
     "brand-experience.html": "Marca y experiencia digital",
     "complete-journey.html": "El viaje completo",

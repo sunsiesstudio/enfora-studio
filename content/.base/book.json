@@ -33,6 +33,12 @@
       "ca": "Arribar"
     },
     {
+      "key": "nreturn",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
+    },
+    {
       "key": "lbl",
       "en": "Direct booking",
       "es": "Reserva directa",

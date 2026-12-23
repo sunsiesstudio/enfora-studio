@@ -82,15 +82,15 @@
     },
     {
       "key": "vh",
-      "en": "Five moments, <em>one journey.</em>",
-      "es": "Cinco momentos, <em>un solo viaje.</em>",
-      "ca": "Cinc moments, <em>un sol viatge.</em>"
+      "en": "Six moments, <em>one journey.</em>",
+      "es": "Seis momentos, <em>un solo viaje.</em>",
+      "ca": "Sis moments, <em>un sol viatge.</em>"
     },
     {
       "key": "vp",
-      "en": "Every guest goes through five stages, from the first search to opening the room door.",
-      "es": "Desde que buscan dónde dormir hasta que abren la puerta de la habitación, cada huésped pasa por cinco momentos.",
-      "ca": "Des que busquen on dormir fins que obren la porta de l’habitació, cada hoste passa per cinc moments."
+      "en": "Every guest goes through six stages, from the first search to booking their next stay.",
+      "es": "Desde que buscan dónde dormir hasta que reservan la próxima estancia, cada huésped pasa por seis momentos.",
+      "ca": "Des que busquen on dormir fins que reserven la pròxima estada, cada hoste passa per sis moments."
     },
     {
       "key": "vone",
@@ -133,6 +133,12 @@
       "en": "Arrive",
       "es": "Llegar",
       "ca": "Arribar"
+    },
+    {
+      "key": "s6",
+      "en": "Return",
+      "es": "Volver",
+      "ca": "Tornar"
     },
     {
       "key": "g1",
@@ -226,9 +232,9 @@
     },
     {
       "key": "sv4",
-      "en": "Pre-arrival sequences · Digital invitations · Area guides · Guest portal, before, during and after the stay · Upsells",
-      "es": "Mensajes antes de llegar · Invitaciones digitales · Guías · Portal del huésped, antes, durante y después de la estancia · Extras",
-      "ca": "Missatges abans d’arribar · Invitacions digitals · Guies · Portal de l’hoste, abans, durant i després de l’estada · Extres"
+      "en": "Pre-arrival sequences · Digital invitations · Area guides · Guest portal, before and during the stay · Upsells",
+      "es": "Mensajes antes de llegar · Invitaciones digitales · Guías · Portal del huésped, antes y durante la estancia · Extras",
+      "ca": "Missatges abans d’arribar · Invitacions digitals · Guies · Portal de l’hoste, abans i durant l’estada · Extres"
     },
     {
       "key": "sx4",
@@ -261,6 +267,30 @@
       "ca": "Més sobre Arribar"
     },
     {
+      "key": "g6",
+      "en": "The guest goes home. <em>Don’t let them forget you.</em>",
+      "es": "El huésped se va. <em>Que no se olvide de ti.</em>",
+      "ca": "L’hoste marxa. <em>Que no s’oblidi de tu.</em>"
+    },
+    {
+      "key": "op6",
+      "en": "A thank-you message, a review request at the right time and a reason to come back without going through the platforms.",
+      "es": "Un mensaje de gracias, pedir la reseña en el momento justo y un motivo para volver sin pasar por las plataformas.",
+      "ca": "Un missatge de gràcies, demanar la ressenya en el moment just i un motiu per tornar sense passar per les plataformes."
+    },
+    {
+      "key": "sv6",
+      "en": "Thank-you messages · Reviews · Offers for returning guests · Emails through the year",
+      "es": "Mensajes de gracias · Reseñas · Ventajas para quien repite · Emails durante el año",
+      "ca": "Missatges de gràcies · Ressenyes · Avantatges per a qui repeteix · Correus durant l’any"
+    },
+    {
+      "key": "sx6",
+      "en": "More about Return",
+      "es": "Más sobre Volver",
+      "ca": "Més sobre Tornar"
+    },
+    {
       "key": "wyl",
       "en": "Working together",
       "es": "Trabajar juntos",
@@ -274,9 +304,9 @@
     },
     {
       "key": "wyp",
-      "en": "We design all five moments, but you don’t have to start with all of them. Each project starts from scratch and from what your place needs now, so your brand and website look like no one else’s.",
-      "es": "Diseñamos los cinco momentos, pero no hace falta empezar por todos. Cada proyecto parte de cero y de lo que tu alojamiento necesita ahora, para que tu marca y tu web no se parezcan a ninguna otra.",
-      "ca": "Dissenyem els cinc moments, però no cal començar per tots. Cada projecte parteix de zero i del que el teu allotjament necessita ara, perquè la teva marca i la teva web no s'assemblin a cap altra."
+      "en": "We design all six moments, but you don’t have to start with all of them. Each project starts from scratch and from what your place needs now, so your brand and website look like no one else’s.",
+      "es": "Diseñamos los seis momentos, pero no hace falta empezar por todos. Cada proyecto parte de cero y de lo que tu alojamiento necesita ahora, para que tu marca y tu web no se parezcan a ninguna otra.",
+      "ca": "Dissenyem els sis moments, però no cal començar per tots. Cada projecte parteix de zero i del que el teu allotjament necessita ara, perquè la teva marca i la teva web no s'assemblin a cap altra."
     },
     {
       "key": "wy1",
@@ -334,9 +364,9 @@
     },
     {
       "key": "dmp",
-      "en": "We created three hotel concepts in demo mode so you can see how it would look with yours: each with its own style, and all five moments working, from the website to the room.",
-      "es": "Nos hemos inventado tres hoteles para que veas cómo sería con el tuyo: cada uno con su estilo y los cinco momentos en marcha, de la web a la habitación.",
-      "ca": "Ens hem inventat tres hotels perquè vegis com seria amb el teu: cadascun amb el seu estil i els cinc moments en marxa, del web a l’habitació."
+      "en": "We created three hotel concepts in demo mode so you can see how it would look with yours: each with its own style, and all six moments working, from the website to the thank-you message.",
+      "es": "Nos hemos inventado tres hoteles para que veas cómo sería con el tuyo: cada uno con su estilo y los seis momentos en marcha, de la web al mensaje de gracias.",
+      "ca": "Ens hem inventat tres hotels perquè vegis com seria amb el teu: cadascun amb el seu estil i els sis moments en marxa, del web al missatge de gràcies."
     },
     {
       "key": "wl",
@@ -603,6 +633,11 @@
       "id": "i7",
       "src": "img/mo-arrive.webp",
       "alt": "Endins breakfast card, door hanger and key on the breakfast table"
+    },
+    {
+      "id": "i2",
+      "src": "img/mo-return.webp",
+      "alt": "Endins message after the stay on two phones: the thank you, and an invitation to come back to the same room"
     },
     {
       "id": "i8",
