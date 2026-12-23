@@ -28,7 +28,7 @@ UI = {
  "jlead": ("Notes on design, brand and guests, <em>for extraordinary places.</em>", "Notas sobre diseño, marca y huéspedes, <em>para lugares extraordinarios.</em>", "Notes sobre disseny, marca i hostes, <em>per a llocs extraordinaris.</em>"),
  "jint": ("UX/UI, brand, GEO, AI and what is changing for boutique hotels, villas, spas and wedding venues. A new article every few days.",
           "UX/UI, marca, GEO, IA y lo que está cambiando para hoteles boutique, villas, spas y espacios de boda. Un artículo nuevo cada pocos días.",
-          "UX/UI, marca, GEO, IA i el que està canviant per a hotels boutique, viles, spas i espais de casament. Un article nou cada pocs dies."),
+          "UX/UI, marca, GEO, IA i el que està canviant per a hotels boutique, vil·les, spas i espais de casament. Un article nou cada pocs dies."),
  "min": ("min read", "min de lectura", "min de lectura"),
  "read": ("Read", "Leer", "Llegir"),
  "more": ("More from the Journal", "Más del Journal", "Més del Journal"),
@@ -247,7 +247,7 @@ def main():
 
 UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept.",
             "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar.",
-            "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."}
+            "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."}
 
 def _seo():
     import sys

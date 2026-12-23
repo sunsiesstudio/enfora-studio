@@ -70,7 +70,7 @@ def legal(lang):
       ("upd", f"Darrera actualització: {UPDATED['ca']}"),
       ("h2", "Qui som"),
       ("p", f"Aquest web pertany a {n}, que treballa amb el nom comercial Enfora Studio. NIF: {nif}. Domicili: {addr}. Correu: {em}."),
-      ("p", "Enfora Studio dissenya marca, web i experiència de l'hoste per a hotels boutique, viles, spas i espais per a casaments."),
+      ("p", "Enfora Studio dissenya marca, web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per a casaments."),
       ("h2", "Ús del web"),
       ("p", "En fer servir aquest web et comprometes a fer-ho de manera lícita i a no malmetre'l ni dificultar que altres persones l'utilitzin. La informació descriu els nostres serveis de manera general; l'abast, els terminis i el preu de cada projecte s'acorden en una proposta per escrit."),
       ("h2", "Propietat intel·lectual"),

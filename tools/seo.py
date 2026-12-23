@@ -277,11 +277,11 @@ META_ES = {
 }
 META_CA = {
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
-   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, viles, spas i espais per celebrar. Del primer clic a l'arribada, amb la reserva directa al centre."),
+   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per celebrar. Del primer clic a l'arribada, amb la reserva directa al centre."),
  "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",
-   "Webs per a hotels boutique, viles i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
+   "Webs per a hotels boutique, vil·les i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
  "desire.html": ("Branding i identitat visual per a hotels · Enfora Studio",
-   "Estratègia de marca i identitat visual per a hotels boutique, viles i spas: el que fa únic el teu lloc, convertit en una veu i una imatge."),
+   "Estratègia de marca i identitat visual per a hotels boutique, vil·les i spas: el que fa únic el teu lloc, convertit en una veu i una imatge."),
  "book.html": ("Disseny de reserva directa per a hotels · Enfora Studio",
    "Recorreguts de reserva que fan que reservar directe sigui tan fàcil com en una OTA, connectats al teu motor. Menys comissions i hostes propis."),
  "anticipate.html": ("Experiència de l'hoste abans d'arribar · Enfora Studio",
@@ -295,7 +295,7 @@ META_CA = {
  "complete-journey.html": ("Disseny del viatge de l'hoste per a obertures · Enfora Studio",
    "El viatge complet: marca, web, reserva, abans d'arribar i peces a l'habitació com una sola història, per a obertures, reformes i reposicionaments."),
  "blog/index.html": ("Journal: disseny, marca i IA per a hotels · Enfora Studio",
-   "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, viles, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
+   "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
  "legal.html": ("Avís legal · Enfora Studio", "Qui hi ha darrere d'Enfora Studio, com es pot fer servir aquest web, propietat intel·lectual i llei aplicable."),
  "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Analítica només amb el teu permís."),
 }
