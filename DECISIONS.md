@@ -12,6 +12,8 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 - **12 dic 2026** · Portal del huésped dentro de la web del hotel como parte de Anticipate. Integración con PMS caso por caso. No construimos PMS ni plataforma propia por ahora.
 - **12 dic 2026** · Los precios no aparecen en la web.
 - **23 dic 2026** · Los momentos pasan a ser seis: se añade Return / Volver / Tornar, lo que pasa después de la estancia. Tagline nuevo: "From the first impression to the next stay." Sustituye al del 12 de diciembre.
+- **23 dic 2026** · La web habla primero a hoteles boutique independientes. CTA principal en todas las páginas: "Pide tu revisión gratuita"; secundario: "Cuéntanos tu proyecto".
+- **23 dic 2026** · El proceso son cuatro pasos (Entender, Definir, Crear, Lanzar). El primero no se llama Descubrir para no confundirlo con el primer momento.
 
 ## Diseño
 

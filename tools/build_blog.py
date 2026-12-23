@@ -25,7 +25,7 @@ MON = {"en": "January February March April May June July August September Octobe
        "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()}
 UI = {
  "journal": ("Journal", "Journal", "Journal"),
- "jlead": ("Notes on design, brand and guests, <em>for extraordinary places.</em>", "Notas sobre diseño, marca y huéspedes, <em>para lugares extraordinarios.</em>", "Notes sobre disseny, marca i hostes, <em>per a llocs extraordinaris.</em>"),
+ "jlead": ("Websites, brand and direct booking, <em>for independent hotels.</em>", "Webs, marca y reserva directa, <em>para hoteles independientes.</em>", "Webs, marca i reserva directa, <em>per a hotels independents.</em>"),
  "jint": ("UX/UI, brand, GEO, AI and what is changing for boutique hotels, villas, spas and wedding venues. A new article every few days.",
           "UX/UI, marca, GEO, IA y lo que está cambiando para hoteles boutique, villas, spas y espacios de boda. Un artículo nuevo cada pocos días.",
           "UX/UI, marca, GEO, IA i el que està canviant per a hotels boutique, vil·les, spas i espais de casament. Un article nou cada pocs dies."),
@@ -33,8 +33,8 @@ UI = {
  "read": ("Read", "Leer", "Llegir"),
  "more": ("More from the Journal", "Más del Journal", "Més del Journal"),
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
- "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu proyecto.</em>", "Parla'ns del <em>teu projecte.</em>"),
- "cb": ("Write to us", "Escríbenos", "Escriu-nos"),
+ "ch": ("How does a guest <em>see your website?</em>", "¿Cómo ve tu web <em>un huésped?</em>", "Com veu el teu web <em>un hoste?</em>"),
+ "cb": ("Request a free website review", "Pide tu revisión gratuita", "Demana la revisió gratuïta"),
  "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Hoteles de muestra", "Hotels de mostra"), "nC": ("Contact", "Contacto", "Contacte"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
@@ -89,6 +89,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body ul{margin:0 0 1.6em;padding:0;list-style:none}
 .body li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);font-size:15px}.body li:last-child{border-bottom:1px solid var(--line)}
 .body li::before{content:"";position:absolute;left:0;top:28px;width:12px;height:1px;background:var(--rose)}
+.body dl.brief{margin:2.4em 0 0;padding:0;border-top:1px solid var(--line)}.body dl.brief>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.body dl.brief dt{font:400 13px/1.7 var(--sans);color:var(--taupe)}.body dl.brief dd{margin:0;font-size:15px;line-height:1.7}@media(max-width:700px){.body dl.brief>div{grid-template-columns:1fr;gap:2px}}.body p.tag{font:400 13px/1.6 var(--sans);color:var(--taupe);margin:0 0 1.6em}
 .body b{font-weight:500;color:var(--wine)}
 .body p.src{font:400 13px/1.7 var(--sans);opacity:.85;margin-top:3em;padding-top:1.5em;border-top:1px solid var(--line)}
 .body figure.in{display:block;aspect-ratio:auto;overflow:visible;margin:2.8em 0}
@@ -150,7 +151,7 @@ def header(cur):
 <nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
 {LANGBTN}</div></header>"""
 def foot():
-    return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#contact">{multi(lambda l:u('cb',l))}</a></div></section>
+    return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a></div></section>
 <footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
 </body></html>"""
 
@@ -218,9 +219,10 @@ def main():
         url = BASE + url_path("blog/index.html", lang)
         s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
         s += header(True)
-        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><nav class="jmp" aria-label="Journal">{"".join(f'<a href="#{h[0]}">{h[1]}</a>' for h in HOTELS)}<a href="#articles">{HUI["art"][L.index(lang)]}</a></nav></div></section>'
+        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><nav class="jmp" aria-label="Journal"><a href="#articles">{HUI["art"][L.index(lang)]}</a>{"".join(f'<a href="#{h[0]}">{h[1]}</a>' for h in HOTELS)}</nav></div></section>'
+        s += f'<section class="arts" id="articles"><div class="wrap"><h2 class="t">{HUI["art"][L.index(lang)]}</h2><div class="grid">' + "".join(card(p) for p in posts if p["cat"] != "case") + "</div></div></section>"
         s += hotels(posts)
-        s += f'<section class="arts" id="articles"><div class="wrap"><h2 class="t">{HUI["art"][L.index(lang)]}</h2><div class="grid">' + "".join(card(p) for p in posts if p["cat"] != "case") + "</div></div></section></main>"
+        s += "</main>"
         s += foot()
         write("blog/index.html", s, lang)
         # posts

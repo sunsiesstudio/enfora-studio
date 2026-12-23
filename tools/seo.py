@@ -55,8 +55,8 @@ def founder():
         "@type": "Person", "@id": FOUNDER, "name": "Martina Solés", "givenName": "Martina", "familyName": "Solés",
         "jobTitle": "Founder, Brand Designer & Strategist", "worksFor": {"@id": ORG},
         "image": SITE_URL + "img/martina-soles-5.jpg",
-        "description": ("Founder of Enfora Studio. Designer with years of experience in hotel technology; previously at Guestline, "
-                        "designing booking engines, guest portals and digital check-in."),
+        "description": ("Founder of Enfora Studio. Senior Product Designer at Guestline for more than two years, "
+                        "working on its direct booking engine, self-service portal, kiosks and EPOS management."),
         "knowsLanguage": LANGS, "homeLocation": {"@type": "Place", "name": "Barcelona, Spain"},
         "sameAs": ["https://www.linkedin.com/in/martinasoles/", "https://martinasoles.com"],
     }
@@ -221,12 +221,12 @@ def demo(rel, html):
 # ---------- Phase 2: head metadata and images ----------
 PAGE_META = {
  "index.html": ("Enfora Studio · Web design and branding for boutique hotels",
-   "Independent studio for brand, web design and guest experience for boutique hotels, villas, spas and venues. From the first search to the next stay, with direct bookings at the centre."),
+   "Hotel website design, branding and direct booking for independent boutique hotels, by a studio in Barcelona with hotel technology experience. Free website review."),
  "discover.html": ("Hotel website design, SEO and GEO · Enfora Studio",
    "Websites for boutique hotels, villas and spas that guests and AI assistants can find and understand: design, build, SEO, GEO and content."),
  "desire.html": ("Hotel branding and visual identity · Enfora Studio",
    "Brand strategy and visual identity for boutique hotels, villas and spas: what makes your place singular, turned into a voice and an image."),
- "book.html": ("Direct booking design for hotels · Enfora Studio",
+ "book.html": ("Direct booking and booking engine integration · Enfora Studio",
    "Booking journeys that make booking direct as easy as on an OTA, connected to your booking engine. Fewer commissions, and guests stay yours."),
  "anticipate.html": ("Pre-arrival guest experience for hotels · Enfora Studio",
    "Digital invitations, pre-arrival emails and a guest portal that turn the weeks before arrival into anticipation, extras and online check-in."),
@@ -256,12 +256,12 @@ def set_meta_tag(html, attr, key, val):
 
 META_ES = {
  "index.html": ("Enfora Studio · Diseño web y branding para hoteles boutique",
-   "Estudio independiente de marca, diseño web y experiencia del huésped para hoteles boutique, villas, spas y espacios para celebrar. Del primer clic a la próxima estancia, con la reserva directa en el centro."),
+   "Diseño web, branding y reserva directa para hoteles boutique independientes. Un estudio de Barcelona con experiencia en tecnología hotelera. Pide tu revisión gratuita."),
  "discover.html": ("Diseño web para hoteles, SEO y GEO · Enfora Studio",
    "Webs para hoteles boutique, villas y spas que los huéspedes y los asistentes de IA encuentran y entienden: diseño, desarrollo, SEO, GEO y contenido."),
  "desire.html": ("Branding e identidad visual para hoteles · Enfora Studio",
    "Estrategia de marca e identidad visual para hoteles boutique, villas y spas: lo que hace único tu lugar, convertido en una voz y una imagen."),
- "book.html": ("Diseño de reserva directa para hoteles · Enfora Studio",
+ "book.html": ("Reserva directa e integración del motor · Enfora Studio",
    "Recorridos de reserva que hacen que reservar directo sea tan fácil como en una OTA, conectados a tu motor. Menos comisiones y huéspedes propios."),
  "anticipate.html": ("Experiencia del huésped antes de llegar · Enfora Studio",
    "Invitaciones digitales, emails previos y un portal del huésped que convierten las semanas antes de llegar en ilusión, extras y check-in online."),
@@ -282,12 +282,12 @@ META_ES = {
 }
 META_CA = {
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
-   "Estudi independent de marca, disseny web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per celebrar. Del primer clic a la pròxima estada, amb la reserva directa al centre."),
+   "Disseny web, branding i reserva directa per a hotels boutique independents. Un estudi de Barcelona amb experiència en tecnologia hotelera. Demana la revisió gratuïta."),
  "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",
    "Webs per a hotels boutique, vil·les i spas que els hostes i els assistents d'IA troben i entenen: disseny, desenvolupament, SEO, GEO i contingut."),
  "desire.html": ("Branding i identitat visual per a hotels · Enfora Studio",
    "Estratègia de marca i identitat visual per a hotels boutique, vil·les i spas: el que fa únic el teu lloc, convertit en una veu i una imatge."),
- "book.html": ("Disseny de reserva directa per a hotels · Enfora Studio",
+ "book.html": ("Reserva directa i integració del motor · Enfora Studio",
    "Recorreguts de reserva que fan que reservar directe sigui tan fàcil com en una OTA, connectats al teu motor. Menys comissions i hostes propis."),
  "anticipate.html": ("Experiència de l'hoste abans d'arribar · Enfora Studio",
    "Invitacions digitals, correus previs i un portal de l'hoste que converteixen les setmanes abans d'arribar en il·lusió, extres i check-in en línia."),
