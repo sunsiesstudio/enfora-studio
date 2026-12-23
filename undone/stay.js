@@ -12,6 +12,7 @@ window.Stay = (function () {
     Bow: { p: 290, max: 4, img: 'img/top.webp', t: 'Room 9, upstairs, with two windows full of lake.', f: ['King-size bed and sofa bed', 'Sitting area', 'Walk-in shower'] }
   };
   var X = {
+    tray: { n: 'Champagne and cheese', p: 55, img: 'img/tray.webp', t: 'On a silver tray, in your room.', d: '6 pm, champagne and cheese in your room' },
     supper: { n: 'Supper for two', p: 70, img: 'img/food.webp', t: 'In the restaurant, Thursday to Sunday.', d: '7 pm, supper in the restaurant' },
     picnic: { n: 'Picnic for the boat', p: 38, img: 'img/row.webp', t: 'Sandwiches, soup in a flask and something sweet.', d: '12 noon, your picnic is in the boat' },
     late: { n: 'Late check-out', p: 30, img: 'img/bow.webp', t: 'Keep the room until 2 pm.', d: '' }
