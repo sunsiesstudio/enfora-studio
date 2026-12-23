@@ -172,9 +172,9 @@
     },
     {
       "key": "op2",
-      "en": "When guests are paying for atmosphere, they rarely pick the cheapest room. They pick the property whose pacing, photos and copy feel calm and credible.",
-      "es": "Quien paga por un ambiente casi nunca elige la habitación más barata. Elige el sitio que, por sus fotos y sus textos, le transmite calma y confianza.",
-      "ca": "Qui paga per un ambient gairebé mai tria l’habitació més barata. Tria el lloc que, per les fotos i els textos, li transmet calma i confiança."
+      "en": "When guests are paying for atmosphere, they rarely pick the cheapest room. They pick the property whose photos and copy they trust.",
+      "es": "Quien paga por un ambiente casi nunca elige la habitación más barata. Elige el sitio que, por sus fotos y sus textos, le transmite confianza.",
+      "ca": "Qui paga per un ambient gairebé mai tria l’habitació més barata. Tria el lloc que, per les fotos i els textos, li transmet confiança."
     },
     {
       "key": "sv2",
@@ -220,9 +220,9 @@
     },
     {
       "key": "op4",
-      "en": "Most properties send a confirmation email and nothing else until arrival. A clear pre-arrival flow answers practical questions (parking, late check-in, dinner) before reception gets a call, and makes room upgrades or extras feel natural.",
-      "es": "Casi todos mandan la confirmación y no vuelven a escribir hasta el día de llegada. Con unos mensajes bien pensados antes de llegar resuelves las dudas de siempre (aparcamiento, llegar tarde, la cena) antes de que llamen a recepción, y ofrecer un upgrade o un extra sale solo.",
-      "ca": "Gairebé tothom envia la confirmació i no torna a escriure fins al dia d’arribada. Amb uns missatges ben pensats abans d’arribar resols els dubtes de sempre (aparcament, arribar tard, el sopar) abans que truquin a recepció, i oferir un upgrade o un extra surt sol."
+      "en": "Most properties send a confirmation email and nothing else until arrival. A clear pre-arrival flow answers practical questions before reception gets a call, and makes room upgrades or extras feel natural.",
+      "es": "Casi todos mandan la confirmación y no vuelven a escribir hasta el día de llegada. Con unos mensajes bien pensados antes de llegar resuelves las dudas de siempre antes de que llamen a recepción, y ofrecer un upgrade o un extra sale solo.",
+      "ca": "Gairebé tothom envia la confirmació i no torna a escriure fins al dia d’arribada. Amb uns missatges ben pensats abans d’arribar resols els dubtes de sempre abans que truquin a recepció, i oferir un upgrade o un extra surt sol."
     },
     {
       "key": "sv4",
@@ -244,9 +244,9 @@
     },
     {
       "key": "op5",
-      "en": "The room card, the door sign, the breakfast menu. When the print pieces carry the same tone and craft as your website, guests know they made the right call.",
-      "es": "La tarjeta de la habitación, el cartel de la puerta, la carta del desayuno. Si el papel tiene el mismo cuidado que la web, el huésped sabe que acertó.",
-      "ca": "La targeta de l’habitació, el cartell de la porta, la carta de l’esmorzar. Si el paper té la mateixa cura que el web, l’hoste sap que ha encertat."
+      "en": "We design what guests pick up when they arrive: the room card, the door sign, the breakfast menu.",
+      "es": "Diseñamos lo que el huésped toca al llegar: la tarjeta de la habitación, el cartel de la puerta, la carta del desayuno.",
+      "ca": "Dissenyem el que l’hoste toca en arribar: la targeta de l’habitació, el cartell de la porta, la carta de l’esmorzar."
     },
     {
       "key": "sv5",
