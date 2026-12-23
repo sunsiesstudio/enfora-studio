@@ -117,6 +117,98 @@
         "before": "We follow that shift carefully: not every change in language is a change in what guests actually pay for.",
         "after": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company puts luxury experiences, hospitality among them, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
       }
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261223-1",
+      "from": "Investigación",
+      "received": "2026-12-23",
+      "chapter": "the-art-of-being-a-guest",
+      "headline": "GHA: el 62% de 9.000 socios valora más el reconocimiento que los puntos",
+      "why": "En la encuesta anual de Global Hotel Alliance, ser reconocido pesa más que la recompensa. Apoya la idea del capítulo: el huésped quiere ser conocido, no solo procesado.",
+      "text": "In a survey of 9,000 members of its loyalty programme, Global Hotel Alliance found that 62% value recognition and special treatment more than rewards.",
+      "place": {
+        "block": "opening",
+        "before": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures.",
+        "after": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures. Guests, for their part, still ask to be known: in a survey of 9,000 members of its loyalty programme published in November 2026, Global Hotel Alliance found that 62% value recognition and special treatment more than rewards."
+      },
+      "source": {
+        "publisher": "Global Hotel Alliance (vía Hospitality Net)",
+        "title": "Global Hotel Alliance reveals the new traveller mindset in 2027: travel for happiness, AI for inspiration, loyalty for benefits and hotels that make every trip special",
+        "url": "https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special",
+        "published": "2026-11-18",
+        "verified": true,
+        "note": "Nota oficial abierta: '62% value recognition and special treatment more than rewards'. Solo socios GHA; sin fechas de campo."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261223-2",
+      "from": "Investigación",
+      "received": "2026-12-23",
+      "chapter": "the-art-of-being-a-guest",
+      "headline": "PoB Hotels: el 43% confía más en el equipo del hotel que en las reseñas (11%)",
+      "why": "Entre 2.039 huéspedes británicos, el personal gana a las plataformas de reseñas como fuente de confianza, y el 29% ha vuelto a un hotel por la ayuda de su equipo.",
+      "text": "Among 2,039 UK hotel guests surveyed for PoB Hotels, 43% would trust a hotel team member most for recommendations, against 11% for an online review platform.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Trust, too, still runs through people. Asked whom they would trust most for a recommendation, 43% of 2,039 UK hotel guests surveyed for PoB Hotels in late summer 2026 named a member of the hotel team, against 11% for an online review platform; 29% had returned to a hotel because its team helped them find something they could not have found alone."
+      },
+      "source": {
+        "publisher": "European Spa Magazine (informe de PoB Hotels)",
+        "title": "PoB Hotels reveals 2027 Travel Trends Report: Access, not excess",
+        "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
+        "published": "2026-11-26",
+        "verified": true,
+        "note": "Cifras 43%, 11% y 29% comprobadas en el artículo. Muestra de clientes y suscriptores de PoB: no representativa."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-new-luxury-20261223-1",
+      "from": "Investigación",
+      "received": "2026-12-23",
+      "chapter": "the-new-luxury",
+      "headline": "PoB Hotels: para el 90% el acceso privado puede decidir dónde alojarse",
+      "why": "El estudio de PoB pone cifras a lo 'privado': nueve de cada diez lo tienen en cuenta y un 35% evita publicar sus mejores experiencias para no restarles sentido.",
+      "text": "In a PoB Hotels survey of 2,039 UK hotel guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special experience.",
+      "place": {
+        "block": "opening",
+        "before": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local.",
+        "after": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Private, at least, is already shaping choices: in a PoB Hotels survey of 2,039 UK hotel guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful."
+      },
+      "source": {
+        "publisher": "European Spa Magazine (informe de PoB Hotels)",
+        "title": "PoB Hotels reveals 2027 Travel Trends Report: Access, not excess",
+        "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
+        "published": "2026-11-26",
+        "verified": true,
+        "note": "90% y 35% comprobados (50% entre los más jóvenes). Encuesta 21 ago–10 sep 2026, base PoB, no representativa."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-new-luxury-20261223-2",
+      "from": "Investigación",
+      "received": "2026-12-23",
+      "chapter": "the-new-luxury",
+      "headline": "PoB Hotels: patrimonio y cultura superan al bienestar como prioridad de reserva",
+      "why": "En 2025 el 78% citaba descanso y bienestar; un año después la cultura les adelanta. Matiza la hipótesis del capítulo de que el bienestar se extiende a toda la estancia.",
+      "text": "In PoB Hotels' survey of 2,039 UK guests, heritage and cultural experiences overtook wellness as the top booking priority, a year after 78% had named rest, relaxation and wellness as key.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Not every word in the new vocabulary holds its place. In PoB Hotels' 2025 report, 78% of respondents named rest, relaxation and wellness as key factors when travelling; a year later, among 2,039 UK guests drawn from its own subscribers and bookers, heritage and cultural experiences had overtaken wellness as the top booking priority."
+      },
+      "source": {
+        "publisher": "European Spa Magazine (informe de PoB Hotels)",
+        "title": "PoB Hotels reveals 2027 Travel Trends Report: Access, not excess",
+        "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
+        "published": "2026-11-26",
+        "verified": true,
+        "note": "Comprobado en el artículo; no da el % de 2026 para cultura ni bienestar. Muestra de la base de PoB, no representativa."
+      },
+      "status": "pending"
     }
   ]
 }
