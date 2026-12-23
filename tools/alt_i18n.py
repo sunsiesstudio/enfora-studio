@@ -2,6 +2,7 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'A silver tray with champagne, grapes and cheese beside a phone, where a guest chooses a room at Undone, a concept hotel': ('Bandeja de plata con champán, uvas y queso junto a un móvil, donde un huésped elige habitación en Undone, un hotel concepto', 'Safata de plata amb xampany, raïm i formatge al costat d’un mòbil, on un hoste tria habitació a Undone, un hotel concepte'),
  'Undone wedding table on the lawn by the lake, with the house lit behind': ('Mesa de boda de Undone en el jardín junto al lago, con la casa iluminada detrás', 'Taula de casament d’Undone al jardí vora el llac, amb la casa il·luminada al darrere'),
  'Small pool under a brick vault at Endins, with burgundy and cream tiles': ('Piscina pequeña bajo una bóveda de ladrillo en Endins, con azulejos granates y crema', 'Piscina petita sota una volta de maó a Endins, amb rajoles granat i crema'),
  'Bride and groom walking towards the sea at Sol de Mar': ('Pareja de novios caminando hacia el mar en Sol de Mar', 'Parella de nuvis caminant cap al mar a Sol de Mar'),
