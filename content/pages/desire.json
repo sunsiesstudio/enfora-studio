@@ -113,8 +113,8 @@
     {
       "key": "sdm_lbl",
       "en": "Demo projects",
-      "es": "Proyectos demo",
-      "ca": "Projectes demo"
+      "es": "Hoteles de muestra",
+      "ca": "Hotels de mostra"
     },
     {
       "key": "sdm_h",
@@ -166,9 +166,9 @@
     },
     {
       "key": "sdm_c1",
-      "en": "Website, paper and amenities read as one house",
-      "es": "La web, el papel y los amenities se leen como una sola casa",
-      "ca": "La web, el paper i els amenities es llegeixen com una sola casa"
+      "en": "Website, stationery and amenities read as one house",
+      "es": "La web, la papelería y los amenities se leen como una sola casa",
+      "ca": "La web, la papereria i els amenities es llegeixen com una sola casa"
     },
     {
       "key": "sdm_c2",

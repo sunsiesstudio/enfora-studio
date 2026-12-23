@@ -17,8 +17,8 @@
     {
       "key": "nW",
       "en": "Demo projects",
-      "es": "Proyectos demo",
-      "ca": "Projectes demo"
+      "es": "Hoteles de muestra",
+      "ca": "Hotels de mostra"
     },
     {
       "key": "nA",
@@ -166,9 +166,9 @@
     },
     {
       "key": "g2",
-      "en": "They compare you side by side <em>with the place down the road.</em>",
-      "es": "Te comparan <em>con el hotel de al lado.</em>",
-      "ca": "Et comparen <em>amb l’hotel del costat.</em>"
+      "en": "They compare you side by side <em>with other hotels nearby.</em>",
+      "es": "Te comparan <em>con otros hoteles de la zona.</em>",
+      "ca": "Et comparen <em>amb altres hotels de la zona.</em>"
     },
     {
       "key": "op2",
@@ -304,9 +304,9 @@
     },
     {
       "key": "wy2p",
-      "en": "For properties repositioning, opening a new chapter, or struggling to explain why they cost more than the hotel next door.",
-      "es": "Para alojamientos que cambian de etapa, que quieren distinguirse o a los que les cuesta explicar por qué valen más que el de al lado.",
-      "ca": "Per a allotjaments que canvien d’etapa, que volen distingir-se o als quals costa explicar per què valen més que el del costat."
+      "en": "For properties repositioning, opening a new chapter, or struggling to explain why they cost what they cost.",
+      "es": "Para alojamientos que cambian de etapa, que quieren distinguirse o a los que les cuesta explicar por qué valen lo que valen.",
+      "ca": "Per a allotjaments que canvien d’etapa, que volen distingir-se o als quals costa explicar per què valen el que valen."
     },
     {
       "key": "wy3",
@@ -316,27 +316,27 @@
     },
     {
       "key": "wy3p",
-      "en": "For new openings or full overhauls, covering everything from first search and booking flow to guest portal and in-room print.",
-      "es": "Para aperturas o para empezar de cero: desde la primera búsqueda y la reserva hasta el portal del huésped y el papel de la habitación.",
-      "ca": "Per a obertures o per començar de zero: des de la primera cerca i la reserva fins al portal de l’hoste i el paper de l’habitació."
+      "en": "For new openings or full overhauls, covering everything from first search and booking flow to guest portal and in-room stationery.",
+      "es": "Para aperturas o para empezar de cero: desde la primera búsqueda y la reserva hasta el portal del huésped y la papelería de la habitación.",
+      "ca": "Per a obertures o per començar de zero: des de la primera cerca i la reserva fins al portal de l’hoste i la papereria de l’habitació."
     },
     {
       "key": "dml",
       "en": "Concepts &amp; demos",
-      "es": "Conceptos y demos",
-      "ca": "Conceptes i demos"
+      "es": "Conceptos",
+      "ca": "Conceptes"
     },
     {
       "key": "dmh",
       "en": "Three demo hotels, <em>so you can picture yours.</em>",
-      "es": "Tres hoteles de demo, <em>para que imagines el tuyo.</em>",
-      "ca": "Tres hotels de demo, <em>perquè imaginis el teu.</em>"
+      "es": "Tres hoteles de muestra, <em>para que imagines el tuyo.</em>",
+      "ca": "Tres hotels de mostra, <em>perquè imaginis el teu.</em>"
     },
     {
       "key": "dmp",
       "en": "We created three hotel concepts in demo mode so you can see how it would look with yours: each with its own style, and all five moments working, from the website to the room.",
-      "es": "Hemos creado tres conceptos de hotel en modo demo para que veas cómo sería con el tuyo: cada uno con su estilo y los cinco momentos en marcha, de la web a la habitación.",
-      "ca": "Hem creat tres conceptes d'hotel en mode demo perquè vegis com seria amb el teu: cadascun amb el seu estil i els cinc moments en marxa, de la web a l'habitació."
+      "es": "Nos hemos inventado tres hoteles para que veas cómo sería con el tuyo: cada uno con su estilo y los cinco momentos en marcha, de la web a la habitación.",
+      "ca": "Ens hem inventat tres hotels perquè vegis com seria amb el teu: cadascun amb el seu estil i els cinc moments en marxa, del web a l’habitació."
     },
     {
       "key": "wl",
@@ -401,14 +401,14 @@
     {
       "key": "ah",
       "en": "Hospitality instinct, <em>grounded in digital product.</em>",
-      "es": "Sabemos de hoteles, <em>y de producto digital.</em>",
-      "ca": "Sabem d’hotels, <em>i de producte digital.</em>"
+      "es": "Sabemos de hoteles,<br><em>y&nbsp;de&nbsp;producto digital.</em>",
+      "ca": "Sabem d’hotels,<br><em>i&nbsp;de&nbsp;producte digital.</em>"
     },
     {
       "key": "aLead",
-      "en": "Enfora brings together a creative eye and years of designing digital products for hotels. Founder Martina Solés comes from Guestline, where she designed booking engines, guest portals and digital check-in.",
-      "es": "Enfora nace de la mirada creativa y de años diseñando producto digital para hoteles. Su fundadora, Martina Solés, viene de Guestline, donde diseñó motores de reserva, portales del huésped y check-in digital.",
-      "ca": "Enfora neix de la mirada creativa i d'anys dissenyant producte digital per a hotels. La seva fundadora, Martina Solés, ve de Guestline, on va dissenyar motors de reserva, portals de l'hoste i check-in digital."
+      "en": "Enfora brings together a creative eye and years of designing for hotels and their guests. Founder Martina Solés comes from Guestline, where she designed booking engines, guest portals and digital check-in.",
+      "es": "Enfora nace de una mirada creativa y de años diseñando para hoteles y sus huéspedes. Su fundadora, Martina Solés, viene de Guestline, donde diseñó motores de reserva, portales del huésped y check-in digital.",
+      "ca": "Enfora neix d’una mirada creativa i d'anys dissenyant per a hotels i els seus hostes. La seva fundadora, Martina Solés, ve de Guestline, on va dissenyar motors de reserva, portals de l'hoste i check-in digital."
     },
     {
       "key": "aP1",

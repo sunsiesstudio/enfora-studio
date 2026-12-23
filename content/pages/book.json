@@ -167,8 +167,8 @@
     {
       "key": "cx3p",
       "en": "For larger projects we connect to your engine's API and design every step, like the Sol de Mar demo. Payments always go through a certified provider.",
-      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en la demo de Sol de Mar. Los pagos siempre pasan por un proveedor certificado.",
-      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a la demo de Sol de Mar. Els pagaments sempre passen per un proveïdor certificat."
+      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en Sol de Mar, nuestro hotel de muestra. Los pagos siempre pasan por un proveedor certificado.",
+      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a Sol de Mar, el nostre hotel de mostra. Els pagaments sempre passen per un proveïdor certificat."
     },
     {
       "key": "cx_n",
@@ -317,8 +317,8 @@
     {
       "key": "bd_p",
       "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo; on a real website it opens your own engine (Mirai, Mews, Cloudbeds…) with dates and guests already chosen.",
-      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la demo de Sol de Mar; en una web real abre tu propio motor (Mirai, Mews, Cloudbeds…) con las fechas y las personas ya elegidas.",
-      "ca": "És el cercador que podem instal·lar a la teva web. Aquí obre la demo de Sol de Mar; en una web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
+      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra; en una web real abre tu propio motor (Mirai, Mews, Cloudbeds…) con las fechas y las personas ya elegidas.",
+      "ca": "És el cercador que podem instal·lar a la teva web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra; en una web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
     },
     {
       "key": "bd_n",
@@ -329,8 +329,8 @@
     {
       "key": "sdm_lbl",
       "en": "Demo projects",
-      "es": "Proyectos demo",
-      "ca": "Projectes demo"
+      "es": "Hoteles de muestra",
+      "ca": "Hotels de mostra"
     },
     {
       "key": "sdm_h",

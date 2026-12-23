@@ -132,7 +132,7 @@ def privacy(lang):
       ("h2", "Cookies"),
       ("p", "Esta web solo usa cookies de analítica si las aceptas en el aviso: Google Analytics (_ga y _ga_*, hasta 2 años) y Microsoft Clarity (_clck, 1 año; _clsk, 1 día). Si las rechazas, no se carga nada. Puedes cambiar tu elección cuando quieras desde Cookies, al pie de cada página."),
       ("p", "Tu navegador también recuerda el idioma que eliges y tu elección sobre cookies (en su almacenamiento local), algo necesario para que la web funcione. Las tipografías se sirven desde esta misma web, sin conectar con otras empresas."),
-      ("p", "La demo de Sol de Mar no envía a ningún sitio lo que escribes: no se hace ninguna reserva y no nos llega ningún dato."),
+      ("p", "El hotel de muestra Sol de Mar no envía a ningún sitio lo que escribes: no se hace ninguna reserva y no nos llega ningún dato."),
      ],
      "ca": [
       ("h1", "Privacitat i galetes"),
@@ -155,7 +155,7 @@ def privacy(lang):
       ("h2", "Galetes"),
       ("p", "Aquest web només fa servir galetes d'analítica si les acceptes a l'avís: Google Analytics (_ga i _ga_*, fins a 2 anys) i Microsoft Clarity (_clck, 1 any; _clsk, 1 dia). Si les rebutges, no es carrega res. Pots canviar la teva elecció quan vulguis des de Galetes, al peu de cada pàgina."),
       ("p", "El teu navegador també recorda l'idioma que tries i la teva elecció sobre galetes (al seu emmagatzematge local), una cosa necessària perquè el web funcioni. Les tipografies se serveixen des d'aquest mateix web, sense connectar amb altres empreses."),
-      ("p", "La demo de Sol de Mar no envia enlloc el que escrius: no es fa cap reserva i no ens arriba cap dada."),
+      ("p", "L’hotel de mostra Sol de Mar no envia enlloc el que escrius: no es fa cap reserva i no ens arriba cap dada."),
      ],
     }[lang]
 

@@ -140,7 +140,7 @@ def footer(rel, lang):
     h = "" if rel == "index.html" else home
     jr = href(rel, lang, "blog/index.html", lang)
     return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
-            f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{h}#work">{ {"en":"Demo projects","es":"Proyectos demo","ca":"Projectes demo"}[lang] }</a>'
+            f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{h}#work">{ {"en":"Demo projects","es":"Hoteles de muestra","ca":"Hotels de mostra"}[lang] }</a>'
             f'<a href="{h}#studio">{t[1]}</a><a href="{jr}">{t[2]}</a><a href="{h}#contact">{t[3]}</a></nav>'
             f'<nav class="fs" aria-label="{t[6]}"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
             f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[7]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[8]}</a> · <a href="#" data-consent-open>{t[9]}</a></span></div></div></footer>')

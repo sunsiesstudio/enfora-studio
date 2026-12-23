@@ -35,7 +35,7 @@ UI = {
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
  "ch": ("Tell us about <em>your place.</em>", "Háblanos de <em>tu proyecto.</em>", "Parla'ns del <em>teu projecte.</em>"),
  "cb": ("Write to us", "Escríbenos", "Escriu-nos"),
- "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Proyectos demo", "Projectes demo"), "nC": ("Contact", "Contacto", "Contacte"),
+ "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Hoteles de muestra", "Hotels de mostra"), "nC": ("Contact", "Contacto", "Contacte"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
