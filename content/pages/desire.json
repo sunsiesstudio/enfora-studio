@@ -208,15 +208,15 @@
     },
     {
       "key": "cb",
-      "en": "Request your free review",
+      "en": "Request a free website review",
       "es": "Pide tu revisión gratuita",
       "ca": "Demana la revisió gratuïta"
     },
     {
       "key": "cb2",
-      "en": "Or let’s talk about your project →",
-      "es": "O hablemos de tu proyecto →",
-      "ca": "O parlem del teu projecte →"
+      "en": "Discuss your project →",
+      "es": "Cuéntanos tu proyecto →",
+      "ca": "Explica’ns el teu projecte →"
     }
   ],
   "images": [
