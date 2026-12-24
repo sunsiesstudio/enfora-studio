@@ -143,7 +143,7 @@
     {
       "key": "g1",
       "en": "Guests search, compare and ask AI <em>before they ever land on your site.</em>",
-      "es": "Que te encuentren cuando buscan hotel en tu zona.",
+      "es": "Tu hotel tiene que salir donde la gente busca.",
       "ca": "Abans d’arribar al teu web, <em>busquen, comparen i ho pregunten a la IA.</em>"
     },
     {
@@ -173,7 +173,7 @@
     {
       "key": "g2",
       "en": "They compare you side by side <em>with other hotels nearby.</em>",
-      "es": "Que se entienda <em>cómo es tu hotel.</em>",
+      "es": "Las fotos y los textos cuentan <em>cómo es tu hotel.</em>",
       "ca": "Et comparen <em>amb altres hotels de la zona.</em>"
     },
     {
@@ -197,7 +197,7 @@
     {
       "key": "g3",
       "en": "They book on your domain, <em>without friction.</em>",
-      "es": "Que puedan reservar en tu web sin perderse.",
+      "es": "Reservar en tu web tiene que ser fácil.",
       "ca": "Reserven al teu web, <em>sense complicacions.</em>"
     },
     {
@@ -221,7 +221,7 @@
     {
       "key": "g4",
       "en": "The weeks between deposit and check-in <em>shouldn’t go silent.</em>",
-      "es": "Que sepan lo que necesitan <em>antes de llegar.</em>",
+      "es": "Unos días antes de llegar, <em>el huésped tiene dudas.</em>",
       "ca": "Entre la reserva i l’arribada, <em>que no hi hagi silenci.</em>"
     },
     {
@@ -245,13 +245,13 @@
     {
       "key": "g5",
       "en": "The physical details <em>match what they saw online.</em>",
-      "es": "Que el hotel se parezca a la web.",
+      "es": "En el hotel encuentran la misma marca que en la web.",
       "ca": "El que troben <em>està en sintonia amb el que van veure.</em>"
     },
     {
       "key": "op5",
       "en": "Checking in online, opening the room, reading the breakfast menu: everything the guest uses on arrival looks and sounds like the hotel they booked.",
-      "es": "Diseño lo que el huésped tiene en las manos cuando llega: el check-in online, la funda de la llave, la carta del desayuno. Todo con la misma marca que vio al reservar.",
+      "es": "Diseño lo que el huésped usa cuando llega, como el check-in online, la funda de la llave, la carta del desayuno o los carteles.",
       "ca": "El check-in en línia, la clau, la carta de l’esmorzar: tot el que l’hoste fa servir en arribar s’assembla a l’hotel que va reservar."
     },
     {
@@ -269,7 +269,7 @@
     {
       "key": "g6",
       "en": "The guest goes home. <em>Don’t let them forget you.</em>",
-      "es": "Que se acuerden de ti <em>la próxima vez.</em>",
+      "es": "Después de la estancia, sigue en contacto.",
       "ca": "L’hoste marxa. <em>Que no s’oblidi de tu.</em>"
     },
     {
@@ -599,7 +599,7 @@
     {
       "key": "aLead",
       "en": "Martina Solés founded Enfora after more than two years at Guestline, a hotel technology company, where she was Senior Product Designer.",
-      "es": "Soy diseñadora de producto y fundé Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fui Senior Product Designer.",
+      "es": "Fundé Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fui Senior Product Designer.",
       "ca": "La Martina Solés va fundar Enfora després de més de dos anys a Guestline, una empresa de tecnologia hotelera, on va ser Senior Product Designer."
     },
     {
