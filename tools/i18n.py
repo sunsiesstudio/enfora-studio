@@ -112,7 +112,7 @@ def init_script(rel, lang):
 
 
 FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
-      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
+      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajo en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
       "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
 FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
