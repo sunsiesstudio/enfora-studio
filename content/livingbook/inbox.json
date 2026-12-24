@@ -209,6 +209,52 @@
         "note": "Comprobado en el artículo; no da el % de 2026 para cultura ni bienestar. Muestra de la base de PoB, no representativa."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-invisible-technology-20261224-1",
+      "from": "Investigación",
+      "received": "2026-12-24",
+      "chapter": "invisible-technology",
+      "headline": "Starfleet: el 31% de hoteles con tecnología aún pide a diario al huésped repetir datos",
+      "why": "Encuesta a 371 profesionales hoteleros (4T 2026): la tecnología para el huésped no evita aún que se le interrogue. Da cifra al párrafo sobre recordar en vez de preguntar.",
+      "text": "In a Q4 2026 survey of 371 hotel practitioners by Starfleet Research, 31% of those using or testing guest-engagement tools still asked guests to repeat information at least daily, and 58% chased task status with another department every day.",
+      "place": {
+        "block": "features",
+        "before": "In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in.",
+        "after": "In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in. The distance to that ideal is still measurable. In a Q4 2026 survey of 371 hotel practitioners by Starfleet Research, 31% of those using or testing guest-engagement tools said staff asked guests to repeat information at least daily, and 58% said staff called another department for the status of a task at least once a day."
+      },
+      "source": {
+        "publisher": "Hotel Technology News (Starfleet Research)",
+        "title": "Research: 58% of Hotel Operators Using or Testing Guest Technology Still Follow Up on Task Status Daily",
+        "url": "https://hoteltechnologynews.com/2026/12/research-58-of-hotel-operators-using-or-testing-guest-technology-still-follow-up-on-task-status-daily/",
+        "published": "2026-12-15",
+        "verified": true,
+        "note": "Abierta: cifras exactas. Starfleet edita también el medio; no se indican países; % solo sobre quienes usan o prueban las herramientas."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-architecture-and-sense-of-place-20261224-1",
+      "from": "Investigación",
+      "received": "2026-12-24",
+      "chapter": "architecture-and-sense-of-place",
+      "headline": "Chicago: la sede ferroviaria de 1904 se convierte en hotel de 350 habitaciones",
+      "why": "Leopardo termina la conversión del 226 W. Jackson (Hilton Garden Inn + Canopy) conservando la entrada original y los arcos de teja cerámica. Ejemplo de materiales heredados que dan lugar.",
+      "text": "In Chicago, the 1904 headquarters of the Chicago and North Western Railway has been converted into a 350-room hotel that keeps its original entrance and the clay tile arches of its structure.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Some of those decisions were made more than a century ago. In Chicago, the 16-storey building at 226 W. Jackson Boulevard, built in 1904 as the headquarters of the Chicago and North Western Railway, has been converted into a 350-room hotel, a Hilton Garden Inn and a Canopy by Hilton under one roof. The builders restored its original main entrance and kept the clay tile arches that still serve as formwork and fire protection."
+      },
+      "source": {
+        "publisher": "Construction Owners",
+        "title": "Leopardo completes historic Chicago office conversion into 350-room hotel",
+        "url": "https://www.constructionowners.com/news/leopardo-completes-historic-chicago-office-conversion-into-350-room-hotel",
+        "published": "2026-12-17",
+        "verified": true,
+        "note": "Abierta: datos coinciden. No nombra arquitecto ni fecha de apertura al público; nota de constructora."
+      },
+      "status": "pending"
     }
   ]
 }
