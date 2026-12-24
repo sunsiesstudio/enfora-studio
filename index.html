@@ -343,21 +343,26 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
 /* no horizontal shift; clip (not hidden) so sticky elements keep working */
 html{overflow-x:clip}
 /* mobile: panels at natural height with big mockups; finished panels fold into a tab stack at the top */
-.stk{display:none}
 @media(max-width:860px){
- #five .panel{position:sticky!important;top:var(--st,0px)!important;height:auto!important;min-height:0!important;overflow:visible!important}
- #five .panel>.tab{display:none!important}
- #five .pg{height:auto!important;padding:var(--s4) var(--pad) var(--s6)!important;gap:var(--s3)!important}
+ /* phone: panels scroll normally and each tab is a plain sticky strip. Nothing is measured, so the browser bar can come and go without moving the page */
+ #five{--tb:38px}
+ #five .panel{display:contents!important}
+ #five .tab{position:sticky!important;top:calc(var(--hd) + var(--i)*var(--tb))!important;left:auto;right:auto;width:100%;box-sizing:border-box;height:var(--tb)!important;z-index:3;font-size:20px!important;color:var(--wine)}
+ #five .panel.dk .tab{color:var(--cream)}
+ #five .panel:not(.lit) .tab{border-top-color:transparent!important}
+ #five .panel.lit .tab{pointer-events:auto}#five .panel.lit .tab>span{opacity:1}
+ #five .tab>span{transition:opacity .2s!important}
+ #five .pg{background:var(--bg);color:var(--wine);height:auto!important;min-height:0!important;padding:var(--s3) var(--pad) var(--s7)!important;gap:var(--s3)!important}
+ #five .panel.dk .pg{color:var(--cream)}
+ #five .panel h3{font-size:clamp(44px,12.5vw,60px)!important;line-height:1!important}
+ #five .pg{gap:var(--s3)!important}
+ #five .sh img{transform:none!important;transition:none!important}
  #five .cap{display:none!important}
  #five~.ways,#five~.proof{margin-top:0!important}
  #five .sh,#five .sh.wide,#five .sh.wide.r43{display:block!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important}
  #five .sh.tall{width:100%!important;height:auto!important}
- #five .stk{display:block;position:sticky;top:var(--hd);height:0;width:100%;z-index:6}
- #five .stk .tab{position:relative;width:100%;box-sizing:border-box;height:var(--tb);color:var(--wine);visibility:hidden}
- #five .stk .tab.dk{color:var(--cream)}
- #five .stk .tab.on{visibility:visible}
- #five .stk .tab>span{opacity:1}
 }
+@media(max-width:860px) and (max-height:600px){#five .tab{top:var(--hd)!important}}
 </style>
 
 <style>/* mobile hero: one spacing rhythm (48px between blocks, 16px inside the CTA pair) */
@@ -814,20 +819,16 @@ enforaForm(document.getElementById('form'),{t:()=>({en:EN,es:ES,ca:CA})[document
 }
 </script>
 <script>(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.35});document.querySelectorAll('.panel').forEach(p=>io.observe(p))})()</script>
-<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
+<script>document.querySelectorAll('#five .tab').forEach((t,i)=>t.addEventListener('click',()=>{if(window.momentTo&&momentTo(i))return;const p=t.parentElement,f=document.getElementById('five'),cs=getComputedStyle(f);const hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));const ps=[...f.querySelectorAll('.panel')];ps.forEach(x=>{x.style.position='relative';x.style.top='0'});const y=p.getBoundingClientRect().top+scrollY;ps.forEach(x=>{x.style.position='';x.style.top=''});scrollTo({top:y-hd-i*tb+1,behavior:'smooth'})}))</script>
 <script>(()=>{const ps=[...document.querySelectorAll('#five .panel')];if(!ps.length)return;const upd=()=>ps.forEach((p,i)=>{const n=ps[i+1]||p.parentElement.querySelector('.cap');p.classList.toggle('past',!!n&&n.getBoundingClientRect().top<p.getBoundingClientRect().top+p.offsetHeight*.55)});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
 
 
 <script>document.querySelectorAll('.jt').forEach(t=>{const n=t.children.length,d=document.createElement('div');d.className='jdots';d.setAttribute('aria-hidden','true');d.innerHTML='<i></i>'.repeat(n);t.after(d);const upd=()=>{const w=t.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0);let k=Math.round(t.scrollLeft/w);if(t.scrollLeft+t.clientWidth>=t.scrollWidth-4)k=n-1;[...d.children].forEach((e,j)=>e.classList.toggle('on',j===k))};t.addEventListener('scroll',upd,{passive:true});upd()});</script>
-<script>(()=>{const f=document.getElementById('five');if(!f)return;const ps=[...f.querySelectorAll('.panel')];const st=document.createElement('div');st.className='stk';st.setAttribute('role','group');st.setAttribute('aria-label','Moments');
-const ts=ps.map((p,i)=>{const t=p.querySelector('.tab').cloneNode(true);t.style.background=getComputedStyle(p).getPropertyValue('--bg');if(p.classList.contains('dk'))t.classList.add('dk');t.addEventListener('click',()=>{const cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd'))||80,tb=parseFloat(cs.getPropertyValue('--tb'))||44;let y=f.getBoundingClientRect().top+scrollY;for(let k=0;k<i;k++)y+=ps[k].offsetHeight+(parseFloat(ps[k].style.marginBottom)||0);scrollTo({top:y-hd-i*tb,behavior:'smooth'})});st.appendChild(t);return t});
-f.prepend(st);const mq=matchMedia('(max-width:860px)');
-const dims=()=>{const cs=getComputedStyle(f);return[parseFloat(cs.getPropertyValue('--hd'))||80,parseFloat(cs.getPropertyValue('--tb'))||44]};
-const place=()=>{if(!mq.matches){ps.forEach(p=>{p.style.removeProperty('--st');p.style.removeProperty('margin-bottom');p.style.removeProperty('min-height')});return}const[hd,tb]=dims(),vh=innerHeight;ps.forEach((p,i)=>{p.style.setProperty('min-height',Math.round(vh-hd-i*tb)+'px','important');p.style.setProperty('--st',Math.round(Math.min(hd+i*tb,vh-p.offsetHeight))+'px');/* hold: a finished panel stays fully in view for a while before the next one slides over it */p.style.marginBottom=i<ps.length-1?Math.round(vh*.6)+'px':''})};
-const upd=()=>{if(!mq.matches)return;const[hd,tb]=dims();const end=f.getBoundingClientRect().bottom;ps.forEach((p,i)=>{const n=ps[i+1];const on=n?(n.getBoundingClientRect().top<=hd+(i+1)*tb+1&&end>hd+ps.length*tb):(p.getBoundingClientRect().top<hd+i*tb-2&&end>hd+(i+1)*tb);if(on)ts[i].lastElementChild.innerHTML=p.querySelector('.tab').lastElementChild.innerHTML;ts[i].classList.toggle('on',on);ts[i].tabIndex=on?0:-1})};
-if(window.ResizeObserver)new ResizeObserver(()=>{place();upd()}).observe(f);addEventListener('resize',place);place();
-addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})()</script>
-<script>(()=>{const f=document.getElementById('five');document.querySelectorAll('.jidx a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=+a.dataset.i,ps=[...f.querySelectorAll('.panel')],cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd'))||80,tb=parseFloat(cs.getPropertyValue('--tb'))||44;let y=f.getBoundingClientRect().top+scrollY;for(let k=0;k<i;k++)y+=ps[k].offsetHeight+(parseFloat(ps[k].style.marginBottom)||0);scrollTo({top:y-hd-i*tb,behavior:'smooth'})}))})()</script>
+<script>(()=>{const f=document.getElementById('five');if(!f)return;const mq=matchMedia('(max-width:860px)'),ps=[...f.querySelectorAll('.panel')].map(p=>[p,p.querySelector('.tab'),p.querySelector('h3')]);let q=0;
+const upd=()=>{q=0;if(!mq.matches)return;const r=ps.map(([,t,h])=>h.getBoundingClientRect().bottom<t.getBoundingClientRect().bottom+8);ps.forEach(([p],i)=>p.classList.toggle('lit',r[i]))};
+const ask=()=>{if(!q)q=requestAnimationFrame(upd)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);upd();
+window.momentTo=i=>{if(!mq.matches)return false;const cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd')),tb=parseFloat(cs.getPropertyValue('--tb'));scrollTo({top:ps[i][0].querySelector('.pg').getBoundingClientRect().top+scrollY-hd-(i+1)*tb,behavior:'smooth'});return true}})()</script>
+<script>(()=>{const f=document.getElementById('five');document.querySelectorAll('.jidx a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=+a.dataset.i;if(window.momentTo&&momentTo(i))return;const ps=[...f.querySelectorAll('.panel')],cs=getComputedStyle(f),hd=parseFloat(cs.getPropertyValue('--hd'))||80,tb=parseFloat(cs.getPropertyValue('--tb'))||44;let y=f.getBoundingClientRect().top+scrollY;for(let k=0;k<i;k++)y+=ps[k].offsetHeight+(parseFloat(ps[k].style.marginBottom)||0);scrollTo({top:y-hd-i*tb,behavior:'smooth'})}))})()</script>
 
 <script>(()=>{const w=document.getElementById('work'),b=[...w.querySelectorAll('[role=tab]')],P=t=>document.getElementById(t.getAttribute('aria-controls'));w.classList.add('js');
 const go=t=>{w.dataset.on=t.dataset.demo;b.forEach(x=>{const on=x===t,p=P(x);x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;p.classList.toggle('now',on);if(on){p.querySelectorAll('.rv').forEach(r=>r.classList.add('in'));}})};
