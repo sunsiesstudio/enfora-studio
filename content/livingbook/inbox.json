@@ -255,6 +255,98 @@
         "note": "Abierta: datos coinciden. No nombra arquitecto ni fecha de apertura al público; nota de constructora."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-a-changing-world-20261225-1",
+      "from": "Investigación",
+      "received": "2026-12-25",
+      "chapter": "a-changing-world",
+      "headline": "RiskScan: el clima presionará al 62% de los destinos en 2050 con emisiones altas",
+      "why": "Primer cribado global (Travel Forward, Risklayer, CELTH, COP31): el clima resta meses de temporada al sur y gana el norte. Toca de lleno el calendario del capítulo.",
+      "text": "A first global screening of 2,588 regions in 263 countries and territories, by Travel Forward, Risklayer and CELTH, finds that by 2050 36% of destinations could face rising hazards and falling suitability for tourism under moderate emissions, and 62% under high emissions.",
+      "place": {
+        "block": "opening",
+        "before": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather.",
+        "after": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather. A first global screening, the Destination Climate RiskScan by Travel Forward, Risklayer and CELTH, models 2,588 regions in 263 countries and territories: by 2050, 36% of destinations could see hazards rise and their suitability for tourism fall under moderate emissions, and 62% under high emissions. Under the high scenario, Southeast Asia's median beach season shrinks from eight suitable months in 2010 to three by 2080; the authors measure climate, not demand."
+      },
+      "source": {
+        "publisher": "TravelDailyNews",
+        "title": "Climate change could threaten 62% of tourism destinations by 2050 under high emissions",
+        "url": "https://www.traveldailynews.com/statistics-trends/climate-risks-tourism-destinations-2050/",
+        "published": "2026-11-19",
+        "verified": true,
+        "note": "Artículo abierto: 36%/62%, 2.588 regiones y 8→3 meses coinciden. Informe original no abierto; publicado hace 36 días."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-a-changing-world-20261225-2",
+      "from": "Investigación",
+      "received": "2026-12-25",
+      "chapter": "a-changing-world",
+      "headline": "INE: España roza los 90 millones de turistas internacionales hasta octubre, +4,9%",
+      "why": "España crece casi cuatro veces más que el turismo mundial (1,3%) y octubre, ya fuera de verano, sube un 2,3%. Dato oficial para la parte dura del capítulo.",
+      "text": "Spain received 89,973,261 international tourists between January and October 2026, 4.9% more than a year earlier, and 9.5 million in October alone, up 2.3%, according to its national statistics office (INE).",
+      "place": {
+        "block": "opening",
+        "before": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Where our sources are not yet verified, it states its questions and holds back its numbers.",
+        "after": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Spain, measured by its national statistics office, received almost 90 million international tourists between January and October, 4.9% more, and 9.5 million in October alone, up 2.3%. Where our sources are not yet verified, it states its questions and holds back its numbers."
+      },
+      "source": {
+        "publisher": "Instituto Nacional de Estadística (INE)",
+        "title": "Movimientos turísticos en fronteras (FRONTUR). Octubre 2026",
+        "url": "https://ine.es/dyngs/Prensa/FRONTUR1026.htm",
+        "published": "2026-12-02",
+        "verified": true,
+        "note": "Nota de prensa del INE abierta: 9.471.118 en octubre (+2,3%) y 89.973.261 en ene-oct (+4,9%)."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-beyond-the-stay-20261225-1",
+      "from": "Investigación",
+      "received": "2026-12-25",
+      "chapter": "beyond-the-stay",
+      "headline": "SiteMinder: el 39,1% volvería a un hotel por una experiencia memorable",
+      "why": "Encuesta a más de 12.000 viajeros en 14 mercados: sube el recuerdo como motivo para volver y cae la fidelización (38,5%→30,8%) entre clientes de cadenas. Apoya la tesis del capítulo.",
+      "text": "In SiteMinder's survey of more than 12,000 travellers in 14 large markets, 39.1% say a memorable experience would make them return to a hotel, up from 36.7%, while among chain-hotel guests loyalty benefits as a reason to book fell from 38.5% to 30.8%.",
+      "place": {
+        "block": "opening",
+        "before": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season.",
+        "after": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season. SiteMinder's latest survey of more than 12,000 travellers in 14 of the largest tourism markets points the same way: 39.1% say a memorable experience would bring them back to a hotel, up from 36.7% a year earlier, while among those who choose chain hotels, loyalty benefits as a reason to book fell from 38.5% to 30.8%."
+      },
+      "source": {
+        "publisher": "Hospitality Net (nota de SiteMinder)",
+        "title": "SiteMinder: World's largest research on hotel guests reveals a more purposeful traveller in 2027",
+        "url": "https://www.hospitalitynet.org/news/4135378/siteminder-worlds-largest-research-on-hotel-guests-reveals-a-more-purposeful-traveller-in-2027",
+        "published": "2026-11-10",
+        "verified": true,
+        "note": "Nota abierta: cifras coinciden. Sin fechas de trabajo de campo; estudio de parte. Publicado hace 45 días, fuera de la ventana."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-beyond-the-stay-20261225-2",
+      "from": "Investigación",
+      "received": "2026-12-25",
+      "chapter": "beyond-the-stay",
+      "headline": "GHA: el 68% de sus viajeros de lujo prefiere el reconocimiento a los puntos",
+      "why": "Dato directo para la «lealtad sin puntos»: el reconocimiento pesa más que acumular. Ojo: mismo estudio GHA que la señal pendiente del 22-dic, solo socios.",
+      "text": "Among luxury travellers in Global Hotel Alliance's annual survey of its own DISCOVERY members, 68% say recognition is more important than earning points.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Recognition may matter more than the ledger. Among the luxury travellers in Global Hotel Alliance's annual survey of members of its own DISCOVERY programme, 68% say being recognised is more important than earning points, a view gathered inside a loyalty scheme rather than outside it."
+      },
+      "source": {
+        "publisher": "Hotel Online (nota de Global Hotel Alliance)",
+        "title": "93% of Luxury Travelers Say Loyalty Programs Influence Hotel Choice",
+        "url": "https://www.hotel-online.com/news/93-of-luxury-travelers-say-loyalty-programs-influence-hotel-choice",
+        "published": "2026-12-03",
+        "verified": true,
+        "note": "Nota abierta: 68% coincide. No da tamaño de la submuestra de lujo ni su definición; solo socios GHA."
+      },
+      "status": "pending"
     }
   ]
 }
