@@ -669,6 +669,30 @@
       "ca": "Tres coses que hem vist i què faríem."
     },
     {
+      "key": "smNw",
+      "en": "Now",
+      "es": "Ahora",
+      "ca": "Ara"
+    },
+    {
+      "key": "smAf",
+      "en": "With the change",
+      "es": "Con el cambio",
+      "ca": "Amb el canvi"
+    },
+    {
+      "key": "smDt",
+      "en": "12–14 Jun",
+      "es": "12–14 jun",
+      "ca": "12–14 juny"
+    },
+    {
+      "key": "smBk",
+      "en": "Book",
+      "es": "Reservar",
+      "ca": "Reservar"
+    },
+    {
       "key": "sm1a",
       "en": "Mobile",
       "es": "Móvil",
@@ -685,6 +709,30 @@
       "en": "Keep it always visible at the bottom, next to the dates.",
       "es": "Dejarlo siempre visible abajo, junto a las fechas.",
       "ca": "Deixar-lo sempre visible a baix, al costat de les dates."
+    },
+    {
+      "key": "smRm",
+      "en": "Garden Suite",
+      "es": "Suite Jardín",
+      "ca": "Suite Jardí"
+    },
+    {
+      "key": "smBd",
+      "en": "King bed",
+      "es": "Cama de 180",
+      "ca": "Llit de 180"
+    },
+    {
+      "key": "smVw",
+      "en": "Garden view",
+      "es": "Vistas al jardín",
+      "ca": "Vistes al jardí"
+    },
+    {
+      "key": "smPr",
+      "en": "From €180",
+      "es": "Desde 180 €",
+      "ca": "Des de 180 €"
     },
     {
       "key": "sm2a",
@@ -705,6 +753,36 @@
       "ca": "Afegir els metres, el llit, les vistes i el preu al costat de cada foto."
     },
     {
+      "key": "smGa",
+      "en": "Motor de reservas",
+      "es": "Booking engine",
+      "ca": "Booking engine"
+    },
+    {
+      "key": "smGb",
+      "en": "Elige fechas",
+      "es": "Select your dates",
+      "ca": "Select your dates"
+    },
+    {
+      "key": "smGc",
+      "en": "Buscar",
+      "es": "Search",
+      "ca": "Search"
+    },
+    {
+      "key": "smDs",
+      "en": "Choose your dates",
+      "es": "Elige tus fechas",
+      "ca": "Tria les dates"
+    },
+    {
+      "key": "smSr",
+      "en": "See rooms",
+      "es": "Ver habitaciones",
+      "ca": "Veure habitacions"
+    },
+    {
       "key": "sm3a",
       "en": "Booking",
       "es": "Reserva",
@@ -721,6 +799,18 @@
       "en": "Put your brand on the engine you already have and open it in the guest’s language.",
       "es": "Poner tu marca en el motor que ya tienes y abrirlo en el idioma del huésped.",
       "ca": "Posar la teva marca al motor que ja tens i obrir-lo en l’idioma de l’hoste."
+    },
+    {
+      "key": "smPv",
+      "en": "Previous",
+      "es": "Anterior",
+      "ca": "Anterior"
+    },
+    {
+      "key": "smNx",
+      "en": "Next",
+      "es": "Siguiente",
+      "ca": "Següent"
     },
     {
       "key": "audP",
@@ -964,6 +1054,26 @@
       "id": "i17",
       "src": "img/martina-soles-5.webp",
       "alt": "Martina Solés, founder of Enfora Studio"
+    },
+    {
+      "id": "i18",
+      "src": "img/house-day-800.webp",
+      "alt": ""
+    },
+    {
+      "id": "i19",
+      "src": "img/house-day-800.webp",
+      "alt": ""
+    },
+    {
+      "id": "i20",
+      "src": "img/bed-800.webp",
+      "alt": ""
+    },
+    {
+      "id": "i21",
+      "src": "img/bed-800.webp",
+      "alt": ""
     }
   ]
 }
