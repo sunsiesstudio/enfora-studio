@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "They book, <em>directly with you.</em>",
-      "es": "Reservan, <em>directamente contigo.</em>",
-      "ca": "Reserven, <em>directament amb tu.</em>"
+      "en": "Booking on your website <em>has to be easy.</em>",
+      "es": "Reservar en tu web <em>tiene que ser fácil.</em>",
+      "ca": "Reservar al teu web <em>ha de ser fàcil.</em>"
     },
     {
       "key": "in",
-      "en": "OTAs give you reach, but every booking that goes through them carries a commission and only half a relationship with the guest. Many guests find you on your website and still book elsewhere, because it was easier there. We come from designing hotel technology, booking engines included, so we know how they work from the inside. We design the booking journey, connect it to the engine you already use and keep testing it, so booking with you is just as simple.",
-      "es": "Las OTAs te dan visibilidad, pero cada reserva que pasa por ellas tiene una comisión y la relación con el huésped se queda a medias. Muchos te encuentran en tu web y acaban reservando en otra parte porque allí era más fácil. Venimos de diseñar tecnología hotelera, motores de reserva incluidos, así que sabemos cómo funcionan por dentro. Diseñamos el recorrido de reserva, lo conectamos al motor que ya usas y lo seguimos probando para que reservar contigo sea igual de sencillo.",
-      "ca": "Les OTA et donen visibilitat, però cada reserva que hi passa té una comissió i la relació amb l'hoste es queda a mitges. Molts et troben a la teva web i acaben reservant en un altre lloc perquè allà era més fàcil. Venim de dissenyar tecnologia hotelera, motors de reserva inclosos, així que sabem com funcionen per dins. Dissenyem el recorregut de reserva, el connectem al motor que ja fas servir i el continuem provant perquè reservar amb tu sigui igual de senzill."
+      "en": "Many guests find you on your website and end up booking somewhere else because it’s easier there. We know booking engines from the inside: we check every step, remove what isn’t needed and connect it to the engine you already have.",
+      "es": "Muchos huéspedes te encuentran en tu web y acaban reservando en otra parte porque allí es más fácil. Conocemos los motores de reserva por dentro: revisamos cada paso, quitamos lo que sobra y lo dejamos conectado al motor que ya tienes.",
+      "ca": "Molts hostes et troben al teu web i acaben reservant en un altre lloc perquè allà és més fàcil. Coneixem els motors de reserves des de dins: revisem cada pas, traiem el que sobra i ho deixem connectat al motor que ja tens."
     },
     {
       "key": "h_inc",
@@ -76,9 +76,9 @@
     },
     {
       "key": "i0p",
-      "en": "From choosing dates to confirmation, with the brand present at every step.",
-      "es": "De elegir fechas a la confirmación, con la marca presente en cada paso.",
-      "ca": "De triar dates a la confirmació, amb la marca present a cada pas."
+      "en": "From choosing dates to the confirmation, with your brand at every step.",
+      "es": "Desde elegir fechas hasta la confirmación, con tu marca en cada paso.",
+      "ca": "Des de triar dates fins a la confirmació, amb la teva marca a cada pas."
     },
     {
       "key": "i1t",
@@ -100,9 +100,9 @@
     },
     {
       "key": "i2p",
-      "en": "Clear benefits for guests who book with you, shown at the right moment.",
-      "es": "Ventajas claras para quien reserva contigo, mostradas en el momento adecuado.",
-      "ca": "Avantatges clars per a qui reserva amb tu, mostrats en el moment adequat."
+      "en": "The advantages of booking with you, explained while the guest is deciding.",
+      "es": "Las ventajas de reservar contigo, explicadas cuando el huésped está decidiendo.",
+      "ca": "Els avantatges de reservar amb tu, explicats quan l’hoste està decidint."
     },
     {
       "key": "i3t",
@@ -112,21 +112,21 @@
     },
     {
       "key": "i3p",
-      "en": "A review of where guests drop off today, and what to change first.",
-      "es": "Una revisión de dónde abandonan hoy los huéspedes y qué cambiar primero.",
-      "ca": "Una revisió d'on abandonen avui els hostes i què canviar primer."
+      "en": "We look at the step where guests leave and what we would change first.",
+      "es": "Miramos en qué paso se van los huéspedes y qué cambiaríamos primero.",
+      "ca": "Mirem en quin pas marxen els hostes i què canviaríem primer."
     },
     {
       "key": "i4t",
-      "en": "UX research and continuous testing",
-      "es": "UX research y testeo continuo",
-      "ca": "UX research i testeig continu"
+      "en": "Testing and improvements",
+      "es": "Pruebas y mejoras",
+      "ca": "Proves i millores"
     },
     {
       "key": "i4p",
-      "en": "We look at how guests really use your website and booking, test on real devices and follow the data, to remove frustrations and keep conversion improving.",
-      "es": "Analizamos cómo usan de verdad los huéspedes tu web y tu reserva, probamos en dispositivos reales y seguimos los datos, para quitar frustraciones y que la conversión siga mejorando.",
-      "ca": "Analitzem com fan servir de debò els hostes la teva web i la teva reserva, provem en dispositius reals i seguim les dades, per treure frustracions i que la conversió continuï millorant."
+      "en": "We look at how guests use your website and booking, test them on real phones and computers and fix what doesn’t work.",
+      "es": "Miramos cómo usan los huéspedes tu web y tu reserva, las probamos en móviles y ordenadores reales y corregimos lo que falla.",
+      "ca": "Mirem com fan servir els hostes el teu web i la teva reserva, ho provem en mòbils i ordinadors reals i corregim el que falla."
     },
     {
       "key": "h_cx",
@@ -150,19 +150,19 @@
       "key": "cx1p",
       "en": "A booking bar on your website sends guests to your engine with dates and room already chosen, and we style the engine with your brand.",
       "es": "Un buscador en tu web lleva al huésped a tu motor con las fechas y la habitación ya elegidas, y vestimos el motor con tu marca.",
-      "ca": "Un cercador a la teva web porta l'hoste al teu motor amb les dates i l'habitació ja triades, i vestim el motor amb la teva marca."
+      "ca": "Un cercador al teu web porta l'hoste al teu motor amb les dates i l'habitació ja triades, i vestim el motor amb la teva marca."
     },
     {
       "key": "cx2b",
       "en": "The engine inside your website",
       "es": "El motor dentro de tu web",
-      "ca": "El motor dins la teva web"
+      "ca": "El motor dins del teu web"
     },
     {
       "key": "cx2p",
       "en": "If your engine allows it, booking happens inside your website, without the feeling of leaving.",
       "es": "Si tu motor lo permite, la reserva se hace dentro de tu web, sin sensación de salir.",
-      "ca": "Si el teu motor ho permet, la reserva es fa dins la teva web, sense sensació de sortir."
+      "ca": "Si el teu motor ho permet, la reserva es fa dins del teu web, sense sensació de sortir."
     },
     {
       "key": "cx3b",
@@ -180,7 +180,7 @@
       "key": "cx_n",
       "en": "And we always set up measurement, so you know how many bookings come from your website.",
       "es": "Y siempre medimos, para que sepas cuántas reservas llegan desde tu web.",
-      "ca": "I sempre mesurem, perquè sàpigues quantes reserves arriben des de la teva web."
+      "ca": "I sempre mesurem, perquè sàpigues quantes reserves arriben des del teu web."
     },
     {
       "key": "cc_l",
@@ -324,7 +324,7 @@
       "key": "bd_p",
       "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo; on a real website it opens your own engine (Mirai, Mews, Cloudbeds…) with dates and guests already chosen.",
       "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra; en una web real abre tu propio motor (Mirai, Mews, Cloudbeds…) con las fechas y las personas ya elegidas.",
-      "ca": "És el cercador que podem instal·lar a la teva web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra; en una web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
+      "ca": "És el cercador que podem instal·lar al teu web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra; en un web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
     },
     {
       "key": "bd_n",
@@ -400,9 +400,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -419,8 +419,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",

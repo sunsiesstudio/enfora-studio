@@ -52,9 +52,9 @@
     },
     {
       "key": "g",
-      "en": "They arrive, <em>and recognise you.</em>",
-      "es": "Llegan, <em>y te reconocen.</em>",
-      "ca": "Arriben, <em>i et reconeixen.</em>"
+      "en": "At the hotel they find <em>the same brand as on the website.</em>",
+      "es": "En el hotel encuentran <em>la misma marca que en la web.</em>",
+      "ca": "A l’hotel troben <em>la mateixa marca que al web.</em>"
     },
     {
       "key": "do",
@@ -64,9 +64,9 @@
     },
     {
       "key": "in",
-      "en": "The story should not stop at the door. We design the physical pieces a guest touches during the stay, so the room continues what the screen started.",
-      "es": "La historia no debería detenerse en la puerta. Diseñamos las piezas físicas que el huésped toca durante la estancia, para que la habitación continúe lo que empezó la pantalla.",
-      "ca": "La història no s'hauria d'aturar a la porta. Dissenyem les peces físiques que l'hoste toca durant l'estada, perquè l'habitació continuï el que va començar la pantalla."
+      "en": "We design what guests use and see during the stay, such as the key sleeve, the breakfast menu, the signs and the products in the room.",
+      "es": "Diseñamos lo que el huésped usa y ve durante la estancia, como la funda de la llave, la carta del desayuno, los carteles y los productos de la habitación.",
+      "ca": "Dissenyem el que l’hoste fa servir i veu durant l’estada, com la funda de la clau, la carta de l’esmorzar, els cartells i els productes de l’habitació."
     },
     {
       "key": "dc",
@@ -100,9 +100,9 @@
     },
     {
       "key": "i1p",
-      "en": "Wayfinding and signs that feel part of the architecture.",
-      "es": "Orientación y señales que se sienten parte de la arquitectura.",
-      "ca": "Orientació i senyals que se senten part de l'arquitectura."
+      "en": "Signs that are easy to read and suit the building.",
+      "es": "Carteles fáciles de leer que encajan con el edificio.",
+      "ca": "Cartells fàcils de llegir que encaixen amb l’edifici."
     },
     {
       "key": "i2t",
@@ -112,9 +112,9 @@
     },
     {
       "key": "i2p",
-      "en": "Labels and packaging for amenities and products.",
-      "es": "Etiquetas y packaging para amenities y productos.",
-      "ca": "Etiquetes i packaging per a amenities i productes."
+      "en": "Labels and packaging for the products in the room.",
+      "es": "Etiquetas y envases para los productos de la habitación.",
+      "ca": "Etiquetes i envasos per als productes de l’habitació."
     },
     {
       "key": "i3t",
@@ -124,9 +124,9 @@
     },
     {
       "key": "i3p",
-      "en": "Key sleeves, welcome books and small details for special stays.",
-      "es": "Fundas de llave, libros de bienvenida y detalles para estancias especiales.",
-      "ca": "Fundes de clau, llibres de benvinguda i detalls per a estades especials."
+      "en": "The key sleeve, the welcome book and small gifts for special stays.",
+      "es": "La funda de la llave, el libro de bienvenida y detalles para estancias especiales.",
+      "ca": "La funda de la clau, el llibre de benvinguda i detalls per a estades especials."
     },
     {
       "key": "sdm_lbl",
@@ -196,9 +196,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -215,8 +215,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",
