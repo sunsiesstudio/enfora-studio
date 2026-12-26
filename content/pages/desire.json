@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "They see you, <em>and want to be there.</em>",
-      "es": "Te ven, <em>y quieren estar ahí.</em>",
-      "ca": "Et veuen, <em>i hi volen ser.</em>"
+      "en": "Before deciding, guests <em>compare several hotels.</em>",
+      "es": "Antes de decidir, el huésped <em>compara varios hoteles.</em>",
+      "ca": "Abans de decidir, l’hoste <em>compara uns quants hotels.</em>"
     },
     {
       "key": "in",
-      "en": "A brand is what makes a guest choose one place over another before they compare prices. We find what makes yours singular and give it a voice, an identity and an image.",
-      "es": "Una marca es lo que hace que un huésped te elija antes de comparar precios. Encontramos lo que te hace único y le damos voz, identidad e imagen.",
-      "ca": "Una marca és el que fa que un hoste et triï abans de comparar preus. Trobem el que et fa únic i li donem veu, identitat i imatge."
+      "en": "We work on the brand, photos and copy so yours stands out. First we define what makes it different, then we give it a look and a way of speaking.",
+      "es": "Trabajamos la marca, las fotos y los textos para que el tuyo se distinga. Primero definimos qué lo hace diferente y después le damos una imagen y una forma de hablar.",
+      "ca": "Treballem la marca, les fotos i els textos perquè el teu es distingeixi. Primer definim què el fa diferent i després li donem una imatge i una manera de parlar."
     },
     {
       "key": "h_inc",
@@ -76,9 +76,9 @@
     },
     {
       "key": "i0p",
-      "en": "Who you speak to, what you promise and what guests should feel, with an eye on the trends around you.",
-      "es": "A quién te diriges, qué prometes y qué debe sentir quien llega, con un ojo en las tendencias.",
-      "ca": "A qui t'adreces, què promets i què ha de sentir qui arriba, amb un ull a les tendències."
+      "en": "Who you are for, what you offer and what sets you apart from the hotels nearby. We also look at trends in the sector.",
+      "es": "A quién te diriges, qué ofreces y qué te diferencia de los hoteles de la zona. También miramos las tendencias del sector.",
+      "ca": "A qui t’adreces, què ofereixes i què et diferencia dels hotels de la zona. També mirem les tendències del sector."
     },
     {
       "key": "i1t",
@@ -94,15 +94,15 @@
     },
     {
       "key": "i2t",
-      "en": "Storytelling",
-      "es": "Storytelling",
-      "ca": "Storytelling"
+      "en": "Copy and tone of voice",
+      "es": "Textos y tono",
+      "ca": "Textos i to"
     },
     {
       "key": "i2p",
-      "en": "The words of the place: tone of voice, key messages and room and experience descriptions.",
-      "es": "Tus palabras: tono de voz, mensajes clave y descripciones de habitaciones y experiencias.",
-      "ca": "Les teves paraules: to de veu, missatges clau i descripcions d'habitacions i experiències."
+      "en": "How your hotel speaks, its main messages and the room descriptions.",
+      "es": "Cómo habla tu hotel, los mensajes principales y las descripciones de las habitaciones.",
+      "ca": "Com parla el teu hotel, els missatges principals i les descripcions de les habitacions."
     },
     {
       "key": "i3t",
@@ -112,9 +112,9 @@
     },
     {
       "key": "i3p",
-      "en": "Guidance for photography and video so every image feels like the same place.",
-      "es": "Pautas para fotografía y vídeo, para que cada imagen cuente la misma historia.",
-      "ca": "Pautes per a fotografia i vídeo, perquè cada imatge expliqui la mateixa història."
+      "en": "Guidelines so every photo and video looks like the same hotel.",
+      "es": "Pautas para que todas las fotos y los vídeos parezcan del mismo hotel.",
+      "ca": "Pautes perquè totes les fotos i els vídeos semblin del mateix hotel."
     },
     {
       "key": "sdm_lbl",
@@ -172,9 +172,9 @@
     },
     {
       "key": "sdm_c1",
-      "en": "Website, stationery and amenities read as one house",
-      "es": "La web, la papelería y los amenities se leen como una sola casa",
-      "ca": "La web, la papereria i els amenities es llegeixen com una sola casa"
+      "en": "Website, stationery and amenities share the same style",
+      "es": "La web, la papelería y los amenities tienen el mismo estilo",
+      "ca": "El web, la papereria i els amenities tenen el mateix estil"
     },
     {
       "key": "sdm_c2",
@@ -184,9 +184,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -203,8 +203,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",

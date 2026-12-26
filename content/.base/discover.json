@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "A guest asks where to stay, <em>and finds you.</em>",
-      "es": "Un huésped busca dónde alojarse, <em>y te encuentra.</em>",
-      "ca": "Un hoste busca on allotjar-se, <em>i et troba.</em>"
+      "en": "People now look for hotels on Google, on Instagram and <em>on ChatGPT.</em>",
+      "es": "Hoy se busca hotel en Google, en Instagram y <em>en ChatGPT.</em>",
+      "ca": "Avui es busca hotel a Google, a Instagram i <em>a ChatGPT.</em>"
     },
     {
       "key": "in",
-      "en": "Most guests meet a place on a screen first: in a search, a map or a conversation with an assistant. We design and build the website where that first impression happens, and make sure it can be found and understood.",
-      "es": "La mayoría de huéspedes te conocen primero en una pantalla: en una búsqueda, en un mapa o hablando con un asistente. Diseñamos y desarrollamos la web donde ocurre esa primera impresión, y nos aseguramos de que se encuentre y se entienda.",
-      "ca": "La majoria d'hostes et coneixen primer en una pantalla: en una cerca, en un mapa o parlant amb un assistent. Dissenyem i desenvolupem la web on passa aquesta primera impressió, i ens assegurem que es trobi i s'entengui."
+      "en": "We design and build your website and organise the information, so people looking for you know where you are, what the rooms are like and what you offer. We also set up your Instagram.",
+      "es": "Diseñamos y desarrollamos tu web y ordenamos la información, para que quien te busque sepa dónde estás, cómo son las habitaciones y qué ofreces. También dejamos a punto tu Instagram.",
+      "ca": "Dissenyem i desenvolupem el teu web i endrecem la informació, perquè qui et busqui sàpiga on ets, com són les habitacions i què ofereixes. També deixem a punt el teu Instagram."
     },
     {
       "key": "h_inc",
@@ -76,9 +76,9 @@
     },
     {
       "key": "i0p",
-      "en": "Designed for the place, not adapted from a template. Fast, accessible and easy to update.",
-      "es": "Diseñada a tu medida, no adaptada de una plantilla. Rápida, accesible y fácil de actualizar.",
-      "ca": "Dissenyada a la teva mida, no adaptada d'una plantilla. Ràpida, accessible i fàcil d'actualitzar."
+      "en": "Designed for your hotel, with no templates. Fast, accessible and easy to update.",
+      "es": "Diseñada para tu hotel, sin plantillas. Rápida, accesible y fácil de actualizar.",
+      "ca": "Dissenyat per al teu hotel, sense plantilles. Ràpid, accessible i fàcil d’actualitzar."
     },
     {
       "key": "i1t",
@@ -112,21 +112,33 @@
     },
     {
       "key": "i3p",
-      "en": "Clear, consistent information that assistants like ChatGPT can understand and cite when a guest asks where to stay.",
-      "es": "Información clara y coherente que asistentes como ChatGPT pueden entender y citar cuando un huésped pregunta dónde alojarse.",
-      "ca": "Informació clara i coherent que assistents com ChatGPT poden entendre i citar quan un hoste pregunta on allotjar-se."
+      "en": "Clear, organised information, so assistants like ChatGPT understand your hotel when someone asks them where to stay.",
+      "es": "Información clara y ordenada, para que asistentes como ChatGPT entiendan tu hotel cuando alguien les pregunta dónde dormir.",
+      "ca": "Informació clara i endreçada, perquè assistents com ChatGPT entenguin el teu hotel quan algú els pregunta on dormir."
     },
     {
       "key": "i4t",
-      "en": "Multilingual from the start",
-      "es": "Multilingüe desde el inicio",
-      "ca": "Multilingüe des de l'inici"
+      "en": "In several languages",
+      "es": "En varios idiomas",
+      "ca": "En diversos idiomes"
     },
     {
       "key": "i4p",
       "en": "English, Spanish and Catalan, or the languages your guests speak.",
       "es": "Inglés, español y catalán, o los idiomas que hablan tus huéspedes.",
       "ca": "Anglès, castellà i català, o els idiomes que parlen els teus hostes."
+    },
+    {
+      "key": "i5t",
+      "en": "Instagram setup",
+      "es": "Puesta a punto de Instagram",
+      "ca": "Posada a punt d’Instagram"
+    },
+    {
+      "key": "i5p",
+      "en": "The bio, the booking link, the highlights and templates with your brand, so you can post yourself.",
+      "es": "La bio, el enlace a reservas, las destacadas y unas plantillas con tu marca para que publiques tú.",
+      "ca": "La bio, l’enllaç a reserves, les destacades i unes plantilles amb la teva marca perquè publiquis tu."
     },
     {
       "key": "sdm_lbl",
@@ -150,7 +162,7 @@
       "key": "sdm_act",
       "en": "Visit the website",
       "es": "Ver la web",
-      "ca": "Veure la web"
+      "ca": "Veure el web"
     },
     {
       "key": "sdm_rd",
@@ -178,9 +190,9 @@
     },
     {
       "key": "sdm_c0",
-      "en": "Found on Google and in AI answers, with clear, structured information",
-      "es": "Aparece en Google y en las respuestas de las IA, con información clara y ordenada",
-      "ca": "Apareix a Google i a les respostes de les IA, amb informació clara i ordenada"
+      "en": "Google and AI assistants find clear, organised information",
+      "es": "Google y los asistentes de IA encuentran la información clara y ordenada",
+      "ca": "Google i els assistents d’IA troben la informació clara i endreçada"
     },
     {
       "key": "sdm_c1",
@@ -196,9 +208,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -215,8 +227,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",
