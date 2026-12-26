@@ -347,6 +347,52 @@
         "note": "Nota abierta: 68% coincide. No da tamaño de la submuestra de lujo ni su definición; solo socios GHA."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261226-1",
+      "from": "Investigación",
+      "received": "2026-12-26",
+      "chapter": "the-art-of-being-a-guest",
+      "headline": "ILTM: el 72% de los viajeros de alto patrimonio prefiere a una persona si algo falla",
+      "why": "Encuesta de Altiant para ILTM a 600 viajeros de alto patrimonio: el 73% acepta comunicarse por app durante la estancia, pero ante imprevistos confían en personas. Matiza la bienvenida en el móvil.",
+      "text": "In Altiant's survey of 600 high-net-worth travellers for ILTM (China, France, the UK and the US, September to October 2026), 73% were open to app-based communication during a stay, yet 72% would trust human input over AI when something unexpected happens.",
+      "place": {
+        "block": "opening",
+        "before": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone.",
+        "after": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens."
+      },
+      "source": {
+        "publisher": "Breaking Travel News",
+        "title": "ILTM Cannes turns 25",
+        "url": "https://www.breakingtravelnews.com/news/article/iltm-cannes-turns-25-and-asks/",
+        "published": "2026-11-25",
+        "verified": true,
+        "note": "Cifras comprobadas en el artículo; el informe completo de Altiant («Luxury Travel in a Changing World») aún no está publicado."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-new-luxury-20261226-1",
+      "from": "Investigación",
+      "received": "2026-12-26",
+      "chapter": "the-new-luxury",
+      "headline": "Kensington: las peticiones de destinos poco transitados para 2027 suben un 59%",
+      "why": "Datos de reservas y consultas de un operador de lujo: más destinos remotos (+59%) y gastronomía (+58%), menos bienestar tradicional (−28%). Contrasta el lenguaje con lo que se pide de verdad.",
+      "text": "Kensington Tours reports that, for 2027, requests for off-the-beaten-path destinations are up 59% and for food and drink experiences up 58%, while requests for traditional wellness are down 28%, measured on its own bookings and enquiries against the same point in 2026.",
+      "place": {
+        "block": "opening",
+        "before": "We follow that shift carefully: not every change in language is a change in what guests actually pay for.",
+        "after": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. One operator's ledger offers a partial check. Kensington Tours reports that, for 2027, requests for off-the-beaten-path destinations are up 59% and for food and drink experiences up 58%, while requests for traditional wellness are down 28%; the figures come from its own bookings and enquiries against the same point in 2026, not from the market as a whole."
+      },
+      "source": {
+        "publisher": "TravelPulse Canada",
+        "title": "Top 5 Luxury Travel Trends for 2027",
+        "url": "https://www.travelpulse.ca/news/tour-operators/report-five-luxury-travel-trends-shaping-2027",
+        "published": "2026-12-08",
+        "verified": true,
+        "note": "Cifras comprobadas en TravelPulse; son datos propios de Kensington, no del mercado. La nota de Kensington (7 dic.) solo da el +59%."
+      },
+      "status": "pending"
     }
   ]
 }
