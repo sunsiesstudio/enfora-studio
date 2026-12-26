@@ -52,15 +52,15 @@
     },
     {
       "key": "h1",
-      "en": "Make them want to stay, <em>just&nbsp;from the&nbsp;website.</em>",
-      "es": "Que les apetezca venir <em>solo&nbsp;con&nbsp;ver la&nbsp;web.</em>",
-      "ca": "Que els vingui de gust <em>només&nbsp;de&nbsp;veure el&nbsp;web.</em>"
+      "en": "Make them want to stay <em>as soon as they see your website.</em>",
+      "es": "Que les apetezca venir <em>cuando vean tu web.</em>",
+      "ca": "Que tinguin ganes de venir <em>quan vegin el teu web.</em>"
     },
     {
       "key": "hSub",
-      "en": "Brand, website and direct booking for independent boutique hotels. We combine a feel for brand with real knowledge of hotel technology.",
-      "es": "Marca, web y reserva directa para hoteles boutique independientes. Combinamos sensibilidad de marca con conocimiento real de la tecnología hotelera.",
-      "ca": "Marca, web i reserva directa per a hotels boutique independents. Combinem sensibilitat de marca amb coneixement real de la tecnologia hotelera."
+      "en": "We design the brand, website and direct booking for independent boutique hotels. We know hotel technology from the inside, so we also look after the part guests don’t see.",
+      "es": "Diseñamos la marca, la web y la reserva directa de hoteles boutique independientes. Conocemos la tecnología hotelera por dentro, así que también cuidamos la parte que el huésped no ve.",
+      "ca": "Dissenyem la marca, el web i la reserva directa d’hotels boutique independents. Coneixem la tecnologia hotelera des de dins, així que també cuidem la part que l’hoste no veu."
     },
     {
       "key": "cta",
@@ -70,7 +70,7 @@
     },
     {
       "key": "hAud",
-      "en": "Discuss your project →",
+      "en": "Tell us about your project →",
       "es": "Cuéntanos tu proyecto →",
       "ca": "Explica’ns el teu projecte →"
     },
@@ -82,27 +82,27 @@
     },
     {
       "key": "vh",
-      "en": "Six moments, <em>one journey.</em>",
-      "es": "Seis momentos, <em>un solo viaje.</em>",
-      "ca": "Sis moments, <em>un sol viatge.</em>"
+      "en": "The six moments <em>of a guest’s journey</em>",
+      "es": "Los seis momentos <em>del huésped</em>",
+      "ca": "Els sis moments <em>de l’hoste</em>"
     },
     {
       "key": "vp",
-      "en": "Every guest goes through six stages, from the first search to booking their next stay.",
-      "es": "Desde que buscan dónde dormir hasta que reservan la próxima estancia, cada huésped pasa por seis momentos.",
-      "ca": "Des que busquen on dormir fins que reserven la pròxima estada, cada hoste passa per sis moments."
+      "en": "They start when someone looks for a place to stay and end when they book again. There is something to improve in each one.",
+      "es": "Empiezan cuando alguien busca dónde dormir y acaban cuando vuelve a reservar. En cada uno hay algo que se puede mejorar.",
+      "ca": "Comencen quan algú busca on dormir i acaben quan torna a reservar. En cadascun hi ha alguna cosa que es pot millorar."
     },
     {
       "key": "vone",
-      "en": "You can fix one specific bottleneck <em>or rethink the whole sequence.</em>",
-      "es": "Podemos arreglar un punto concreto <em>o repensar todo el recorrido.</em>",
-      "ca": "Podem arreglar un punt concret <em>o repensar tot el recorregut.</em>"
+      "en": "We can fix just one or work on all six.",
+      "es": "Podemos arreglar solo uno o trabajar en los seis.",
+      "ca": "Podem arreglar-ne només un o treballar en tots sis."
     },
     {
       "key": "vfor",
-      "en": "Built for independent boutique hotels, villas, spas and distinctive venues.",
-      "es": "Para hoteles boutique independientes, villas, spas y espacios con carácter.",
-      "ca": "Per a hotels boutique independents, vil·les, spas i espais amb caràcter."
+      "en": "For independent boutique hotels, villas, spas and wedding venues.",
+      "es": "Para hoteles boutique independientes, villas, spas y espacios para bodas.",
+      "ca": "Per a hotels boutique independents, vil·les, spas i espais per a casaments."
     },
     {
       "key": "s1",
@@ -142,15 +142,15 @@
     },
     {
       "key": "g1",
-      "en": "Guests search, compare and ask AI <em>before they ever land on your site.</em>",
-      "es": "Antes de llegar a tu web, <em>buscan, comparan y le preguntan a la IA.</em>",
-      "ca": "Abans d’arribar al teu web, <em>busquen, comparen i ho pregunten a la IA.</em>"
+      "en": "People now look for hotels on Google, on Instagram and <em>on ChatGPT.</em>",
+      "es": "Hoy se busca hotel en Google, en Instagram y <em>en ChatGPT.</em>",
+      "ca": "Avui es busca hotel a Google, a Instagram i <em>a ChatGPT.</em>"
     },
     {
       "key": "op1",
-      "en": "Almost nobody stumbles onto an independent property by luck. They check Google, scroll Instagram or ask ChatGPT where to stay. We structure your website, content and technical SEO/GEO so you show up as you really are.",
-      "es": "Casi nadie encuentra un hotel independiente por casualidad. Lo buscan en Google, lo ven en Instagram o le preguntan a ChatGPT dónde dormir. Ordenamos tu web, los textos y el SEO/GEO para que aparezcas tal como eres.",
-      "ca": "Gairebé ningú troba un hotel independent per casualitat. El busquen a Google, el veuen a Instagram o pregunten a ChatGPT on dormir. Endrecem el teu web, els textos i el SEO/GEO perquè hi apareguis tal com ets."
+      "en": "We prepare your website and copy so the information is clear and correct: where you are, what the rooms are like and what you offer. We also set up your Instagram, with templates so you can post yourself.",
+      "es": "Preparamos tu web y tus textos para que la información sea clara y correcta: dónde estás, cómo son las habitaciones y qué ofreces. También dejamos a punto tu Instagram, con plantillas para que publiques tú.",
+      "ca": "Preparem el teu web i els teus textos perquè la informació sigui clara i correcta: on ets, com són les habitacions i què ofereixes. També deixem a punt el teu Instagram, amb plantilles perquè publiquis tu."
     },
     {
       "key": "wd",
@@ -160,9 +160,9 @@
     },
     {
       "key": "sv1",
-      "en": "Website design &amp; build · Technical SEO · AI assistant visibility (GEO) · Content",
-      "es": "Diseño y desarrollo web · SEO técnico · Visibilidad en asistentes de IA (GEO) · Contenidos",
-      "ca": "Disseny i desenvolupament web · SEO tècnic · Visibilitat en assistents d’IA (GEO) · Continguts"
+      "en": "Website design &amp; build · Technical SEO · AI assistant visibility (GEO) · Content · Instagram setup",
+      "es": "Diseño y desarrollo web · SEO técnico · Visibilidad en asistentes de IA (GEO) · Contenidos · Puesta a punto de Instagram",
+      "ca": "Disseny i desenvolupament web · SEO tècnic · Visibilitat en assistents d’IA (GEO) · Continguts · Posada a punt d’Instagram"
     },
     {
       "key": "sx1",
@@ -172,15 +172,15 @@
     },
     {
       "key": "g2",
-      "en": "They compare you side by side <em>with other hotels nearby.</em>",
-      "es": "Te comparan <em>con otros hoteles de la zona.</em>",
-      "ca": "Et comparen <em>amb altres hotels de la zona.</em>"
+      "en": "Before deciding, guests <em>compare several hotels.</em>",
+      "es": "Antes de decidir, el huésped <em>compara varios hoteles.</em>",
+      "ca": "Abans de decidir, l’hoste <em>compara uns quants hotels.</em>"
     },
     {
       "key": "op2",
-      "en": "When guests are paying for atmosphere, they rarely pick the cheapest room. They pick the property whose photos and copy they trust.",
-      "es": "Quien paga por un ambiente casi nunca elige la habitación más barata. Elige el sitio que, por sus fotos y sus textos, le transmite confianza.",
-      "ca": "Qui paga per un ambient gairebé mai tria l’habitació més barata. Tria el lloc que, per les fotos i els textos, li transmet confiança."
+      "en": "We work on the brand, photos and copy so yours stands out and it is clear why it costs what it costs.",
+      "es": "Trabajamos la marca, las fotos y los textos para que el tuyo se distinga y se vea por qué cuesta lo que cuesta.",
+      "ca": "Treballem la marca, les fotos i els textos perquè el teu es distingeixi i es vegi per què costa el que costa."
     },
     {
       "key": "sv2",
@@ -196,15 +196,15 @@
     },
     {
       "key": "g3",
-      "en": "They book on your domain, <em>without friction.</em>",
-      "es": "Reservan en tu web, <em>sin complicaciones.</em>",
-      "ca": "Reserven al teu web, <em>sense complicacions.</em>"
+      "en": "Booking on your website has to be easy.",
+      "es": "Reservar en tu web tiene que ser fácil.",
+      "ca": "Reservar al teu web ha de ser fàcil."
     },
     {
       "key": "op3",
-      "en": "Every direct booking saves OTA commission and keeps the guest relationship in-house. We tighten the path from room selection to confirmation so booking with you feels as straightforward as on the big booking platforms.",
-      "es": "Cada reserva directa es una comisión menos para la OTA y un huésped que sigue siendo tuyo. Simplificamos el camino de elegir habitación a pagar para que reservar contigo sea tan fácil como en las grandes plataformas.",
-      "ca": "Cada reserva directa és una comissió menys per a l’OTA i un hoste que continua sent teu. Simplifiquem el camí d’escollir habitació a pagar perquè reservar amb tu sigui tan fàcil com a les grans plataformes."
+      "en": "With a direct booking you pay no commission to Booking.com and you have the guest’s contact details. We check every step, from choosing the room to paying, and remove what isn’t needed. We do it with the booking engine you already have.",
+      "es": "Con una reserva directa no pagas comisión a Booking y tienes el contacto del huésped. Revisamos cada paso, desde elegir la habitación hasta pagar, y quitamos lo que sobra. Lo hacemos con el motor de reservas que ya tienes.",
+      "ca": "Amb una reserva directa no pagues comissió a Booking i tens el contacte de l’hoste. Revisem cada pas, des de triar l’habitació fins a pagar, i traiem el que sobra. Ho fem amb el motor de reserves que ja tens."
     },
     {
       "key": "sv3",
@@ -220,15 +220,15 @@
     },
     {
       "key": "g4",
-      "en": "The weeks between deposit and check-in <em>shouldn’t go silent.</em>",
-      "es": "Entre la reserva y la llegada, <em>que no haya silencio.</em>",
-      "ca": "Entre la reserva i l’arribada, <em>que no hi hagi silenci.</em>"
+      "en": "A few days before arriving, <em>guests have questions.</em>",
+      "es": "Unos días antes de llegar, <em>el huésped tiene dudas.</em>",
+      "ca": "Uns dies abans d’arribar, <em>l’hoste té dubtes.</em>"
     },
     {
       "key": "op4",
-      "en": "Most properties send a confirmation email and nothing else until arrival. A clear pre-arrival flow answers practical questions before reception gets a call, and makes room upgrades or extras feel natural.",
-      "es": "Casi todos mandan la confirmación y no vuelven a escribir hasta el día de llegada. Con unos mensajes bien pensados antes de llegar resuelves las dudas de siempre antes de que llamen a recepción, y ofrecer un upgrade o un extra sale solo.",
-      "ca": "Gairebé tothom envia la confirmació i no torna a escriure fins al dia d’arribada. Amb uns missatges ben pensats abans d’arribar resols els dubtes de sempre abans que truquin a recepció, i oferir un upgrade o un extra surt sol."
+      "en": "How to get there, where to park, when the room will be ready. We prepare messages that explain it, so they don’t have to call reception. They are also a way to offer dinner or a better room.",
+      "es": "Cómo llegar, dónde aparcar, a qué hora está lista la habitación. Preparamos mensajes que lo explican, para que no tenga que llamar a recepción. También sirven para ofrecer una cena o una habitación mejor.",
+      "ca": "Com arribar-hi, on aparcar, a quina hora estarà a punt l’habitació. Preparem missatges que ho expliquen, perquè no hagi de trucar a recepció. També serveixen per oferir un sopar o una habitació millor."
     },
     {
       "key": "sv4",
@@ -244,15 +244,15 @@
     },
     {
       "key": "g5",
-      "en": "The physical details <em>match what they saw online.</em>",
-      "es": "Lo que encuentran <em>está en sintonía con lo que vieron.</em>",
-      "ca": "El que troben <em>està en sintonia amb el que van veure.</em>"
+      "en": "At the hotel they find the same brand as on the website.",
+      "es": "En el hotel encuentran la misma marca que en la web.",
+      "ca": "A l’hotel troben la mateixa marca que al web."
     },
     {
       "key": "op5",
-      "en": "Checking in online, opening the room, reading the breakfast menu: everything the guest uses on arrival looks and sounds like the hotel they booked.",
-      "es": "El check-in online, la llave, la carta del desayuno: todo lo que el huésped usa al llegar se parece al hotel que reservó.",
-      "ca": "El check-in en línia, la clau, la carta de l’esmorzar: tot el que l’hoste fa servir en arribar s’assembla a l’hotel que va reservar."
+      "en": "We design what guests use when they arrive, such as online check-in, the key sleeve, the breakfast menu or the signs.",
+      "es": "Diseñamos lo que el huésped usa cuando llega, como el check-in online, la funda de la llave, la carta del desayuno o los carteles.",
+      "ca": "Dissenyem el que l’hoste fa servir quan arriba, com el check-in en línia, la funda de la clau, la carta de l’esmorzar o els cartells."
     },
     {
       "key": "sv5",
@@ -268,15 +268,15 @@
     },
     {
       "key": "g6",
-      "en": "The guest goes home. <em>Don’t let them forget you.</em>",
-      "es": "El huésped se va. <em>Que no se olvide de ti.</em>",
-      "ca": "L’hoste marxa. <em>Que no s’oblidi de tu.</em>"
+      "en": "After the stay, keep in touch.",
+      "es": "Después de la estancia, sigue en contacto.",
+      "ca": "Després de l’estada, continua en contacte."
     },
     {
       "key": "op6",
-      "en": "A thank-you message, a review request at the right time and a reason to come back without going through the platforms.",
-      "es": "Un mensaje de gracias, pedir la reseña en el momento justo y un motivo para volver sin pasar por las plataformas.",
-      "ca": "Un missatge de gràcies, demanar la ressenya en el moment just i un motiu per tornar sense passar per les plataformes."
+      "en": "One message to say thank you, another to ask for a review and, later on, a reason to come back and book directly with you.",
+      "es": "Un mensaje para dar las gracias, otro para pedir la reseña y, más adelante, un motivo para volver reservando directamente contigo.",
+      "ca": "Un missatge per donar les gràcies, un altre per demanar la ressenya i, més endavant, un motiu per tornar reservant directament amb tu."
     },
     {
       "key": "sv6",
@@ -292,21 +292,21 @@
     },
     {
       "key": "wyl",
-      "en": "Working together",
-      "es": "Trabajar juntos",
-      "ca": "Treballar junts"
+      "en": "Let’s work together",
+      "es": "Trabajemos juntos",
+      "ca": "Treballem junts"
     },
     {
       "key": "wyh",
-      "en": "Three ways <em>to begin.</em>",
-      "es": "Tres maneras <em>de empezar.</em>",
-      "ca": "Tres maneres <em>de començar.</em>"
+      "en": "Where to start",
+      "es": "Por dónde empezar",
+      "ca": "Per on començar"
     },
     {
       "key": "wyp",
-      "en": "You can start with one part or do the whole journey. The scope is agreed for each property, and we work with the booking engine and hotel systems you already have.",
-      "es": "Puedes empezar por una parte o hacer todo el recorrido. El alcance se decide para cada alojamiento, y trabajamos con el motor de reservas y los sistemas que ya tienes.",
-      "ca": "Pots començar per una part o fer tot el recorregut. L’abast es decideix per a cada allotjament, i treballem amb el motor de reserves i els sistemes que ja tens."
+      "en": "There are three options, depending on what your hotel needs. In all three we work with the booking engine and systems you already use.",
+      "es": "Hay tres opciones, según lo que necesite tu hotel. En las tres trabajamos con el motor de reservas y los sistemas que ya usas.",
+      "ca": "Hi ha tres opcions, segons el que necessiti el teu hotel. En totes tres treballem amb el motor de reserves i els sistemes que ja fas servir."
     },
     {
       "key": "wy1",
@@ -316,9 +316,9 @@
     },
     {
       "key": "wy1p",
-      "en": "Your property has evolved and your site hasn’t kept up. For teams needing a fast, well-structured website that ranks clearly and simplifies direct bookings.",
-      "es": "Tu alojamiento ha cambiado y tu web se ha quedado atrás. Para quien necesita una web rápida, que salga bien en Google y con la que reservar directamente sea fácil.",
-      "ca": "El teu allotjament ha canviat i el web s’ha quedat enrere. Per a qui necessita un web ràpid, que surti bé a Google i amb el qual reservar directament sigui fàcil."
+      "en": "If your hotel has changed and the website now feels dated. We make you a new, fast website that works well on a phone and is easy to book on.",
+      "es": "Si tu hotel ha cambiado y la web se ha quedado antigua. Te hacemos una web nueva, rápida, que funcione bien en el móvil y donde sea fácil reservar.",
+      "ca": "Si el teu hotel ha canviat i el web s’ha quedat antic. Et fem un web nou, ràpid, que funcioni bé al mòbil i on sigui fàcil reservar."
     },
     {
       "key": "wy1d",
@@ -340,9 +340,9 @@
     },
     {
       "key": "wy2p",
-      "en": "For properties repositioning, opening a new chapter, or struggling to explain why they cost what they cost.",
-      "es": "Para alojamientos que cambian de etapa, que quieren distinguirse o a los que les cuesta explicar por qué valen lo que valen.",
-      "ca": "Per a allotjaments que canvien d’etapa, que volen distingir-se o als quals costa explicar per què valen el que valen."
+      "en": "If you are changing the hotel or find it hard to explain why it costs what it costs. First we define the brand with you, then we design the website from it.",
+      "es": "Si estás cambiando el hotel o te cuesta explicar por qué vale lo que vale. Primero definimos la marca contigo y después diseñamos la web con ella.",
+      "ca": "Si estàs canviant l’hotel o et costa explicar per què val el que val. Primer definim la marca amb tu i després dissenyem el web a partir d’aquesta marca."
     },
     {
       "key": "wy2d",
@@ -358,9 +358,9 @@
     },
     {
       "key": "wy3p",
-      "en": "For new openings or full overhauls, covering everything from first search and booking flow to guest portal and in-room stationery.",
-      "es": "Para aperturas o para empezar de cero: desde la primera búsqueda y la reserva hasta el portal del huésped y la papelería de la habitación.",
-      "ca": "Per a obertures o per començar de zero: des de la primera cerca i la reserva fins al portal de l’hoste i la papereria de l’habitació."
+      "en": "If you are opening a hotel or want to start from scratch. It includes the brand, the website, the booking, the guest messages and the room stationery.",
+      "es": "Si abres un hotel o quieres empezar de cero. Incluye la marca, la web, la reserva, los mensajes al huésped y la papelería de la habitación.",
+      "ca": "Si obres un hotel o vols començar de zero. Inclou la marca, el web, la reserva, els missatges a l’hoste i la papereria de l’habitació."
     },
     {
       "key": "wy3d",
@@ -376,15 +376,15 @@
     },
     {
       "key": "prh",
-      "en": "From the first call <em>to the launch.</em>",
-      "es": "De la primera llamada <em>al lanzamiento.</em>",
-      "ca": "De la primera trucada <em>al llançament.</em>"
+      "en": "What happens when you write to us",
+      "es": "Qué pasa cuando nos escribes",
+      "ca": "Què passa quan ens escrius"
     },
     {
       "key": "prp",
-      "en": "How long it takes depends on the scope. You will have the calendar before we start.",
-      "es": "El tiempo depende del alcance. Tendrás el calendario antes de empezar.",
-      "ca": "El temps depèn de l’abast. Tindràs el calendari abans de començar."
+      "en": "How long it takes depends on what needs doing. You will have a schedule before we start.",
+      "es": "El tiempo depende de lo que haya que hacer. Tendrás un calendario antes de empezar.",
+      "ca": "El temps depèn del que calgui fer. Tindràs un calendari abans de començar."
     },
     {
       "key": "pr1t",
@@ -394,9 +394,9 @@
     },
     {
       "key": "pr1p",
-      "en": "We learn about the hotel, its guests and its goals, and go through your website and booking the way a guest would.",
-      "es": "Conocemos el hotel, a sus huéspedes y qué queréis conseguir, y recorremos tu web y tu reserva como lo haría un huésped.",
-      "ca": "Coneixem l’hotel, els seus hostes i què voleu aconseguir, i recorrem el teu web i la teva reserva com ho faria un hoste."
+      "en": "We talk about your hotel, who comes and what you want to achieve. Then we look at your website and go through the booking.",
+      "es": "Hablamos de tu hotel, de quién viene y de qué quieres conseguir. Después miramos tu web y hacemos el recorrido de la reserva.",
+      "ca": "Parlem del teu hotel, de qui hi ve i de què vols aconseguir. Després mirem el teu web i fem el recorregut de la reserva."
     },
     {
       "key": "pr2t",
@@ -406,9 +406,9 @@
     },
     {
       "key": "pr2p",
-      "en": "We agree what to fix first and what can wait, and you get a proposal with scope, calendar and price.",
-      "es": "Acordamos qué arreglar primero y qué puede esperar, y recibes una propuesta con alcance, calendario y precio.",
-      "ca": "Acordem què arreglar primer i què pot esperar, i reps una proposta amb abast, calendari i preu."
+      "en": "We tell you what we would fix first and what can wait. You get a proposal with a price and a schedule.",
+      "es": "Te decimos qué arreglaríamos primero y qué puede esperar. Recibes una propuesta con precio y calendario.",
+      "ca": "Et diem què arreglaríem primer i què pot esperar. Reps una proposta amb preu i calendari."
     },
     {
       "key": "pr3t",
@@ -418,9 +418,9 @@
     },
     {
       "key": "pr3p",
-      "en": "We design and build in stages. You see each one and nothing moves on without your approval.",
-      "es": "Diseñamos y desarrollamos por etapas. Ves cada una y nada avanza sin tu visto bueno.",
-      "ca": "Dissenyem i desenvolupem per etapes. Veus cadascuna i res no avança sense el teu vistiplau."
+      "en": "We design in parts and show you each one. We don’t move on to the next until you approve it.",
+      "es": "Diseñamos por partes y te las vamos enseñando. No pasamos a la siguiente hasta que nos das el visto bueno.",
+      "ca": "Dissenyem per parts i te les anem ensenyant. No passem a la següent fins que ens dones el vistiplau."
     },
     {
       "key": "pr4t",
@@ -430,9 +430,9 @@
     },
     {
       "key": "pr4p",
-      "en": "We test on phones and computers, check that the booking works, publish and show you how to update it.",
-      "es": "Probamos en móvil y ordenador, comprobamos que la reserva funciona, publicamos y te enseñamos a actualizarla.",
-      "ca": "Provem en mòbil i ordinador, comprovem que la reserva funciona, publiquem i t’ensenyem a actualitzar-ho."
+      "en": "We test it on phones and computers, check that booking works and publish it. We also show you how to update it.",
+      "es": "Lo probamos en móvil y ordenador, comprobamos que se puede reservar y lo publicamos. También te enseñamos a actualizarlo.",
+      "ca": "Ho provem al mòbil i a l’ordinador, comprovem que es pot reservar i ho publiquem. També t’ensenyem a actualitzar-ho."
     },
     {
       "key": "prgo",
@@ -442,27 +442,27 @@
     },
     {
       "key": "dml",
-      "en": "Concepts &amp; demos",
-      "es": "Conceptos",
-      "ca": "Conceptes"
+      "en": "Examples",
+      "es": "Ejemplos",
+      "ca": "Exemples"
     },
     {
       "key": "dmh",
-      "en": "Three demo hotels, <em>so you can picture yours.</em>",
-      "es": "Tres hoteles de muestra, <em>para que imagines el tuyo.</em>",
-      "ca": "Tres hotels de mostra, <em>perquè imaginis el teu.</em>"
+      "en": "Three hotels we made up",
+      "es": "Tres hoteles que nos hemos inventado",
+      "ca": "Tres hotels que ens hem inventat"
     },
     {
       "key": "dmp",
-      "en": "We created three hotel concepts in demo mode so you can see how it would look with yours: each with its own style, and all six moments working, from the website to the thank-you message.",
-      "es": "Nos hemos inventado tres hoteles para que veas cómo sería con el tuyo: cada uno con su estilo y los seis momentos en marcha, de la web al mensaje de gracias.",
-      "ca": "Ens hem inventat tres hotels perquè vegis com seria amb el teu: cadascun amb el seu estil i els sis moments en marxa, del web al missatge de gràcies."
+      "en": "We designed these three hotels so you can see how we work. You can open each website, choose dates and try the booking.",
+      "es": "Hemos diseñado estos tres hoteles para que veas cómo trabajamos. Puedes entrar en cada web, elegir fechas y probar la reserva.",
+      "ca": "Hem dissenyat aquests tres hotels perquè vegis com treballem. Pots entrar a cada web, triar dates i provar la reserva."
     },
     {
       "key": "wl",
-      "en": "Concept project · Original concept by Enfora Studio",
-      "es": "Proyecto conceptual · Concepto original de Enfora Studio",
-      "ca": "Projecte conceptual · Concepte original d’Enfora Studio"
+      "en": "Fictional hotel",
+      "es": "Hotel ficticio",
+      "ca": "Hotel fictici"
     },
     {
       "key": "wp",
@@ -478,9 +478,9 @@
     },
     {
       "key": "sdf1",
-      "en": "Hotel, spa and weddings on one website, without getting in each other’s way.",
-      "es": "Hotel, spa y bodas en una misma web, sin estorbarse.",
-      "ca": "Hotel, spa i casaments en un mateix web, sense fer-se nosa."
+      "en": "Explaining the hotel, the spa and the weddings on one website.",
+      "es": "Explicar el hotel, el spa y las bodas en una sola web.",
+      "ca": "Explicar l’hotel, l’spa i els casaments en un sol web."
     },
     {
       "key": "ck2",
@@ -510,19 +510,19 @@
       "key": "j1a",
       "en": "Visit the website",
       "es": "Visitar la web",
-      "ca": "Visitar la web"
+      "ca": "Visitar el web"
     },
     {
       "key": "dall",
-      "en": "See all the pieces in the Journal",
-      "es": "Ver todo el material en el Journal",
-      "ca": "Veure tot el material al Journal"
+      "en": "See the full project in the Journal",
+      "es": "Ver el proyecto completo en el Journal",
+      "ca": "Veure el projecte complet al Journal"
     },
     {
       "key": "ul",
-      "en": "Concept project · Original concept by Enfora Studio",
-      "es": "Proyecto conceptual · Concepto original de Enfora Studio",
-      "ca": "Projecte conceptual · Concepte original d’Enfora Studio"
+      "en": "Fictional hotel",
+      "es": "Hotel ficticio",
+      "ca": "Hotel fictici"
     },
     {
       "key": "up",
@@ -532,9 +532,9 @@
     },
     {
       "key": "unf1",
-      "en": "Making a grey lake in winter a good reason to go.",
-      "es": "Que un lago gris en invierno sea un buen motivo para ir.",
-      "ca": "Que un llac gris a l’hivern sigui un bon motiu per anar-hi."
+      "en": "Giving people reasons to go to a lake in winter too.",
+      "es": "Dar motivos para ir a un lago también en invierno.",
+      "ca": "Donar motius per anar a un llac també a l’hivern."
     },
     {
       "key": "unf2",
@@ -550,9 +550,9 @@
     },
     {
       "key": "enl",
-      "en": "Concept project · Original concept by Enfora Studio",
-      "es": "Proyecto conceptual · Concepto original de Enfora Studio",
-      "ca": "Projecte conceptual · Concepte original d’Enfora Studio"
+      "en": "Fictional hotel",
+      "es": "Hotel ficticio",
+      "ca": "Hotel fictici"
     },
     {
       "key": "enp",
@@ -562,9 +562,9 @@
     },
     {
       "key": "enf1",
-      "en": "A hotel that from the street is only a green door.",
-      "es": "Un hotel que desde la calle es solo una puerta verde.",
-      "ca": "Un hotel que des del carrer és només una porta verda."
+      "en": "Showing a hotel that from the street is only a green door.",
+      "es": "Enseñar un hotel que desde la calle es solo una puerta verde.",
+      "ca": "Ensenyar un hotel que des del carrer és només una porta verda."
     },
     {
       "key": "enf2",
@@ -592,21 +592,21 @@
     },
     {
       "key": "ah",
-      "en": "Hospitality instinct, <em>grounded in digital product.</em>",
-      "es": "Sabemos de hoteles,<br><em>y&nbsp;de&nbsp;producto digital.</em>",
-      "ca": "Sabem d’hotels,<br><em>i&nbsp;de&nbsp;producte digital.</em>"
+      "en": "I’m Martina Solés",
+      "es": "Soy Martina Solés",
+      "ca": "Soc la Martina Solés"
     },
     {
       "key": "aLead",
-      "en": "Martina Solés founded Enfora after more than two years at Guestline, a hotel technology company, where she was Senior Product Designer.",
-      "es": "Martina Solés fundó Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fue Senior Product Designer.",
-      "ca": "La Martina Solés va fundar Enfora després de més de dos anys a Guestline, una empresa de tecnologia hotelera, on va ser Senior Product Designer."
+      "en": "I founded Enfora after more than two years at Guestline, a hotel technology company, where I was Senior Product Designer.",
+      "es": "Fundé Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fui Senior Product Designer.",
+      "ca": "Vaig fundar Enfora després de més de dos anys a Guestline, una empresa de tecnologia hotelera, on vaig ser Senior Product Designer."
     },
     {
       "key": "agl",
-      "en": "What she designed there",
-      "es": "Qué diseñó allí",
-      "ca": "Què hi va dissenyar"
+      "en": "What I designed there",
+      "es": "Qué diseñé allí",
+      "ca": "Què hi vaig dissenyar"
     },
     {
       "key": "ag1",
@@ -616,7 +616,7 @@
     },
     {
       "key": "ag2",
-      "en": "Self-service portal and online check-in",
+      "en": "Guest portal and online check-in",
       "es": "Portal del huésped y check-in online",
       "ca": "Portal de l’hoste i check-in en línia"
     },
@@ -634,15 +634,15 @@
     },
     {
       "key": "aP1",
-      "en": "She worked on products that hotels and their guests use every day. That is why we look at a hotel website from both sides: what makes someone want to stay, and what has to work behind it so they can book.",
-      "es": "Trabajó en productos que usan cada día los hoteles y sus huéspedes. Por eso miramos la web de un hotel por los dos lados: lo que hace que apetezca ir y lo que tiene que funcionar detrás para poder reservar.",
-      "ca": "Va treballar en productes que fan servir cada dia els hotels i els seus hostes. Per això mirem el web d’un hotel pels dos costats: el que fa que vingui de gust anar-hi i el que ha de funcionar al darrere per poder reservar."
+      "en": "Hotels and their guests use these tools every day. So when I look at a hotel website, I notice whether it makes me want to go, and also whether the booking works.",
+      "es": "Son herramientas que usan cada día los hoteles y sus huéspedes. Por eso, cuando miro la web de un hotel, me fijo en si apetece ir y también en si la reserva funciona.",
+      "ca": "Són eines que fan servir cada dia els hotels i els seus hostes. Per això, quan miro el web d’un hotel, em fixo en si ve de gust anar-hi i també en si la reserva funciona."
     },
     {
       "key": "aP3",
-      "en": "Enfora is a small studio in Barcelona that works remotely. You deal with Martina from the first call to the launch: she reviews your booking journey, thinks through the brand and leads the design.",
-      "es": "Enfora es un estudio pequeño de Barcelona que trabaja en remoto. Hablas con Martina desde la primera llamada hasta el lanzamiento: ella revisa tu reserva, piensa la marca y dirige el diseño.",
-      "ca": "Enfora és un estudi petit de Barcelona que treballa en remot. Parles amb la Martina des de la primera trucada fins al llançament: ella revisa la teva reserva, pensa la marca i dirigeix el disseny."
+      "en": "We work remotely from Barcelona. You always deal with me: I think through the brand, design and build the website, and have a support network for when a project needs it.",
+      "es": "Trabajamos desde Barcelona, en remoto. Hablas siempre conmigo: pienso la marca, diseño y desarrollo la web, y cuento con una red de apoyo cuando el proyecto lo pide.",
+      "ca": "Treballem des de Barcelona, en remot. Parles sempre amb mi: penso la marca, dissenyo i desenvolupo el web, i tinc una xarxa de suport quan el projecte ho demana."
     },
     {
       "key": "audL",
@@ -652,9 +652,9 @@
     },
     {
       "key": "audH",
-      "en": "See your website and booking flow <em>the way a guest does.</em>",
-      "es": "Mira tu web <em>como la ve un huésped.</em>",
-      "ca": "Mira el teu web <em>com el veu un hoste.</em>"
+      "en": "We go through your website <em>as if we were booking a stay</em>",
+      "es": "Revisamos tu web <em>como si fuéramos a reservar</em>",
+      "ca": "Revisem el teu web <em>com si hi volguéssim reservar</em>"
     },
     {
       "key": "smk",
@@ -682,9 +682,9 @@
     },
     {
       "key": "sm1c",
-      "en": "Keep it fixed at the bottom, with the dates one tap away.",
-      "es": "Dejarlo fijo abajo, con las fechas a un toque.",
-      "ca": "Deixar-lo fix a baix, amb les dates a un toc."
+      "en": "Keep it always visible at the bottom, next to the dates.",
+      "es": "Dejarlo siempre visible abajo, junto a las fechas.",
+      "ca": "Deixar-lo sempre visible a baix, al costat de les dates."
     },
     {
       "key": "sm2a",
@@ -694,15 +694,15 @@
     },
     {
       "key": "sm2b",
-      "en": "Photos are beautiful, but nothing says how big the room is or which bed it has.",
-      "es": "Las fotos son bonitas, pero nada dice cuánto mide la habitación ni qué cama tiene.",
-      "ca": "Les fotos són boniques, però res no diu quant fa l’habitació ni quin llit té."
+      "en": "The photos are beautiful, but they don’t say how big the room is or which bed it has.",
+      "es": "Las fotos son bonitas, pero no pone cuánto mide la habitación ni qué cama tiene.",
+      "ca": "Les fotos són boniques, però no hi diu quant fa l’habitació ni quin llit té."
     },
     {
       "key": "sm2c",
-      "en": "Add size, bed, view and price from, next to each photo.",
-      "es": "Poner metros, cama, vistas y precio desde, al lado de cada foto.",
-      "ca": "Posar metres, llit, vistes i preu des de, al costat de cada foto."
+      "en": "Add the size, bed, view and price next to each photo.",
+      "es": "Añadir los metros, la cama, las vistas y el precio al lado de cada foto.",
+      "ca": "Afegir els metres, el llit, les vistes i el preu al costat de cada foto."
     },
     {
       "key": "sm3a",
@@ -718,27 +718,27 @@
     },
     {
       "key": "sm3c",
-      "en": "Style the engine you already have and open it in the guest’s language.",
-      "es": "Vestir el motor que ya tienes con tu marca y abrirlo en el idioma del huésped.",
-      "ca": "Vestir el motor que ja tens amb la teva marca i obrir-lo en l’idioma de l’hoste."
+      "en": "Put your brand on the engine you already have and open it in the guest’s language.",
+      "es": "Poner tu marca en el motor que ya tienes y abrirlo en el idioma del huésped.",
+      "ca": "Posar la teva marca al motor que ja tens i obrir-lo en l’idioma de l’hoste."
     },
     {
       "key": "audP",
-      "en": "We explore your website and go through the booking as a guest would, up to the payment step. Then we send you three specific opportunities to improve it.",
-      "es": "Entramos en tu web y recorremos la reserva como lo haría un huésped, hasta el paso del pago. Después te mandamos tres mejoras concretas.",
-      "ca": "Entrem al teu web i recorrem la reserva com ho faria un hoste, fins al pas del pagament. Després t’enviem tres millores concretes."
+      "en": "We open your website, choose dates and go as far as the payment step. Then we send you three specific improvements.",
+      "es": "Entramos en tu web, elegimos fechas y seguimos hasta el paso del pago. Después te mandamos tres mejoras concretas.",
+      "ca": "Entrem al teu web, triem dates i continuem fins al pas del pagament. Després t’enviem tres millores concretes."
     },
     {
       "key": "aiL",
-      "en": "What it covers",
+      "en": "What we look at",
       "es": "Qué miramos",
       "ca": "Què mirem"
     },
     {
       "key": "ai1",
-      "en": "Website experience",
-      "es": "La web",
-      "ca": "El web"
+      "en": "Whether it’s clear what the hotel is like",
+      "es": "Si se entiende cómo es el hotel",
+      "ca": "Si s’entén com és l’hotel"
     },
     {
       "key": "ai2",
@@ -748,15 +748,15 @@
     },
     {
       "key": "ai3",
-      "en": "The booking journey",
-      "es": "El recorrido de la reserva",
-      "ca": "El recorregut de la reserva"
+      "en": "The booking steps",
+      "es": "Los pasos de la reserva",
+      "ca": "Els passos de la reserva"
     },
     {
       "key": "ai4",
-      "en": "Three recommendations you can act on",
-      "es": "Tres recomendaciones para poner en práctica",
-      "ca": "Tres recomanacions per posar en pràctica"
+      "en": "What we would change first",
+      "es": "Qué cambiaríamos primero",
+      "ca": "Què canviaríem primer"
     },
     {
       "key": "audB",
@@ -766,26 +766,26 @@
     },
     {
       "key": "akst",
-      "en": "Free and with no obligation. It is a short review, not a full audit.",
-      "es": "Gratis y sin compromiso. Es una revisión breve, no una auditoría completa.",
-      "ca": "Gratis i sense compromís. És una revisió breu, no una auditoria completa."
+      "en": "It’s free and doesn’t commit you to anything. It’s a short review, not a full audit.",
+      "es": "Es gratis y no te compromete a nada. Es una revisión breve, no una auditoría completa.",
+      "ca": "És gratis i no et compromet a res. És una revisió breu, no una auditoria completa."
     },
     {
       "key": "kh",
-      "en": "Tell us about <em style=\"white-space:nowrap\">your project.</em>",
-      "es": "Háblanos de <em style=\"white-space:nowrap\">tu proyecto.</em>",
-      "ca": "Parla'ns del <em style=\"white-space:nowrap\">teu projecte.</em>"
+      "en": "Tell us about your project",
+      "es": "Cuéntanos tu proyecto",
+      "ca": "Explica’ns el teu projecte"
     },
     {
       "key": "kp",
-      "en": "Tell us about your hotel and what you would like to improve. A couple of lines is enough.",
-      "es": "Cuéntanos cómo es tu hotel y qué te gustaría mejorar. Con un par de líneas basta.",
-      "ca": "Explica’ns com és el teu hotel i què t’agradaria millorar. Amb un parell de línies n’hi ha prou."
+      "en": "Tell us what your hotel is like and what you would like to improve. A couple of lines is enough.",
+      "es": "Dinos cómo es tu hotel y qué te gustaría mejorar. Con un par de líneas basta.",
+      "ca": "Digues-nos com és el teu hotel i què t’agradaria millorar. Amb un parell de línies n’hi ha prou."
     },
     {
       "key": "kst",
-      "en": "No formal brief or fixed budget needed yet.",
-      "es": "No necesitas tener un brief ni un presupuesto cerrado.",
+      "en": "You don’t need a brief or a fixed budget.",
+      "es": "No hace falta que tengas un brief ni un presupuesto cerrado.",
       "ca": "No cal que tinguis un brief ni un pressupost tancat."
     },
     {
@@ -814,7 +814,7 @@
     },
     {
       "key": "fW",
-      "en": "What would you like help with?",
+      "en": "What can we help you with?",
       "es": "¿En qué te podemos ayudar?",
       "ca": "En què et podem ajudar?"
     },
@@ -874,7 +874,7 @@
     },
     {
       "key": "fPriv",
-      "en": "Your details are only used to answer your message. <a href=\"privacy.html\">Privacy</a>",
+      "en": "We only use your details to reply to you. <a href=\"privacy.html\">Privacy</a>",
       "es": "Solo usamos tus datos para contestarte. <a href=\"privacy.html\">Privacidad</a>",
       "ca": "Només fem servir les teves dades per respondre’t. <a href=\"privacy.html\">Privacitat</a>"
     }
