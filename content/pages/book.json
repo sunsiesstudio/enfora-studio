@@ -58,9 +58,9 @@
     },
     {
       "key": "in",
-      "en": "Many guests find you on your website and end up booking somewhere else because it’s easier there. We know booking engines from the inside: we check every step, remove what isn’t needed and connect it to the engine you already have.",
-      "es": "Muchos huéspedes te encuentran en tu web y acaban reservando en otra parte porque allí es más fácil. Conocemos los motores de reserva por dentro: revisamos cada paso, quitamos lo que sobra y lo dejamos conectado al motor que ya tienes.",
-      "ca": "Molts hostes et troben al teu web i acaben reservant en un altre lloc perquè allà és més fàcil. Coneixem els motors de reserves des de dins: revisem cada pas, traiem el que sobra i ho deixem connectat al motor que ja tens."
+      "en": "Many guests find you on your website and end up booking somewhere else because it’s easier there. As we know booking engines from the inside, we check every step, remove what isn’t needed and connect it to the engine you already have.",
+      "es": "Muchos huéspedes te encuentran en tu web y acaban reservando en otra parte porque allí es más fácil. Como conocemos los motores de reserva por dentro, revisamos cada paso, quitamos lo que sobra y lo dejamos conectado al motor que ya tienes.",
+      "ca": "Molts hostes et troben al teu web i acaben reservant en un altre lloc perquè allà és més fàcil. Com que coneixem els motors de reserves des de dins, revisem cada pas, traiem el que sobra i ho deixem connectat al motor que ja tens."
     },
     {
       "key": "h_inc",
@@ -172,9 +172,9 @@
     },
     {
       "key": "cx3p",
-      "en": "For larger projects we connect to your engine's API and design every step, like the Sol de Mar demo. Payments always go through a certified provider.",
-      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en Sol de Mar, nuestro hotel de muestra. Los pagos siempre pasan por un proveedor certificado.",
-      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a Sol de Mar, el nostre hotel de mostra. Els pagaments sempre passen per un proveïdor certificat."
+      "en": "For larger projects we connect to your engine's API and design every step, like the Sol de Mar demo, and payments always go through a certified provider.",
+      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en Sol de Mar, nuestro hotel de muestra, y los pagos siempre pasan por un proveedor certificado.",
+      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a Sol de Mar, el nostre hotel de mostra, i els pagaments sempre passen per un proveïdor certificat."
     },
     {
       "key": "cx_n",
@@ -286,9 +286,9 @@
     },
     {
       "key": "cc_n2",
-      "en": "Illustrative estimate, not a promise. It assumes a 17% OTA commission and 4% for the booking engine and payments.",
-      "es": "Estimación orientativa, no una promesa. Supone una comisión OTA del 17 % y un 4 % para el motor de reservas y los pagos.",
-      "ca": "Estimació orientativa, no una promesa. Suposa una comissió OTA del 17 % i un 4 % per al motor de reserves i els pagaments."
+      "en": "This is an illustrative estimate, not a promise, and it assumes a 17% OTA commission and 4% for the booking engine and payments.",
+      "es": "Es una estimación orientativa, no una promesa, y supone una comisión OTA del 17 % y un 4 % para el motor de reservas y los pagos.",
+      "ca": "És una estimació orientativa, no una promesa, i suposa una comissió OTA del 17 % i un 4 % per al motor de reserves i els pagaments."
     },
     {
       "key": "cc_ty",

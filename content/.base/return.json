@@ -88,9 +88,9 @@
     },
     {
       "key": "i1p",
-      "en": "We ask every guest once they are home, with a direct link to Google. We also write model replies for your team.",
-      "es": "Se la pedimos a todos los huéspedes cuando ya están en casa, con un enlace directo a Google. También escribimos modelos de respuesta para tu equipo.",
-      "ca": "La demanem a tots els hostes quan ja són a casa, amb un enllaç directe a Google. També escrivim models de resposta per al teu equip."
+      "en": "We ask every guest once they are home, with a direct link to Google, and we also write model replies for your team.",
+      "es": "Se la pedimos a todos los huéspedes cuando ya están en casa, con un enlace directo a Google, y también escribimos modelos de respuesta para tu equipo.",
+      "ca": "La demanem a tots els hostes quan ja són a casa, amb un enllaç directe a Google, i també escrivim models de resposta per al teu equip."
     },
     {
       "key": "i2t",
@@ -112,9 +112,9 @@
     },
     {
       "key": "i3p",
-      "en": "A few a year, when there is something to tell: a season, a new menu, some free dates. Only to guests who have agreed to receive them.",
-      "es": "Unos pocos, cuando hay algo que contar: una temporada, un menú nuevo, unas fechas libres. Solo a quien ha dado permiso.",
-      "ca": "Uns quants, quan hi ha alguna cosa a explicar: una temporada, un menú nou, unes dates lliures. Només a qui ha donat permís."
+      "en": "A few a year, when there is something to tell, such as a season, a new menu or some free dates, and only to guests who have agreed to receive them.",
+      "es": "Unos pocos, cuando hay algo que contar, como una temporada, un menú nuevo o unas fechas libres, y solo a quien ha dado permiso.",
+      "ca": "Uns quants, quan hi ha alguna cosa a explicar, com una temporada, un menú nou o unes dates lliures, i només a qui ha donat permís."
     },
     {
       "key": "i4t",

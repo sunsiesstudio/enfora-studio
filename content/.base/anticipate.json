@@ -58,9 +58,9 @@
     },
     {
       "key": "in",
-      "en": "We prepare the messages they receive before the stay: how to get there, where to park, what they can book and who to ask. That way they don’t have to call reception.",
-      "es": "Preparamos los mensajes que recibe antes de la estancia: cómo llegar, dónde aparcar, qué puede reservar y a quién preguntar. Así no tiene que llamar a recepción.",
-      "ca": "Preparem els missatges que rep abans de l’estada: com arribar-hi, on aparcar, què pot reservar i a qui preguntar. Així no ha de trucar a recepció."
+      "en": "We prepare the messages they receive before the stay, with how to get there, where to park, what they can book and who to ask, so they don’t have to call reception.",
+      "es": "Preparamos los mensajes que recibe antes de la estancia, con cómo llegar, dónde aparcar, qué puede reservar y a quién preguntar, y así no tiene que llamar a recepción.",
+      "ca": "Preparem els missatges que rep abans de l’estada, amb com arribar-hi, on aparcar, què pot reservar i a qui preguntar, i així no ha de trucar a recepció."
     },
     {
       "key": "h_inc",
@@ -124,9 +124,9 @@
     },
     {
       "key": "i4p",
-      "en": "A private page on the hotel website where guests see their booking, change it, add extras or cancel it if the policy allows. After the stay they can download their invoices. We connect it to the PMS when the system allows it.",
-      "es": "Una página privada dentro de la web del hotel donde el huésped ve su reserva, la cambia, añade extras o la cancela si la política lo permite. Después de la estancia puede descargar sus facturas. La conectamos al PMS cuando el sistema lo permite.",
-      "ca": "Una pàgina privada dins del web de l’hotel on l’hoste veu la seva reserva, la canvia, hi afegeix extres o la cancel·la si la política ho permet. Després de l’estada pot descarregar les factures. La connectem al PMS quan el sistema ho permet."
+      "en": "A private page on the hotel website where guests see their booking, change it, add extras or cancel it if the policy allows, and where they can download their invoices after the stay. We connect it to the PMS when the system allows it.",
+      "es": "Una página privada dentro de la web del hotel donde el huésped ve su reserva, la cambia, añade extras o la cancela si la política lo permite, y donde después de la estancia puede descargar sus facturas. La conectamos al PMS cuando el sistema lo permite.",
+      "ca": "Una pàgina privada dins del web de l’hotel on l’hoste veu la seva reserva, la canvia, hi afegeix extres o la cancel·la si la política ho permet, i on després de l’estada pot descarregar les factures. La connectem al PMS quan el sistema ho permet."
     },
     {
       "key": "sdm_lbl",
