@@ -12,12 +12,13 @@ constructor(p){super(p);const t=new Date();t.setHours(0,0,0,0);this.today=t;cons
  try{s=JSON.parse(localStorage.getItem('undone-booking')||'{}')||{}}catch(e){}
  const ok=s.i&&s.o&&this.par(s.i)>=t&&this.par(s.o)>this.par(s.i);
  const i=ok?s.i:this.iso(a),o=ok?s.o:this.iso(b),d=this.par(i);
- this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||''),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:''};
+ this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||''),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:'',who:false};
  this.calRef=e=>{this.cal=e};this.dlgRef=e=>{this.dlg=e}}
 add(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}
 iso(d){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
 par(s){const q=s.split('-').map(Number);return new Date(q[0],q[1]-1,q[2])}
 fmt(s){return s?this.par(s).toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'Choose'}
+long(s){return s?this.par(s).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}).replace(',',''):'Choose'}
 gbp(n){return '\u00a3'+n.toLocaleString('en-GB')}
 nights(){const s=this.state;return s.i&&s.o?Math.round((this.par(s.o)-this.par(s.i))/864e5):0}
 rooms(){return [['Button',160,2,'Rooms 1 to 4. Double bed, 18 m\u00b2','img/smallbed.webp'],['Ribbon',210,2,'Rooms 5 to 8. King-size bed, 26 m\u00b2','img/wide.webp'],['Bow',290,4,'Room 9, upstairs. King-size bed and sofa bed, 38 m\u00b2','img/top.webp']]}
@@ -55,9 +56,15 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  const ppl=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'');
  const lines=[{a:this.fmt(s.i)+' to '+(s.o?this.fmt(s.o):'...'),b:n?nt:''},...(cur?[{a:s.room,b:this.gbp(cur[1]*n)}]:[]),...xs.map(x=>({a:x[1],b:this.gbp(x[2])})),...(s.dog?[{a:s.dog===1?'1 dog':s.dog+' dogs',b:this.gbp(dog)}]:[]),{a:ppl,b:''}];
  const showCal=()=>{const d=this.par(s.i);this.setState({y:d.getFullYear(),m:d.getMonth()});if(this.cal&&!this.cal.open){this.cal.showModal();const h=this.cal.querySelector('.ct');if(h)h.focus({preventScroll:true})}};
+ /* Phone, first screen: changing only the departure keeps the arrival; closing the calendar half-way brings the old dates back. */
+ const askDate=out=>()=>{this.old={i:s.i,o:s.o};if(out&&s.i)this.setState({o:'',err:''});showCal()};
+ const calShut=()=>{const p=this.old;this.old=null;if(p&&p.o&&!this.state.o)this.setState(p)};
+ const heads=s.g+s.k;
  const who=s.name.trim()||'Katie',two=s.name2.trim(),lab=['Dates','Room','Extras','Your details'];
  return {calRef:this.calRef,dlgRef:this.dlgRef,months:[mon(0),mon(1)],prevM:mv(-1),nextM:mv(1),noPrev:s.y===this.today.getFullYear()&&s.m===this.today.getMonth(),
  inTxt:this.fmt(s.i),outTxt:this.fmt(s.o),openIn:showCal,openOut:showCal,calLab:s.i&&!s.o?'Now choose when you leave':'Choose when you arrive',range:n?this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt:'From '+this.fmt(s.i),
+ ask:s.step===0?'ask':'',inLong:this.long(s.i),outLong:this.long(s.o),askIn:askDate(false),askOut:askDate(true),calShut,
+ whoTxt:heads+(heads===1?' guest':' guests')+(s.dog?', '+s.dog+(s.dog===1?' dog':' dogs'):''),whoOpen:String(s.who),whoCls:'who'+(s.who?' on':''),askWho:()=>this.setState({who:!s.who}),
  closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
  gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'')),bookStart:()=>this.open(0),
  s0:s.step===0,s1:s.step===1,s2:s.step===2,s3:s.step===3,s4:s.step===4,b1:s.step>0?'on':'',b2:s.step>1?'on':'',b3:s.step>2?'on':'',stepLab:s.step<4?(s.step+1)+' / 4  '+lab[s.step]:'Your stay is booked',
