@@ -1,9 +1,9 @@
 {
   "chapter": "invisible-technology",
   "based_on": "2026-12-21",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "First sourced figures on what hotel technology still asks of guests and how its value is measured.",
+  "why": "New survey evidence from hotel practitioners and leaders.",
   "eyebrow": "The disappearing interface.",
   "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
   "blocks": [
@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.\n\nThis chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does *not* happen.",
+      "text": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.\n\nThis chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does *not* happen. Quieter tools will need another kind of proof, and few of the hotel leaders asked so far are gathering it. In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all.",
       "margin_label": "Note",
       "margin_text": "We use *invisible* in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."
     },
@@ -156,7 +156,8 @@
         "un-tourism",
         "eurostat-tourism",
         "enfora-interviews",
-        "hotel-technology-news-research-58-of-hotel"
+        "hotel-technology-news-research-58-of-hotel",
+        "hospitality-net-your-hotel-has-ai"
       ]
     }
   ]

@@ -1,9 +1,9 @@
 {
   "chapter": "architecture-and-sense-of-place",
   "based_on": "2026-12-21",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "Two examples: rammed earth in Valle de Guadalupe and 17 heritage buildings in Tianjin.",
+  "why": "Recent examples of hotels built from what their site already offers.",
   "eyebrow": "Built from where it stands.",
   "dek": "Some hotels could be anywhere. This chapter studies the ones that could only be where they are: their materials, their light, their relationship with the town around them.",
   "blocks": [
@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning.\n\nWe collect those decisions here, chapter by chapter, and ask which of them guests actually feel."
+      "text": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning. Sometimes the decision is to keep what the site already offers. At Mira Earth Studios, a ten-suite hotel in Mexico's Valle de Guadalupe designed by Juniette Bermúdez, the soil dug out for the foundations became rammed-earth walls about 50 centimetres thick, which absorb heat, release it slowly and soften the sound between one suite and the next.\n\nWe collect those decisions here, chapter by chapter, and ask which of them guests actually feel.\n\nA hotel can also take the shape of a neighbourhood. In Tianjin's Italian Style Area, along the Haihe River, Patina Tianjin sets 143 rooms and suites within 17 heritage buildings. The original materials and textures have been preserved, and the interiors are by the architects Neri&Hu."
     },
     {
       "id": "quote-1",
@@ -48,7 +48,9 @@
       "ids": [
         "un-tourism",
         "eurostat-tourism",
-        "ine-es"
+        "ine-es",
+        "contemporist-this-hotel-was-built",
+        "hotel-designs-new-hotel-openings"
       ]
     }
   ]
