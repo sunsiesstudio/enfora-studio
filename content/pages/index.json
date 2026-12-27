@@ -664,21 +664,33 @@
     },
     {
       "key": "sms",
-      "en": "Three screens: what works and what we would change.",
-      "es": "Tres pantallas: lo que está bien y lo que cambiaríamos.",
-      "ca": "Tres pantalles: el que està bé i el que canviaríem."
+      "en": "Three screens: what we recommend and what we don’t.",
+      "es": "Tres pantallas: lo que recomendamos y lo que no.",
+      "ca": "Tres pantalles: el que recomanem i el que no."
+    },
+    {
+      "key": "sm1t",
+      "en": "A stone house among olive trees, with a pool and twelve rooms.",
+      "es": "Una casa de piedra entre olivos, con piscina y doce habitaciones.",
+      "ca": "Una casa de pedra entre oliveres, amb piscina i dotze habitacions."
     },
     {
       "key": "smOk",
-      "en": "Good",
-      "es": "Bien",
-      "ca": "Bé"
+      "en": "Recommended",
+      "es": "Recomendado",
+      "ca": "Recomanat"
+    },
+    {
+      "key": "sm1n",
+      "en": "No booking button",
+      "es": "Sin botón de reservar",
+      "ca": "Sense botó de reservar"
     },
     {
       "key": "smNo",
-      "en": "Bad",
-      "es": "Mal",
-      "ca": "Malament"
+      "en": "Not recommended",
+      "es": "No recomendado",
+      "ca": "No recomanat"
     },
     {
       "key": "sm1a",
@@ -703,6 +715,18 @@
       "en": "Garden Suite",
       "es": "Suite Jardín",
       "ca": "Suite Jardí"
+    },
+    {
+      "key": "sm2t",
+      "en": "Bright and quiet, with a door to the garden.",
+      "es": "Luminosa y tranquila, con salida al jardín.",
+      "ca": "Lluminosa i tranquil·la, amb sortida al jardí."
+    },
+    {
+      "key": "sm2n",
+      "en": "No size or bed type",
+      "es": "Sin metros ni cama",
+      "ca": "Sense metres ni llit"
     },
     {
       "key": "sm2a",
@@ -733,6 +757,12 @@
       "en": "Elige fechas",
       "es": "Select your dates",
       "ca": "Select your dates"
+    },
+    {
+      "key": "smGd",
+      "en": "12–14 de junio · 2 adultos",
+      "es": "12–14 June · 2 adults",
+      "ca": "12–14 June · 2 adults"
     },
     {
       "key": "smGc",
