@@ -393,6 +393,75 @@
         "note": "Cifras comprobadas en TravelPulse; son datos propios de Kensington, no del mercado. La nota de Kensington (7 dic.) solo da el +59%."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-invisible-technology-20261227-1",
+      "from": "Investigación",
+      "received": "2026-12-27",
+      "chapter": "invisible-technology",
+      "headline": "Solo el 14% de 107 directivos hoteleros mide su IA antes y después de implantarla",
+      "why": "El 63% usa IA con regularidad en su trabajo, pero el 35% no mide el retorno. Matiza el capítulo: si la tecnología se vuelve invisible, su valor hay que demostrarlo de otra forma.",
+      "text": "In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, while 14% track defined performance indicators before and after a deployment and 35% do not measure return on investment at all.",
+      "place": {
+        "block": "opening",
+        "before": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.",
+        "after": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth. Quieter tools will need another kind of proof, and few hotels are gathering it. In the Fall 2026 State of Hotel AI survey, an online poll of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all."
+      },
+      "source": {
+        "publisher": "Hospitality Net",
+        "title": "Your Hotel Has AI. Is It Making a Difference?",
+        "url": "https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference",
+        "published": "2026-12-01",
+        "verified": true,
+        "note": "Cifras comprobadas. Tribuna de un directivo de Sirma (software); la encuesta es de Destination AI. Muestra pequeña."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-architecture-and-sense-of-place-20261227-1",
+      "from": "Investigación",
+      "received": "2026-12-27",
+      "chapter": "architecture-and-sense-of-place",
+      "headline": "Valle de Guadalupe: diez suites con muros de 50 cm hechos con la tierra excavada",
+      "why": "Mira Earth Studios convirtió la tierra de sus cimientos en muros de tapial que regulan el calor y aíslan del ruido. Ejemplo literal de un lugar hecho con su propio material.",
+      "text": "At Mira Earth Studios, a ten-suite hotel in Mexico's Valle de Guadalupe by Juniette Bermúdez, the soil dug out for the foundations was reused to build rammed-earth walls about 50 centimetres thick.",
+      "place": {
+        "block": "opening",
+        "before": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning.",
+        "after": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning. Sometimes the decision is to keep what the site already offers. At Mira Earth Studios, a ten-suite hotel in Mexico's Valle de Guadalupe designed by Juniette Bermúdez, the soil dug out for the foundations became rammed-earth walls about 50 centimetres thick, which absorb heat, release it slowly and soften the sound between one suite and the next."
+      },
+      "source": {
+        "publisher": "Contemporist",
+        "title": "This Hotel Was Built Using The Earth Beneath It",
+        "url": "https://www.contemporist.com/this-hotel-was-built-using-the-earth-beneath-it/",
+        "published": "2026-12-02",
+        "verified": true,
+        "note": "Abierta y contrastada con Archello. No es una apertura nueva: lo reciente es el artículo. Sin mediciones térmicas."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-architecture-and-sense-of-place-20261227-2",
+      "from": "Investigación",
+      "received": "2026-12-27",
+      "chapter": "architecture-and-sense-of-place",
+      "headline": "Tianjin: 17 edificios históricos se convierten en un solo hotel de 143 habitaciones",
+      "why": "Patina Tianjin reparte sus habitaciones por el barrio italiano y conserva materiales y texturas originales. El lugar aquí es un trozo de ciudad, no un edificio.",
+      "text": "Patina Tianjin places 143 rooms and suites in 17 heritage buildings in the city's Italian Style Area, preserving original materials and textures, with interiors by Neri&Hu.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "A hotel can also take the shape of a neighbourhood. In Tianjin's Italian Style Area, along the Haihe River, Patina Tianjin sets 143 rooms and suites within 17 heritage buildings. The original materials and textures have been preserved, and the interiors are by the architects Neri&Hu."
+      },
+      "source": {
+        "publisher": "Hotel Designs",
+        "title": "New hotel openings",
+        "url": "https://hoteldesigns.net/industry-news/new-hotel-openings-december-2026/",
+        "published": "2026-12-24",
+        "verified": true,
+        "note": "Abierta y contrastada con Resident (17 dic.). Ninguna de las dos da la fecha exacta de apertura."
+      },
+      "status": "pending"
     }
   ]
 }
