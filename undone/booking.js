@@ -12,7 +12,7 @@ constructor(p){super(p);const t=new Date();t.setHours(0,0,0,0);this.today=t;cons
  try{s=JSON.parse(localStorage.getItem('undone-booking')||'{}')||{}}catch(e){}
  const ok=s.i&&s.o&&this.par(s.i)>=t&&this.par(s.o)>this.par(s.i);
  const i=ok?s.i:this.iso(a),o=ok?s.o:this.iso(b),d=this.par(i);
- this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||''),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:'',who:false};
+ this.state={i,o,y:d.getFullYear(),m:d.getMonth(),step:0,g:s.g||2,k:s.k||0,dog:Number(s.dog)||0,room:(window.UNDONE_ROOM||''),xs:{},name:'',name2:'',email:'',req:'',err:'',tip:'',info:'',pane:''};
  this.calRef=e=>{this.cal=e};this.dlgRef=e=>{this.dlg=e}}
 add(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}
 iso(d){const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
@@ -31,10 +31,11 @@ extras(){return [['tray','Champagne and cheese',55,'On a silver tray, in your ro
 fits(r){const s=this.state;return s.g+s.k<=r[2]&&(!s.dog||r[0]==='Button')}
 save(){const s=this.state,j=JSON.stringify({i:s.i,o:s.o,g:s.g,k:s.k,dog:s.dog});if(!s.o||j===this.last)return;if(this.last)try{localStorage.setItem('undone-booking',j)}catch(e){}this.last=j}
 top(){setTimeout(()=>{if(!this.dlg||!this.dlg.open)return;const h=this.dlg.querySelector('h2');if(h)h.focus({preventScroll:true});this.dlg.scrollTop=0},40)}
-open(step,room){this.setState(s=>({step,err:'',...(room?{room}:{})}),()=>{if(step===1)this.settle();if(this.dlg&&!this.dlg.open){this.dlg.showModal();this.top()}})}
+open(step,room){this.setState(s=>({step,err:'',...(room?{room}:{})}),()=>{if(step===1)this.settle();if(this.dlg&&!this.dlg.open){this.dlg.showModal();this.top();if(this.phone())try{history.pushState({bk:1},'')}catch(e){}}})}
+phone(){return matchMedia('(max-width:760px)').matches}
 settle(){const c=this.rooms().find(x=>x[0]===this.state.room);if(c&&!this.fits(c))this.setState({room:''})}
 none(){const s=this.state;return !this.rooms().some(r=>this.fits(r))?(s.dog?'Dogs stay in the Button rooms, which sleep two.':'Our biggest room sleeps four.'):''}
-pick(v){this.setState(s=>!s.i||s.o||v<=s.i?{i:v,o:'',err:''}:{o:v,err:''})}
+pick(v){this.setState(s=>!s.i||s.o||v<=s.i?{i:v,o:'',err:''}:{o:v,err:'',pane:''})}
 next(){const s=this.state;
  if(s.step===0){if(!(this.nights()>0))return this.setState({err:'Choose a departure after your arrival.'});const n=this.none();if(n)return this.setState({err:n});this.settle()}
  if(s.step===1){const n=this.none();if(n)return this.setState({err:n});if(!s.room)return this.setState({err:'Please choose a room.'})}
@@ -56,16 +57,19 @@ renderVals(){this.save();const s=this.state,n=this.nights();
  const ppl=s.g+(s.g===1?' adult':' adults')+(s.k?', '+s.k+(s.k===1?' child':' children'):'');
  const lines=[{a:this.fmt(s.i)+' to '+(s.o?this.fmt(s.o):'...'),b:n?nt:''},...(cur?[{a:s.room,b:this.gbp(cur[1]*n)}]:[]),...xs.map(x=>({a:x[1],b:this.gbp(x[2])})),...(s.dog?[{a:s.dog===1?'1 dog':s.dog+' dogs',b:this.gbp(dog)}]:[]),{a:ppl,b:''}];
  const showCal=()=>{const d=this.par(s.i);this.setState({y:d.getFullYear(),m:d.getMonth()});if(this.cal&&!this.cal.open){this.cal.showModal();const h=this.cal.querySelector('.ct');if(h)h.focus({preventScroll:true})}};
- /* Phone, first screen: changing only the departure keeps the arrival; closing the calendar half-way brings the old dates back. */
- const askDate=out=>()=>{this.old={i:s.i,o:s.o};if(out&&s.i)this.setState({o:'',err:''});showCal()};
- const calShut=()=>{const p=this.old;this.old=null;if(p&&p.o&&!this.state.o)this.setState(p)};
+ /* Phone, first screen: the calendar opens under the dates. Changing only the departure keeps the arrival, and closing half-way brings the old dates back. */
+ const undo=()=>{const p=this.old;this.old=null;return p&&p.o&&!s.o?p:{}};
+ const askDate=out=>()=>{const back=undo(),i=back.i||s.i,o=back.o||s.o,d=this.par(i),shut=s.pane===(out?'out':'in');
+  if(shut)return this.setState({...back,pane:''});
+  this.old={i,o};this.setState({i,o:out?'':o,y:d.getFullYear(),m:d.getMonth(),pane:out?'out':'in',err:''},()=>{const c=this.dlg&&this.dlg.querySelector('.mons');if(c&&c.scrollIntoView)c.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})};
  const heads=s.g+s.k;
  const who=s.name.trim()||'Katie',two=s.name2.trim(),lab=['Dates','Room','Extras','Your details'];
  return {calRef:this.calRef,dlgRef:this.dlgRef,months:[mon(0),mon(1)],prevM:mv(-1),nextM:mv(1),noPrev:s.y===this.today.getFullYear()&&s.m===this.today.getMonth(),
  inTxt:this.fmt(s.i),outTxt:this.fmt(s.o),openIn:showCal,openOut:showCal,calLab:s.i&&!s.o?'Now choose when you leave':'Choose when you arrive',range:n?this.fmt(s.i)+' to '+this.fmt(s.o)+', '+nt:'From '+this.fmt(s.i),
- ask:s.step===0?'ask':'',inLong:this.long(s.i),outLong:this.long(s.o),askIn:askDate(false),askOut:askDate(true),calShut,
- whoTxt:heads+(heads===1?' guest':' guests')+(s.dog?', '+s.dog+(s.dog===1?' dog':' dogs'):''),whoOpen:String(s.who),whoCls:'who'+(s.who?' on':''),askWho:()=>this.setState({who:!s.who}),
- closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
+ ask:s.step===0?'ask'+(s.pane==='in'||s.pane==='out'?' dates':''):'',inLong:this.long(s.i),outLong:this.long(s.o),askIn:askDate(false),askOut:askDate(true),inCls:s.pane&&s.o||s.pane==='in'&&!s.o&&!s.i?'now':'',outCls:s.pane&&!s.o?'now':'',inOpen:String(s.pane==='in'),outOpen:String(s.pane==='out'),
+ goBack:()=>s.step>0&&s.step<4?(this.setState({step:s.step-1,err:''}),this.top()):this.dlg.close(),
+ whoTxt:heads+(heads===1?' guest':' guests')+(s.dog?', '+s.dog+(s.dog===1?' dog':' dogs'):''),whoOpen:String(s.pane==='who'),whoCls:'who'+(s.pane==='who'?' on':''),askWho:()=>this.setState({pane:s.pane==='who'?'':'who'}),
+ closeCal:()=>this.cal.close(),closeDlg:()=>this.dlg.close(),closed:()=>{const p=undo();this.setState({...p,pane:''});try{if(history.state&&history.state.bk)history.back()}catch(e){}if(this.state.step===4)this.setState({step:0,xs:{},req:''})},shade:e=>{if(e.target===e.currentTarget)e.currentTarget.close()},
  gStr:String(s.g),setG:e=>this.setState({g:Number(e.target.value)}),book:()=>this.open(n>0?1:0,(window.UNDONE_ROOM||'')),bookStart:()=>this.open(0),
  s0:s.step===0,s1:s.step===1,s2:s.step===2,s3:s.step===3,s4:s.step===4,b1:s.step>0?'on':'',b2:s.step>1?'on':'',b3:s.step>2?'on':'',stepLab:s.step<4?(s.step+1)+' / 4  '+lab[s.step]:'Your stay is booked',
  g:s.g,k:s.k,gDn:()=>this.setState({g:s.g-1,err:''}),gUp:()=>this.setState({g:s.g+1,err:''}),kDn:()=>this.setState({k:s.k-1,err:''}),kUp:()=>this.setState({k:s.k+1,err:''}),gMin:s.g<=1,gMax:s.g+s.k>=4,kMin:s.k<=0,kMax:s.g+s.k>=4,
@@ -124,5 +128,6 @@ function same(c, n) {
 const app = new Component({}), blocks = [...document.querySelectorAll('[data-live]')].map(el => ({ el, tpl: el.querySelector('template').content }));
 app.paint = () => { const s = app.renderVals(); blocks.forEach(b => { const out = []; b.tpl.childNodes.forEach(c => build(c, s, out)); b.first ? kids(b.el, out) : (b.el.replaceChildren(...out), b.el.childNodes.forEach(wire), b.first = 1); }); };
 app.paint();
+addEventListener('popstate',()=>{if(app.dlg&&app.dlg.open&&!(history.state&&history.state.bk))app.dlg.close()});
 if (location.hash === '#book') setTimeout(() => app.open(app.nights() > 0 ? 1 : 0), 300);
 })();

@@ -56,12 +56,18 @@ a{color:#5A1230}@media (hover:hover){a:hover{opacity:.75}}
 @media (max-width:760px){.bkd,.bkd.cal{width:100vw;margin:0;min-height:100dvh;max-height:100dvh}.bkg{grid-template-columns:minmax(0,1fr);min-height:0}.mons{grid-template-columns:minmax(0,1fr)}.mons>div+div{display:none}.op{grid-template-columns:84px minmax(0,1fr)}.op img{width:84px;height:84px}.op .pr{grid-column:2;margin-top:-12px}.opi{margin-left:102px}.oph{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px;scrollbar-width:none}.oph::-webkit-scrollbar{display:none}.oph img{flex:0 0 72%;scroll-snap-align:center}.ff{grid-template-columns:minmax(0,1fr)}}
 
 /* Phone, first screen of the booking: only the question, the dates, the guests and one button */
-.qs,.bt.ph{display:none}
+.qs,.bt.ph,.pg{display:none}
 @media (max-width:760px){
 .bkd.ask{background:#B9CFDD;color:#5A1230}
-.ask .bkg{display:block}.ask .bka,.ask .bks,.ask .bkt>span,.ask .mh,.ask .mons,.ask .who,.ask .bt.dk,.ask .bkn>span{display:none}
+.ask .bkg{display:block}.ask .bka,.ask .bks,.ask .bkt,.ask .mh,.ask .mons,.ask .who,.ask .bt.dk,.ask .bkn>span{display:none}
 .ask .bkm{box-sizing:border-box;min-height:100dvh;padding:16px 24px calc(20px + env(safe-area-inset-bottom));gap:0}
-.ask .bkt{justify-content:flex-end}
+.main .bkx{display:none}.main .bkm{padding-top:10px}
+.pg{display:flex;align-items:center;justify-content:space-between;margin:0 -4px 0 -10px}.pg button{min-width:44px;height:44px;padding:0;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
+.pg .lgo{display:block;font:300 28px/44px Newsreader,Georgia,serif;letter-spacing:-.015em}.lgo i{display:inline-block;font-style:normal;transform:rotate(-22deg);margin-left:.025em;transform-origin:50% 62%}
+.ask.dates .mh{display:flex;margin:0 0 -44px}.ask.dates .mons{display:grid}.ask.dates .gs{display:none}
+.ask.dates .mh button{border:0}.ask.dates .mh{justify-content:flex-end}.ask .mn{line-height:44px;margin:0 0 6px;pointer-events:none}.ask .mn::first-letter{text-transform:uppercase}
+.ask .mh button{position:relative;z-index:1;color:inherit}.ask .gr>span,.ask .dy{color:inherit}.ask .dy:disabled{color:inherit;opacity:.4}.ask .dy.mid{background:rgba(246,244,238,.55)}
+.ask.dates .qs{border-bottom:1px solid currentColor;margin-bottom:12px}.ask.dates .q:not(.now){opacity:.6}
 .ask h2{font-size:clamp(50px,16vw,68px);line-height:.98;letter-spacing:-.025em;margin:clamp(20px,7dvh,64px) 0 clamp(28px,6dvh,52px);max-width:6em;text-wrap:balance}
 .ask .qs{display:block}
 .q{display:block;width:100%;padding:14px 0 18px;border:0;border-top:1px solid currentColor;border-radius:0;background:none;color:inherit;text-align:left;cursor:pointer}
@@ -71,7 +77,7 @@ a{color:#5A1230}@media (hover:hover){a:hover{opacity:.75}}
 .ask .er{margin-top:16px}
 .ask .bkn{background:none;padding:24px 0 0;position:static}.ask .bt.ph{display:block;width:100%;min-height:60px;font-size:18px}
 }
-@media (max-width:760px) and (max-height:620px){.ask .bkm{padding-top:8px;padding-bottom:16px}.ask h2{font-size:46px;margin:0 0 20px}.q{padding:10px 0 12px}.q b{font-size:27px}.ask .bkn{padding-top:12px}}
+@media (max-width:760px) and (max-height:620px){.ask .bkm{padding-top:4px;padding-bottom:16px}.ask h2{font-size:46px;margin:12px 0 20px}.q{padding:10px 0 12px}.q b{font-size:27px}.ask .bkn{padding-top:12px}}
 
 input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #15141B;outline-offset:3px}
 .paper{background-image:url(img/paper.webp);background-size:620px 620px}
