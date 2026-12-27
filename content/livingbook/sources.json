@@ -50,6 +50,66 @@
       "status": "verified",
       "published": "2026-12-07",
       "accessed": "2026-12-22"
+    },
+    {
+      "id": "global-hotel-alliance-2027-travel-trends-survey",
+      "publisher": "Global Hotel Alliance",
+      "title": "2027 Travel Trends Survey",
+      "url": "https://c7b497de-95df-458b-b345-b73c25d2c274.filesusr.com/ugd/6f53ab_6e16fe378d2647ae92a1d9a7ffc96774.pdf",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-07",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "minor-hotels-from-more-to-better",
+      "publisher": "Minor Hotels (vía Hospitality Net)",
+      "title": "From More to Better: Minor Hotels Travel Trends Report 2027 Charts the Rise of the Deliberate Traveller",
+      "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-30",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "bain-company-global-luxury-holds-steady",
+      "publisher": "Bain & Company",
+      "title": "Global luxury holds steady at €1.5 trillion as experiences and new consumer priorities reshape growth",
+      "url": "https://www.bain.com/about/media-center/press-releases/2026/global-luxury-holds-steady-at-1.5-trillion-as-experiences-and-new-consumer-priorities-reshape-growth-bain-company",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-18",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "global-hotel-alliance-global-hotel-alliance-reve",
+      "publisher": "Global Hotel Alliance (vía Hospitality Net)",
+      "title": "Global Hotel Alliance reveals the new traveller mindset in 2027: travel for happiness, AI for inspiration, loyalty for benefits and hotels that make every trip special",
+      "url": "https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-18",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "european-spa-magazine-pob-hotels-reveals-2027",
+      "publisher": "European Spa Magazine (informe de PoB Hotels)",
+      "title": "PoB Hotels reveals 2027 Travel Trends Report: Access, not excess",
+      "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-26",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "hotel-technology-news-research-58-of-hotel",
+      "publisher": "Hotel Technology News (Starfleet Research)",
+      "title": "Research: 58% of Hotel Operators Using or Testing Guest Technology Still Follow Up on Task Status Daily",
+      "url": "https://hoteltechnologynews.com/2026/12/research-58-of-hotel-operators-using-or-testing-guest-technology-still-follow-up-on-task-status-daily/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-15",
+      "accessed": "2026-12-27"
     }
   ]
 }

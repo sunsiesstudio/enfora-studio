@@ -24,7 +24,7 @@
     {
       "id": "features",
       "type": "text",
-      "text": "A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.\n\nIn practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in.",
+      "text": "A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.\n\nIn practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in. The distance to that ideal is still measurable. In a Q4 2026 survey of 371 hotel practitioners by Starfleet Research, 31% of those using or testing guest-engagement tools said staff asked guests to repeat information at least daily, and 58% said staff called another department for the status of a task at least once a day.",
       "margin_label": "See also",
       "margin_text": "Chapter 06, *Beyond the Stay*, follows the same guest after check-out."
     },
@@ -155,7 +155,8 @@
       "ids": [
         "un-tourism",
         "eurostat-tourism",
-        "enfora-interviews"
+        "enfora-interviews",
+        "hotel-technology-news-research-58-of-hotel"
       ]
     }
   ]
