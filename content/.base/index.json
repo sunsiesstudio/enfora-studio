@@ -664,33 +664,21 @@
     },
     {
       "key": "sms",
-      "en": "Three things we saw, and what we would do.",
-      "es": "Tres cosas que hemos visto y qué haríamos.",
-      "ca": "Tres coses que hem vist i què faríem."
+      "en": "Three screens: what works and what we would change.",
+      "es": "Tres pantallas: lo que está bien y lo que cambiaríamos.",
+      "ca": "Tres pantalles: el que està bé i el que canviaríem."
     },
     {
-      "key": "smNw",
-      "en": "Now",
-      "es": "Ahora",
-      "ca": "Ara"
+      "key": "smOk",
+      "en": "Good",
+      "es": "Bien",
+      "ca": "Bé"
     },
     {
-      "key": "smAf",
-      "en": "With the change",
-      "es": "Con el cambio",
-      "ca": "Amb el canvi"
-    },
-    {
-      "key": "smDt",
-      "en": "12–14 Jun",
-      "es": "12–14 jun",
-      "ca": "12–14 juny"
-    },
-    {
-      "key": "smBk",
-      "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "key": "smNo",
+      "en": "Bad",
+      "es": "Mal",
+      "ca": "Malament"
     },
     {
       "key": "sm1a",
@@ -699,16 +687,16 @@
       "ca": "Mòbil"
     },
     {
+      "key": "sm1g",
+      "en": "The first photo already shows the hotel.",
+      "es": "La primera foto ya enseña el hotel.",
+      "ca": "La primera foto ja ensenya l’hotel."
+    },
+    {
       "key": "sm1b",
       "en": "The booking button only appears after scrolling through three screens.",
       "es": "El botón de reservar no aparece hasta bajar tres pantallas.",
       "ca": "El botó de reservar no apareix fins a baixar tres pantalles."
-    },
-    {
-      "key": "sm1c",
-      "en": "Keep it always visible at the bottom, next to the dates.",
-      "es": "Dejarlo siempre visible abajo, junto a las fechas.",
-      "ca": "Deixar-lo sempre visible a baix, al costat de les dates."
     },
     {
       "key": "smRm",
@@ -717,40 +705,22 @@
       "ca": "Suite Jardí"
     },
     {
-      "key": "smBd",
-      "en": "King bed",
-      "es": "Cama de 180",
-      "ca": "Llit de 180"
-    },
-    {
-      "key": "smVw",
-      "en": "Garden view",
-      "es": "Vistas al jardín",
-      "ca": "Vistes al jardí"
-    },
-    {
-      "key": "smPr",
-      "en": "From €180",
-      "es": "Desde 180 €",
-      "ca": "Des de 180 €"
-    },
-    {
       "key": "sm2a",
       "en": "Rooms",
       "es": "Habitaciones",
       "ca": "Habitacions"
     },
     {
-      "key": "sm2b",
-      "en": "The photos are beautiful, but they don’t say how big the room is or which bed it has.",
-      "es": "Las fotos son bonitas, pero no pone cuánto mide la habitación ni qué cama tiene.",
-      "ca": "Les fotos són boniques, però no hi diu quant fa l’habitació ni quin llit té."
+      "key": "sm2g",
+      "en": "The photos are beautiful.",
+      "es": "Las fotos son bonitas.",
+      "ca": "Les fotos són boniques."
     },
     {
-      "key": "sm2c",
-      "en": "Add the size, bed, view and price next to each photo.",
-      "es": "Añadir los metros, la cama, las vistas y el precio al lado de cada foto.",
-      "ca": "Afegir els metres, el llit, les vistes i el preu al costat de cada foto."
+      "key": "sm2b",
+      "en": "It doesn’t say how big the room is or which bed it has.",
+      "es": "No pone cuánto mide la habitación ni qué cama tiene.",
+      "ca": "No hi diu quant fa l’habitació ni quin llit té."
     },
     {
       "key": "smGa",
@@ -771,46 +741,22 @@
       "ca": "Search"
     },
     {
-      "key": "smDs",
-      "en": "Choose your dates",
-      "es": "Elige tus fechas",
-      "ca": "Tria les dates"
-    },
-    {
-      "key": "smSr",
-      "en": "See rooms",
-      "es": "Ver habitaciones",
-      "ca": "Veure habitacions"
-    },
-    {
       "key": "sm3a",
       "en": "Booking",
       "es": "Reserva",
       "ca": "Reserva"
     },
     {
+      "key": "sm3g",
+      "en": "Choosing dates is easy.",
+      "es": "Elegir las fechas es fácil.",
+      "ca": "Triar les dates és fàcil."
+    },
+    {
       "key": "sm3b",
-      "en": "Choosing dates opens another website, with no logo and in another language.",
-      "es": "Al elegir fechas se abre otra web, sin tu logo y en otro idioma.",
-      "ca": "En triar dates s’obre un altre web, sense el teu logo i en un altre idioma."
-    },
-    {
-      "key": "sm3c",
-      "en": "Put your brand on the engine you already have and open it in the guest’s language.",
-      "es": "Poner tu marca en el motor que ya tienes y abrirlo en el idioma del huésped.",
-      "ca": "Posar la teva marca al motor que ja tens i obrir-lo en l’idioma de l’hoste."
-    },
-    {
-      "key": "smPv",
-      "en": "Previous",
-      "es": "Anterior",
-      "ca": "Anterior"
-    },
-    {
-      "key": "smNx",
-      "en": "Next",
-      "es": "Siguiente",
-      "ca": "Següent"
+      "en": "It opens another website, with no logo and in another language.",
+      "es": "Se abre otra web, sin tu logo y en otro idioma.",
+      "ca": "S’obre un altre web, sense el teu logo i en un altre idioma."
     },
     {
       "key": "audP",
@@ -1062,16 +1008,6 @@
     },
     {
       "id": "i19",
-      "src": "img/house-day-800.webp",
-      "alt": ""
-    },
-    {
-      "id": "i20",
-      "src": "img/bed-800.webp",
-      "alt": ""
-    },
-    {
-      "id": "i21",
       "src": "img/bed-800.webp",
       "alt": ""
     }
