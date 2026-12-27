@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "After the stay, <em>keep in touch.</em>",
-      "es": "Después de la estancia, <em>sigue en contacto.</em>",
-      "ca": "Després de l’estada, <em>continua en contacte.</em>"
+      "en": "After the stay, keep in touch.",
+      "es": "Después de la estancia, sigue en contacto.",
+      "ca": "Després de l’estada, continua en contacte."
     },
     {
       "key": "in",
-      "en": "We prepare one message to say thank you, another to ask for a review and, later on, a reason to come back and book directly with you.",
-      "es": "Preparamos un mensaje para dar las gracias, otro para pedir la reseña y, más adelante, un motivo para volver reservando directamente contigo.",
-      "ca": "Preparem un missatge per donar les gràcies, un altre per demanar la ressenya i, més endavant, un motiu per tornar reservant directament amb tu."
+      "en": "One message to say thank you, another to ask for a review and, later on, a reason to come back and book directly with you.",
+      "es": "Un mensaje para dar las gracias, otro para pedir la reseña y, más adelante, un motivo para volver reservando directamente contigo.",
+      "ca": "Un missatge per donar les gràcies, un altre per demanar la ressenya i, més endavant, un motiu per tornar reservant directament amb tu."
     },
     {
       "key": "h_inc",

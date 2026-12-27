@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "Booking on your website <em>has to be easy.</em>",
-      "es": "Reservar en tu web <em>tiene que ser fácil.</em>",
-      "ca": "Reservar al teu web <em>ha de ser fàcil.</em>"
+      "en": "Booking on your website has to be easy.",
+      "es": "Reservar en tu web tiene que ser fácil.",
+      "ca": "Reservar al teu web ha de ser fàcil."
     },
     {
       "key": "in",
-      "en": "Many guests find you on your website and end up booking somewhere else because it’s easier there. As we know booking engines from the inside, we check every step, remove what isn’t needed and connect it to the engine you already have.",
-      "es": "Muchos huéspedes te encuentran en tu web y acaban reservando en otra parte porque allí es más fácil. Como conocemos los motores de reserva por dentro, revisamos cada paso, quitamos lo que sobra y lo dejamos conectado al motor que ya tienes.",
-      "ca": "Molts hostes et troben al teu web i acaben reservant en un altre lloc perquè allà és més fàcil. Com que coneixem els motors de reserves des de dins, revisem cada pas, traiem el que sobra i ho deixem connectat al motor que ja tens."
+      "en": "With a direct booking you pay no commission to Booking.com and you have the guest’s contact details, so we check every step, from choosing the room to paying, and remove what isn’t needed, with the booking engine you already have.",
+      "es": "Con una reserva directa no pagas comisión a Booking y tienes el contacto del huésped, así que revisamos cada paso, desde elegir la habitación hasta pagar, y quitamos lo que sobra, con el motor de reservas que ya tienes.",
+      "ca": "Amb una reserva directa no pagues comissió a Booking i tens el contacte de l’hoste, així que revisem cada pas, des de triar l’habitació fins a pagar, i traiem el que sobra, amb el motor de reserves que ja tens."
     },
     {
       "key": "h_inc",
