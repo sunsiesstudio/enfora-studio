@@ -63,7 +63,7 @@
     },
     {
       "id": "minor-hotels-from-more-to-better",
-      "publisher": "Minor Hotels (vía Hospitality Net)",
+      "publisher": "Minor Hotels (via Hospitality Net)",
       "title": "From More to Better: Minor Hotels Travel Trends Report 2027 Charts the Rise of the Deliberate Traveller",
       "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
       "type": "report",
@@ -83,7 +83,7 @@
     },
     {
       "id": "global-hotel-alliance-global-hotel-alliance-reve",
-      "publisher": "Global Hotel Alliance (vía Hospitality Net)",
+      "publisher": "Global Hotel Alliance (via Hospitality Net)",
       "title": "Global Hotel Alliance reveals the new traveller mindset in 2027: travel for happiness, AI for inspiration, loyalty for benefits and hotels that make every trip special",
       "url": "https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special",
       "type": "report",
@@ -93,7 +93,7 @@
     },
     {
       "id": "european-spa-magazine-pob-hotels-reveals-2027",
-      "publisher": "European Spa Magazine (informe de PoB Hotels)",
+      "publisher": "European Spa Magazine (PoB Hotels report)",
       "title": "PoB Hotels reveals 2027 Travel Trends Report: Access, not excess",
       "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
       "type": "report",
@@ -109,6 +109,76 @@
       "type": "report",
       "status": "verified",
       "published": "2026-12-15",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "traveldailynews-climate-change-could-threaten",
+      "publisher": "TravelDailyNews",
+      "title": "Climate change could threaten 62% of tourism destinations by 2050 under high emissions",
+      "url": "https://www.traveldailynews.com/statistics-trends/climate-risks-tourism-destinations-2050/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-19",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "instituto-nacional-de-estadistica-movimientos-tu",
+      "publisher": "Instituto Nacional de Estadística (INE)",
+      "title": "Tourist movements at borders (FRONTUR), October 2026",
+      "url": "https://ine.es/dyngs/Prensa/FRONTUR1026.htm",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-02",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "hospitality-net-siteminder-world-s-largest-resea",
+      "publisher": "Hospitality Net (SiteMinder release)",
+      "title": "SiteMinder: World's largest research on hotel guests reveals a more purposeful traveller in 2027",
+      "url": "https://www.hospitalitynet.org/news/4135378/siteminder-worlds-largest-research-on-hotel-guests-reveals-a-more-purposeful-traveller-in-2027",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-10",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "breaking-travel-news-iltm-cannes-turns-25",
+      "publisher": "Breaking Travel News",
+      "title": "ILTM Cannes turns 25",
+      "url": "https://www.breakingtravelnews.com/news/article/iltm-cannes-turns-25-and-asks/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-25",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "hospitality-net-your-hotel-has-ai",
+      "publisher": "Hospitality Net",
+      "title": "Your Hotel Has AI. Is It Making a Difference?",
+      "url": "https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-01",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "contemporist-this-hotel-was-built",
+      "publisher": "Contemporist",
+      "title": "This Hotel Was Built Using The Earth Beneath It",
+      "url": "https://www.contemporist.com/this-hotel-was-built-using-the-earth-beneath-it/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-02",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "hotel-designs-new-hotel-openings",
+      "publisher": "Hotel Designs",
+      "title": "New hotel openings",
+      "url": "https://hoteldesigns.net/industry-news/new-hotel-openings-december-2026/",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-24",
       "accessed": "2026-12-27"
     }
   ]

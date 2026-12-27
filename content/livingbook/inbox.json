@@ -305,7 +305,9 @@
         "note": "Artículo abierto: 36%/62%, 2.588 regiones y 8→3 meses coinciden. Informe original no abierto; publicado hace 36 días.",
         "caveat": "Las cifras salen de un artículo que resume el informe. El informe original no se ha revisado."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather. A first global screening, the Destination Climate RiskScan by Travel Forward, Risklayer and CELTH, models 2,588 regions in 263 countries and territories: by 2050, 36% of destinations could see hazards rise and their suitability for tourism fall under moderate emissions, and 62% under high emissions. Under the high scenario, Southeast Asia's median beach season shrinks from eight suitable months in 2010 to three by 2080; the authors measure climate, not demand."
     },
     {
       "id": "rs-a-changing-world-20261225-2",
@@ -329,7 +331,9 @@
         "note": "Nota de prensa del INE abierta: 9.471.118 en octubre (+2,3%) y 89.973.261 en ene-oct (+4,9%).",
         "caveat": ""
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Spain, measured by its national statistics office, received almost 90 million international tourists between January and October, 4.9% more, and 9.5 million in October alone, up 2.3%; the figures are provisional. Where our sources are not yet verified, it states its questions and holds back its numbers."
     },
     {
       "id": "rs-beyond-the-stay-20261225-1",
@@ -353,7 +357,9 @@
         "note": "Nota abierta: cifras coinciden. Sin fechas de trabajo de campo; estudio de parte. Publicado hace 45 días, fuera de la ventana.",
         "caveat": "El estudio es de SiteMinder, que vende tecnología a hoteles. No dice cuándo se hizo la encuesta."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season. SiteMinder's latest survey of more than 12,000 travellers in 14 of the largest tourism markets points the same way: 39.1% say a memorable experience would bring them back to a hotel, up from 36.7% a year earlier, while among those who choose chain hotels, loyalty benefits as a reason to book fell from 38.5% to 30.8%."
     },
     {
       "id": "rs-beyond-the-stay-20261225-2",
@@ -377,7 +383,8 @@
         "note": "Nota abierta: 68% coincide. No da tamaño de la submuestra de lujo ni su definición; solo socios GHA.",
         "caveat": "Solo respondieron socios de Global Hotel Alliance. No dicen cuántos son viajeros de lujo ni qué entienden por lujo."
       },
-      "status": "pending"
+      "status": "discarded",
+      "decided": "2026-12-27"
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261226-1",
@@ -401,7 +408,9 @@
         "note": "Cifras comprobadas en el artículo; el informe completo de Altiant («Luxury Travel in a Changing World») aún no está publicado.",
         "caveat": "Las cifras salen del artículo. El estudio completo de Altiant todavía no se ha publicado, así que no se han podido comparar con el original."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens."
     },
     {
       "id": "rs-the-new-luxury-20261226-1",
@@ -425,7 +434,8 @@
         "note": "Cifras comprobadas en TravelPulse; son datos propios de Kensington, no del mercado. La nota de Kensington (7 dic.) solo da el +59%.",
         "caveat": "Son datos de los clientes de Kensington Tours, no de todo el mercado."
       },
-      "status": "pending"
+      "status": "discarded",
+      "decided": "2026-12-27"
     },
     {
       "id": "rs-invisible-technology-20261227-1",
@@ -449,7 +459,9 @@
         "note": "Cifras comprobadas. Tribuna de un directivo de Sirma (software); la encuesta es de Destination AI. Muestra pequeña.",
         "caveat": "La muestra es pequeña (107 directivos). El artículo lo firma un directivo de una empresa de software."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "Quieter tools will need another kind of proof, and few of the hotel leaders asked so far are gathering it. In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all."
     },
     {
       "id": "rs-architecture-and-sense-of-place-20261227-1",
@@ -473,7 +485,9 @@
         "note": "Abierta y contrastada con Archello. No es una apertura nueva: lo reciente es el artículo. Sin mediciones térmicas.",
         "caveat": "El hotel no es una apertura nueva; lo reciente es el artículo. Nadie ha publicado mediciones del aislamiento térmico."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning. Sometimes the decision is to keep what the site already offers. At Mira Earth Studios, a ten-suite hotel in Mexico's Valle de Guadalupe designed by Juniette Bermúdez, the soil dug out for the foundations became rammed-earth walls about 50 centimetres thick, which absorb heat, release it slowly and soften the sound between one suite and the next."
     },
     {
       "id": "rs-architecture-and-sense-of-place-20261227-2",
@@ -497,7 +511,9 @@
         "note": "Abierta y contrastada con Resident (17 dic.). Ninguna de las dos da la fecha exacta de apertura.",
         "caveat": "No se sabe la fecha exacta de apertura."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "A hotel can also take the shape of a neighbourhood. In Tianjin's Italian Style Area, along the Haihe River, Patina Tianjin sets 143 rooms and suites within 17 heritage buildings. The original materials and textures have been preserved, and the interiors are by the architects Neri&Hu."
     }
   ]
 }
