@@ -38,7 +38,8 @@
         "url": "https://c7b497de-95df-458b-b345-b73c25d2c274.filesusr.com/ugd/6f53ab_6e16fe378d2647ae92a1d9a7ffc96774.pdf",
         "published": "2026-12-07",
         "verified": true,
-        "note": "PDF abierto: 9,0K respuestas, 115 países, socios GHA. Fecha = artículo patrocinado en Skift (7-dic); el PDF no la indica."
+        "note": "PDF abierto: 9,0K respuestas, 115 países, socios GHA. Fecha = artículo patrocinado en Skift (7-dic); el PDF no la indica.",
+        "caveat": "Solo respondieron socios del programa de Global Hotel Alliance, así que es normal que valoren la fidelización."
       },
       "why": "Contrapunto a la hipótesis de 'lealtad sin puntos': los socios de un programa dicen que pesa. Muestra sesgada (solo socios, con incentivo) y estudio de parte.",
       "status": "pending",
@@ -61,7 +62,8 @@
         "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
         "published": "2026-11-30",
         "verified": true,
-        "note": "Nota oficial abierta: frase literal 16%→23%. Muestra pequeña (716) y solo suscriptores de Minor Hotels; países no indicados."
+        "note": "Nota oficial abierta: frase literal 16%→23%. Muestra pequeña (716) y solo suscriptores de Minor Hotels; países no indicados.",
+        "caveat": "La muestra es pequeña (716 personas) y todas están suscritas a Minor Hotels. No dicen de qué países son."
       },
       "why": "El viajero solo pasa de uno de cada seis a casi uno de cada cuatro en la muestra de Minor. Alimenta la pregunta del capítulo sobre quien viaja solo.",
       "status": "pending",
@@ -84,7 +86,8 @@
         "url": "https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller",
         "published": "2026-11-30",
         "verified": true,
-        "note": "Frase comprobada en la nota ('22 percent more common'). Es asociación, no causa; misma muestra de 716 suscriptores."
+        "note": "Frase comprobada en la nota ('22 percent more common'). Es asociación, no causa; misma muestra de 716 suscriptores.",
+        "caveat": "Las dos cosas aparecen juntas, pero eso no demuestra que una cause la otra. Son 716 suscriptores de Minor Hotels."
       },
       "why": "Dato que apoya la observación de que una buena estancia se cuenta por las personas: el anfitrión local aparece ligado a sentirse conectado.",
       "status": "pending",
@@ -107,7 +110,8 @@
         "url": "https://www.bain.com/about/media-center/press-releases/2026/global-luxury-holds-steady-at-1.5-trillion-as-experiences-and-new-consumer-priorities-reshape-growth-bain-company",
         "published": "2026-11-18",
         "verified": true,
-        "note": "Nota de prensa oficial abierta: €533 mil M (+2–4%), €367 mil M y base 330→315 M coinciden. Son previsiones para 2026."
+        "note": "Nota de prensa oficial abierta: €533 mil M (+2–4%), €367 mil M y base 330→315 M coinciden. Son previsiones para 2026.",
+        "caveat": "Son previsiones para 2026, no resultados finales."
       },
       "why": "Bain ve el gasto de lujo desplazándose de los objetos a las experiencias y la hotelería, con mejor NPS. Cifra el giro que describe el capítulo.",
       "status": "pending",
@@ -137,7 +141,8 @@
         "url": "https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special",
         "published": "2026-11-18",
         "verified": true,
-        "note": "Nota oficial abierta: '62% value recognition and special treatment more than rewards'. Solo socios GHA; sin fechas de campo."
+        "note": "Nota oficial abierta: '62% value recognition and special treatment more than rewards'. Solo socios GHA; sin fechas de campo.",
+        "caveat": "Solo respondieron socios del programa de Global Hotel Alliance. No dicen cuándo se hizo la encuesta."
       },
       "status": "pending"
     },
@@ -160,7 +165,8 @@
         "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
         "published": "2026-11-26",
         "verified": true,
-        "note": "Cifras 43%, 11% y 29% comprobadas en el artículo. Muestra de clientes y suscriptores de PoB: no representativa."
+        "note": "Cifras 43%, 11% y 29% comprobadas en el artículo. Muestra de clientes y suscriptores de PoB: no representativa.",
+        "caveat": "Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
       "status": "pending"
     },
@@ -183,7 +189,8 @@
         "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
         "published": "2026-11-26",
         "verified": true,
-        "note": "90% y 35% comprobados (50% entre los más jóvenes). Encuesta 21 ago–10 sep 2026, base PoB, no representativa."
+        "note": "90% y 35% comprobados (50% entre los más jóvenes). Encuesta 21 ago–10 sep 2026, base PoB, no representativa.",
+        "caveat": "Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
       "status": "pending"
     },
@@ -206,7 +213,8 @@
         "url": "https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/",
         "published": "2026-11-26",
         "verified": true,
-        "note": "Comprobado en el artículo; no da el % de 2026 para cultura ni bienestar. Muestra de la base de PoB, no representativa."
+        "note": "Comprobado en el artículo; no da el % de 2026 para cultura ni bienestar. Muestra de la base de PoB, no representativa.",
+        "caveat": "El artículo dice que la cultura adelanta al bienestar, pero no da los porcentajes de 2026. Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
       "status": "pending"
     },
@@ -229,7 +237,8 @@
         "url": "https://hoteltechnologynews.com/2026/12/research-58-of-hotel-operators-using-or-testing-guest-technology-still-follow-up-on-task-status-daily/",
         "published": "2026-12-15",
         "verified": true,
-        "note": "Abierta: cifras exactas. Starfleet edita también el medio; no se indican países; % solo sobre quienes usan o prueban las herramientas."
+        "note": "Abierta: cifras exactas. Starfleet edita también el medio; no se indican países; % solo sobre quienes usan o prueban las herramientas.",
+        "caveat": "Los porcentajes son solo de hoteles que ya usan o prueban estas herramientas. Quien hizo el estudio también es dueño del medio que lo publica."
       },
       "status": "pending"
     },
@@ -252,7 +261,8 @@
         "url": "https://www.constructionowners.com/news/leopardo-completes-historic-chicago-office-conversion-into-350-room-hotel",
         "published": "2026-12-17",
         "verified": true,
-        "note": "Abierta: datos coinciden. No nombra arquitecto ni fecha de apertura al público; nota de constructora."
+        "note": "Abierta: datos coinciden. No nombra arquitecto ni fecha de apertura al público; nota de constructora.",
+        "caveat": "Lo cuenta la constructora. No dice quién es el arquitecto ni cuándo abre al público."
       },
       "status": "pending"
     },
@@ -275,7 +285,8 @@
         "url": "https://www.traveldailynews.com/statistics-trends/climate-risks-tourism-destinations-2050/",
         "published": "2026-11-19",
         "verified": true,
-        "note": "Artículo abierto: 36%/62%, 2.588 regiones y 8→3 meses coinciden. Informe original no abierto; publicado hace 36 días."
+        "note": "Artículo abierto: 36%/62%, 2.588 regiones y 8→3 meses coinciden. Informe original no abierto; publicado hace 36 días.",
+        "caveat": "Las cifras salen de un artículo que resume el informe. El informe original no se ha revisado."
       },
       "status": "pending"
     },
@@ -298,7 +309,8 @@
         "url": "https://ine.es/dyngs/Prensa/FRONTUR1026.htm",
         "published": "2026-12-02",
         "verified": true,
-        "note": "Nota de prensa del INE abierta: 9.471.118 en octubre (+2,3%) y 89.973.261 en ene-oct (+4,9%)."
+        "note": "Nota de prensa del INE abierta: 9.471.118 en octubre (+2,3%) y 89.973.261 en ene-oct (+4,9%).",
+        "caveat": ""
       },
       "status": "pending"
     },
@@ -321,7 +333,8 @@
         "url": "https://www.hospitalitynet.org/news/4135378/siteminder-worlds-largest-research-on-hotel-guests-reveals-a-more-purposeful-traveller-in-2027",
         "published": "2026-11-10",
         "verified": true,
-        "note": "Nota abierta: cifras coinciden. Sin fechas de trabajo de campo; estudio de parte. Publicado hace 45 días, fuera de la ventana."
+        "note": "Nota abierta: cifras coinciden. Sin fechas de trabajo de campo; estudio de parte. Publicado hace 45 días, fuera de la ventana.",
+        "caveat": "El estudio es de SiteMinder, que vende tecnología a hoteles. No dice cuándo se hizo la encuesta."
       },
       "status": "pending"
     },
@@ -344,7 +357,8 @@
         "url": "https://www.hotel-online.com/news/93-of-luxury-travelers-say-loyalty-programs-influence-hotel-choice",
         "published": "2026-12-03",
         "verified": true,
-        "note": "Nota abierta: 68% coincide. No da tamaño de la submuestra de lujo ni su definición; solo socios GHA."
+        "note": "Nota abierta: 68% coincide. No da tamaño de la submuestra de lujo ni su definición; solo socios GHA.",
+        "caveat": "Solo respondieron socios de Global Hotel Alliance. No dicen cuántos son viajeros de lujo ni qué entienden por lujo."
       },
       "status": "pending"
     },
@@ -367,7 +381,8 @@
         "url": "https://www.breakingtravelnews.com/news/article/iltm-cannes-turns-25-and-asks/",
         "published": "2026-11-25",
         "verified": true,
-        "note": "Cifras comprobadas en el artículo; el informe completo de Altiant («Luxury Travel in a Changing World») aún no está publicado."
+        "note": "Cifras comprobadas en el artículo; el informe completo de Altiant («Luxury Travel in a Changing World») aún no está publicado.",
+        "caveat": "Las cifras salen del artículo. El estudio completo de Altiant todavía no se ha publicado, así que no se han podido comparar con el original."
       },
       "status": "pending"
     },
@@ -390,7 +405,8 @@
         "url": "https://www.travelpulse.ca/news/tour-operators/report-five-luxury-travel-trends-shaping-2027",
         "published": "2026-12-08",
         "verified": true,
-        "note": "Cifras comprobadas en TravelPulse; son datos propios de Kensington, no del mercado. La nota de Kensington (7 dic.) solo da el +59%."
+        "note": "Cifras comprobadas en TravelPulse; son datos propios de Kensington, no del mercado. La nota de Kensington (7 dic.) solo da el +59%.",
+        "caveat": "Son datos de los clientes de Kensington Tours, no de todo el mercado."
       },
       "status": "pending"
     },
@@ -413,7 +429,8 @@
         "url": "https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference",
         "published": "2026-12-01",
         "verified": true,
-        "note": "Cifras comprobadas. Tribuna de un directivo de Sirma (software); la encuesta es de Destination AI. Muestra pequeña."
+        "note": "Cifras comprobadas. Tribuna de un directivo de Sirma (software); la encuesta es de Destination AI. Muestra pequeña.",
+        "caveat": "La muestra es pequeña (107 directivos). El artículo lo firma un directivo de una empresa de software."
       },
       "status": "pending"
     },
@@ -436,7 +453,8 @@
         "url": "https://www.contemporist.com/this-hotel-was-built-using-the-earth-beneath-it/",
         "published": "2026-12-02",
         "verified": true,
-        "note": "Abierta y contrastada con Archello. No es una apertura nueva: lo reciente es el artículo. Sin mediciones térmicas."
+        "note": "Abierta y contrastada con Archello. No es una apertura nueva: lo reciente es el artículo. Sin mediciones térmicas.",
+        "caveat": "El hotel no es una apertura nueva; lo reciente es el artículo. Nadie ha publicado mediciones del aislamiento térmico."
       },
       "status": "pending"
     },
@@ -459,7 +477,8 @@
         "url": "https://hoteldesigns.net/industry-news/new-hotel-openings-december-2026/",
         "published": "2026-12-24",
         "verified": true,
-        "note": "Abierta y contrastada con Resident (17 dic.). Ninguna de las dos da la fecha exacta de apertura."
+        "note": "Abierta y contrastada con Resident (17 dic.). Ninguna de las dos da la fecha exacta de apertura.",
+        "caveat": "No se sabe la fecha exacta de apertura."
       },
       "status": "pending"
     }
