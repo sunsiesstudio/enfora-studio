@@ -52,9 +52,9 @@
     },
     {
       "key": "g",
-      "en": "At the hotel they find <em>the same brand as on the website.</em>",
-      "es": "En el hotel encuentran <em>la misma marca que en la web.</em>",
-      "ca": "A l’hotel troben <em>la mateixa marca que al web.</em>"
+      "en": "At the hotel they find the same brand as on the website.",
+      "es": "En el hotel encuentran la misma marca que en la web.",
+      "ca": "A l’hotel troben la mateixa marca que al web."
     },
     {
       "key": "do",
@@ -64,9 +64,9 @@
     },
     {
       "key": "in",
-      "en": "We design what guests use and see during the stay, such as the key sleeve, the breakfast menu, the signs and the products in the room.",
-      "es": "Diseñamos lo que el huésped usa y ve durante la estancia, como la funda de la llave, la carta del desayuno, los carteles y los productos de la habitación.",
-      "ca": "Dissenyem el que l’hoste fa servir i veu durant l’estada, com la funda de la clau, la carta de l’esmorzar, els cartells i els productes de l’habitació."
+      "en": "We design what guests use when they arrive, such as online check-in, the key sleeve, the breakfast menu or the signs.",
+      "es": "Diseñamos lo que el huésped usa cuando llega, como el check-in online, la funda de la llave, la carta del desayuno o los carteles.",
+      "ca": "Dissenyem el que l’hoste fa servir quan arriba, com el check-in en línia, la funda de la clau, la carta de l’esmorzar o els cartells."
     },
     {
       "key": "dc",
