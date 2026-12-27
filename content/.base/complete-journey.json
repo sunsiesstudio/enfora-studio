@@ -22,9 +22,9 @@
     },
     {
       "key": "lbl",
-      "en": "Working together",
-      "es": "Trabajar juntos",
-      "ca": "Treballar junts"
+      "en": "Let’s work together",
+      "es": "Trabajemos juntos",
+      "ca": "Treballem junts"
     },
     {
       "key": "w",
@@ -34,15 +34,15 @@
     },
     {
       "key": "g",
-      "en": "Everything, <em>from the brand to the room.</em>",
-      "es": "Todo, <em>de la marca a la habitación.</em>",
-      "ca": "Tot, <em>de la marca a l'habitació.</em>"
+      "en": "You are opening a hotel <em>or starting from scratch.</em>",
+      "es": "Abres un hotel <em>o quieres empezar de cero.</em>",
+      "ca": "Obres un hotel <em>o vols començar de zero.</em>"
     },
     {
       "key": "in",
-      "en": "For openings, renovations and new chapters that need one experience from beginning to end. We design the six moments together: brand, website, booking, the weeks before arrival, the pieces in the room and what guests receive once they are home.",
-      "es": "Para aperturas, reformas y nuevos capítulos que piden una sola experiencia de principio a fin. Diseñamos los seis momentos juntos: marca, web, reserva, las semanas antes de llegar, las piezas de la habitación y lo que el huésped recibe al volver a casa.",
-      "ca": "Per a obertures, reformes i nous capítols que demanen una sola experiència de principi a fi. Dissenyem els sis moments junts: marca, web, reserva, les setmanes abans d'arribar, les peces de l'habitació i el que l'hoste rep quan torna a casa."
+      "en": "We take care of the brand, the website, the booking, the guest messages and the room stationery. Because we design it all together, it fits from the start.",
+      "es": "Nos encargamos de la marca, la web, la reserva, los mensajes al huésped y la papelería de la habitación. Al diseñarlo todo junto, encaja desde el principio.",
+      "ca": "Ens encarreguem de la marca, el web, la reserva, els missatges a l’hoste i la papereria de l’habitació. Com que ho dissenyem tot junt, encaixa des del principi."
     },
     {
       "key": "mlb",
@@ -70,9 +70,9 @@
     },
     {
       "key": "i0p",
-      "en": "Creative strategy, positioning, identity and voice for the new chapter.",
-      "es": "Estrategia creativa, posicionamiento, identidad y voz para el nuevo capítulo.",
-      "ca": "Estratègia creativa, posicionament, identitat i veu per al nou capítol."
+      "en": "Positioning, look and tone, before designing the rest.",
+      "es": "Posicionamiento, imagen y tono, antes de diseñar lo demás.",
+      "ca": "Posicionament, imatge i to, abans de dissenyar la resta."
     },
     {
       "key": "i1t",
@@ -118,9 +118,9 @@
     },
     {
       "key": "i4p",
-      "en": "Stationery, signage and amenities that continue the same story in the room.",
-      "es": "Papelería, señalética y amenities que continúan la misma historia en la habitación.",
-      "ca": "Papereria, senyalística i amenities que continuen la mateixa història a l'habitació."
+      "en": "Stationery, signage and amenities with the same brand as the website.",
+      "es": "Papelería, señalética y amenities con la misma marca que la web.",
+      "ca": "Papereria, senyalètica i amenities amb la mateixa marca que el web."
     },
     {
       "key": "i5t",
@@ -156,7 +156,7 @@
       "key": "mp0",
       "en": "Your website, and being found.",
       "es": "Tu web, y que te encuentren.",
-      "ca": "La teva web, i que et trobin."
+      "ca": "El teu web, i que et trobin."
     },
     {
       "key": "mm1",
@@ -178,9 +178,9 @@
     },
     {
       "key": "mp2",
-      "en": "Booking direct, without friction.",
-      "es": "Reservar directo, sin fricciones.",
-      "ca": "Reservar directe, sense friccions."
+      "en": "Booking on your website, made easy.",
+      "es": "Reservar en tu web, sin complicaciones.",
+      "ca": "Reservar al teu web, sense complicacions."
     },
     {
       "key": "mm3",
@@ -238,9 +238,9 @@
     },
     {
       "key": "cc",
-      "en": "Concept project, not a real client.",
-      "es": "Proyecto conceptual, no un cliente real.",
-      "ca": "Projecte conceptual, no un client real."
+      "en": "A fictional hotel, not a real client.",
+      "es": "Hotel ficticio, no un cliente real.",
+      "ca": "Hotel fictici, no un client real."
     },
     {
       "key": "h_faq",
@@ -256,9 +256,9 @@
     },
     {
       "key": "fa0",
-      "en": "No. It suits openings, but also renovations, a change of owner or a repositioning: any moment when the whole guest experience needs to tell the same story.",
-      "es": "No. Encaja en aperturas, pero también en reformas, cambios de propiedad o reposicionamientos: cualquier momento en que toda la experiencia del huésped deba contar la misma historia.",
-      "ca": "No. Encaixa en obertures, però també en reformes, canvis de propietat o reposicionaments: qualsevol moment en què tota l'experiència de l'hoste hagi d'explicar la mateixa història."
+      "en": "No. It suits openings, but also renovations, a change of owner or when you want to change the whole guest experience.",
+      "es": "No. Encaja en aperturas, pero también en reformas, cambios de propiedad o cuando quieres cambiar toda la experiencia del huésped.",
+      "ca": "No. Encaixa en obertures, però també en reformes, canvis de propietat o quan vols canviar tota l’experiència de l’hoste."
     },
     {
       "key": "fq1",
@@ -280,9 +280,9 @@
     },
     {
       "key": "fa2",
-      "en": "Directly with Martina Solés, founder of Enfora, who designs your project from the first conversation to launch.",
-      "es": "Directamente con Martina Solés, fundadora de Enfora, que diseña tu proyecto desde la primera conversación hasta el lanzamiento.",
-      "ca": "Directament amb la Martina Solés, fundadora d'Enfora, que dissenya el teu projecte des de la primera conversa fins al llançament."
+      "en": "Directly with Martina Solés, founder of Enfora, who designs and builds your project, with a support network when needed.",
+      "es": "Directamente con Martina Solés, fundadora de Enfora, que diseña y desarrolla tu proyecto, con una red de apoyo cuando hace falta.",
+      "ca": "Directament amb la Martina Solés, fundadora d’Enfora, que dissenya i desenvolupa el teu projecte, amb una xarxa de suport quan cal."
     },
     {
       "key": "fq3",
@@ -311,8 +311,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",

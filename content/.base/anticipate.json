@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "They count <em>the days.</em>",
-      "es": "Cuentan <em>los días.</em>",
-      "ca": "Compten <em>els dies.</em>"
+      "en": "A few days before arriving, <em>guests have questions.</em>",
+      "es": "Unos días antes de llegar, <em>el huésped tiene dudas.</em>",
+      "ca": "Uns dies abans d’arribar, <em>l’hoste té dubtes.</em>"
     },
     {
       "key": "in",
-      "en": "Between booking and arrival there are days or weeks when most places say nothing. We turn that silence into anticipation and clarity: what to expect, how to get there, what to book ahead and who to ask.",
-      "es": "Entre la reserva y la llegada hay días o semanas en los que casi nadie le dice nada al huésped. Convertimos ese silencio en ilusión y en claridad: qué le espera, cómo llegar, qué puede reservar antes y a quién preguntar.",
-      "ca": "Entre la reserva i l'arribada hi ha dies o setmanes en què gairebé ningú diu res a l'hoste. Convertim aquest silenci en il·lusió i en claredat: què l'espera, com arribar-hi, què pot reservar abans i a qui preguntar."
+      "en": "We prepare the messages they receive before the stay: how to get there, where to park, what they can book and who to ask. That way they don’t have to call reception.",
+      "es": "Preparamos los mensajes que recibe antes de la estancia: cómo llegar, dónde aparcar, qué puede reservar y a quién preguntar. Así no tiene que llamar a recepción.",
+      "ca": "Preparem els missatges que rep abans de l’estada: com arribar-hi, on aparcar, què pot reservar i a qui preguntar. Així no ha de trucar a recepció."
     },
     {
       "key": "h_inc",
@@ -76,9 +76,9 @@
     },
     {
       "key": "i0p",
-      "en": "A digital invitation from the place: a welcome, a countdown, the suite and the days ahead.",
-      "es": "Una invitación digital personal: bienvenida, cuenta atrás, la suite y los días que vienen.",
-      "ca": "Una invitació digital personal: benvinguda, compte enrere, la suite i els dies que vénen."
+      "en": "With their name, their dates, their room and a countdown.",
+      "es": "Con su nombre, sus fechas, su habitación y una cuenta atrás.",
+      "ca": "Amb el seu nom, les seves dates, la seva habitació i un compte enrere."
     },
     {
       "key": "i1t",
@@ -88,9 +88,9 @@
     },
     {
       "key": "i1p",
-      "en": "A short sequence of emails with the right information at the right time.",
-      "es": "Una secuencia breve de emails con la información adecuada en el momento adecuado.",
-      "ca": "Una seqüència breu d'emails amb la informació adequada en el moment adequat."
+      "en": "A few messages, each with what the guest needs to know at that point.",
+      "es": "Unos pocos mensajes, cada uno con lo que el huésped necesita saber en ese momento.",
+      "ca": "Uns quants missatges, cadascun amb el que l’hoste necessita saber en aquell moment."
     },
     {
       "key": "i2t",
@@ -112,9 +112,9 @@
     },
     {
       "key": "i3p",
-      "en": "The natural moment to discover a spa ritual, a dinner or a transfer, while guests are still planning. A chance for extra revenue, and a stay that feels more personal.",
-      "es": "El momento natural para descubrir un ritual de spa, una cena o un traslado, mientras el huésped aún prepara el viaje. Una oportunidad de ingresos extra y una estancia más personal.",
-      "ca": "El moment natural per descobrir un ritual d'spa, un sopar o un trasllat, mentre l'hoste encara prepara el viatge. Una oportunitat d'ingressos extra i una estada més personal."
+      "en": "A dinner, a spa treatment or a transfer, offered while the guest is planning the trip.",
+      "es": "Una cena, un tratamiento en el spa o un traslado, ofrecidos mientras el huésped prepara el viaje.",
+      "ca": "Un sopar, un tractament a l’spa o un trasllat, oferts mentre l’hoste prepara el viatge."
     },
     {
       "key": "i4t",
@@ -124,9 +124,9 @@
     },
     {
       "key": "i4p",
-      "en": "A private space on the hotel's own website where guests view and change their booking, add extras and cancel if the policy allows. After the stay it stays open: invoices to download and past stays, with an easy way to come back. Guests manage things themselves, so your team gets fewer emails and calls. Connected to the PMS when the system allows.",
-      "es": "Un espacio privado en la propia web del hotel donde el huésped ve y modifica su reserva, añade extras y cancela si la política lo permite. Después de la estancia sigue abierto: facturas para descargar y estancias anteriores, con una forma fácil de volver. El huésped se gestiona solo, y tu equipo recibe menos emails y llamadas. Conectado al PMS cuando el sistema lo permite.",
-      "ca": "Un espai privat a la mateixa web de l'hotel on l'hoste veu i modifica la seva reserva, afegeix extres i cancel·la si la política ho permet. Després de l'estada continua obert: factures per descarregar i estades anteriors, amb una manera fàcil de tornar. L'hoste es gestiona sol, i el teu equip rep menys emails i trucades. Connectat al PMS quan el sistema ho permet."
+      "en": "A private page on the hotel website where guests see their booking, change it, add extras or cancel it if the policy allows. After the stay they can download their invoices. We connect it to the PMS when the system allows it.",
+      "es": "Una página privada dentro de la web del hotel donde el huésped ve su reserva, la cambia, añade extras o la cancela si la política lo permite. Después de la estancia puede descargar sus facturas. La conectamos al PMS cuando el sistema lo permite.",
+      "ca": "Una pàgina privada dins del web de l’hotel on l’hoste veu la seva reserva, la canvia, hi afegeix extres o la cancel·la si la política ho permet. Després de l’estada pot descarregar les factures. La connectem al PMS quan el sistema ho permet."
     },
     {
       "key": "sdm_lbl",
@@ -196,9 +196,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -215,8 +215,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",

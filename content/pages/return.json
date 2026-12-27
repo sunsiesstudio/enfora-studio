@@ -52,15 +52,15 @@
     },
     {
       "key": "g",
-      "en": "The guest goes home. <em>Don’t let them forget you.</em>",
-      "es": "El huésped se va. <em>Que no se olvide de ti.</em>",
-      "ca": "L’hoste marxa. <em>Que no s’oblidi de tu.</em>"
+      "en": "After the stay, <em>keep in touch.</em>",
+      "es": "Después de la estancia, <em>sigue en contacto.</em>",
+      "ca": "Després de l’estada, <em>continua en contacte.</em>"
     },
     {
       "key": "in",
-      "en": "After check-out, many hotels only send the invoice. We design what comes next: a thank-you message, an easy way to leave a review and a reason to come back and book with you.",
-      "es": "Después del check-out, muchos hoteles solo mandan la factura. Diseñamos lo que viene después: un mensaje de gracias, una forma fácil de dejar la reseña y un motivo para volver reservando contigo.",
-      "ca": "Després del check-out, molts hotels només envien la factura. Dissenyem el que ve després: un missatge de gràcies, una manera fàcil de deixar la ressenya i un motiu per tornar reservant amb tu."
+      "en": "We prepare one message to say thank you, another to ask for a review and, later on, a reason to come back and book directly with you.",
+      "es": "Preparamos un mensaje para dar las gracias, otro para pedir la reseña y, más adelante, un motivo para volver reservando directamente contigo.",
+      "ca": "Preparem un missatge per donar les gràcies, un altre per demanar la ressenya i, més endavant, un motiu per tornar reservant directament amb tu."
     },
     {
       "key": "h_inc",
@@ -190,9 +190,9 @@
     },
     {
       "key": "sdm_cc",
-      "en": "Concept projects, not real clients.",
-      "es": "Proyectos conceptuales, no clientes reales.",
-      "ca": "Projectes conceptuals, no clients reals."
+      "en": "These are fictional hotels, not real clients.",
+      "es": "Son hoteles ficticios, no clientes reales.",
+      "ca": "Són hotels ficticis, no clients reals."
     },
     {
       "key": "nx",
@@ -209,8 +209,8 @@
     {
       "key": "ch",
       "en": "Tell us about <em>your project.</em>",
-      "es": "Háblanos de <em>tu proyecto.</em>",
-      "ca": "Parla'ns del <em>teu projecte.</em>"
+      "es": "Cuéntanos <em>tu proyecto.</em>",
+      "ca": "Explica’ns <em>el teu projecte.</em>"
     },
     {
       "key": "cb",
