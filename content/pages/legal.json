@@ -1,0 +1,91 @@
+{
+  "title": "Aviso legal",
+  "file": "legal.html",
+  "texts": [
+    {
+      "key": "le0",
+      "en": "Legal notice",
+      "es": "Aviso legal",
+      "ca": "Avís legal"
+    },
+    {
+      "key": "le1",
+      "en": "Last updated: 14 December 2026",
+      "es": "Última actualización: 14 de diciembre de 2026",
+      "ca": "Darrera actualització: 14 de desembre de 2026"
+    },
+    {
+      "key": "le2",
+      "en": "Who we are",
+      "es": "Quiénes somos",
+      "ca": "Qui som"
+    },
+    {
+      "key": "le3",
+      "en": "This website belongs to Martina Solés Caldés, who works under the trade name Enfora Studio. NIF: 39437615K. Address: C/ Mercancies, 16, 07300 Inca (Illes Balears). Email: <a href=\"mailto:hola@enforastudio.com\">hola@enforastudio.com</a>.",
+      "es": "Esta web pertenece a Martina Solés Caldés, que trabaja con el nombre comercial Enfora Studio. NIF: 39437615K. Domicilio: C/ Mercancies, 16, 07300 Inca (Illes Balears). Email: <a href=\"mailto:hola@enforastudio.com\">hola@enforastudio.com</a>.",
+      "ca": "Aquest web pertany a Martina Solés Caldés, que treballa amb el nom comercial Enfora Studio. NIF: 39437615K. Domicili: C/ Mercancies, 16, 07300 Inca (Illes Balears). Correu: <a href=\"mailto:hola@enforastudio.com\">hola@enforastudio.com</a>."
+    },
+    {
+      "key": "le4",
+      "en": "Enfora Studio designs brand, websites and guest experience for boutique hotels, villas, spas and wedding venues.",
+      "es": "Enfora Studio diseña marca, web y experiencia del huésped para hoteles boutique, villas, spas y espacios para bodas.",
+      "ca": "Enfora Studio dissenya marca, web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per a casaments."
+    },
+    {
+      "key": "le5",
+      "en": "Use of this website",
+      "es": "Uso de la web",
+      "ca": "Ús del web"
+    },
+    {
+      "key": "le6",
+      "en": "By using this website you agree to use it lawfully and not to damage it or make it harder for others to use. The information here describes our services in general terms; the scope, timing and price of each project are agreed in a written proposal.",
+      "es": "Al usar esta web te comprometes a hacerlo de forma lícita y a no dañarla ni dificultar que otras personas la usen. La información describe nuestros servicios de forma general; el alcance, los plazos y el precio de cada proyecto se acuerdan en una propuesta por escrito.",
+      "ca": "En fer servir aquest web et comprometes a fer-ho de manera lícita i a no malmetre'l ni dificultar que altres persones l'utilitzin. La informació descriu els nostres serveis de manera general; l'abast, els terminis i el preu de cada projecte s'acorden en una proposta per escrit."
+    },
+    {
+      "key": "le7",
+      "en": "Intellectual property",
+      "es": "Propiedad intelectual",
+      "ca": "Propietat intel·lectual"
+    },
+    {
+      "key": "le8",
+      "en": "Texts, designs, images, code and the Enfora Studio brand belong to Enfora Studio or are used with permission. You can share links to any page; please ask us before reusing content.",
+      "es": "Los textos, diseños, imágenes, código y la marca Enfora Studio pertenecen a Enfora Studio o se usan con permiso. Puedes compartir enlaces a cualquier página; si quieres reutilizar contenido, pregúntanos antes.",
+      "ca": "Els textos, dissenys, imatges, codi i la marca Enfora Studio pertanyen a Enfora Studio o s'utilitzen amb permís. Pots compartir enllaços a qualsevol pàgina; si vols reutilitzar contingut, pregunta'ns abans."
+    },
+    {
+      "key": "le9",
+      "en": "Sol de Mar is a concept project: a fictional hotel created by Enfora Studio to show its work. Any resemblance to a real business is unintended.",
+      "es": "Sol de Mar es un proyecto conceptual: un hotel ficticio creado por Enfora Studio para mostrar su trabajo. Cualquier parecido con un negocio real es casual.",
+      "ca": "Sol de Mar és un projecte conceptual: un hotel fictici creat per Enfora Studio per mostrar la seva feina. Qualsevol semblança amb un negoci real és casual."
+    },
+    {
+      "key": "le10",
+      "en": "Links and liability",
+      "es": "Enlaces y responsabilidad",
+      "ca": "Enllaços i responsabilitat"
+    },
+    {
+      "key": "le11",
+      "en": "We take care to keep this website accurate and available, but we cannot guarantee that it is free of errors or interruptions. Links to other websites are provided for convenience; we are not responsible for their content.",
+      "es": "Cuidamos que la web sea correcta y esté disponible, pero no podemos garantizar que no tenga errores ni interrupciones. Los enlaces a otras webs se ofrecen por comodidad; no somos responsables de su contenido.",
+      "ca": "Tenim cura que el web sigui correcte i estigui disponible, però no podem garantir que no tingui errors ni interrupcions. Els enllaços a altres webs s'ofereixen per comoditat; no som responsables del seu contingut."
+    },
+    {
+      "key": "le12",
+      "en": "Applicable law",
+      "es": "Ley aplicable",
+      "ca": "Llei aplicable"
+    },
+    {
+      "key": "le13",
+      "en": "This notice is governed by Spanish law. Any dispute will be handled by the courts that the law designates; where the law allows a choice, the courts of Barcelona.",
+      "es": "Este aviso se rige por la ley española. Cualquier conflicto se resolverá en los juzgados que indique la ley; cuando la ley permita elegir, en los de Barcelona.",
+      "ca": "Aquest avís es regeix per la llei espanyola. Qualsevol conflicte es resoldrà als jutjats que indiqui la llei; quan la llei permeti triar, als de Barcelona."
+    }
+  ],
+  "images": []
+}
