@@ -42,13 +42,15 @@
         "caveat": "Solo respondieron socios del programa de Global Hotel Alliance, así que es normal que valoren la fidelización."
       },
       "why": "Contrapunto a la hipótesis de 'lealtad sin puntos': los socios de un programa dicen que pesa. Muestra sesgada (solo socios, con incentivo) y estudio de parte.",
-      "status": "pending",
+      "status": "accepted",
       "headline": "Global Hotel Alliance: el 91% de sus socios dice que la fidelización pesa al elegir hotel",
       "place": {
         "block": "opening",
         "before": "We study that thread here, and how loyalty might work without points.",
         "after": "We study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a loyalty programme sways their choice of hotel, a measure taken among people already inside the scheme."
-      }
+      },
+      "decided": "2026-12-27",
+      "accepted_text": "We study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a great loyalty programme can sway their choice of hotel, a measure taken among people already inside the scheme."
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261222-1",
@@ -66,13 +68,15 @@
         "caveat": "La muestra es pequeña (716 personas) y todas están suscritas a Minor Hotels. No dicen de qué países son."
       },
       "why": "El viajero solo pasa de uno de cada seis a casi uno de cada cuatro en la muestra de Minor. Alimenta la pregunta del capítulo sobre quien viaja solo.",
-      "status": "pending",
+      "status": "accepted",
       "headline": "Minor Hotels: viajar solo pasa del 16% al 23% en un año",
       "place": {
         "block": "opening",
         "before": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone.",
         "after": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. It also asks who is arriving: among 716 people surveyed by Minor Hotels in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year."
-      }
+      },
+      "decided": "2026-12-27",
+      "accepted_text": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. It also asks who is arriving: among 716 people on Minor Hotels' mailing list surveyed in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year."
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261222-2",
@@ -90,13 +94,14 @@
         "caveat": "Las dos cosas aparecen juntas, pero eso no demuestra que una cause la otra. Son 716 suscriptores de Minor Hotels."
       },
       "why": "Dato que apoya la observación de que una buena estancia se cuenta por las personas: el anfitrión local aparece ligado a sentirse conectado.",
-      "status": "pending",
+      "status": "discarded",
       "headline": "Minor Hotels: quien conecta con el destino trata más con anfitriones locales",
       "place": {
         "block": "opening",
         "before": "",
         "after": "Some of the old rituals still seem to count. In a survey of 716 of its subscribers, Minor Hotels found that guests who felt genuinely connected to a destination were 22% more likely to have spent time with a local host or guide: a connection, not yet a cause."
-      }
+      },
+      "decided": "2026-12-27"
     },
     {
       "id": "rs-the-new-luxury-20261222-1",
@@ -114,13 +119,15 @@
         "caveat": "Son previsiones para 2026, no resultados finales."
       },
       "why": "Bain ve el gasto de lujo desplazándose de los objetos a las experiencias y la hotelería, con mejor NPS. Cifra el giro que describe el capítulo.",
-      "status": "pending",
+      "status": "accepted",
       "headline": "Bain: el lujo de experiencias, 533.000 M€, ya supera al de objetos",
       "place": {
         "block": "opening",
         "before": "We follow that shift carefully: not every change in language is a change in what guests actually pay for.",
         "after": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company puts luxury experiences, hospitality among them, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
-      }
+      },
+      "decided": "2026-12-27",
+      "accepted_text": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261223-1",
@@ -144,7 +151,9 @@
         "note": "Nota oficial abierta: '62% value recognition and special treatment more than rewards'. Solo socios GHA; sin fechas de campo.",
         "caveat": "Solo respondieron socios del programa de Global Hotel Alliance. No dicen cuándo se hizo la encuesta."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures. Guests, for their part, still ask to be known: in a survey of 9,000 members of its loyalty programme published in November 2026, Global Hotel Alliance found that 62% value recognition and special treatment more than rewards."
     },
     {
       "id": "rs-the-art-of-being-a-guest-20261223-2",
@@ -168,7 +177,9 @@
         "note": "Cifras 43%, 11% y 29% comprobadas en el artículo. Muestra de clientes y suscriptores de PoB: no representativa.",
         "caveat": "Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "Trust, too, still runs through people. Asked whom they would trust most for a recommendation, 43% of 2,039 UK hotel guests surveyed for PoB Hotels, drawn from PoB's own subscribers and guests, in late summer 2026 named a member of the hotel team, against 11% for an online review platform; 29% had returned to a hotel because its team helped them find something they could not have found alone."
     },
     {
       "id": "rs-the-new-luxury-20261223-1",
@@ -192,7 +203,9 @@
         "note": "90% y 35% comprobados (50% entre los más jóvenes). Encuesta 21 ago–10 sep 2026, base PoB, no representativa.",
         "caveat": "Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful."
     },
     {
       "id": "rs-the-new-luxury-20261223-2",
@@ -216,7 +229,8 @@
         "note": "Comprobado en el artículo; no da el % de 2026 para cultura ni bienestar. Muestra de la base de PoB, no representativa.",
         "caveat": "El artículo dice que la cultura adelanta al bienestar, pero no da los porcentajes de 2026. Respondieron clientes y suscriptores de PoB Hotels, no viajeros en general."
       },
-      "status": "pending"
+      "status": "discarded",
+      "decided": "2026-12-27"
     },
     {
       "id": "rs-invisible-technology-20261224-1",
@@ -240,7 +254,9 @@
         "note": "Abierta: cifras exactas. Starfleet edita también el medio; no se indican países; % solo sobre quienes usan o prueban las herramientas.",
         "caveat": "Los porcentajes son solo de hoteles que ya usan o prueban estas herramientas. Quien hizo el estudio también es dueño del medio que lo publica."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2026-12-27",
+      "accepted_text": "In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in. The distance to that ideal is still measurable. In a Q4 2026 survey of 371 hotel practitioners by Starfleet Research, 31% of those using or testing guest-engagement tools said staff asked guests to repeat information at least daily, and 58% said staff called another department for the status of a task at least once a day."
     },
     {
       "id": "rs-architecture-and-sense-of-place-20261224-1",
@@ -264,7 +280,8 @@
         "note": "Abierta: datos coinciden. No nombra arquitecto ni fecha de apertura al público; nota de constructora.",
         "caveat": "Lo cuenta la constructora. No dice quién es el arquitecto ni cuándo abre al público."
       },
-      "status": "pending"
+      "status": "discarded",
+      "decided": "2026-12-27"
     },
     {
       "id": "rs-a-changing-world-20261225-1",

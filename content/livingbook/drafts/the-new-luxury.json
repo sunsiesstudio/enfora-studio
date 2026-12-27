@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local.\n\nWe follow that shift carefully: not every change in language is a change in what guests actually pay for."
+      "text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful.\n\nWe follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
     },
     {
       "id": "quote-1",
@@ -52,7 +52,9 @@
       "ids": [
         "un-tourism",
         "eurostat-tourism",
-        "ine-es"
+        "ine-es",
+        "bain-company-global-luxury-holds-steady",
+        "european-spa-magazine-pob-hotels-reveals-2027"
       ]
     }
   ]
