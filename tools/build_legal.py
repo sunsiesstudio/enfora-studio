@@ -2,6 +2,9 @@
 
 The English pages are written to legal.html and privacy.html; build_i18n then makes es/ and ca/.
 Fill OWNER below when the details are ready; empty values show as "pending".
+The texts can be edited in the admin: once content/pages/legal.json and privacy.json exist, they are what
+gets published, and the texts below are only the starting point (keep the number of paragraphs the same).
+
 Not legal advice: have a lawyer or a gestoría review the final text.
 
 Run via: python3 tools/build.py
@@ -167,6 +170,24 @@ CSS = """<style>.legal{padding:96px 0 var(--sec,96px)}@media(max-width:860px){.l
 .legal p{font-size:17px;line-height:1.65;margin:0 0 16px;max-width:65ch}.legal a{color:var(--wine)}</style>"""
 
 
+def with_edits(kind, en, es, ca):
+    """Texts edited in the admin (content/pages/<kind>.json) win over the ones in this file.
+    The first time there is no json yet, so it is written from the texts here."""
+    path = os.path.join(ROOT, "content", "pages", kind + ".json")
+    key = lambda i: f"{kind[:2]}{i}"
+    if not os.path.exists(path):
+        texts = [{"key": key(i), "en": en[i][1], "es": es[i][1], "ca": ca[i][1]} for i in range(len(en))]
+        title = {"legal": "Aviso legal", "privacy": "Privacidad y cookies"}[kind]
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(json.dumps({"title": title, "file": kind + ".html", "texts": texts, "images": []}, ensure_ascii=False, indent=2) + "\n")
+        return en, es, ca
+    with open(path, encoding="utf-8") as f:
+        saved = {t["key"]: t for t in json.load(f).get("texts", [])}
+    def pick(rows, lang):
+        return [(tag, (saved.get(key(i), {}).get(lang) or "").strip() or txt) for i, (tag, txt) in enumerate(rows)]
+    return pick(en, "en"), pick(es, "es"), pick(ca, "ca")
+
+
 def page(kind):
     src = open(os.path.join(ROOT, "discover.html"), encoding="utf-8").read()
     head_end = src.find("<main>")
@@ -178,7 +199,8 @@ def page(kind):
     head = head.replace(' aria-current=page', '')
     head = re.sub(r"<title>.*?</title>", "<title>Enfora Studio</title>", head, flags=re.S)
     fn = legal if kind == "legal" else privacy
-    en, es, ca = fn("en"), fn("es"), fn("ca")
+    cookies = [i for i, (tag, txt) in enumerate(fn("en")) if tag == "h2" and txt == "Cookies"]  # #cookies is linked from the banner
+    en, es, ca = with_edits(kind, fn("en"), fn("es"), fn("ca"))
     body, dES, dCA = [], {}, {}
     for i, (tag, txt) in enumerate(en):
         key = f"{kind[:2]}{i}"
@@ -186,7 +208,7 @@ def page(kind):
         if tag == "upd":
             body.append(f'<p class="upd" data-k="{key}">{txt}</p>')
         else:
-            idattr = ' id="cookies"' if tag == "h2" and txt == "Cookies" else ""
+            idattr = ' id="cookies"' if i in cookies else ""
             body.append(f'<{tag}{idattr} data-k="{key}">{txt}</{tag}>')
     dES.update({"ndiscover": "Descubrir", "ndesire": "Desear", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Llegar", "nreturn": "Volver"})
     dCA.update({"ndiscover": "Descobrir", "ndesire": "Desitjar", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Arribar", "nreturn": "Tornar"})
