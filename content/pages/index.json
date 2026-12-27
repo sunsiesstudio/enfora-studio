@@ -664,9 +664,9 @@
     },
     {
       "key": "sms",
-      "en": "Three screens: what works and what we would change.",
-      "es": "Tres pantallas: lo que está bien y lo que cambiaríamos.",
-      "ca": "Tres pantalles: el que està bé i el que canviaríem."
+      "en": "Three screens: what we recommend and what we don’t.",
+      "es": "Tres pantallas: lo que recomendamos y lo que no.",
+      "ca": "Tres pantalles: el que recomanem i el que no."
     },
     {
       "key": "sm1t",
@@ -676,9 +676,9 @@
     },
     {
       "key": "smOk",
-      "en": "Good",
-      "es": "Bien",
-      "ca": "Bé"
+      "en": "Recommended",
+      "es": "Recomendado",
+      "ca": "Recomanat"
     },
     {
       "key": "sm1n",
@@ -688,9 +688,9 @@
     },
     {
       "key": "smNo",
-      "en": "Bad",
-      "es": "Mal",
-      "ca": "Malament"
+      "en": "Not recommended",
+      "es": "No recomendado",
+      "ca": "No recomanat"
     },
     {
       "key": "sm1a",
