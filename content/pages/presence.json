@@ -40,9 +40,9 @@
     },
     {
       "key": "in",
-      "en": "We make you a new, fast website that works well on a phone and is easy to book on. We also write the copy and prepare it for Google and AI assistants.",
-      "es": "Te hacemos una web nueva, rápida, que funcione bien en el móvil y donde sea fácil reservar. También escribimos los textos y la preparamos para Google y los asistentes de IA.",
-      "ca": "Et fem un web nou, ràpid, que funcioni bé al mòbil i on sigui fàcil reservar. També n’escrivim els textos i el preparem per a Google i els assistents d’IA."
+      "en": "We make you a new, fast website that works well on a phone and is easy to book on, and we also write the copy and prepare it for Google and AI assistants.",
+      "es": "Te hacemos una web nueva, rápida, que funcione bien en el móvil y donde sea fácil reservar, y también escribimos los textos y la preparamos para Google y los asistentes de IA.",
+      "ca": "Et fem un web nou, ràpid, que funcioni bé al mòbil i on sigui fàcil reservar, i també n’escrivim els textos i el preparem per a Google i els assistents d’IA."
     },
     {
       "key": "mlb",
@@ -196,9 +196,9 @@
     },
     {
       "key": "fa0",
-      "en": "Not always. We start by looking at it the way a guest would. If it only needs better content, SEO or a clearer path to booking, we tell you. If it is holding you back, we propose a new one.",
-      "es": "No siempre. Empezamos mirándola como lo haría un huésped. Si solo necesita mejores textos, SEO o un camino más claro hasta la reserva, te lo decimos. Si te está frenando, te proponemos una nueva.",
-      "ca": "No sempre. Comencem mirant-lo com ho faria un hoste. Si només necessita millors textos, SEO o un camí més clar fins a la reserva, t'ho diem. Si t'està frenant, te'n proposem un de nou."
+      "en": "Not always, first we look at it the way a guest would. If it only needs better content, SEO or a clearer path to booking, we tell you, and if it is holding you back, we propose a new one.",
+      "es": "No siempre, primero la miramos como lo haría un huésped. Si solo necesita mejores textos, SEO o un camino más claro hasta la reserva, te lo decimos, y si te está frenando, te proponemos una nueva.",
+      "ca": "No sempre, primer el mirem com ho faria un hoste. Si només necessita millors textos, SEO o un camí més clar fins a la reserva, t'ho diem, i si t'està frenant, te'n proposem un de nou."
     },
     {
       "key": "fq1",
@@ -208,9 +208,9 @@
     },
     {
       "key": "fa1",
-      "en": "Yes. Bookings stay in the engine you already use, connected to your PMS and channel manager. We connect your website to it with a direct link, by embedding the engine or, for larger projects, through its API. If you don't have one yet, we help you choose.",
-      "es": "Sí. Las reservas siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Conectamos tu web con un enlace directo, integrando el motor o, en proyectos más grandes, a través de su API. Si aún no tienes uno, te ayudamos a elegirlo.",
-      "ca": "Sí. Les reserves es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. Connectem el teu web amb un enllaç directe, integrant el motor o, en projectes més grans, a través de la seva API. Si encara no en tens, t'ajudem a triar-lo."
+      "en": "Yes, bookings stay in the engine you already use, connected to your PMS and channel manager. We connect your website to it with a direct link, by embedding the engine or, for larger projects, through its API, and if you don't have one yet, we help you choose.",
+      "es": "Sí, las reservas siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Conectamos tu web con un enlace directo, integrando el motor o, en proyectos más grandes, a través de su API, y si aún no tienes uno, te ayudamos a elegirlo.",
+      "ca": "Sí, les reserves es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. Connectem el teu web amb un enllaç directe, integrant el motor o, en projectes més grans, a través de la seva API, i si encara no en tens, t'ajudem a triar-lo."
     },
     {
       "key": "fq2",
@@ -220,9 +220,9 @@
     },
     {
       "key": "fa2",
-      "en": "Yes. We build it so you can change texts, photos and prices easily, and we show you how. If you prefer, Enfora Care looks after it for you.",
-      "es": "Sí. La construimos para que puedas cambiar textos, fotos y precios con facilidad, y te enseñamos a hacerlo. Si lo prefieres, Enfora Care se encarga por ti.",
-      "ca": "Sí. El construïm perquè puguis canviar textos, fotos i preus amb facilitat, i t'ensenyem a fer-ho. Si ho prefereixes, Enfora Care se n'encarrega per tu."
+      "en": "Yes, we build it so you can change texts, photos and prices easily, and we show you how, though if you prefer, Enfora Care looks after it for you.",
+      "es": "Sí, la construimos para que puedas cambiar textos, fotos y precios con facilidad, y te enseñamos a hacerlo, aunque si lo prefieres, Enfora Care se encarga por ti.",
+      "ca": "Sí, el construïm perquè puguis canviar textos, fotos i preus amb facilitat, i t'ensenyem a fer-ho, tot i que si ho prefereixes, Enfora Care se n'encarrega per tu."
     },
     {
       "key": "fq3",
@@ -232,9 +232,9 @@
     },
     {
       "key": "fa3",
-      "en": "GEO is visibility in AI assistants such as ChatGPT or Gemini. More and more guests ask them where to stay. Clear, structured information on your website helps them understand your place and recommend it.",
-      "es": "El GEO es la visibilidad en asistentes de IA como ChatGPT o Gemini. Cada vez más huéspedes les preguntan dónde alojarse. Una información clara y ordenada en tu web les ayuda a entender tu lugar y recomendarlo.",
-      "ca": "El GEO és la visibilitat en assistents d'IA com ChatGPT o Gemini. Cada vegada més hostes els pregunten on allotjar-se. Una informació clara i ordenada al teu web els ajuda a entendre el teu lloc i recomanar-lo."
+      "en": "GEO is visibility in AI assistants such as ChatGPT or Gemini, which more and more guests ask where to stay. If the information on your website is clear and structured, it helps them understand your place and recommend it.",
+      "es": "El GEO es la visibilidad en asistentes de IA como ChatGPT o Gemini, a los que cada vez más huéspedes preguntan dónde alojarse. Si la información de tu web es clara y está ordenada, les ayuda a entender tu lugar y recomendarlo.",
+      "ca": "El GEO és la visibilitat en assistents d'IA com ChatGPT o Gemini, als quals cada vegada més hostes pregunten on allotjar-se. Si la informació del teu web és clara i està ordenada, els ajuda a entendre el teu lloc i recomanar-lo."
     },
     {
       "key": "nx",
