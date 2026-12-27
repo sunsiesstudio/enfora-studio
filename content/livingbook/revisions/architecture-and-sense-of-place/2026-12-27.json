@@ -1,0 +1,69 @@
+{
+  "chapter": "architecture-and-sense-of-place",
+  "date": "2026-12-27",
+  "status": "published",
+  "demo": false,
+  "approved_by": "Enfora Studio",
+  "summary": "Two examples: rammed earth in Valle de Guadalupe and 17 heritage buildings in Tianjin.",
+  "changes": [
+    {
+      "block": "opening",
+      "kind": "revised",
+      "why": "Recent examples of hotels built from what their site already offers.",
+      "sources": []
+    },
+    {
+      "block": "sources",
+      "kind": "revised",
+      "why": "Recent examples of hotels built from what their site already offers.",
+      "sources": []
+    }
+  ],
+  "eyebrow": "Built from where it stands.",
+  "dek": "Some hotels could be anywhere. This chapter studies the ones that could only be where they are: their materials, their light, their relationship with the town around them.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>A sense of place is not a style. It is a set of decisions about stone, shade, water, sound and the view from a bed at seven in the morning. Sometimes the decision is to keep what the site already offers. At Mira Earth Studios, a ten-suite hotel in Mexico's Valle de Guadalupe designed by Juniette Bermúdez, the soil dug out for the foundations became rammed-earth walls about 50 centimetres thick, which absorb heat, release it slowly and soften the sound between one suite and the next.</p><p>We collect those decisions here, chapter by chapter, and ask which of them guests actually feel.</p><p>A hotel can also take the shape of a neighbourhood. In Tianjin's Italian Style Area, along the Haihe River, Patina Tianjin sets 143 rooms and suites within 17 heritage buildings. The original materials and textures have been preserved, and the interiors are by the architects Neri&amp;Hu.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "Architecture is the first thing a hotel says, and the last thing it can change.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Renovation of existing buildings preferred over new construction in historic centres.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "Can a sense of place be designed for a building that has none?",
+        "How much local identity can a hotel borrow before it becomes a costume?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es",
+        "contemporist-this-hotel-was-built",
+        "hotel-designs-new-hotel-openings"
+      ]
+    }
+  ],
+  "stage": "in-progress"
+}

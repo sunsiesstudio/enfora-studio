@@ -1,0 +1,73 @@
+{
+  "chapter": "the-new-luxury",
+  "date": "2026-12-27",
+  "status": "published",
+  "demo": false,
+  "approved_by": "Enfora Studio",
+  "summary": "First sourced figures on private access and spending on luxury experiences.",
+  "changes": [
+    {
+      "block": "opening",
+      "kind": "revised",
+      "why": "New evidence on what luxury guests choose and pay for.",
+      "sources": []
+    },
+    {
+      "block": "sources",
+      "kind": "revised",
+      "why": "New evidence on what luxury guests choose and pay for.",
+      "sources": []
+    }
+  ],
+  "eyebrow": "Less, chosen well.",
+  "dek": "Luxury used to be measured in marble and thread count. This chapter follows its slow migration towards time, privacy, attention and the feeling of somewhere real.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful.</p><p>We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain &amp; Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The rarest thing a hotel can offer is an hour that belongs to nobody else.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Wellbeing moving from the spa into the whole stay: sleep, food, pace.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Privacy becoming a design brief rather than a room category.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "Is authenticity still a luxury once every hotel claims it?",
+        "What does luxury mean to a guest who works while travelling?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es",
+        "bain-company-global-luxury-holds-steady",
+        "european-spa-magazine-pob-hotels-reveals-2027"
+      ]
+    }
+  ],
+  "stage": "in-progress"
+}

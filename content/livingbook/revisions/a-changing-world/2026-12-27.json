@@ -1,0 +1,74 @@
+{
+  "chapter": "a-changing-world",
+  "date": "2026-12-27",
+  "status": "published",
+  "demo": false,
+  "approved_by": "Enfora Studio",
+  "summary": "First sourced figures: international arrivals, Spain, and climate risk to 2050.",
+  "changes": [
+    {
+      "block": "opening",
+      "kind": "revised",
+      "why": "Verified data on travel flows and climate pressure on destinations.",
+      "sources": []
+    },
+    {
+      "block": "sources",
+      "kind": "revised",
+      "why": "Verified data on travel flows and climate pressure on destinations.",
+      "sources": []
+    }
+  ],
+  "eyebrow": "The season is moving.",
+  "dek": "Climate, mobility, demography and the economy are rearranging when, how and why people travel. This chapter tracks the forces that are slower than trends and harder to ignore.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather. A first global screening, the Destination Climate RiskScan by Travel Forward, Risklayer and CELTH, models 2,588 regions in 263 countries and territories: by 2050, 36% of destinations could see hazards rise and their suitability for tourism fall under moderate emissions, and 62% under high emissions. Under the high scenario, Southeast Asia's median beach season shrinks from eight suitable months in 2010 to three by 2080; the authors measure climate, not demand.</p><p>This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Spain, measured by its national statistics office, received almost 90 million international tourists between January and October, 4.9% more, and 9.5 million in October alone, up 2.3%; the figures are provisional. Where our sources are not yet verified, it states its questions and holds back its numbers.</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "A hotel's real neighbour is the climate it will have in twenty years.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Shoulder seasons gaining weight against peak summer in Southern Europe.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Rail travel chosen as part of the experience, not only as transport.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "How will summer heat change demand for Mediterranean coastal hotels?",
+        "Who will the travellers of 2040 be, and where will they come from?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "un-tourism",
+        "eurostat-tourism",
+        "ine-es",
+        "un-tourism-international-tourism-grew-1-3",
+        "traveldailynews-climate-change-could-threaten",
+        "instituto-nacional-de-estadistica-movimientos-tu"
+      ]
+    }
+  ],
+  "stage": "in-progress"
+}
