@@ -448,9 +448,9 @@
     },
     {
       "key": "dmh",
-      "en": "Three hotels we made up",
-      "es": "Tres hoteles que nos hemos inventado",
-      "ca": "Tres hotels que ens hem inventat"
+      "en": "Three hotels, <em>three different websites</em>",
+      "es": "Tres hoteles, <em>tres webs distintas</em>",
+      "ca": "Tres hotels, <em>tres webs diferents</em>"
     },
     {
       "key": "dmp",
