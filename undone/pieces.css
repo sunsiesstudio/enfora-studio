@@ -1,7 +1,7 @@
 .pz{font:400 18px/1.5 'Instrument Sans',Arial,sans-serif;color:#15141B;margin:0}
 .pz h1,.pz h2,.pz h3,.sf{font-family:Newsreader,Georgia,serif;font-weight:300;letter-spacing:-.015em;line-height:1.05;margin:0}
 .cp{font-size:13px;line-height:1.35;font-weight:500;text-transform:uppercase;letter-spacing:.02em}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(14px,1.7vw,24px)}.hd .sf{font-size:32px;color:#15141B;text-decoration:none}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(14px,1.7vw,24px)}.hd .sf{color:#15141B;text-decoration:none}
 .hd nav{display:flex;gap:6px 26px;flex-wrap:wrap}.hd nav a{color:#15141B;text-decoration:none;font-size:16px;font-weight:500;padding:11px 0}.hd nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}
 .ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;padding:clamp(50px,6vw,90px) clamp(14px,1.7vw,24px) 26px}
 .bl{background-color:#B9CFDD}.bt2{background-color:#EBDD9C}.pa{background-color:#E9E4D6}.bu{background-color:#5A1230;color:#B9CFDD}.na{background-color:#1B2233;color:#B9CFDD}
@@ -16,11 +16,11 @@
 .gate .for{font-size:clamp(36px,5vw,58px);text-align:center;transition:opacity .4s}
 .par{position:relative;width:min(400px,78vw);aspect-ratio:4/3;border:0;padding:0;background:none;cursor:pointer;color:inherit}
 .par .bx{position:absolute;inset:0;background-color:#F6F4EE;box-shadow:0 30px 50px -20px rgba(27,34,51,.5);transition:transform 1s .9s cubic-bezier(.5,0,.2,1)}
-.par i{position:absolute;background:#5A1230;transition:transform .7s .35s cubic-bezier(.6,0,.3,1)}.par .v{left:calc(50% - 15px);width:30px;top:0;bottom:0;transform-origin:50% 100%}.par .h{top:calc(50% - 15px);height:30px;left:0;right:0;transform-origin:0 50%}
-.par svg{position:absolute;left:50%;top:50%;width:46%;margin-left:-23%;margin-top:-12.3%;overflow:visible;filter:drop-shadow(0 10px 12px rgba(27,10,20,.35))}
+.par i{position:absolute;background:#5A1230;transition:transform .7s .35s cubic-bezier(.6,0,.3,1)}.par .v{left:calc(50% - 3px);width:6px;top:0;bottom:0;transform-origin:50% 100%}.par .h{top:calc(50% - 3px);height:6px;left:0;right:0;transform-origin:0 50%}
+.par svg{position:absolute;left:50%;top:50%;width:72%;margin-left:-36%;margin-top:-19.2%;overflow:visible;filter:drop-shadow(0 5px 5px rgba(27,10,20,.3))}
 .par .L,.par .R{transition:transform .7s cubic-bezier(.5,0,.3,1),opacity .5s .3s;transform-origin:150px 80px}
 .par:not(.un) svg{animation:nudge 4s 1.4s infinite}@keyframes nudge{0%,86%,100%{transform:none}90%{transform:rotate(-3deg)}95%{transform:rotate(3deg)}}
-.par.un .L{transform:translate(-170px,70px) rotate(-50deg);opacity:0}.par.un .R{transform:translate(170px,70px) rotate(50deg);opacity:0}.par.un .v{transform:scaleY(0)}.par.un .h{transform:scaleX(0)}.par.un .bx{transform:translateY(-16px) scale(1.06)}
+.par.un .L{transform:translate(-170px,70px) rotate(-50deg);opacity:0}.par.un .R{transform:translate(170px,70px) rotate(50deg);opacity:0}.par .k{transition:opacity .3s .2s}.par.un .k{opacity:0}.par.un .v{transform:scaleY(0)}.par.un .h{transform:scaleX(0)}.par.un .bx{transform:translateY(-16px) scale(1.06)}
 .open .gate{opacity:0;visibility:hidden}.open .for,.open .tap{opacity:0}.tap{transition:opacity .3s}
 .let{padding:0 clamp(14px,1.7vw,24px);outline:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.7vw,24px)}
 .let>*{min-width:0}.let .full{grid-column:1/-1}.let .c{padding:clamp(24px,3vw,44px) clamp(20px,2.6vw,38px);box-sizing:border-box;display:flex;flex-direction:column;gap:20px}
