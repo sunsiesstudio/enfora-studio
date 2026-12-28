@@ -10,7 +10,7 @@ ALT_TR = {
  'Endins website on a laptop, showing the rooms': ('Web de Endins en un portátil, con las habitaciones', 'Web d’Endins en un portàtil, amb les habitacions'),
  'Undone website on a laptop by the lake': ('Web de Undone en un portátil junto al lago', 'Web d’Undone en un portàtil al costat del llac'),
  'Endins letter, striped envelope and blue tag': ('Carta, sobre de rayas y etiqueta azul de Endins', 'Carta, sobre de ratlles i etiqueta blava d’Endins'),
- 'Undone letter, envelope and bow-shaped luggage tag': ('Carta, sobre y etiqueta con forma de lazo de Undone', 'Carta, sobre i etiqueta en forma de llaç d’Undone'),
+ 'Undone letter, envelope tied with a cord and luggage tag': ('Carta, sobre atado con un cordón y etiqueta de maleta de Undone', 'Carta, sobre lligat amb un cordó i etiqueta de maleta d’Undone'),
  'Sol de Mar stationery, moodboard and fabric swatches': ('Papelería, moodboard y muestras de tela de Sol de Mar', 'Papereria, moodboard i mostres de tela de Sol de Mar'),
  'Endins booking on a laptop, choosing a room': ('Reserva de Endins en un portátil, eligiendo habitación', 'Reserva d’Endins en un portàtil, triant habitació'),
  'Undone booking on a laptop, choosing a room': ('Reserva de Undone en un portátil, eligiendo habitación', 'Reserva d’Undone en un portàtil, triant habitació'),

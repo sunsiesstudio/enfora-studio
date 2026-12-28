@@ -12,6 +12,10 @@ a{color:#5A1230}@media (hover:hover){a:hover{opacity:.75}}
 .logo{order:0}@media (max-width:560px){.menu{order:3;width:100%;gap:2px 16px!important}}
 .three{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:640px){.three,.two{grid-template-columns:minmax(0,1fr)}}
 
+/* the name and the bow, drawn in the colour of the text */
+.ulg{display:block;width:108px;aspect-ratio:1320/392;background:currentColor;-webkit-mask:url(img/logo.svg) center/contain no-repeat;mask:url(img/logo.svg) center/contain no-repeat}.ubw{display:block;width:150px;aspect-ratio:354/179;background:currentColor;-webkit-mask:url(img/bow-mark.svg) center/contain no-repeat;mask:url(img/bow-mark.svg) center/contain no-repeat}
+.ulv{--w:clamp(196px,20.4vw,306px);position:relative;flex:none;width:calc(var(--w)*.297);height:var(--w)}.ulv .ulg{position:absolute;left:0;top:100%;width:var(--w);transform:rotate(-90deg);transform-origin:0 0}
+
 .bkd{border:0;padding:0;margin:5vh auto auto;width:min(1000px,calc(100vw - 32px));max-width:none;max-height:90vh;background:#F6F4EE;color:#15141B;overflow:auto;font-family:'Instrument Sans',Arial,sans-serif;font-size:16px}
 .bkd::backdrop{background:rgba(27,34,51,.55)}
 .bkd.cal{width:min(760px,calc(100vw - 32px))}
@@ -63,7 +67,7 @@ a{color:#5A1230}@media (hover:hover){a:hover{opacity:.75}}
 .ask .bkm{box-sizing:border-box;min-height:100dvh;padding:16px 24px calc(20px + env(safe-area-inset-bottom));gap:0}
 .main .bkx{display:none}.main .bkm{padding-top:10px}
 .pg{display:flex;align-items:center;justify-content:space-between;margin:0 -4px 0 -10px}.pg button{min-width:44px;height:44px;padding:0;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
-.pg .lgo{display:block;font:300 28px/44px Newsreader,Georgia,serif;letter-spacing:-.015em}.lgo i{display:inline-block;font-style:normal;transform:rotate(-22deg);margin-left:.025em;transform-origin:50% 62%}
+.lgo .ulg{width:102px}
 .ask.dates .mh{display:flex;margin:0 0 -44px}.ask.dates .mons{display:grid}.ask.dates .gs{display:none}
 .ask.dates .mh button{border:0}.ask.dates .mh{justify-content:flex-end}.ask .mn{line-height:44px;margin:0 0 6px;pointer-events:none}.ask .mn::first-letter{text-transform:uppercase}
 .ask .mh button{position:relative;z-index:1;color:inherit}.ask .gr>span,.ask .dy{color:inherit}.ask .dy:disabled{color:inherit;opacity:.4}.ask .dy.mid{background:rgba(246,244,238,.55)}
