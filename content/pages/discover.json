@@ -58,9 +58,9 @@
     },
     {
       "key": "in",
-      "en": "We prepare your website and copy so it’s clear where you are, what the rooms are like and what you offer, and we set up your Google Maps listing and your Instagram, with templates so you can post yourself.",
-      "es": "Preparamos tu web y tus textos para que quede claro dónde estás, cómo son las habitaciones y qué ofreces, y dejamos a punto tu ficha de Google Maps y tu Instagram, con plantillas para que publiques tú.",
-      "ca": "Preparem el teu web i els teus textos perquè quedi clar on ets, com són les habitacions i què ofereixes, i deixem a punt la teva fitxa de Google Maps i el teu Instagram, amb plantilles perquè publiquis tu."
+      "en": "We prepare your website and copy so it’s clear where you are, what the rooms are like and what you offer, and we set up your Instagram, with templates so you can post yourself.",
+      "es": "Preparamos tu web y tus textos para que quede claro dónde estás, cómo son las habitaciones y qué ofreces, y dejamos a punto tu Instagram, con plantillas para que publiques tú.",
+      "ca": "Preparem el teu web i els teus textos perquè quedi clar on ets, com són les habitacions i què ofereixes, i deixem a punt el teu Instagram, amb plantilles perquè publiquis tu."
     },
     {
       "key": "h_inc",
@@ -127,18 +127,6 @@
       "en": "English, Spanish and Catalan, or the languages your guests speak.",
       "es": "Inglés, español y catalán, o los idiomas que hablan tus huéspedes.",
       "ca": "Anglès, castellà i català, o els idiomes que parlen els teus hostes."
-    },
-    {
-      "key": "i6t",
-      "en": "Google Maps listing",
-      "es": "Ficha de Google Maps",
-      "ca": "Fitxa de Google Maps"
-    },
-    {
-      "key": "i6p",
-      "en": "Your hotel in the right place on the map, with good photos, up-to-date details and the link to book on your website.",
-      "es": "Tu hotel bien situado en el mapa, con buenas fotos, los datos al día y el enlace para reservar en tu web.",
-      "ca": "El teu hotel ben situat al mapa, amb bones fotos, les dades al dia i l’enllaç per reservar al teu web."
     },
     {
       "key": "i5t",
@@ -258,8 +246,8 @@
   "images": [
     {
       "id": "i1",
-      "src": "img/mo-discover3.webp",
-      "alt": "Endins, a fictional hotel, on four phones: a ChatGPT answer that recommends it, its Instagram profile, its Google Maps listing and its website"
+      "src": "img/mo-discover2.webp",
+      "alt": "Endins, a fictional hotel, on three phones: its website, its Instagram profile and a ChatGPT answer that recommends it"
     },
     {
       "id": "i2",
