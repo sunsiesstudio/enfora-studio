@@ -88,9 +88,9 @@
     },
     {
       "key": "vp",
-      "en": "From the first Google search to the second booking, we design everything in between.",
-      "es": "De la primera búsqueda en Google a la segunda reserva, diseñamos todo lo que hay en medio.",
-      "ca": "De la primera cerca a Google a la segona reserva, dissenyem tot el que hi ha al mig."
+      "en": "We design what your guest sees and receives at each one, so it all fits together.",
+      "es": "Diseñamos lo que tu huésped ve y recibe en cada uno, para que todo encaje.",
+      "ca": "Dissenyem el que el teu hoste veu i rep en cadascun, perquè tot encaixi."
     },
     {
       "key": "s1",
@@ -136,9 +136,9 @@
     },
     {
       "key": "op1",
-      "en": "We prepare your website and copy so it’s clear where you are, what the rooms are like and what you offer, and we set up your Google Maps listing and your Instagram, with templates so you can post yourself.",
-      "es": "Preparamos tu web y tus textos para que quede claro dónde estás, cómo son las habitaciones y qué ofreces, y dejamos a punto tu ficha de Google Maps y tu Instagram, con plantillas para que publiques tú.",
-      "ca": "Preparem el teu web i els teus textos perquè quedi clar on ets, com són les habitacions i què ofereixes, i deixem a punt la teva fitxa de Google Maps i el teu Instagram, amb plantilles perquè publiquis tu."
+      "en": "We prepare your website and copy so it’s clear where you are, what the rooms are like and what you offer, and we set up your Instagram, with templates so you can post yourself.",
+      "es": "Preparamos tu web y tus textos para que quede claro dónde estás, cómo son las habitaciones y qué ofreces, y dejamos a punto tu Instagram, con plantillas para que publiques tú.",
+      "ca": "Preparem el teu web i els teus textos perquè quedi clar on ets, com són les habitacions i què ofereixes, i deixem a punt el teu Instagram, amb plantilles perquè publiquis tu."
     },
     {
       "key": "wd",
@@ -148,9 +148,9 @@
     },
     {
       "key": "sv1",
-      "en": "Website design &amp; build · Technical SEO · AI assistant visibility (GEO) · Content · Google Maps listing · Instagram setup",
-      "es": "Diseño y desarrollo web · SEO técnico · Visibilidad en asistentes de IA (GEO) · Contenidos · Ficha de Google Maps · Puesta a punto de Instagram",
-      "ca": "Disseny i desenvolupament web · SEO tècnic · Visibilitat en assistents d’IA (GEO) · Continguts · Fitxa de Google Maps · Posada a punt d’Instagram"
+      "en": "Website design &amp; build · Technical SEO · AI assistant visibility (GEO) · Content · Instagram setup",
+      "es": "Diseño y desarrollo web · SEO técnico · Visibilidad en asistentes de IA (GEO) · Contenidos · Puesta a punto de Instagram",
+      "ca": "Disseny i desenvolupament web · SEO tècnic · Visibilitat en assistents d’IA (GEO) · Continguts · Posada a punt d’Instagram"
     },
     {
       "key": "sx1",
@@ -941,8 +941,8 @@
     },
     {
       "id": "i3",
-      "src": "img/mo-discover3.webp",
-      "alt": "Endins, a fictional hotel, on four phones: a ChatGPT answer that recommends it, its Instagram profile, its Google Maps listing and its website"
+      "src": "img/mo-discover2.webp",
+      "alt": "Endins, a fictional hotel, on three phones: its website, its Instagram profile and a ChatGPT answer that recommends it"
     },
     {
       "id": "i4",
