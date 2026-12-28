@@ -736,6 +736,24 @@
       "ca": "Quan vens?"
     },
     {
+      "key": "u149",
+      "en": "Arriving",
+      "es": "Llegada",
+      "ca": "Arribada"
+    },
+    {
+      "key": "u150",
+      "en": "Leaving",
+      "es": "Salida",
+      "ca": "Sortida"
+    },
+    {
+      "key": "u151",
+      "en": "Guests",
+      "es": "Huéspedes",
+      "ca": "Hostes"
+    },
+    {
       "key": "u123",
       "en": "Mo",
       "es": "Lu",
@@ -800,6 +818,12 @@
       "en": "Continue",
       "es": "Continuar",
       "ca": "Continuar"
+    },
+    {
+      "key": "u152",
+      "en": "See rooms",
+      "es": "Ver habitaciones",
+      "ca": "Veure habitacions"
     },
     {
       "key": "u134",
