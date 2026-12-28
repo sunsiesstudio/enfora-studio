@@ -514,6 +514,78 @@
       "status": "accepted",
       "decided": "2026-12-27",
       "accepted_text": "A hotel can also take the shape of a neighbourhood. In Tianjin's Italian Style Area, along the Haihe River, Patina Tianjin sets 143 rooms and suites within 17 heritage buildings. The original materials and textures have been preserved, and the interiors are by the architects Neri&Hu."
+    },
+    {
+      "id": "rs-a-changing-world-20261228-1",
+      "from": "Investigación",
+      "received": "2026-12-28",
+      "chapter": "a-changing-world",
+      "headline": "ETC: 5/6 de la costa turística del sur de Europa seguirá excelente para la playa en 2080",
+      "why": "El estudio matiza la idea de un Mediterráneo sin playa: la costa resiste en conjunto, pero julio y agosto pierden atractivo por el calor, y ganan primavera y otoño.",
+      "text": "A study commissioned by the European Travel Commission projects that around five-sixths of Southern Europe's coastal tourism area would keep excellent beach conditions in 2080 under high emissions, while extreme heat would make July and August less suitable for some outdoor activities.",
+      "place": {
+        "block": "opening",
+        "before": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather. A first global screening, the Destination Climate RiskScan by Travel Forward, Risklayer and CELTH, models 2,588 regions in 263 countries and territories: by 2050, 36% of destinations could see hazards rise and their suitability for tourism fall under moderate emissions, and 62% under high emissions. Under the high scenario, Southeast Asia's median beach season shrinks from eight suitable months in 2010 to three by 2080; the authors measure climate, not demand.",
+        "after": "Hospitality has always lived by the calendar: high season, shoulder season, closed. That calendar is moving, unevenly, and not only because of the weather. A first global screening, the Destination Climate RiskScan by Travel Forward, Risklayer and CELTH, models 2,588 regions in 263 countries and territories: by 2050, 36% of destinations could see hazards rise and their suitability for tourism fall under moderate emissions, and 62% under high emissions. Under the high scenario, Southeast Asia's median beach season shrinks from eight suitable months in 2010 to three by 2080; the authors measure climate, not demand. For Southern Europe, a December 2026 study commissioned by the European Travel Commission draws a finer picture: even under high emissions, around five-sixths of the coastal tourism area would keep excellent beach conditions in 2080, while heat would make July and August less suitable for some outdoor activities and spring and autumn could become more favourable."
+      },
+      "source": {
+        "publisher": "European Travel Commission",
+        "title": "Climate Change Impacts on European Tourism Supply and Demand: Climate Impacts",
+        "url": "https://etc-corporate.org/climate-change-impacts/climate-impacts/",
+        "published": "2026-12-08",
+        "verified": true,
+        "note": "Abierta la página de la ETC con los resultados. El informe completo no se puede descargar; la fecha es la del anuncio.",
+        "caveat": "Las cifras salen del resumen de la web, no del informe completo. Miden si el clima será adecuado, no cuántos turistas habrá, y parte del equipo es el mismo del estudio que ya citamos en este párrafo."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-a-changing-world-20261228-2",
+      "from": "Investigación",
+      "received": "2026-12-28",
+      "chapter": "a-changing-world",
+      "headline": "INE: las noches de hotel en España caen un 4,1% en noviembre",
+      "why": "Bajan sobre todo los residentes (-8,4%), y también los extranjeros (-1,5%). Pone a prueba la idea de que la temporada media gana peso, aunque el año sigue en positivo (+1,2%).",
+      "text": "Hotel nights in Spain fell 4.1% in November 2026 compared with a year earlier, 8.4% among residents and 1.5% among visitors from abroad, though the first eleven months were still up 1.2%, according to provisional data from the national statistics office.",
+      "place": {
+        "block": "opening",
+        "before": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Spain, measured by its national statistics office, received almost 90 million international tourists between January and October, 4.9% more, and 9.5 million in October alone, up 2.3%; the figures are provisional. Where our sources are not yet verified, it states its questions and holds back its numbers.",
+        "after": "This chapter will hold the hard data of the report. The first figures are in: between January and September 2026, an estimated 1.2 billion people travelled internationally, only 1.3% more than a year earlier, while Europe grew by 3% to almost 650 million arrivals. Spain, measured by its national statistics office, received almost 90 million international tourists between January and October, 4.9% more, and 9.5 million in October alone, up 2.3%; the figures are provisional. Its hotel survey, also provisional, shows a quieter late autumn: nights spent in hotels fell 4.1% in November compared with a year earlier, 8.4% among residents and 1.5% among visitors from abroad, though the first eleven months were still up 1.2%. Where our sources are not yet verified, it states its questions and holds back its numbers."
+      },
+      "source": {
+        "publisher": "Instituto Nacional de Estadística",
+        "title": "Hotel Tourism Short-Term Trends, November 2026 (provisional data)",
+        "url": "https://ine.es/dyngs/Prensa/CTH1126.htm",
+        "published": "2026-12-22",
+        "verified": true,
+        "note": "Abierta la nota de prensa del INE: coinciden todas las cifras.",
+        "caveat": "Son datos provisionales y de un solo mes, así que no bastan para hablar de un cambio de tendencia. Cuentan noches de hotel, no llegadas de turistas."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-beyond-the-stay-20261228-1",
+      "from": "Investigación",
+      "received": "2026-12-28",
+      "chapter": "beyond-the-stay",
+      "headline": "427 huéspedes, un año: del 69% al 74% de lo que varía su opinión es propio de cada uno",
+      "why": "Un estudio académico siguió a clientes de 12 hoteles chinos durante un año. Entre el 69% y el 74% de las diferencias venían de cada huésped, y no de cambios en su experiencia.",
+      "text": "In a study that followed guests of 12 four- and five-star hotels in Guangdong, China, for a year after checkout, 69% to 74% of the variation in reported service, feeling and loyalty reflected stable differences between guests rather than change within any one of them.",
+      "place": {
+        "block": "opening",
+        "before": "We study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a great loyalty programme can sway their choice of hotel, a measure taken among people already inside the scheme.",
+        "after": "We study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a great loyalty programme can sway their choice of hotel, a measure taken among people already inside the scheme. A second caution comes from Guangdong, China, where researchers questioned 650 guests of 12 four- and five-star hotels at checkout, and 427 of them again six and twelve months later. Between 69% and 74% of the variation in their answers, on good service, feeling and loyalty alike, reflected lasting differences between guests rather than change within any one of them."
+      },
+      "source": {
+        "publisher": "Tourism and Hospitality (MDPI)",
+        "title": "Beyond the Moment: Separating Stable Differences Between Guests from Within-Guest Change in Hotel Loyalty",
+        "url": "https://www.mdpi.com/2673-5768/7/12/406",
+        "published": "2026-11-27",
+        "verified": true,
+        "note": "Abierto el artículo académico: coinciden la muestra, los plazos y los porcentajes.",
+        "caveat": "Son solo 12 hoteles de tres ciudades chinas, y un tercio de los huéspedes no terminó el estudio. No demuestra que el buen servicio no sirva, solo que su efecto es difícil de medir."
+      },
+      "status": "pending"
     }
   ]
 }
