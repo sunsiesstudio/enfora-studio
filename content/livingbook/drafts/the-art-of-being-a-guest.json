@@ -1,9 +1,9 @@
 {
   "chapter": "the-art-of-being-a-guest",
   "based_on": "2026-12-27",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "Sources now sit under the figures they support.",
+  "why": "Sources placed next to the figures; references not yet used removed.",
   "eyebrow": "On being received.",
   "dek": "A guest is not a customer who sleeps over. This chapter studies the expectations, rituals and quiet contracts between the people who arrive and the people who receive them.",
   "blocks": [
@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures. Guests, for their part, still ask to be known: in a survey of 9,000 members of its loyalty programme published in November 2026, Global Hotel Alliance found that 62% value recognition and special treatment more than rewards.\n\nThis chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens. The chapter also asks who is arriving: among 716 people on Minor Hotels' mailing list surveyed in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year.\n\nTrust, too, still runs through people. Asked whom they would trust most for a recommendation, 43% of 2,039 UK hotel guests surveyed for PoB Hotels, drawn from PoB's own subscribers and guests, in late summer 2026 named a member of the hotel team, against 11% for an online review platform; 29% had returned to a hotel because its team helped them find something they could not have found alone."
+      "text": "Every culture has a grammar of hospitality: who opens the door, who offers the first drink, who is allowed to say no. Hotels inherited that grammar and then, slowly, translated it into procedures. Guests, for their part, still ask to be known: in a survey of 9,000 members of its loyalty programme published in November 2026, Global Hotel Alliance found that 62% value recognition and special treatment more than rewards.\n\nSource: [Global Hotel Alliance](https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special), November 2026\n\nThis chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens. The chapter also asks who is arriving: among 716 people on Minor Hotels' mailing list surveyed in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year.\n\nSources: [Breaking Travel News](https://www.breakingtravelnews.com/news/article/iltm-cannes-turns-25-and-asks/), November 2026; [Minor Hotels](https://www.hospitalitynet.org/news/4135738/from-more-to-better-minor-hotels-travel-trends-report-2027-charts-the-rise-of-the-deliberate-traveller), November 2026\n\nTrust, too, still runs through people. Asked whom they would trust most for a recommendation, 43% of 2,039 UK hotel guests surveyed for PoB Hotels, drawn from PoB's own subscribers and guests, in late summer 2026 named a member of the hotel team, against 11% for an online review platform; 29% had returned to a hotel because its team helped them find something they could not have found alone.\n\nSource: [PoB Hotels, via European Spa Magazine](https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/), November 2026"
     },
     {
       "id": "quote-1",
@@ -49,9 +49,6 @@
       "id": "sources",
       "type": "sources",
       "ids": [
-        "un-tourism",
-        "eurostat-tourism",
-        "ine-es",
         "minor-hotels-from-more-to-better",
         "global-hotel-alliance-global-hotel-alliance-reve",
         "european-spa-magazine-pob-hotels-reveals-2027",

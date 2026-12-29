@@ -139,7 +139,8 @@ def same(a, b):
 
 def revisions(slug):
     out = []
-    for p in sorted(glob.glob(os.path.join(SRC, "revisions", slug, "*.json"))):
+    # <date>-2.json, a second revision on the same day, comes after <date>.json
+    for p in sorted(glob.glob(os.path.join(SRC, "revisions", slug, "*.json")), key=lambda p: (len(p), p)):
         r = jload(p)
         if r.get("status") == "published":
             out.append(r)
