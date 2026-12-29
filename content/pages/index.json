@@ -89,38 +89,38 @@
     {
       "key": "s1",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "s2",
       "en": "Desire",
-      "es": "Desear",
-      "ca": "Desitjar"
+      "es": "Desea",
+      "ca": "Desitja"
     },
     {
       "key": "s3",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "s4",
       "en": "Anticipate",
-      "es": "Anticipar",
-      "ca": "Anticipar"
+      "es": "Anticipa",
+      "ca": "Anticipa"
     },
     {
       "key": "s5",
       "en": "Arrive",
-      "es": "Llegar",
-      "ca": "Arribar"
+      "es": "Llega",
+      "ca": "Arriba"
     },
     {
       "key": "s6",
       "en": "Return",
-      "es": "Volver",
-      "ca": "Tornar"
+      "es": "Vuelve",
+      "ca": "Torna"
     },
     {
       "key": "g1",
@@ -149,8 +149,8 @@
     {
       "key": "sx1",
       "en": "More about Discover",
-      "es": "Más sobre Descubrir",
-      "ca": "Més sobre Descobrir"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "g2",
@@ -173,8 +173,8 @@
     {
       "key": "sx2",
       "en": "More about Desire",
-      "es": "Más sobre Desear",
-      "ca": "Més sobre Desitjar"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "g3",
@@ -197,8 +197,8 @@
     {
       "key": "sx3",
       "en": "More about Book",
-      "es": "Más sobre Reservar",
-      "ca": "Més sobre Reservar"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "g4",
@@ -221,8 +221,8 @@
     {
       "key": "sx4",
       "en": "More about Anticipate",
-      "es": "Más sobre Anticipar",
-      "ca": "Més sobre Anticipar"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "g5",
@@ -245,8 +245,8 @@
     {
       "key": "sx5",
       "en": "More about Arrive",
-      "es": "Más sobre Llegar",
-      "ca": "Més sobre Arribar"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "g6",
@@ -269,8 +269,8 @@
     {
       "key": "sx6",
       "en": "More about Return",
-      "es": "Más sobre Volver",
-      "ca": "Més sobre Tornar"
+      "es": "Saber más",
+      "ca": "Saber-ne més"
     },
     {
       "key": "wyl",

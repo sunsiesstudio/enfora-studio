@@ -5,38 +5,38 @@
     {
       "key": "ndiscover",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "ndesire",
       "en": "Desire",
-      "es": "Desear",
-      "ca": "Desitjar"
+      "es": "Desea",
+      "ca": "Desitja"
     },
     {
       "key": "nbook",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "nanticipate",
       "en": "Anticipate",
-      "es": "Anticipar",
-      "ca": "Anticipar"
+      "es": "Anticipa",
+      "ca": "Anticipa"
     },
     {
       "key": "narrive",
       "en": "Arrive",
-      "es": "Llegar",
-      "ca": "Arribar"
+      "es": "Llega",
+      "ca": "Arriba"
     },
     {
       "key": "nreturn",
       "en": "Return",
-      "es": "Volver",
-      "ca": "Tornar"
+      "es": "Vuelve",
+      "ca": "Torna"
     },
     {
       "key": "lbl",
@@ -47,8 +47,8 @@
     {
       "key": "w",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "g",
@@ -413,8 +413,8 @@
     {
       "key": "nxw",
       "en": "Anticipate",
-      "es": "Anticipar",
-      "ca": "Anticipar"
+      "es": "Anticipa",
+      "ca": "Anticipa"
     },
     {
       "key": "ch",

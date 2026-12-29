@@ -210,8 +210,8 @@ def page(kind):
         else:
             idattr = ' id="cookies"' if i in cookies else ""
             body.append(f'<{tag}{idattr} data-k="{key}">{txt}</{tag}>')
-    dES.update({"ndiscover": "Descubrir", "ndesire": "Desear", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Llegar", "nreturn": "Volver"})
-    dCA.update({"ndiscover": "Descobrir", "ndesire": "Desitjar", "nbook": "Reservar", "nanticipate": "Anticipar", "narrive": "Arribar", "nreturn": "Tornar"})
+    dES.update({"ndiscover": "Descubre", "ndesire": "Desea", "nbook": "Reserva", "nanticipate": "Anticipa", "narrive": "Llega", "nreturn": "Vuelve"})
+    dCA.update({"ndiscover": "Descobreix", "ndesire": "Desitja", "nbook": "Reserva", "nanticipate": "Anticipa", "narrive": "Arriba", "nreturn": "Torna"})
     main = f'<main>\n<section class="legal"><div class="wrap">\n' + "\n".join(body) + "\n</div></section>\n</main>"
     tail_between = src[main_end:k]
     script = ("<script>\nconst ES=" + json.dumps(dES, ensure_ascii=False) + ";const CA=" + json.dumps(dCA, ensure_ascii=False) + ";\n"
