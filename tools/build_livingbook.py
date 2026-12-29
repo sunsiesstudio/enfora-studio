@@ -310,7 +310,6 @@ def head(book, title, desc, url, image=None, noindex=False):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5E9DA">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/endins/fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/endins/fonts/tight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="{BASE}assets/book.css?v={ver("book.css")}">
