@@ -586,6 +586,54 @@
         "caveat": "Son solo 12 hoteles de tres ciudades chinas, y un tercio de los huéspedes no terminó el estudio. No demuestra que el buen servicio no sirva, solo que su efecto es difícil de medir."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-the-art-of-being-a-guest-20261229-1",
+      "from": "Investigación",
+      "received": "2026-12-29",
+      "chapter": "the-art-of-being-a-guest",
+      "headline": "377 turistas: se perdona mejor un fallo de la IA del hotel si el sistema es transparente",
+      "why": "Un estudio de diciembre relaciona la transparencia de la IA con el perdón del huésped tras un error. Completa lo que ya dice el capítulo sobre a quién se acude cuando algo falla.",
+      "text": "Candour seems to help when the machine is the one that fails: in a study published in December 2026, 377 adult tourists surveyed online in South Korea about a hotel AI error on their latest stay were more inclined to forgive it when they found the system open about how it worked.",
+      "place": {
+        "block": "opening",
+        "before": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens. The chapter also asks who is arriving: among 716 people on Minor Hotels' mailing list surveyed in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year.",
+        "after": "This chapter asks what guests now expect from that translation, and which of the old rituals still carry meaning when the first welcome happens on a phone. The answer is not one or the other. In a survey of 600 high-net-worth travellers in China, France, the UK and the US, carried out by Altiant for ILTM in September and October 2026, 73% were open to app-based communication during a stay, yet 72% said they would trust human input over AI when something unexpected happens. Candour seems to help when the machine is the one that fails: in a study published in December 2026, 377 adult tourists surveyed online in South Korea about a hotel AI error on their latest stay were more inclined to forgive it when they found the system open about how it worked. The chapter also asks who is arriving: among 716 people on Minor Hotels' mailing list surveyed in the late summer of 2026, plans to travel alone rose from 16% to 23% in a year."
+      },
+      "source": {
+        "publisher": "Tourism and Hospitality (MDPI)",
+        "title": "Nexus of Service Transparency and Guest Forgiveness in AI-Enabled Hospitality: Moderated-Mediation Model of Perceived Mind Attribution, Relational Empathy and AI Stereotyping",
+        "url": "https://www.mdpi.com/2673-5768/7/12/420",
+        "published": "2026-12-07",
+        "verified": true,
+        "note": "Artículo abierto: muestra, país, método y relación entre transparencia y perdón comprobados.",
+        "caveat": "Es una encuesta a personas que ya usan IA a menudo, hecha en Corea del Sur. Muestra que las dos cosas van juntas, no que una cause la otra."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-the-new-luxury-20261229-1",
+      "from": "Investigación",
+      "received": "2026-12-29",
+      "chapter": "the-new-luxury",
+      "headline": "CoStar: los hoteles de lujo de EE. UU. ingresarán un 9,2% más por habitación en 2026",
+      "why": "El capítulo pregunta por qué pagan de verdad los huéspedes. Esta previsión pone cifra al hotel de lujo: sube con fuerza en 2026 y se modera al 4,1% en 2027.",
+      "text": "In the United States, CoStar's November 2026 forecast has room revenue per available room at luxury hotels rising 9.2% in 2026, then slowing to 4.1% in 2027.",
+      "place": {
+        "block": "opening",
+        "before": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods.",
+        "after": "We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods. In the United States, CoStar's November 2026 forecast has room revenue per available room at luxury hotels rising 9.2% in 2026, then slowing to 4.1% in 2027."
+      },
+      "source": {
+        "publisher": "CoStar",
+        "title": "U.S. Hotel Forecast Assumptions – Q4 2026",
+        "url": "https://www.costar.com/products/str-benchmark/resources/data-insights-blog/us-hotel-forecast-assumptions-q4-2026",
+        "published": "2026-11-20",
+        "verified": true,
+        "note": "Página abierta: 9,2% para 2026 y 4,1% para 2027 en hoteles de lujo de Estados Unidos.",
+        "caveat": "Es una previsión del 20 de noviembre y solo cubre Estados Unidos. Mide los ingresos por habitación disponible, no el precio que paga cada huésped."
+      },
+      "status": "pending"
     }
   ]
 }
