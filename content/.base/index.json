@@ -82,15 +82,15 @@
     },
     {
       "key": "vh",
-      "en": "The six moments <em>of a guest’s journey</em>",
-      "es": "Los seis momentos <em>del huésped</em>",
-      "ca": "Els sis moments <em>de l’hoste</em>"
+      "en": "Your guest’s <em>journey</em>",
+      "es": "El viaje <em>de tu huésped</em>",
+      "ca": "El viatge <em>del teu hoste</em>"
     },
     {
       "key": "vp",
-      "en": "We know what your guest needs at each step, and we design the website, the messages and the details to provide it.",
-      "es": "Sabemos qué necesita tu huésped en cada paso, y diseñamos la web, los mensajes y los detalles para dárselo.",
-      "ca": "Sabem què necessita el teu hoste a cada pas, i dissenyem el web, els missatges i els detalls per donar-l’hi."
+      "en": "We know what they need at each step, and we design it so it all fits together.",
+      "es": "Sabemos lo que necesita en cada paso, y lo diseñamos para que todo encaje.",
+      "ca": "Sabem el que necessita a cada pas, i ho dissenyem perquè tot encaixi."
     },
     {
       "key": "s1",
