@@ -1,9 +1,9 @@
 {
   "chapter": "the-new-luxury",
   "based_on": "2026-12-27",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "Sources now sit under the figures they support.",
+  "why": "Sources placed next to the figures; references not yet used removed.",
   "eyebrow": "Less, chosen well.",
   "dek": "Luxury used to be measured in marble and thread count. This chapter follows its slow migration towards time, privacy, attention and the feeling of somewhere real.",
   "blocks": [
@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful.\n\nWe follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods."
+      "text": "The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful.\n\nSource: [PoB Hotels, via European Spa Magazine](https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/), November 2026\n\nWe follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain & Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods.\n\nSource: [Bain & Company](https://www.bain.com/about/media-center/press-releases/2026/global-luxury-holds-steady-at-1.5-trillion-as-experiences-and-new-consumer-priorities-reshape-growth-bain-company), November 2026"
     },
     {
       "id": "quote-1",
@@ -50,9 +50,6 @@
       "id": "sources",
       "type": "sources",
       "ids": [
-        "un-tourism",
-        "eurostat-tourism",
-        "ine-es",
         "bain-company-global-luxury-holds-steady",
         "european-spa-magazine-pob-hotels-reveals-2027"
       ]

@@ -51,7 +51,8 @@ def load():
                 sys.exit(f"living report: {r['_path']} says chapter {r.get('chapter')!r}")
             if r.get("status") == "published":
                 items.append(r)
-        items.sort(key=lambda r: r["date"])
+        # a second revision on the same day is <date>-2.json: it comes after <date>.json
+        items.sort(key=lambda r: (r["date"], len(r["_path"]), r["_path"]))
         for i, r in enumerate(items):
             r["_n"] = i + 1
             r["_prev"] = items[i - 1] if i else None
@@ -363,8 +364,7 @@ def latest_signals(vis, sources, base, limit=6):
                     items.append((r["date"], -i, c, s))
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     if not items:
-        return ('<section class="latest" aria-labelledby="ls-h"><h2 class="lbl" id="ls-h">Latest signals</h2>'
-                '<p class="latest-empty">The daily research starts here. New evidence will appear as it is reviewed and added to the report.</p></section>')
+        return ""  # nothing to show yet
     li = ""
     for d, _, c, s in items[:limit]:
         src = sources.get(s.get("source")) or {}

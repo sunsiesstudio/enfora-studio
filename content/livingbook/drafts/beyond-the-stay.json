@@ -1,9 +1,9 @@
 {
   "chapter": "beyond-the-stay",
   "based_on": "2026-12-27",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "Sources now sit under the figures they support.",
+  "why": "Sources placed next to the figures; references not yet used removed.",
   "eyebrow": "After the door closes.",
   "dek": "A stay does not begin at check-in or end at check-out. This chapter follows the guest before, during and long after, and asks what a lasting relationship with a place looks like.",
   "blocks": [
@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season. SiteMinder's latest survey of more than 12,000 travellers in 14 of the largest tourism markets points the same way: 39.1% say a memorable experience would bring them back to a hotel, up from 36.7% a year earlier, while among those who choose chain hotels, loyalty benefits as a reason to book fell from 38.5% to 30.8%.\n\nWe study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a great loyalty programme can sway their choice of hotel, a measure taken among people already inside the scheme."
+      "text": "Most hotels know their guests for a few days and then lose them to a booking platform. The ones that are remembered keep a thread: a letter, a recipe, a reason to come back in another season. SiteMinder's latest survey of more than 12,000 travellers in 14 of the largest tourism markets points the same way: 39.1% say a memorable experience would bring them back to a hotel, up from 36.7% a year earlier, while among those who choose chain hotels, loyalty benefits as a reason to book fell from 38.5% to 30.8%.\n\nSource: [SiteMinder](https://www.hospitalitynet.org/news/4135378/siteminder-worlds-largest-research-on-hotel-guests-reveals-a-more-purposeful-traveller-in-2027), November 2026\n\nWe study that thread here, and how loyalty might work without points. The counter-evidence deserves a hearing: in an October 2026 survey of some 9,000 members of Global Hotel Alliance's own Discovery programme, 91% said a great loyalty programme can sway their choice of hotel, a measure taken among people already inside the scheme.\n\nSource: [Global Hotel Alliance](https://c7b497de-95df-458b-b345-b73c25d2c274.filesusr.com/ugd/6f53ab_6e16fe378d2647ae92a1d9a7ffc96774.pdf), December 2026"
     },
     {
       "id": "quote-1",
@@ -46,9 +46,6 @@
       "id": "sources",
       "type": "sources",
       "ids": [
-        "un-tourism",
-        "eurostat-tourism",
-        "ine-es",
         "global-hotel-alliance-2027-travel-trends-survey",
         "hospitality-net-siteminder-world-s-largest-resea"
       ]
