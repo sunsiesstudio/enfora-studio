@@ -47,9 +47,9 @@
     },
     {
       "key": "u8",
-      "en": "A small hotel on the water",
-      "es": "Un hotel pequeño junto al agua",
-      "ca": "Un hotel petit vora l’aigua"
+      "en": "A small hotel on the lake",
+      "es": "Un hotel pequeño junto al lago",
+      "ca": "Un hotel petit vora el llac"
     },
     {
       "key": "u9",
@@ -443,9 +443,9 @@
     },
     {
       "key": "u74",
-      "en": "You marry by the water and have dinner on the lawn",
-      "es": "Te casas junto al agua y cenas en el jardín",
-      "ca": "Et cases vora l’aigua i sopes al jardí"
+      "en": "You marry by the lake and have dinner on the lawn",
+      "es": "Te casas junto al lago y cenas en el jardín",
+      "ca": "Et cases vora el llac i sopes al jardí"
     },
     {
       "key": "u75",
