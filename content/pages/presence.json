@@ -137,8 +137,8 @@
     {
       "key": "mm0",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "mp0",
@@ -149,8 +149,8 @@
     {
       "key": "mm2",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "mp2",
@@ -172,9 +172,9 @@
     },
     {
       "key": "exl",
-      "en": "See the case study",
-      "es": "Ver el caso de estudio",
-      "ca": "Veure el cas d’estudi"
+      "en": "How we did it",
+      "es": "Cómo lo hemos hecho",
+      "ca": "Com ho hem fet"
     },
     {
       "key": "cc",

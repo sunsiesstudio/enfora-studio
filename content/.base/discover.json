@@ -5,50 +5,44 @@
     {
       "key": "ndiscover",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "ndesire",
       "en": "Desire",
-      "es": "Desear",
-      "ca": "Desitjar"
+      "es": "Desea",
+      "ca": "Desitja"
     },
     {
       "key": "nbook",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "nanticipate",
       "en": "Anticipate",
-      "es": "Anticipar",
-      "ca": "Anticipar"
+      "es": "Anticipa",
+      "ca": "Anticipa"
     },
     {
       "key": "narrive",
       "en": "Arrive",
-      "es": "Llegar",
-      "ca": "Arribar"
+      "es": "Llega",
+      "ca": "Arriba"
     },
     {
       "key": "nreturn",
       "en": "Return",
-      "es": "Volver",
-      "ca": "Tornar"
-    },
-    {
-      "key": "lbl",
-      "en": "Website & visibility",
-      "es": "Web y visibilidad",
-      "ca": "Web i visibilitat"
+      "es": "Vuelve",
+      "ca": "Torna"
     },
     {
       "key": "w",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "g",
@@ -178,9 +172,9 @@
     },
     {
       "key": "sdm_rd",
-      "en": "Read the case",
-      "es": "Leer el caso",
-      "ca": "Llegir el cas"
+      "en": "How we did it",
+      "es": "Cómo lo hemos hecho",
+      "ca": "Com ho hem fet"
     },
     {
       "key": "sdm_t1",
@@ -233,8 +227,8 @@
     {
       "key": "nxw",
       "en": "Desire",
-      "es": "Desear",
-      "ca": "Desitjar"
+      "es": "Desea",
+      "ca": "Desitja"
     },
     {
       "key": "ch",

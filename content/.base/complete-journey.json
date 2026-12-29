@@ -149,8 +149,8 @@
     {
       "key": "mm0",
       "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "es": "Descubre",
+      "ca": "Descobreix"
     },
     {
       "key": "mp0",
@@ -161,8 +161,8 @@
     {
       "key": "mm1",
       "en": "Desire",
-      "es": "Desear",
-      "ca": "Desitjar"
+      "es": "Desea",
+      "ca": "Desitja"
     },
     {
       "key": "mp1",
@@ -173,8 +173,8 @@
     {
       "key": "mm2",
       "en": "Book",
-      "es": "Reservar",
-      "ca": "Reservar"
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "mp2",
@@ -185,8 +185,8 @@
     {
       "key": "mm3",
       "en": "Anticipate",
-      "es": "Anticipar",
-      "ca": "Anticipar"
+      "es": "Anticipa",
+      "ca": "Anticipa"
     },
     {
       "key": "mp3",
@@ -197,8 +197,8 @@
     {
       "key": "mm4",
       "en": "Arrive",
-      "es": "Llegar",
-      "ca": "Arribar"
+      "es": "Llega",
+      "ca": "Arriba"
     },
     {
       "key": "mp4",
@@ -209,8 +209,8 @@
     {
       "key": "mm5",
       "en": "Return",
-      "es": "Volver",
-      "ca": "Tornar"
+      "es": "Vuelve",
+      "ca": "Torna"
     },
     {
       "key": "mp5",
@@ -232,9 +232,9 @@
     },
     {
       "key": "exl",
-      "en": "See the case study",
-      "es": "Ver el caso de estudio",
-      "ca": "Veure el cas d’estudi"
+      "en": "How we did it",
+      "es": "Cómo lo hemos hecho",
+      "ca": "Com ho hem fet"
     },
     {
       "key": "cc",
