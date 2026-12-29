@@ -1,9 +1,9 @@
 {
   "chapter": "invisible-technology",
   "based_on": "2026-12-27",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "New figures on how far travellers trust AI when they choose and book a hotel.",
+  "why": "New survey evidence from members of a hotel loyalty programme.",
   "eyebrow": "The disappearing interface.",
   "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
   "blocks": [
@@ -52,6 +52,11 @@
       "type": "heading",
       "numeral": "II",
       "title": "Where technology should be felt, and where it should disappear"
+    },
+    {
+      "id": "assistants",
+      "type": "text",
+      "text": "The stay starts with a search, and more of that search now goes through an AI assistant. In a survey of 9,000 members of its loyalty programme, published in November 2026, Global Hotel Alliance found that 81% expect to use AI tools such as ChatGPT, Gemini or Claude for their trips in 2027. Their trust has limits: 37% trust AI to recommend the right hotel, and only 4% would let it book travel for them.\n\nAn assistant may suggest the hotel, but very few of these travellers would let it make the booking, so what a hotel says about itself has to be clear to the assistant that reads it and to the guest who decides."
     },
     {
       "id": "compare",
@@ -157,7 +162,8 @@
         "eurostat-tourism",
         "enfora-interviews",
         "hotel-technology-news-research-58-of-hotel",
-        "hospitality-net-your-hotel-has-ai"
+        "hospitality-net-your-hotel-has-ai",
+        "global-hotel-alliance-global-hotel-alliance-reve"
       ]
     }
   ]
