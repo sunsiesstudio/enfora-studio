@@ -226,9 +226,9 @@
     },
     {
       "key": "g5",
-      "en": "At the hotel they find the same brand as on the website.",
-      "es": "En el hotel encuentran la misma marca que en la web.",
-      "ca": "A l’hotel troben la mateixa marca que al web."
+      "en": "At the hotel they find the same brand as&nbsp;on&nbsp;the&nbsp;website.",
+      "es": "En el hotel encuentran la misma marca que&nbsp;en&nbsp;la&nbsp;web.",
+      "ca": "A l’hotel troben la mateixa marca que&nbsp;al&nbsp;web."
     },
     {
       "key": "op5",
