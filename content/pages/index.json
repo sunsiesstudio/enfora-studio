@@ -83,8 +83,8 @@
     {
       "key": "vh",
       "en": "Your guest’s <em>journey</em>",
-      "es": "El viaje <em>de tu huésped</em>",
-      "ca": "El viatge <em>del teu hoste</em>"
+      "es": "El viaje <em>de&nbsp;tu&nbsp;huésped</em>",
+      "ca": "El viatge <em>del&nbsp;teu&nbsp;hoste</em>"
     },
     {
       "key": "vp",
