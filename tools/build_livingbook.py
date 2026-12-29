@@ -153,7 +153,8 @@ def block(b, sources, ch):
             m = b["margin"]
             aside = f'<aside class="side"><span class="side-l">{e(m.get("label", "Note"))}</span>{m["text"]}</aside>'
         cls = " dropcap" if b.get("dropcap") else ""
-        return f'<div class="blk text{cls}"><div class="main prose">{b["html"]}</div>{aside}</div>'
+        prose = re.sub(r"<p>(Sources?: )", r'<p class="src-line">\1', b["html"])
+        return f'<div class="blk text{cls}"><div class="main prose">{prose}</div>{aside}</div>'
     if t == "heading":
         return f'<h2 class="blk sec" id="{e(b["id"])}"><span class="num">{e(b.get("numeral"))}</span><span>{e(b["title"])}</span></h2>'
     if t == "figure":

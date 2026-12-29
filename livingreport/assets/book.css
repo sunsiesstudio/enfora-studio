@@ -618,3 +618,13 @@ h1, h2, h3 { font-family: var(--display); -webkit-text-stroke: var(--heavy) curr
 /* labels set in the sans keep their own weight; small serif sizes get a finer stroke so they stay open */
 .lbl, .sec .num, .pager .lbl, .state .ledger .lbl-i { -webkit-text-stroke: 0; }
 .bar-t, .vitals dd, .stamp time, .versions time, .compare tbody th, .rg-b a, .asof strong { --heavy: .017em; }
+
+/* the closing section is one column: revised blocks in it do not carry the reading grid's text and margin columns */
+.state, .state .chg { grid-template-columns: minmax(0, 1fr); }
+.state .chg, .state .chg > * { grid-column: 1 / -1; }
+.state-cols > .chg { grid-column: auto; }
+@media (max-width: 720px) { .pager { grid-template-columns: minmax(0, 1fr); } }
+
+/* a source line under the paragraph it backs: a paragraph that starts with "Source:" or "Sources:" */
+.prose p.src-line { margin-top: .55em; font: 450 14px/1.45 var(--text); letter-spacing: -.01em; color: var(--taupe); }
+.src-line a { color: inherit; text-underline-offset: .18em; }
