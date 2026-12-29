@@ -1,0 +1,70 @@
+{
+  "chapter": "the-new-luxury",
+  "date": "2026-12-29",
+  "status": "published",
+  "demo": false,
+  "approved_by": "Enfora Studio",
+  "summary": "Sources now sit under the figures they support.",
+  "changes": [
+    {
+      "block": "opening",
+      "kind": "revised",
+      "why": "Sources placed next to the figures; references not yet used removed.",
+      "sources": []
+    },
+    {
+      "block": "sources",
+      "kind": "revised",
+      "why": "Sources placed next to the figures; references not yet used removed.",
+      "sources": []
+    }
+  ],
+  "eyebrow": "Less, chosen well.",
+  "dek": "Luxury used to be measured in marble and thread count. This chapter follows its slow migration towards time, privacy, attention and the feeling of somewhere real.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>The vocabulary of luxury is changing faster than its buildings. Words like exclusive and opulent are giving way to quiet, private, unhurried, local. Access is part of it: in a PoB Hotels survey of 2,039 UK hotel guests, drawn from PoB's own subscribers and guests, 90% said private access could influence where they stay, and 35% had deliberately avoided posting about a special travel experience because sharing it would make it feel less meaningful.</p><p>Source: <a href=\"https://europeanspamagazine.com/pob-hotels-reveals-2027-luxury-travel-trends-report/\">PoB Hotels, via European Spa Magazine</a>, November 2026</p><p>We follow that shift carefully: not every change in language is a change in what guests actually pay for. Some of it already shows in the spending: Bain &amp; Company forecasts luxury experiences, from hotels and fine dining to cruises and private jets, at €533 billion in 2026, growing 2–4%, against €367 billion for personal luxury goods.</p><p>Source: <a href=\"https://www.bain.com/about/media-center/press-releases/2026/global-luxury-holds-steady-at-1.5-trillion-as-experiences-and-new-consumer-priorities-reshape-growth-bain-company\">Bain &amp; Company</a>, November 2026</p>"
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The rarest thing a hotel can offer is an hour that belongs to nobody else.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Wellbeing moving from the spa into the whole stay: sleep, food, pace.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "Privacy becoming a design brief rather than a room category.",
+          "kind": "hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "Is authenticity still a luxury once every hotel claims it?",
+        "What does luxury mean to a guest who works while travelling?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "bain-company-global-luxury-holds-steady",
+        "european-spa-magazine-pob-hotels-reveals-2027"
+      ]
+    }
+  ],
+  "stage": "in-progress"
+}
