@@ -266,7 +266,8 @@ def theme():
         if val: css.append(f"--{role}:" + val); faces += face
     for k, v in (t.get("sizes") or {}).items():
         if v: css.append(f"--{k}:{v}")
-    style = '<style id="cms-theme">' + faces.replace("\n", "") + ':root{' + ";".join(css) + "}</style>"
+    # touch-action: a quick double tap must not zoom the page on iPhone (pinch zoom still works)
+    style = '<style id="cms-theme">' + faces.replace("\n", "") + ':root{' + ";".join(css) + "}html{touch-action:manipulation}</style>"
     files = []
     for lang in ("", "es/", "ca/"):
         files += [os.path.join(ROOT, lang + r) for r in PAGES]
