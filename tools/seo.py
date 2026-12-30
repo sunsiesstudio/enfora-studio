@@ -338,6 +338,7 @@ ALT = {
  "sdm-ipad": "Sol de Mar guest portal on the front desk iPad (concept project)",
  "sdm-letter": "Sol de Mar welcome letter on the house paper, next to a wax-sealed envelope (concept project)",
  "bench-sea": "Stone bench with cushions on a terrace facing the sea",
+ "card-enfora": "Enfora card thanking a hotel for writing, on a stone table with burgundy flowers",
  "card-table": "Welcome card and envelopes on a stone table with burgundy flowers",
  "house-sunset": "Stone house with bougainvillea and a pool at sunset",
  "logo": "Enfora Studio", "logo-cream": "Enfora Studio",
@@ -370,7 +371,7 @@ ALT = {
  "blog-marca-1": "Envelope with a burgundy wax seal and a fountain pen on travertine",
  "blog-marca-2": "Leather key tag, menu card and folded linen napkin on stone",
  "blog-trabajo-1": "Open suitcase on a luggage rack in a hotel room facing the sea",
- "blog-trabajo-2": "Designer's desk with a moodboard, fabric swatches and a laptop",
+ "blog-trabajo-2": "Work table with photos, a colour palette and a laptop",
 }
 PREFIX_ALT = [("mk-inv", "Sol de Mar digital invitation on a phone (concept project)"), ("mk-g-", "Sol de Mar invitation: the days ahead (concept project)"),
               ("mk-book", "Sol de Mar booking on a phone (concept project)"), ("mk-p-", "Sol de Mar guest portal on a phone (concept project)"),
