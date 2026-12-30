@@ -35,7 +35,7 @@ UI = {
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
  "ch": ("How does a guest <em>see your website?</em>", "¿Cómo ve tu web <em>un huésped?</em>", "Com veu el teu web <em>un hoste?</em>"),
  "cb": ("Request a free website review", "Pide tu revisión gratuita", "Demana la revisió gratuïta"),
- "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Hoteles de muestra", "Hotels de mostra"), "nC": ("Contact", "Contacto", "Contacte"),
+ "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Hoteles de muestra", "Hotels de mostra"), "nC": ("Contact", "Contacto", "Contacte"), "nA": ("Studio", "Estudio", "Estudi"), "nAud": ("Free review", "Revisión gratuita", "Revisió gratuïta"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
@@ -73,6 +73,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
 .top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0;white-space:nowrap}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
+.mnu,.top nav a.mo{display:none}
 .jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
 .jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 32px}
 .jh .gl{font:400 clamp(26px,2.6vw,38px)/1.15 var(--serif);color:var(--wine);max-width:34ch;margin-bottom:0}.jh .gl em{color:var(--rose)}
@@ -137,8 +138,18 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
 @media(max-width:860px){
- .top .wrap{gap:12px}.top nav{position:fixed;left:0;right:0;top:80px;padding:10px var(--pad) 12px;gap:20px;overflow-x:auto;scrollbar-width:none;background:var(--cream);border-bottom:1px solid var(--line)}.top nav::-webkit-scrollbar{display:none}
- .lang{margin-left:auto}.jh{padding:168px 0 48px}.jh h1{margin:12px 0 20px}.ah{padding-top:172px}
+ .top .wrap{gap:12px;justify-content:space-between}.top img{height:36px}
+ .mnu{display:block;background:none;border:0;padding:0;color:var(--wine);width:44px;height:44px;cursor:pointer}
+ .mnu path{transition:transform .35s ease;transform-origin:12px 12px;stroke-linecap:round}
+ .top.open .mnu .m1{transform:translateY(5px) rotate(45deg) scaleX(.78)}.top.open .mnu .m2{transform:translateY(-5px) rotate(-45deg) scaleX(.78)}
+ .top:not(.open) nav,.top:not(.open) .lang{display:none}
+ .top.open{bottom:0;background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0}
+ .top.open nav{position:fixed;left:0;right:0;top:80px;bottom:0;flex-direction:column;gap:0;margin:0;padding:24px var(--pad) 104px;overflow-y:auto;background:var(--cream)}
+ .top.open nav a,.top.open nav a:not([aria-current]){display:block;font:400 40px/1.1 var(--serif);letter-spacing:0;text-transform:none;padding:7px 0}
+ .top.open nav a[aria-current]{font-style:italic;color:var(--rose);text-decoration:none}
+ .top.open .lang{position:fixed;left:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom));z-index:1;margin:0;gap:30px}
+ .top.open .lang :is(a,button){font-size:26px;letter-spacing:.04em;min-width:0;padding:0}
+ .lang{margin-left:auto}.jh{padding:124px 0 48px}.jh h1{margin:12px 0 20px}.ah{padding-top:128px}
  .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
  .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}.hero-img.w img{aspect-ratio:auto;height:auto}
 }"""
@@ -161,15 +172,18 @@ def head(title, desc, url, img, extra="", date=None):
 {extra}<style>{CSS}</style></head><body>"""
 
 LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div>'
+# phones: the same menu button and full-screen menu as the home and the service pages
+MENU = """<button class="mnu" type="button" aria-expanded="false" aria-label="Menu"><svg width="24" height="24" viewbox="0 0 24 24" aria-hidden="true"><path class="m1" d="M0 7h24" stroke="currentColor" stroke-width="1.4"></path><path class="m2" d="M0 17h24" stroke="currentColor" stroke-width="1.4"></path></svg></button>"""
+MENUJS = """<script>(()=>{const t=document.querySelector('.top'),b=t.querySelector('.mnu'),set=o=>{t.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};b.addEventListener('click',()=>set(!t.classList.contains('open')));addEventListener('keydown',e=>{if(e.key==='Escape'&&t.classList.contains('open')){set(false);b.focus()}});matchMedia('(min-width:861px)').addEventListener('change',()=>set(false));addEventListener('pageshow',()=>set(false))})()</script>"""
 def header(cur):
     a = ' aria-current="page"' if cur else ""
     return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
-<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
-{LANGBTN}</div></header>"""
+<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a class="mo" href="../index.html#studio">{multi(lambda l:u('nA',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a class="mo" href="../index.html#audit">{multi(lambda l:u('nAud',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
+{LANGBTN}{MENU}</div></header>"""
 def foot():
     return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a></div></section>
 <footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
-</body></html>"""
+{MENUJS}</body></html>"""
 
 def card(p):
     def inner(l):
@@ -179,17 +193,13 @@ def card(p):
     return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
 HOTELS = [
- ("undone", "Undone", "Norfolk", "#EBDD9C", "undone-devices", ("Bow-tied curtains, a quiet lake and weddings on the lawn.", "Cortinas con lazo, un lago tranquilo y bodas en el jardín.", "Cortines amb llaç, un llac tranquil i casaments al jardí."),
-  ["undone/index.html", "undone/index.html#book", "undone/invite.html", "undone/my-stay.html", "undone/in-room.html", "undone/index.html#weddings"]),
- ("sol-de-mar", "Sol de Mar", "Begur", "#E6D6C3", "svc-web", ("A stone house by the sea, with a spa and weddings on the cliff.", "Una casa de piedra frente al mar, con spa y bodas en el acantilado.", "Una casa de pedra davant del mar, amb spa i casaments al penya-segat."),
-  ["sol-de-mar/index.html", "sol-de-mar/index.html#book", "sol-de-mar/invite.html", "sol-de-mar/my-stay.html", "sol-de-mar/stationery.html", "sol-de-mar/index.html#weddings"]),
- ("endins", "Endins", "Barcelona", "#C9DCCB", "endins-devices", ("A green door in Gràcia, eight rooms, a spa and a cat.", "Una puerta verde en Gràcia, ocho habitaciones, un spa y un gato.", "Una porta verda a Gràcia, vuit habitacions, un spa i un gat."),
-  ["endins/index.html", "endins/index.html#book", "endins/invitacio.html", "endins/la-meva-estada.html", "endins/a-lhabitacio.html", "endins/index.html#spa"]),
+ ("undone", "Undone", "Norfolk", "#EBDD9C", "undone-devices", ("Bow-tied curtains, a quiet lake and weddings on the lawn.", "Cortinas con lazo, un lago tranquilo y bodas en el jardín.", "Cortines amb llaç, un llac tranquil i casaments al jardí."), "undone/index.html"),
+ ("sol-de-mar", "Sol de Mar", "Begur", "#E6D6C3", "svc-web", ("A stone house by the sea, with a spa and weddings on the cliff.", "Una casa de piedra frente al mar, con spa y bodas en el acantilado.", "Una casa de pedra davant del mar, amb spa i casaments al penya-segat."), "sol-de-mar/index.html"),
+ ("endins", "Endins", "Barcelona", "#C9DCCB", "endins-devices", ("A green door in Gràcia, eight rooms, a spa and a cat.", "Una puerta verde en Gràcia, ocho habitaciones, un spa y un gato.", "Una porta verda a Gràcia, vuit habitacions, un spa i un gat."), "endins/index.html"),
 ]
-PIECES = [("Booking", "La reserva", "La reserva"), ("Invitation", "La invitación", "La invitació"), ("Guest portal", "El portal del huésped", "El portal de l’hoste"), ("Pieces in the room", "Las piezas de la habitación", "Les peces de l’habitació"), ("Weddings", "Bodas", "Casaments")]
 CASES = [("complete-journey", ("The whole project", "El proyecto completo", "El projecte complet")), ("website", ("Website and booking", "La web y la reserva", "La web i la reserva")), ("identity", ("Identity", "La identidad", "La identitat")), ("before-arrival", ("Invitation and portal", "La invitación y el portal", "La invitació i el portal")), ("in-the-room", ("In the room", "En la habitación", "A l’habitació"))]
 HUI = {"h": ("The three hotels", "Los tres hoteles", "Els tres hotels"), "p": ("Fictional hotels, designed to show how we work. Everything in them can be opened and tried.", "Son hoteles ficticios, diseñados para enseñar cómo trabajamos. Puedes abrir y probar cada parte.", "Són hotels ficticis, dissenyats per ensenyar com treballem. Pots obrir i provar cada part."),
-       "web": ("Visit the website", "Visitar la web", "Visitar la web"), "try": ("Try it", "Pruébalo", "Prova-ho"), "how": ("How we made it", "Cómo lo hicimos", "Com ho vam fer"), "art": ("Articles", "Artículos", "Articles")}
+       "web": ("Visit the website", "Visitar la web", "Visitar la web"), "how": ("How we made it", "Cómo lo hicimos", "Com ho vam fer"), "art": ("Articles", "Artículos", "Articles")}
 HCSS = """<style>.hs{padding-bottom:var(--sec)}.hs .sh{margin-bottom:56px}.hs h2.t,.arts h2.t{font-size:clamp(40px,4.6vw,72px);line-height:1}.hs .sh p{margin-top:18px;max-width:46ch}
 .ht{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.ho{scroll-margin-top:110px;display:flex;flex-direction:column}.ho .im{display:flex;align-items:center;aspect-ratio:4/3;overflow:hidden;margin-bottom:24px}.ho .im img{width:100%;height:auto}.ho .im.full img{height:100%;object-fit:cover}
 .ho h3{font-size:clamp(34px,3vw,46px);line-height:1}.ho .lbl{margin-top:8px}.ho .d{margin:14px 0 22px;max-width:34ch}
@@ -199,13 +209,10 @@ HCSS = """<style>.hs{padding-bottom:var(--sec)}.hs .sh{margin-bottom:56px}.hs h2
 @media(max-width:860px){.ht{grid-template-columns:minmax(0,1fr);gap:96px}.ho{scroll-margin-top:130px}.hs .sh{margin-bottom:44px}}</style>"""
 def hotels(posts):
     i = L.index(CUR); t = lambda k: HUI[k][i]; have = {p["slug"] for p in posts}; out = ""
-    for slug, name, place, bg, img, desc, urls in HOTELS:
-        pcs = list(PIECES)
-        if slug == "endins": pcs[4] = ("Spa", "Spa", "Spa")
-        tr = "".join(f'<li><a href="../{h}">{p[i]}</a></li>' for p, h in zip(pcs, urls[1:]))
+    for slug, name, place, bg, img, desc, site in HOTELS:
         cs = "".join(f'<li><a href="case-{slug}-{k}.html">{n[i]}</a></li>' for k, n in CASES if f"case-{slug}-{k}" in have)
         how = f'<h4>{t("how")}</h4><ul>{cs}</ul>' if cs else ""  # cases appear as they are published
-        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{urls[0]}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{urls[0]}">{t("web")}</a><h4>{t("try")}</h4><ul>{tr}</ul>{how}</article>'
+        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{site}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{site}">{t("web")}</a>{how}</article>'
     return f'{HCSS}<section class="hs"><div class="wrap"><div class="sh"><h2 class="t">{t("h")}</h2><p>{t("p")}</p></div><div class="ht">{out}</div></div></section>'
 
 def write(rel, html_en_paths, lang):
