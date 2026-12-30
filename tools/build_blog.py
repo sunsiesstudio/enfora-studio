@@ -231,8 +231,10 @@ def main():
     today = os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
     # Future-dated posts wait for their day. With "linked": true the page itself stays online meanwhile, without a date,
     # so links from the service pages keep working; it is not listed in the Journal, the feed or "More from the Journal".
-    waiting = [p for p in posts if p["date"] > today and p.get("linked")]
-    posts = [p for p in posts if p["date"] <= today]
+    # "archived": true (the admin's Archivar button) does the same with no date to come back.
+    listed = lambda p: p["date"] <= today and not p.get("archived")
+    waiting = [p for p in posts if not listed(p) and p.get("linked")]
+    posts = [p for p in posts if listed(p)]
     posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
     for lang in L:
         CUR = lang
@@ -248,7 +250,7 @@ def main():
         write("blog/index.html", s, lang)
         # posts
         for p in posts + waiting:
-            shown = p["date"] <= today
+            shown = listed(p)
             e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
             s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"] if shown else None)
             s += header(False)
