@@ -245,7 +245,7 @@ PAGE_META = {
  "legal.html": ("Legal notice · Enfora Studio", "Who runs Enfora Studio, how this website may be used, intellectual property and applicable law."),
  "privacy.html": ("Privacy and cookies · Enfora Studio", "What data Enfora Studio collects through its contact form, what it is used for, how long it is kept and your rights. Analytics only with your consent."),
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
-   "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
+   "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues."),
 }
 OG_IMG = {"index.html": "share-home.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
           "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "return.html": "mo-return.jpg", "presence.html": "svc-web.jpg",
@@ -278,7 +278,7 @@ META_ES = {
  "complete-journey.html": ("Diseño del viaje del huésped para aperturas · Enfora Studio",
    "El viaje completo: marca, web, reserva, antes de llegar y piezas en la habitación como una sola historia, para aperturas, reformas y reposicionamientos."),
  "blog/index.html": ("Journal: diseño, marca e IA para hoteles · Enfora Studio",
-   "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar."),
+   "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda."),
  "legal.html": ("Aviso legal · Enfora Studio", "Quién está detrás de Enfora Studio, cómo se puede usar esta web, propiedad intelectual y ley aplicable."),
  "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Analítica solo con tu permiso."),
 }
@@ -304,7 +304,7 @@ META_CA = {
  "complete-journey.html": ("Disseny del viatge de l'hoste per a obertures · Enfora Studio",
    "El viatge complet: marca, web, reserva, abans d'arribar i peces a l'habitació com una sola història, per a obertures, reformes i reposicionaments."),
  "blog/index.html": ("Journal: disseny, marca i IA per a hotels · Enfora Studio",
-   "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."),
+   "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament."),
  "legal.html": ("Avís legal · Enfora Studio", "Qui hi ha darrere d'Enfora Studio, com es pot fer servir aquest web, propietat intel·lectual i llei aplicable."),
  "privacy.html": ("Privacitat i galetes · Enfora Studio", "Quines dades recull Enfora Studio amb el formulari de contacte, per a què les fa servir, quant de temps les guarda i els teus drets. Analítica només amb el teu permís."),
 }
