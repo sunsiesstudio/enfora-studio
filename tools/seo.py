@@ -338,7 +338,7 @@ ALT = {
  "sdm-ipad": "Sol de Mar guest portal on the front desk iPad (concept project)",
  "sdm-letter": "Sol de Mar welcome letter on the house paper, next to a wax-sealed envelope (concept project)",
  "bench-sea": "Stone bench with cushions on a terrace facing the sea",
- "card-enfora": "Enfora card and an envelope on a stone table with burgundy flowers",
+ "blog-trabajo-prints": "Printed photographs of a small stone hotel laid out on a table: a bedroom, stairs, a breakfast table, a green door and a pool",
  "card-table": "Welcome card and envelopes on a stone table with burgundy flowers",
  "house-sunset": "Stone house with bougainvillea and a pool at sunset",
  "logo": "Enfora Studio", "logo-cream": "Enfora Studio",
