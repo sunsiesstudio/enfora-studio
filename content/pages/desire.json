@@ -46,15 +46,15 @@
     },
     {
       "key": "g",
-      "en": "Before deciding, guests <em>compare several&nbsp;hotels.</em>",
-      "es": "Antes de decidir, el huésped <em>compara varios&nbsp;hoteles.</em>",
-      "ca": "Abans de decidir, l’hoste <em>compara uns&nbsp;quants&nbsp;hotels.</em>"
+      "en": "With several hotels open on their phone, guests <em>choose the one that catches&nbsp;their&nbsp;eye.</em>",
+      "es": "Con varios hoteles abiertos en el móvil, el&nbsp;huésped <em>elige el que le entra por&nbsp;los&nbsp;ojos.</em>",
+      "ca": "Amb uns quants hotels oberts al mòbil, l’hoste <em>tria el que li entra pels&nbsp;ulls.</em>"
     },
     {
       "key": "in",
-      "en": "We work on the brand, photos and copy so yours stands out and it is clear why it costs what&nbsp;it&nbsp;costs.",
-      "es": "Trabajamos la marca, las fotos y los textos para que el tuyo se distinga y se vea por qué cuesta lo&nbsp;que&nbsp;cuesta.",
-      "ca": "Treballem la marca, les fotos i els textos perquè el teu es distingeixi i es vegi per què costa el&nbsp;que&nbsp;costa."
+      "en": "We work on the brand, photos and copy so your hotel looks like no other and its&nbsp;price&nbsp;makes&nbsp;sense.",
+      "es": "Trabajamos la marca, las fotos y los textos para que tu hotel no se parezca a ningún otro y se entienda lo&nbsp;que&nbsp;cuesta.",
+      "ca": "Treballem la marca, les fotos i els textos perquè el teu hotel no s’assembli a cap altre i s’entengui el&nbsp;que&nbsp;costa."
     },
     {
       "key": "h_inc",
@@ -216,8 +216,8 @@
   "images": [
     {
       "id": "i1",
-      "src": "img/mo-desire4.webp",
-      "alt": "Endins brand pieces over the hotel entrance: logo card, invitation envelope and digital room card"
+      "src": "img/mo-desire5.webp",
+      "alt": "Three hotel websites on three phones: two almost identical ones, and Endins, a fictional hotel, with its own brand and photos"
     },
     {
       "id": "i2",
