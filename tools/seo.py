@@ -178,6 +178,8 @@ def page_nodes(rel, html):
                 "image": bp.get("image") or prop(html, "og:image"), "inLanguage": lang,
                 "author": {"@id": FOUNDER}, "publisher": {"@id": ORG}, "isPartOf": {"@id": SITE_URL + url_path("blog/index.html", lang) + "#blog"}}
         post["dateModified"] = bp.get("dateModified") or post["datePublished"]
+        if not post["datePublished"]:  # waiting for its day in the Journal
+            del post["datePublished"], post["dateModified"]
         nodes = base + [post]
         if "case-sol-de-mar" in rel:
             post["about"] = {"@id": SITE_URL + "#sol-de-mar"}
@@ -367,6 +369,10 @@ ALT = {
  "ed-ask": "Phone on an unfolded map, asking an AI assistant for a hotel near the sea, next to a pair of sunglasses",
  "ed-search": "Phone on an unfolded map, searching Google for a hotel near the sea, next to a pair of sunglasses",
  "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
+ "ed-matchboxes": "Rows of identical white matchboxes with a single wine-red one among them",
+ "ed-seven": "Brass number 7 hanging crooked from one screw on a green hotel room door",
+ "ed-ledger": "Open handwritten reservations ledger with a fountain pen and a brass bell",
+ "ed-tape": "Tape measure stretched across a hotel bed made with white linen",
  "ed-bell": "Brass reception bell and a room key with a wine-red leather tag on white linen",
  "ed-tray": "Room service tray with a silver cloche, a flower and a key on a white bed",
  "ed-clock": "Brass travel clock and a glass of water beside an unmade bed",

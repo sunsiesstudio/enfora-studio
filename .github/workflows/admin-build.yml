@@ -1,5 +1,6 @@
 # Rebuilds the site after every change saved from the admin (enforastudio.com/admin):
 # applies content/, regenerates ES/CA, the Journal and SEO, and commits the result.
+# Every morning it also checks the Journal: if a post's date has arrived and it is not listed yet, it rebuilds.
 name: Build after admin edits
 on:
   push:
@@ -8,6 +9,8 @@ on:
       - "content/**"
       - "blog/posts/**"
       - "img/uploads/**"
+  schedule:
+    - cron: "17 5 * * *"  # 6:17 in Madrid in winter, 7:17 in summer
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,15 +23,24 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: "1"
+      TZ: Europe/Madrid
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install playwright beautifulsoup4 pillow markdown
-      - run: python -m playwright install --with-deps chromium
-      - run: python tools/build.py
+      - name: Is there a Journal post to publish today?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then python tools/journal_due.py >> "$GITHUB_OUTPUT"; else echo "build=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.due.outputs.build == 'true'
+        run: pip install playwright beautifulsoup4 pillow markdown
+      - if: steps.due.outputs.build == 'true'
+        run: python -m playwright install --with-deps chromium
+      - if: steps.due.outputs.build == 'true'
+        run: python tools/build.py
       - name: Commit the built site
+        if: steps.due.outputs.build == 'true'
         run: |
           git config user.name "Enfora Studio"
           git config user.email "hello@enfora.studio"
