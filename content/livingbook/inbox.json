@@ -657,7 +657,8 @@
         "note": "Resumen oficial abierto en la revista: muestra, resultado principal y propuesta de reparto. No pude leer el artículo completo.",
         "caveat": "Mide lo que la gente dice que haría, no lo que hace en un hotel. Los encuestados son posibles huéspedes que viven en España."
       },
-      "status": "pending"
+      "status": "discarded",
+      "decided": "2026-12-30"
     },
     {
       "id": "rs-invisible-technology-20261230-2",
