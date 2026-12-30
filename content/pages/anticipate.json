@@ -46,9 +46,9 @@
     },
     {
       "key": "g",
-      "en": "A few days before arriving, <em>guests have questions.</em>",
-      "es": "Unos días antes de llegar, <em>el huésped tiene dudas.</em>",
-      "ca": "Uns dies abans d’arribar, <em>l’hoste té dubtes.</em>"
+      "en": "A few days before arriving, <em>guests have&nbsp;questions.</em>",
+      "es": "Unos días antes de llegar, <em>el&nbsp;huésped tiene&nbsp;dudas.</em>",
+      "ca": "Uns dies abans d’arribar, <em>l’hoste té&nbsp;dubtes.</em>"
     },
     {
       "key": "in",
