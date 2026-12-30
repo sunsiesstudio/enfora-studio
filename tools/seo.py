@@ -372,6 +372,9 @@ ALT = {
  "blog-marca-2": "Leather key tag, menu card and folded linen napkin on stone",
  "blog-trabajo-1": "Open suitcase on a luggage rack in a hotel room facing the sea",
  "blog-trabajo-2": "Work table with photos, a colour palette and a laptop",
+ "blog-promo-key": "Every stay begins before the key: hotel key with a leather tag, by Enfora",
+ "blog-promo-key-es": "Every stay begins before the key: hotel key with a leather tag, by Enfora",
+ "blog-promo-key-ca": "Every stay begins before the key: hotel key with a leather tag, by Enfora",
  "blog-trends-suitcase": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet",
  "blog-trends-breakfast": "Breakfast for one on a white tablecloth, with a single cup of coffee",
 }
