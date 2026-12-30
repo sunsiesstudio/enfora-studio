@@ -63,6 +63,8 @@ ALT_TR = {
  "Booking a stay on a phone": ("Reservando una estancia en el móvil", "Reservant una estada al mòbil"),
  "Booking page on a phone resting on stone": ("Página de reserva en un móvil apoyado en piedra", "Pàgina de reserva en un mòbil recolzat en pedra"),
  "Candlelit table with burgundy flowers beside an infinity pool at sunset": ("Mesa con velas y flores granate junto a una piscina infinita al atardecer", "Taula amb espelmes i flors granat al costat d'una piscina infinita al capvespre"),
+ "Wine-red suitcase with a 2027 tag on a patterned hotel carpet": ("Una maleta de color vino con una etiqueta que dice 2027, sobre la moqueta estampada de un hotel", "Una maleta de color vi amb una etiqueta que diu 2027, sobre la moqueta estampada d'un hotel"),
+ "Breakfast for one on a white tablecloth, with a single cup of coffee": ("Desayuno para una persona sobre un mantel blanco, con una sola taza de café", "Esmorzar per a una persona sobre unes estovalles blanques, amb una sola tassa de cafè"),
  "Work table with photos, a colour palette and a laptop": ("Mesa de trabajo con fotos, una paleta de colores y un portátil", "Taula de treball amb fotos, una paleta de colors i un portàtil"),
  "Enfora card thanking a hotel for writing, on a stone table with burgundy flowers": ("Tarjeta de Enfora que da las gracias por escribir, en una mesa de piedra con flores granate", "Targeta d’Enfora que dona les gràcies per escriure, en una taula de pedra amb flors granat"),
  "Cream rotary telephone on white sheets": ("Teléfono de disco color crema sobre sábanas blancas", "Telèfon de disc de color crema sobre llençols blancs"),
