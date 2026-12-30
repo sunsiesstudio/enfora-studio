@@ -39,19 +39,16 @@ UI = {
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
-# How every article closes: our own picture, what we do and one button. Shown on posts with "promo": true.
+# Banner that closes an article (posts with "promo": true): one line, one button, our work.
 PROMO = {
- "en": ("It starts with your website", "At Enfora we design websites and brands for boutique hotels, from the first search to the next booking. The website, the emails, the key and the breakfast menu all look like the same place, and direct booking works with the engine you already have.",
-        "Send us your website and we’ll tell you, for free, three things you can improve to get more direct bookings.", "Request your free review"),
- "es": ("Empieza por tu web", "En Enfora diseñamos webs y marcas para hoteles boutique, de la primera búsqueda a la siguiente reserva. La web, los correos, la llave y la carta del desayuno parecen del mismo sitio, y la reserva directa funciona con el motor que ya tienes.",
-        "Mándanos tu web y te decimos, gratis, tres cosas que puedes mejorar para recibir más reservas directas.", "Pide tu revisión gratuita"),
- "ca": ("Comença pel teu web", "A Enfora dissenyem webs i marques per a hotels boutique, de la primera cerca a la següent reserva. El web, els correus, la clau i la carta de l’esmorzar semblen del mateix lloc, i la reserva directa funciona amb el motor que ja tens.",
-        "Envia’ns el teu web i et diem, gratis, tres coses que pots millorar per rebre més reserves directes.", "Demana la revisió gratuïta"),
+ "en": ("Websites and brands for boutique hotels", "Request your free review"),
+ "es": ("Webs y marcas para hoteles boutique", "Pide tu revisión gratuita"),
+ "ca": ("Webs i marques per a hotels boutique", "Demana la revisió gratuïta"),
 }
 def promo(l):
-    h, a, b, c = PROMO[l]
-    return (f'<figure class="in"><img src="../img/blog-promo-key.webp" srcset="../img/blog-promo-key-800.webp 800w, ../img/blog-promo-key.webp 1536w" sizes="(max-width: 900px) 100vw, 880px" alt="" loading="lazy"></figure>'
-            f'<h2>{h}</h2><p>{a}</p><p>{b}</p><p class="ask"><a href="../index.html#audit">{c}</a></p>')
+    t, c = PROMO[l]
+    return (f'<a class="banner" href="../index.html#audit"><span class="bt"><span class="bh">{t}</span><span class="bb">{c}</span></span>'
+            f'<img src="../img/undone-devices.webp" srcset="../img/undone-devices-900.webp 900w, ../img/undone-devices.webp 1600w" sizes="(max-width: 900px) 100vw, 480px" alt="" loading="lazy"></a>')
 def cat(c, l): return CAT.get(c, (c, c, c))[L.index(l)]
 def fdate(d, l):
     y, m, dd = map(int, d.split("-"))
@@ -126,7 +123,11 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body .go-row{display:flex;flex-wrap:wrap;gap:12px;margin:1em 0 2em}
 .body .go-row a{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid var(--wine);border-radius:999px;font:400 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--wine)}
 .body .go-row a::after{content:" →";margin-left:8px}
-.body .ask{margin:2em 0 0}.body .ask a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 40px;border-radius:999px;background:var(--wine);color:var(--cream);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}@media(max-width:700px){.body .ask a{display:flex}}
+.body .banner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:32px;margin:3.2em -96px 0;padding:48px 40px 48px 56px;background:#EFB7AE;color:var(--wine);text-decoration:none}
+.body .bh{display:block;font:400 clamp(32px,3vw,42px)/1.05 var(--serif);text-wrap:balance}
+.body .bb{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:28px;padding:0 32px;border-radius:999px;background:var(--wine);color:var(--cream);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.body .banner img{width:100%;height:auto}@media(hover:hover){.body .banner:hover .bb{background:var(--deep)}}
+@media(max-width:899px){.body .banner{grid-template-columns:minmax(0,1fr);gap:28px;margin:2.4em calc(-1*var(--pad)) 0;padding:40px var(--pad) 32px}.body .bb{display:flex;margin-top:24px}}
 .more{background:#EFE1CF;padding:var(--sec) 0}.more>.wrap>.lbl{margin-bottom:48px}
 .more .grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:48px}.more .grid .card:first-child{display:block;grid-column:auto}.more .grid .card:first-child figure{aspect-ratio:4/3;margin:0 0 24px}.more .grid .card:first-child h2,.more .card h2{font-size:clamp(26px,2.2vw,32px)}
 .all{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
