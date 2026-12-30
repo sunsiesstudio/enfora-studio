@@ -64,7 +64,7 @@ ALT_TR = {
  "Booking page on a phone resting on stone": ("Página de reserva en un móvil apoyado en piedra", "Pàgina de reserva en un mòbil recolzat en pedra"),
  "Candlelit table with burgundy flowers beside an infinity pool at sunset": ("Mesa con velas y flores granate junto a una piscina infinita al atardecer", "Taula amb espelmes i flors granat al costat d'una piscina infinita al capvespre"),
  "Work table with photos, a colour palette and a laptop": ("Mesa de trabajo con fotos, una paleta de colores y un portátil", "Taula de treball amb fotos, una paleta de colors i un portàtil"),
- "Enfora card thanking a hotel for writing, on a stone table with burgundy flowers": ("Tarjeta de Enfora que da las gracias por escribir, en una mesa de piedra con flores granate", "Targeta d’Enfora que dona les gràcies per escriure, en una taula de pedra amb flors granat"),
+ "Enfora card and an envelope on a stone table with burgundy flowers": ("Tarjeta de Enfora y un sobre en una mesa de piedra con flores granate", "Targeta d’Enfora i un sobre en una taula de pedra amb flors granat"),
  "Cream rotary telephone on white sheets": ("Teléfono de disco color crema sobre sábanas blancas", "Telèfon de disc de color crema sobre llençols blancs"),
  "Envelope with a burgundy wax seal and a fountain pen on travertine": ("Sobre con sello de lacre granate y una pluma sobre travertino", "Sobre amb segell de lacre granat i una ploma sobre travertí"),
  "Envelopes sealed with burgundy wax on a wooden table": ("Sobres sellados con lacre granate sobre una mesa de madera", "Sobres segellats amb lacre granat sobre una taula de fusta"),
