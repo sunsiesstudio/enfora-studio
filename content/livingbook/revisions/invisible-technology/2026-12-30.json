@@ -1,0 +1,162 @@
+{
+  "chapter": "invisible-technology",
+  "date": "2026-12-30",
+  "status": "published",
+  "demo": false,
+  "approved_by": "Enfora Studio",
+  "summary": "New plate photograph.",
+  "changes": [
+    {
+      "block": "plate-olive",
+      "kind": "revised",
+      "why": "Plate III.2 replaced with a photograph in the report's own style.",
+      "sources": []
+    }
+  ],
+  "eyebrow": "The disappearing interface.",
+  "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
+  "blocks": [
+    {
+      "id": "opening",
+      "type": "text",
+      "dropcap": true,
+      "html": "<p>For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.</p><p>This chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does <em>not</em> happen. Quieter tools will need another kind of proof, and few of the hotel leaders asked so far are gathering it. In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all.</p><p>Source: <a href=\"https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference\">Hospitality Net</a>, December 2026</p>",
+      "margin": {
+        "label": "Note",
+        "text": "We use <em>invisible</em> in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."
+      }
+    },
+    {
+      "id": "h1",
+      "type": "heading",
+      "numeral": "I",
+      "title": "From features to presence"
+    },
+    {
+      "id": "features",
+      "type": "text",
+      "html": "<p>A feature is something a guest is shown. Presence is something a guest feels. The distinction sounds soft, but it changes how a hotel decides what to build. A feature list grows; presence is edited.</p><p>In practice, presence looks like a pre-arrival message that asks one useful question instead of six; a booking flow that remembers the guest rather than interrogating them; a staff tool that frees the receptionist to look up from the screen at the exact moment someone walks in. The distance to that ideal is still measurable. In a Q4 2026 survey of 371 hotel practitioners by Starfleet Research, 31% of those using or testing guest-engagement tools said staff asked guests to repeat information at least daily, and 58% said staff called another department for the status of a task at least once a day.</p><p>Source: <a href=\"https://hoteltechnologynews.com/2026/12/research-58-of-hotel-operators-using-or-testing-guest-technology-still-follow-up-on-task-status-daily/\">Starfleet Research, via Hotel Technology News</a>, December 2026</p>",
+      "margin": {
+        "label": "See also",
+        "text": "Chapter 06, <em>Beyond the Stay</em>, follows the same guest after check-out."
+      }
+    },
+    {
+      "id": "plate-olive",
+      "type": "figure",
+      "size": "full",
+      "src": "img/ed-shoes.webp",
+      "src_small": "img/ed-shoes-800.webp",
+      "width": 895,
+      "height": 597,
+      "alt": "A pair of leather shoes outside a green hotel room door left ajar",
+      "caption": "Plate III.2 · Attention is the scarce resource of a holiday. Technology either protects it or spends it."
+    },
+    {
+      "id": "quote-1",
+      "type": "quote",
+      "text": "The guest should feel the hotel thinking ahead, not the software working.",
+      "cite": "Working principle, Enfora Studio",
+      "kind": "interpretation"
+    },
+    {
+      "id": "h2",
+      "type": "heading",
+      "numeral": "II",
+      "title": "Where technology should be felt, and where it should disappear"
+    },
+    {
+      "id": "assistants",
+      "type": "text",
+      "html": "<p>The stay starts with a search, and more of that search now goes through an AI assistant. In a survey of 9,000 members of its loyalty programme, published in November 2026, Global Hotel Alliance found that 81% expect to use AI tools such as ChatGPT, Gemini or Claude for their trips in 2027. Their trust has limits: 37% trust AI to recommend the right hotel, and only 4% would let it book travel for them.</p><p>Source: <a href=\"https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special\">Global Hotel Alliance</a>, November 2026</p><p>An assistant may suggest the hotel, but very few of these travellers would let it make the booking, so what a hotel says about itself has to be clear to the assistant that reads it and to the guest who decides.</p>"
+    },
+    {
+      "id": "compare",
+      "type": "compare",
+      "caption": "A working map of the stay, in our own judgement.",
+      "kind": "hypothesis",
+      "columns": [
+        "Moment",
+        "Let it be seen",
+        "Let it disappear"
+      ],
+      "rows": [
+        [
+          "Searching",
+          "Clear, honest information that assistants can read",
+          "Pop-ups, forced chat windows"
+        ],
+        [
+          "Booking",
+          "Price, conditions, what is included",
+          "Account creation before paying"
+        ],
+        [
+          "Before arrival",
+          "One message with what truly matters",
+          "Repeated upsell sequences"
+        ],
+        [
+          "Arrival",
+          "A person, by name",
+          "Kiosks as the only welcome"
+        ],
+        [
+          "In the room",
+          "Light, temperature, a working key",
+          "Tablets that need instructions"
+        ]
+      ]
+    },
+    {
+      "id": "know",
+      "type": "know",
+      "items": [
+        {
+          "text": "Guests now meet a hotel through several layers of software before they meet a person: search, maps, assistants, booking engines and messaging.",
+          "kind": "interpretation"
+        },
+        {
+          "text": "Every message, screen and step a hotel adds asks for a share of the guest's attention.",
+          "kind": "interpretation"
+        }
+      ]
+    },
+    {
+      "id": "observing",
+      "type": "observing",
+      "items": [
+        {
+          "text": "Hotels removing visible technology from the room while investing more in systems behind the scenes.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "AI being used first by staff, to prepare and remember, before it speaks directly to guests.",
+          "kind": "hypothesis"
+        },
+        {
+          "text": "By 2030, the absence of screens in guest rooms may be read as a sign of quality rather than of under-investment.",
+          "kind": "prediction"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "questions",
+      "items": [
+        "When an assistant answers on a hotel's behalf, whose voice is the guest hearing?",
+        "Can a small hotel afford invisible technology, or only the visible kind?",
+        "What do guests consent to when service becomes predictive?"
+      ]
+    },
+    {
+      "id": "sources",
+      "type": "sources",
+      "ids": [
+        "hotel-technology-news-research-58-of-hotel",
+        "hospitality-net-your-hotel-has-ai",
+        "global-hotel-alliance-global-hotel-alliance-reve"
+      ]
+    }
+  ]
+}
