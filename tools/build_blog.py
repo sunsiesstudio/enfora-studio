@@ -25,7 +25,6 @@ MON = {"en": "January February March April May June July August September Octobe
        "ca": "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()}
 UI = {
  "journal": ("Journal", "Journal", "Journal"),
- "jlead": ("Websites, brand and direct booking, <em>for independent hotels.</em>", "Webs, marca y reserva directa, <em>para hoteles independientes.</em>", "Webs, marca i reserva directa, <em>per a hotels independents.</em>"),
  "jint": ("UX/UI, brand, GEO, AI and what is changing for boutique hotels, villas, spas and wedding venues. A new article every few days.",
           "UX/UI, marca, GEO, IA y lo que está cambiando para hoteles boutique, villas, spas y espacios de boda. Un artículo nuevo cada pocos días.",
           "UX/UI, marca, GEO, IA i el que està canviant per a hotels boutique, vil·les, spas i espais de casament. Un article nou cada pocs dies."),
@@ -75,8 +74,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
 .mnu{display:none}
 .jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
-.jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 32px}
-.jh .gl{font:400 clamp(26px,2.6vw,38px)/1.15 var(--serif);color:var(--wine);max-width:34ch;margin-bottom:0}.jh .gl em{color:var(--rose)}
+.jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 0}
 .jh .intro{max-width:52ch;font-size:14.5px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:72px 40px;padding-bottom:var(--sec)}
 .card{display:block;text-decoration:none}
@@ -150,7 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
  .top.open nav a[aria-current]{font-style:italic;color:var(--rose);text-decoration:none}
  .top.open .lang{position:fixed;left:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom));z-index:1;margin:0;gap:30px}
  .top.open .lang :is(a,button){font-size:26px;letter-spacing:.04em;min-width:0;padding:0}
- .lang{margin-left:auto}.jh{padding:124px 0 48px}.jh h1{margin:12px 0 20px}.ah{padding-top:128px}
+ .lang{margin-left:auto}.jh{padding:124px 0 48px}.jh h1{margin:12px 0 0}.ah{padding-top:128px}
  .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
  .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}.hero-img.w img{aspect-ratio:auto;height:auto}
 }"""
@@ -230,7 +228,7 @@ def main():
         url = BASE + url_path("blog/index.html", lang)
         s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
         s += header(True)
-        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
+        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1></div></section>'
         s += ARTS + '<section class="arts"><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section>"
         s += "</main>"
         s += foot()
