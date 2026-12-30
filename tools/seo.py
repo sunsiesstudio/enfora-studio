@@ -370,6 +370,7 @@ ALT = {
  "ed-matchboxes": "Rows of identical white matchboxes with a single wine-red one among them",
  "ed-seven": "Brass number 7 hanging crooked from one screw on a green hotel room door",
  "ed-ledger": "Open handwritten reservations ledger with a fountain pen and a brass bell",
+ "ed-tape": "Tape measure stretched across a hotel bed made with white linen",
  "ed-bell": "Brass reception bell and a room key with a wine-red leather tag on white linen",
  "ed-tray": "Room service tray with a silver cloche, a flower and a key on a white bed",
  "ed-clock": "Brass travel clock and a glass of water beside an unmade bed",
