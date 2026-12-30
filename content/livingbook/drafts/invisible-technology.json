@@ -1,9 +1,9 @@
 {
   "chapter": "invisible-technology",
   "based_on": "2026-12-29",
-  "publish": false,
-  "summary": "",
-  "why": "",
+  "publish": true,
+  "summary": "New plate photograph.",
+  "why": "Plate III.2 replaced with a photograph in the report's own style.",
   "eyebrow": "The disappearing interface.",
   "dek": "Technology in hospitality is maturing. The question is shifting from what it can do to how invisible, intuitive and human it can feel.",
   "blocks": [
@@ -32,13 +32,13 @@
       "id": "plate-olive",
       "type": "figure",
       "size": "full",
-      "src": "/img/olive-sea.webp",
-      "src_small": "img/olive-sea-800.webp",
-      "width": 1600,
-      "height": 1067,
-      "alt": "An olive branch in the foreground with white parasols and the sea out of focus behind",
+      "src": "/img/ed-shoes.webp",
+      "src_small": "img/ed-shoes-800.webp",
+      "width": 895,
+      "height": 597,
+      "alt": "A pair of leather shoes outside a green hotel room door left ajar",
       "caption": "Plate III.2 · Attention is the scarce resource of a holiday. Technology either protects it or spends it.",
-      "_src_was": "/img/olive-sea.webp"
+      "_src_was": "/img/ed-shoes.webp"
     },
     {
       "id": "quote-1",

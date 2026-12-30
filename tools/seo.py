@@ -33,7 +33,7 @@ WAYS = [("presence", "Digital Presence"), ("brand-experience", "Brand & Digital 
 def org():
     return {
         "@type": "ProfessionalService", "@id": ORG, "name": "Enfora Studio", "alternateName": "Enfora",
-        "url": SITE_URL, "logo": SITE_URL + "img/logo.svg", "image": SITE_URL + "img/wedding-sunset.jpg",
+        "url": SITE_URL, "logo": SITE_URL + "img/logo.svg", "image": SITE_URL + "img/share-home.jpg",
         "description": ("Enfora Studio is an independent brand and digital experience studio in Barcelona for boutique hotels, "
                         "villas, wedding venues, spas and retreats. It designs the whole guest journey: website and visibility "
                         "in search and AI assistants, brand, direct booking, pre-arrival communication, the pieces guests find in the room and what they receive after the stay."),
@@ -245,7 +245,7 @@ PAGE_META = {
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept."),
 }
-OG_IMG = {"index.html": "wedding-sunset.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
+OG_IMG = {"index.html": "share-home.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
           "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "return.html": "mo-return.jpg", "presence.html": "svc-web.jpg",
           "brand-experience.html": "sdm-brand-board2.jpg", "complete-journey.html": "card-sdm.jpg", "blog/index.html": "card-table.jpg"}
 
@@ -320,7 +320,7 @@ def head_meta(rel, html):
         t, d = META[lang][base]
         html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1, flags=re.S)
         html = set_meta_tag(html, "name", "description", d)
-        img = SITE_URL + "img/" + OG_IMG.get(base, "wedding-sunset.jpg")
+        img = SITE_URL + "img/" + OG_IMG.get(base, "share-home.jpg")
         for k, v in [("og:type", "website"), ("og:site_name", "Enfora Studio"), ("og:title", t), ("og:description", d), ("og:image", img)]:
             html = set_meta_tag(html, "property", k, v)
     html = set_meta_tag(html, "property", "og:url", url)
@@ -364,14 +364,19 @@ ALT = {
  "mk-room-w": "Welcome card and key sleeve for the room, shown over a suite (Sol de Mar concept)",
  "mk-arr-m": "In-room welcome card shown on a phone (Sol de Mar concept)",
  "envelopes": "Envelopes sealed with burgundy wax on a wooden table",
- "blog-ia-desk2": "Hotel front desk with a tablet and a brass bell",
- "blog-ia-2": "Handwritten card with a sprig of rosemary on a linen pillow",
- "blog-geo-1": "Hands holding a phone on a terrace above the sea at dusk",
- "blog-geo-2": "Stone villa entrance with an olive tree and an engraved plaque",
- "blog-marca-1": "Envelope with a burgundy wax seal and a fountain pen on travertine",
- "blog-marca-2": "Leather key tag, menu card and folded linen napkin on stone",
- "blog-trabajo-1": "Open suitcase on a luggage rack in a hotel room facing the sea",
- "blog-trabajo-2": "Work table with photos, a colour palette and a laptop",
+ "ed-ask": "Phone on an unfolded map, asking an AI assistant for a hotel near the sea, next to a pair of sunglasses",
+ "ed-search": "Phone on an unfolded map, searching Google for a hotel near the sea, next to a pair of sunglasses",
+ "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
+ "ed-bell": "Brass reception bell and a room key with a wine-red leather tag on white linen",
+ "ed-tray": "Room service tray with a silver cloche, a flower and a key on a white bed",
+ "ed-clock": "Brass travel clock and a glass of water beside an unmade bed",
+ "ed-bedside": "Open book, glasses and a glass of water under a brass bedside lamp",
+ "ed-door": "Wine-red door open onto a small hotel reception",
+ "ed-postcard": "Handwritten postcard and a wax-sealed envelope on a white pillow",
+ "ed-keys": "Wooden key board with rows of keys on wine-red leather tags",
+ "ed-telephone": "Cream rotary telephone on white sheets",
+ "ed-shoes": "Pair of leather shoes outside a green hotel room door",
+ "ed-layouts": "Five printed page layouts for a hotel website, pinned in a row on a grey board",
  "blog-trends-suitcase": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet",
  "blog-trends-breakfast": "Breakfast for one on a white tablecloth, with a single cup of coffee",
 }
