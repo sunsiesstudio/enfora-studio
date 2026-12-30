@@ -935,8 +935,8 @@
     },
     {
       "id": "i3",
-      "src": "img/mo-discover3.webp",
-      "alt": "Endins, a fictional hotel, on four phones: a ChatGPT answer that recommends it, its Instagram profile, its Google Maps listing and its website"
+      "src": "img/mo-discover4.webp",
+      "alt": "Endins, a fictional hotel, on three phones: its Google Maps listing, its Instagram profile and a ChatGPT answer that recommends it"
     },
     {
       "id": "i4",
@@ -977,6 +977,11 @@
       "id": "i10",
       "src": "img/svc-invite.webp",
       "alt": "Three phones showing the Sol de Mar invitation by the sea"
+    },
+    {
+      "id": "i20",
+      "src": "img/process-phone.webp",
+      "alt": "Cream rotary telephone on white sheets"
     },
     {
       "id": "i11",
