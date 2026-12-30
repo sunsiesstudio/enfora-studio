@@ -2,6 +2,7 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'Open handwritten reservations ledger with a fountain pen and a brass bell': ('Libro de reservas abierto y escrito a mano, con una pluma y un timbre de latón', 'Llibre de reserves obert i escrit a mà, amb una ploma i un timbre de llautó'),
  'Brass number 7 hanging crooked from one screw on a green hotel room door': ('Número 7 de latón torcido, sujeto con un solo tornillo, en la puerta verde de una habitación', 'Número 7 de llautó tort, subjectat amb un sol cargol, a la porta verda d’una habitació'),
  'Rows of identical white matchboxes with a single wine-red one among them': ('Filas de cajas de cerillas blancas iguales con una sola granate entre ellas', 'Fileres de capses de llumins blanques iguals amb una de sola granat entre elles'),
  'Five printed page layouts for a hotel website, pinned in a row on a grey board': ('Cinco páginas impresas de la web de un hotel, clavadas en fila sobre un cartón gris', 'Cinc pàgines impreses del web d’un hotel, clavades en fila sobre un cartró gris'),
