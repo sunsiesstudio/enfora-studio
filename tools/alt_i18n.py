@@ -2,6 +2,8 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'Brass number 7 hanging crooked from one screw on a green hotel room door': ('Número 7 de latón torcido, sujeto con un solo tornillo, en la puerta verde de una habitación', 'Número 7 de llautó tort, subjectat amb un sol cargol, a la porta verda d’una habitació'),
+ 'Rows of identical white matchboxes with a single wine-red one among them': ('Filas de cajas de cerillas blancas iguales con una sola granate entre ellas', 'Fileres de capses de llumins blanques iguals amb una de sola granat entre elles'),
  'Five printed page layouts for a hotel website, pinned in a row on a grey board': ('Cinco páginas impresas de la web de un hotel, clavadas en fila sobre un cartón gris', 'Cinc pàgines impreses del web d’un hotel, clavades en fila sobre un cartró gris'),
  'Phone on an unfolded map, asking an AI assistant for a hotel near the sea, next to a pair of sunglasses': ('Móvil sobre un mapa desplegado, con una pregunta a una IA sobre un hotel cerca del mar, junto a unas gafas de sol', 'Mòbil sobre un mapa desplegat, amb una pregunta a una IA sobre un hotel a prop del mar, al costat d’unes ulleres de sol'),
  'Phone on an unfolded map, searching Google for a hotel near the sea, next to a pair of sunglasses': ('Móvil sobre un mapa desplegado, buscando en Google un hotel cerca del mar, junto a unas gafas de sol', 'Mòbil sobre un mapa desplegat, buscant a Google un hotel a prop del mar, al costat d’unes ulleres de sol'),

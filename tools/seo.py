@@ -367,6 +367,8 @@ ALT = {
  "ed-ask": "Phone on an unfolded map, asking an AI assistant for a hotel near the sea, next to a pair of sunglasses",
  "ed-search": "Phone on an unfolded map, searching Google for a hotel near the sea, next to a pair of sunglasses",
  "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
+ "ed-matchboxes": "Rows of identical white matchboxes with a single wine-red one among them",
+ "ed-seven": "Brass number 7 hanging crooked from one screw on a green hotel room door",
  "ed-bell": "Brass reception bell and a room key with a wine-red leather tag on white linen",
  "ed-tray": "Room service tray with a silver cloche, a flower and a key on a white bed",
  "ed-clock": "Brass travel clock and a glass of water beside an unmade bed",
