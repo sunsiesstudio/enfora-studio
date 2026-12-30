@@ -372,6 +372,8 @@ ALT = {
  "blog-marca-2": "Leather key tag, menu card and folded linen napkin on stone",
  "blog-trabajo-1": "Open suitcase on a luggage rack in a hotel room facing the sea",
  "blog-trabajo-2": "Work table with photos, a colour palette and a laptop",
+ "blog-trends-suitcase": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet",
+ "blog-trends-breakfast": "Breakfast for one on a white tablecloth, with a single cup of coffee",
 }
 PREFIX_ALT = [("mk-inv", "Sol de Mar digital invitation on a phone (concept project)"), ("mk-g-", "Sol de Mar invitation: the days ahead (concept project)"),
               ("mk-book", "Sol de Mar booking on a phone (concept project)"), ("mk-p-", "Sol de Mar guest portal on a phone (concept project)"),
