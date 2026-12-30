@@ -1,6 +1,6 @@
 {
   "slug": "case-undone-before-arrival",
-  "date": "2027-01-27", "linked": true,
+  "date": "2027-01-27", "linked": true, "archived": true,
   "cat": "case",
   "img": "un-portal-hero2.jpg",
   "read": 4,

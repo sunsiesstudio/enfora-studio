@@ -68,12 +68,12 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
 .lbl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.top img{height:34px;width:auto}
 .top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
 .top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0;white-space:nowrap}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
-.mnu,.top nav a.mo{display:none}
+.mnu{display:none}
 .jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
 .jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 32px}
 .jh .gl{font:400 clamp(26px,2.6vw,38px)/1.15 var(--serif);color:var(--wine);max-width:34ch;margin-bottom:0}.jh .gl em{color:var(--rose)}
@@ -137,6 +137,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 48px;border-radius:999px;background:#EFB7AE;color:var(--deep);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
+@media(min-width:861px) and (max-width:1120px){.top nav a.xl{display:none}}
 @media(max-width:860px){
  .top .wrap{gap:12px;justify-content:space-between}.top img{height:36px}
  .mnu{display:block;background:none;border:0;padding:0;color:var(--wine);width:44px;height:44px;cursor:pointer}
@@ -178,7 +179,7 @@ MENUJS = """<script>(()=>{const t=document.querySelector('.top'),b=t.querySelect
 def header(cur):
     a = ' aria-current="page"' if cur else ""
     return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
-<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a class="mo" href="../index.html#studio">{multi(lambda l:u('nA',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a class="mo" href="../index.html#audit">{multi(lambda l:u('nAud',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
+<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="../index.html#studio" class="xl">{multi(lambda l:u('nA',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a href="../index.html#audit" class="xl">{multi(lambda l:u('nAud',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
 {LANGBTN}{MENU}</div></header>"""
 def foot():
     return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a></div></section>
@@ -192,28 +193,7 @@ def card(p):
                 f'<h2>{t["title"]}</h2><p>{t["dek"]}</p><span class="go">{u("read",l)}</span>')
     return f'<a class="card" href="{p["slug"]}.html"><figure><img src="../img/{p["img"].replace('.jpg','-800.webp')}" alt="" loading="lazy"></figure><div>{multi(inner, "div")}</div></a>'
 
-HOTELS = [
- ("undone", "Undone", "Norfolk", "#EBDD9C", "undone-devices", ("Bow-tied curtains, a quiet lake and weddings on the lawn.", "Cortinas con lazo, un lago tranquilo y bodas en el jardín.", "Cortines amb llaç, un llac tranquil i casaments al jardí."), "undone/index.html"),
- ("sol-de-mar", "Sol de Mar", "Begur", "#E6D6C3", "svc-web", ("A stone house by the sea, with a spa and weddings on the cliff.", "Una casa de piedra frente al mar, con spa y bodas en el acantilado.", "Una casa de pedra davant del mar, amb spa i casaments al penya-segat."), "sol-de-mar/index.html"),
- ("endins", "Endins", "Barcelona", "#C9DCCB", "endins-devices", ("A green door in Gràcia, eight rooms, a spa and a cat.", "Una puerta verde en Gràcia, ocho habitaciones, un spa y un gato.", "Una porta verda a Gràcia, vuit habitacions, un spa i un gat."), "endins/index.html"),
-]
-CASES = [("complete-journey", ("The whole project", "El proyecto completo", "El projecte complet")), ("website", ("Website and booking", "La web y la reserva", "La web i la reserva")), ("identity", ("Identity", "La identidad", "La identitat")), ("before-arrival", ("Invitation and portal", "La invitación y el portal", "La invitació i el portal")), ("in-the-room", ("In the room", "En la habitación", "A l’habitació"))]
-HUI = {"h": ("The three hotels", "Los tres hoteles", "Els tres hotels"), "p": ("Fictional hotels, designed to show how we work. Everything in them can be opened and tried.", "Son hoteles ficticios, diseñados para enseñar cómo trabajamos. Puedes abrir y probar cada parte.", "Són hotels ficticis, dissenyats per ensenyar com treballem. Pots obrir i provar cada part."),
-       "web": ("Visit the website", "Visitar la web", "Visitar la web"), "how": ("How we made it", "Cómo lo hicimos", "Com ho vam fer"), "art": ("Articles", "Artículos", "Articles")}
-HCSS = """<style>.hs{padding-bottom:var(--sec)}.hs .sh{margin-bottom:56px}.hs h2.t,.arts h2.t{font-size:clamp(40px,4.6vw,72px);line-height:1}.hs .sh p{margin-top:18px;max-width:46ch}
-.ht{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.ho{scroll-margin-top:110px;display:flex;flex-direction:column}.ho .im{display:flex;align-items:center;aspect-ratio:4/3;overflow:hidden;margin-bottom:24px}.ho .im img{width:100%;height:auto}.ho .im.full img{height:100%;object-fit:cover}
-.ho h3{font-size:clamp(34px,3vw,46px);line-height:1}.ho .lbl{margin-top:8px}.ho .d{margin:14px 0 22px;max-width:34ch}
-.ho .vw{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:var(--wine);color:var(--cream);text-decoration:none;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}.ho .vw::after{content:"→";font-size:14px}@media(hover:hover){.ho .vw:hover{background:var(--deep)}}
-.ho h4{font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe);margin:34px 0 8px}.ho ul{list-style:none;margin:0;padding:0}.ho li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:50px;border-top:1px solid var(--line);text-decoration:none;font:400 20px/1.2 var(--serif);color:var(--wine)}.ho li:last-child a{border-bottom:1px solid var(--line)}.ho li a::after{content:"→";font:400 14px var(--sans)}@media(hover:hover){.ho li a:hover{color:var(--rose)}}
-.arts{scroll-margin-top:110px}.arts h2.t{margin-bottom:48px}.jmp{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}.jmp a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--wine);font:400 13px var(--sans)}@media(hover:hover){.jmp a:hover{background:var(--wine);color:var(--cream)}}
-@media(max-width:860px){.ht{grid-template-columns:minmax(0,1fr);gap:96px}.ho{scroll-margin-top:130px}.hs .sh{margin-bottom:44px}}</style>"""
-def hotels(posts):
-    i = L.index(CUR); t = lambda k: HUI[k][i]; have = {p["slug"] for p in posts}; out = ""
-    for slug, name, place, bg, img, desc, site in HOTELS:
-        cs = "".join(f'<li><a href="case-{slug}-{k}.html">{n[i]}</a></li>' for k, n in CASES if f"case-{slug}-{k}" in have)
-        how = f'<h4>{t("how")}</h4><ul>{cs}</ul>' if cs else ""  # cases appear as they are published
-        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{site}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{site}">{t("web")}</a>{how}</article>'
-    return f'{HCSS}<section class="hs"><div class="wrap"><div class="sh"><h2 class="t">{t("h")}</h2><p>{t("p")}</p></div><div class="ht">{out}</div></div></section>'
+ARTS = "<style>.arts .wrap>.grid{border-top:1px solid var(--line);padding-top:56px}@media(max-width:860px){.arts .wrap>.grid{padding-top:40px}}</style>"
 
 def write(rel, html_en_paths, lang):
     """html is written with paths relative to blog/; move it into es/ or ca/ when needed."""
@@ -239,8 +219,9 @@ def main():
     # Future-dated posts wait for their day. With "linked": true the page itself stays online meanwhile, without a date,
     # so links from the service pages keep working; it is not listed in the Journal, the feed or "More from the Journal".
     # "archived": true (the admin's Archivar button) does the same with no date to come back.
-    listed = lambda p: p["date"] <= today and not p.get("archived")
-    waiting = [p for p in posts if not listed(p) and p.get("linked")]
+    # Case studies of the demo hotels are never listed: the Journal is articles only, the service pages link to the cases.
+    listed = lambda p: p["date"] <= today and not p.get("archived") and p["cat"] != "case"
+    waiting = [p for p in posts if not listed(p) and (p.get("linked") or p["cat"] == "case")]
     posts = [p for p in posts if listed(p)]
     posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
     for lang in L:
@@ -249,9 +230,8 @@ def main():
         url = BASE + url_path("blog/index.html", lang)
         s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
         s += header(True)
-        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p><nav class="jmp" aria-label="Journal"><a href="#articles">{HUI["art"][L.index(lang)]}</a>{"".join(f'<a href="#{h[0]}">{h[1]}</a>' for h in HOTELS)}</nav></div></section>'
-        s += f'<section class="arts" id="articles"><div class="wrap"><h2 class="t">{HUI["art"][L.index(lang)]}</h2><div class="grid">' + "".join(card(p) for p in posts if p["cat"] != "case") + "</div></div></section>"
-        s += hotels(posts)
+        s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1><p class="gl">{multi(lambda l:u("jlead",l))}</p></div></section>'
+        s += ARTS + '<section class="arts"><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section>"
         s += "</main>"
         s += foot()
         write("blog/index.html", s, lang)
@@ -259,15 +239,14 @@ def main():
         for p in posts + waiting:
             shown = listed(p)
             e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
-            s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"] if shown else None)
+            s = head(f'{e["title"]} · Enfora {"Studio" if p["cat"] == "case" else "Journal"}', e["dek"], url, p["img"], date=p["date"] if shown else None)
             s += header(False)
             s += '<main><article><header class="ah"><div class="wrap">'
             s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l) + " · " if shown else ""}{p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
             s += f'</div></header><figure class="hero-img{wide(p["img"])}"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
             s += multi(lambda l: p[l]["body"] if l == "en" else localize_images(p[l]["body"], l), "div", "body") + "</article>"
-            fam = next((h[0] for h in HOTELS if p["slug"].startswith("case-" + h[0])), None)
-            others = [q for q in posts if q is not p and (q["slug"].startswith(f"case-{fam}-") if fam else q["cat"] != "case")][:3]
+            others = [q for q in posts if q is not p and p["cat"] != "case"][:3]
             if others:
                 s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
             s += "</main>" + foot()
@@ -278,9 +257,9 @@ def main():
     open(os.path.join(ROOT, "blog", "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
     print(f"blog: {len(posts)} posts × {len(L)} languages")
 
-UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues, with case studies of the Sol de Mar concept.",
-            "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda, con casos de estudio del concepto Sol de Mar.",
-            "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament, amb casos d'estudi del concepte Sol de Mar."}
+UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues.",
+            "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda.",
+            "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament."}
 
 def _seo():
     import sys
