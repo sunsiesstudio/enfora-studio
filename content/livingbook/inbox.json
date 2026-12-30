@@ -634,6 +634,78 @@
         "caveat": "Es una previsión del 20 de noviembre y solo cubre Estados Unidos. Mide los ingresos por habitación disponible, no el precio que paga cada huésped."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-invisible-technology-20261230-1",
+      "from": "Investigación",
+      "received": "2026-12-30",
+      "chapter": "invisible-technology",
+      "headline": "594 posibles huéspedes en España: un robot se acepta, sobre todo, si resulta útil",
+      "why": "El capítulo separa lo que debe verse de lo que debe desaparecer. El estudio propone un reparto parecido: tareas rápidas para el robot y momentos de trato para el equipo.",
+      "text": "In a survey of 594 potential hotel guests living in Spain, perceived usefulness was the strongest predictor of willingness to use a service robot, while a preference for human contact lowered that perceived usefulness.",
+      "place": {
+        "block": "features",
+        "before": "",
+        "after": "Usefulness counts for more than novelty, though not for everyone. In a survey of 594 potential hotel guests living in Spain, published in December 2026, perceived usefulness was the strongest predictor of whether they would use a service robot. Those who preferred human contact tended to find the robot less useful. The authors suggest a division of labour: robots for quick tasks that involve little personal contact, and staff for the moments that depend on it.\n\nSource: [Journal of Tourism, Sustainability and Well-being](https://journals.cinturs.pt/jtsw/article/view/935), December 2026"
+      },
+      "source": {
+        "publisher": "Journal of Tourism, Sustainability and Well-being",
+        "title": "Efficiency or the Human Touch? Perceived Usefulness, Personal Predisposition and Human Interaction in the Adoption of Service Robots in Hotels: A Hospitality Marketing Perspective",
+        "url": "https://journals.cinturs.pt/jtsw/article/view/935",
+        "published": "2026-12-22",
+        "verified": true,
+        "note": "Resumen oficial abierto en la revista: muestra, resultado principal y propuesta de reparto. No pude leer el artículo completo.",
+        "caveat": "Mide lo que la gente dice que haría, no lo que hace en un hotel. Los encuestados son posibles huéspedes que viven en España."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-invisible-technology-20261230-2",
+      "from": "Investigación",
+      "received": "2026-12-30",
+      "chapter": "invisible-technology",
+      "headline": "423 usuarios de IA en hoteles: quien confía en ella siente sus datos más seguros",
+      "why": "El capítulo pregunta qué consiente el huésped cuando el servicio se adelanta. El estudio une confianza y datos, y pide a los hoteles explicar qué guardan y dejar borrarlo.",
+      "text": "In a survey of 423 US adults who said they had used generative AI in hotels, greater trust in the tools went with a stronger sense that personal data was safe and a weaker sense of security risk.",
+      "place": {
+        "block": "assistants",
+        "before": "",
+        "after": "Once a hotel offers an assistant of its own, trust also becomes a question of data. In a survey of 423 adults in the United States who said they had used generative AI in hotels, published in December 2026, those who trusted the tools more also felt their data was safer and saw less security risk. The authors advise hotels to explain what is collected and how long it is kept, and to let guests review or delete their conversations.\n\nSource: [Journal of Global Hospitality and Tourism](https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1075&context=jght), December 2026"
+      },
+      "source": {
+        "publisher": "Journal of Global Hospitality and Tourism",
+        "title": "Understanding Hotel Guests' Acceptance of Generative AI: The Roles of Trust, Perceived Data Safety, and Perceived Security Risk",
+        "url": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1075&context=jght",
+        "published": "2026-12-23",
+        "verified": true,
+        "note": "Artículo completo abierto: muestra, relación entre confianza y datos, y consejos a hoteles. La fecha es la de aceptación.",
+        "caveat": "Los participantes cobraron un dólar por responder en internet y nadie comprobó que hubieran usado estas herramientas. El estudio muestra una relación, no una causa."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-architecture-and-sense-of-place-20261230-1",
+      "from": "Investigación",
+      "received": "2026-12-30",
+      "chapter": "architecture-and-sense-of-place",
+      "headline": "Gstaad: un sanatorio de 1914, desmontado y reconstruido para ser hotel",
+      "why": "Añade un caso difícil al capítulo: el edificio estaba en mal estado y se rehízo con piezas originales. Abre la duda de cuánto se puede rehacer sin perder el lugar.",
+      "text": "Above Gstaad, Herzog & de Meuron is turning a 1914 sanatorium into the Grand Hotel Sonnenhof: the central building was dismantled and reconstructed, with original window and door surrounds reinstalled wherever possible.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Sometimes keeping a place means taking it apart. Above Gstaad, in Switzerland, Herzog & de Meuron is turning a sanatorium built in 1914 into the Grand Hotel Sonnenhof, due to open in December 2027. The central building was in poor condition, so it was dismantled and reconstructed in consultation with the Bernese heritage association, with original window and door surrounds repaired and reinstalled wherever possible. Two new wings combine local timber with Alpine stone, and their folding shutters are inspired by the historic farmhouses of the Saanenland.\n\nSource: [ArchDaily](https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof), December 2026"
+      },
+      "source": {
+        "publisher": "ArchDaily",
+        "title": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
+        "url": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof",
+        "published": "2026-12-08",
+        "verified": true,
+        "note": "Artículo abierto: reconstrucción, piezas originales, materiales y apertura. Dezeen confirma la apertura prevista.",
+        "caveat": "El hotel todavía no ha abierto: es un proyecto previsto para diciembre de 2027. Aún no se sabe cómo lo vivirán los huéspedes."
+      },
+      "status": "pending"
     }
   ]
 }
