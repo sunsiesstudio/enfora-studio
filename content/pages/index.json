@@ -124,9 +124,9 @@
     },
     {
       "key": "g1",
-      "en": "People now look for hotels on Google, on Instagram and <em>on ChatGPT.</em>",
-      "es": "Hoy se busca hotel en Google, en Instagram y <em>en ChatGPT.</em>",
-      "ca": "Avui es busca hotel a Google, a Instagram i <em>a ChatGPT.</em>"
+      "en": "People now look for hotels on&nbsp;Google, on&nbsp;Instagram and&nbsp;<em>on&nbsp;ChatGPT.</em>",
+      "es": "Hoy se busca hotel en Google, en&nbsp;Instagram y&nbsp;<em>en&nbsp;ChatGPT.</em>",
+      "ca": "Avui es busca hotel a Google, a&nbsp;Instagram i&nbsp;<em>a&nbsp;ChatGPT.</em>"
     },
     {
       "key": "op1",
@@ -154,9 +154,9 @@
     },
     {
       "key": "g2",
-      "en": "Before deciding, guests <em>compare several hotels.</em>",
-      "es": "Antes de decidir, el huésped <em>compara varios hoteles.</em>",
-      "ca": "Abans de decidir, l’hoste <em>compara uns quants hotels.</em>"
+      "en": "Before deciding, guests <em>compare several&nbsp;hotels.</em>",
+      "es": "Antes de decidir, el huésped <em>compara varios&nbsp;hoteles.</em>",
+      "ca": "Abans de decidir, l’hoste <em>compara uns&nbsp;quants&nbsp;hotels.</em>"
     },
     {
       "key": "op2",
@@ -202,9 +202,9 @@
     },
     {
       "key": "g4",
-      "en": "A few days before arriving, <em>guests have questions.</em>",
-      "es": "Unos días antes de llegar, <em>el huésped tiene dudas.</em>",
-      "ca": "Uns dies abans d’arribar, <em>l’hoste té dubtes.</em>"
+      "en": "A few days before arriving, <em>guests have&nbsp;questions.</em>",
+      "es": "Unos días antes de llegar, <em>el&nbsp;huésped tiene&nbsp;dudas.</em>",
+      "ca": "Uns dies abans d’arribar, <em>l’hoste té&nbsp;dubtes.</em>"
     },
     {
       "key": "op4",
@@ -250,9 +250,9 @@
     },
     {
       "key": "g6",
-      "en": "After the stay, keep in touch.",
-      "es": "Después de la estancia, sigue en contacto.",
-      "ca": "Després de l’estada, continua en contacte."
+      "en": "After the stay, keep&nbsp;in&nbsp;touch.",
+      "es": "Después de la estancia, sigue&nbsp;en&nbsp;contacto.",
+      "ca": "Després de l’estada, continua&nbsp;en&nbsp;contacte."
     },
     {
       "key": "op6",
