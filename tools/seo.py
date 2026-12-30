@@ -178,6 +178,8 @@ def page_nodes(rel, html):
                 "image": bp.get("image") or prop(html, "og:image"), "inLanguage": lang,
                 "author": {"@id": FOUNDER}, "publisher": {"@id": ORG}, "isPartOf": {"@id": SITE_URL + url_path("blog/index.html", lang) + "#blog"}}
         post["dateModified"] = bp.get("dateModified") or post["datePublished"]
+        if not post["datePublished"]:  # waiting for its day in the Journal
+            del post["datePublished"], post["dateModified"]
         nodes = base + [post]
         if "case-sol-de-mar" in rel:
             post["about"] = {"@id": SITE_URL + "#sol-de-mar"}

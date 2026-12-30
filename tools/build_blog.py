@@ -204,7 +204,8 @@ def hotels(posts):
         if slug == "endins": pcs[4] = ("Spa", "Spa", "Spa")
         tr = "".join(f'<li><a href="../{h}">{p[i]}</a></li>' for p, h in zip(pcs, urls[1:]))
         cs = "".join(f'<li><a href="case-{slug}-{k}.html">{n[i]}</a></li>' for k, n in CASES if f"case-{slug}-{k}" in have)
-        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{urls[0]}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{urls[0]}">{t("web")}</a><h4>{t("try")}</h4><ul>{tr}</ul><h4>{t("how")}</h4><ul>{cs}</ul></article>'
+        how = f'<h4>{t("how")}</h4><ul>{cs}</ul>' if cs else ""  # cases appear as they are published
+        out += f'<article class="ho" id="{slug}"><a class="im{" full" if img == "svc-web" else ""}" href="../{urls[0]}" style="background:{bg}" aria-label="{name}"><img src="../img/{img}{"-800" if img == "svc-web" else ""}.webp" alt=""></a><h3>{name}</h3><span class="lbl">{place}</span><p class="d">{desc[i]}</p><a class="vw" href="../{urls[0]}">{t("web")}</a><h4>{t("try")}</h4><ul>{tr}</ul>{how}</article>'
     return f'{HCSS}<section class="hs"><div class="wrap"><div class="sh"><h2 class="t">{t("h")}</h2><p>{t("p")}</p></div><div class="ht">{out}</div></div></section>'
 
 def write(rel, html_en_paths, lang):
@@ -227,8 +228,11 @@ def main():
             p[l]["body"] = markdown.markdown(p[l]["body"], extensions=["md_in_html"]).replace("<strong>", "<b>").replace("</strong>", "</b>")
             if p["img"].startswith("/"): p["img"] = p["img"].lstrip("/")
             if p["img"].startswith("img/"): p["img"] = p["img"][4:]
-    today = datetime.date.today().isoformat()
-    posts = [p for p in posts if p["date"] <= today]  # future-dated posts wait for their day
+    today = os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
+    # Future-dated posts wait for their day. With "linked": true the page itself stays online meanwhile, without a date,
+    # so links from the service pages keep working; it is not listed in the Journal, the feed or "More from the Journal".
+    waiting = [p for p in posts if p["date"] > today and p.get("linked")]
+    posts = [p for p in posts if p["date"] <= today]
     posts.sort(key=lambda p: (p["date"], p.get("order", 0)), reverse=True)
     for lang in L:
         CUR = lang
@@ -243,12 +247,13 @@ def main():
         s += foot()
         write("blog/index.html", s, lang)
         # posts
-        for p in posts:
+        for p in posts + waiting:
+            shown = p["date"] <= today
             e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
-            s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"])
+            s = head(f'{e["title"]} · Enfora Journal', e["dek"], url, p["img"], date=p["date"] if shown else None)
             s += header(False)
             s += '<main><article><header class="ah"><div class="wrap">'
-            s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l)} · {p["read"]} {u("min",l)}</span>', "div", "meta")
+            s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l) + " · " if shown else ""}{p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
             s += f'</div></header><figure class="hero-img{wide(p["img"])}"><img src="../img/{p["img"].replace('.jpg','.webp')}" alt="" fetchpriority="high"></figure>'
             s += multi(lambda l: p[l]["body"] if l == "en" else localize_images(p[l]["body"], l), "div", "body") + "</article>"
