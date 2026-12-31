@@ -137,7 +137,7 @@ def page_nodes(rel, html):
     if rel == "index.html":
         page["about"] = {"@id": ORG}; page["mentions"] = {"@id": SITE_URL + "#sol-de-mar"}
         nodes = base + [page, fictional()]
-        faq = find(old, "FAQPage")
+        faq = None  # the questions live on services.html
         if faq:
             for q in faq.get("mainEntity", []):
                 a = q["acceptedAnswer"]["text"]
@@ -149,6 +149,10 @@ def page_nodes(rel, html):
             if faq:
                 nodes.append(faq)
         return nodes
+    if rel == "services.html":
+        page["about"] = {"@id": ORG}
+        faq = visible_faq(html, {"@type": "FAQPage", "@id": url + "#faq", "url": url, "inLanguage": lang})
+        return base + [page] + ([faq] if faq else [])
     if "/" not in rel and name in [m[0] for m in MOMENTS] + [w[0] for w in WAYS]:
         sv = find(old, "Service") or {}
         svc = {"@type": "Service", "@id": url + "#service", "url": url, "inLanguage": lang,
@@ -161,8 +165,7 @@ def page_nodes(rel, html):
         faq = find(old, "FAQPage")
         if faq:
             faq.pop("@context", None); faq["@id"] = url + "#faq"
-            if lang != "en":
-                faq = visible_faq(html, faq)
+            faq = visible_faq(html, faq)  # always what the page shows, in every language
             if faq:
                 nodes.append(faq)
         return nodes
@@ -228,6 +231,8 @@ def demo(rel, html):
 
 # ---------- Phase 2: head metadata and images ----------
 PAGE_META = {
+ "services.html": ("Services for independent hotels: brand, website, booking · Enfora Studio",
+   "Brand identity, hotel website design and booking engine integration for independent hotels. What a project includes, what is optional and answers to common questions."),
  "index.html": ("Enfora Studio · Web design and branding for boutique hotels",
    "Hotel website design, branding and direct booking for independent boutique hotels, by a studio in Barcelona with hotel technology experience. Free website review."),
  "discover.html": ("Hotel website design, SEO and GEO · Enfora Studio",
@@ -253,7 +258,7 @@ PAGE_META = {
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues."),
 }
-OG_IMG = {"index.html": "share-home.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
+OG_IMG = {"index.html": "share-home.jpg", "services.html": "en-web2.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
           "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "return.html": "mo-return.jpg", "presence.html": "svc-web.jpg",
           "brand-experience.html": "sdm-brand-board2.jpg", "complete-journey.html": "card-sdm.jpg", "blog/index.html": "card-table.jpg"}
 
@@ -263,6 +268,8 @@ def set_meta_tag(html, attr, key, val):
     return pat.sub(tag, html, count=1) if pat.search(html) else html.replace("</title>", "</title>\n" + tag, 1)
 
 META_ES = {
+ "services.html": ("Servicios para hoteles independientes: marca, web y reserva · Enfora Studio",
+   "Identidad de marca, diseño web e integración con el motor de reservas para hoteles independientes. Qué incluye un proyecto, qué es opcional y preguntas frecuentes."),
  "index.html": ("Enfora Studio · Diseño web y branding para hoteles boutique",
    "Diseño web, branding y reserva directa para hoteles boutique independientes. Un estudio de Barcelona con experiencia en tecnología hotelera. Pide tu revisión gratuita."),
  "discover.html": ("Diseño web para hoteles, SEO y GEO · Enfora Studio",
@@ -289,6 +296,8 @@ META_ES = {
  "privacy.html": ("Privacidad y cookies · Enfora Studio", "Qué datos recoge Enfora Studio con su formulario de contacto, para qué los usa, cuánto tiempo los guarda y tus derechos. Analítica solo con tu permiso."),
 }
 META_CA = {
+ "services.html": ("Serveis per a hotels independents: marca, web i reserva · Enfora Studio",
+   "Identitat de marca, disseny web i integració amb el motor de reserves per a hotels independents. Què inclou un projecte, què és opcional i preguntes freqüents."),
  "index.html": ("Enfora Studio · Disseny web i branding per a hotels boutique",
    "Disseny web, branding i reserva directa per a hotels boutique independents. Un estudi de Barcelona amb experiència en tecnologia hotelera. Demana la revisió gratuïta."),
  "discover.html": ("Disseny web per a hotels, SEO i GEO · Enfora Studio",

@@ -67,3 +67,10 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 - Una revisión publicada no se edita ni se borra: se añade otra. Aprobación por pull request.
 - La IA podrá proponer revisiones por PR, nunca publicarlas sola.
 
+
+## 31 dic 2026 · Marca, web y reserva
+- La oferta se explica en tres partes: marca, web y reserva. Sustituye a los seis momentos en la home, que pasan a `services.html` y conservan sus páginas.
+- `services.html` es la única página nueva: ahí viven qué incluye un proyecto y las preguntas frecuentes, para que la home sea corta.
+- El proceso tiene cinco pasos (descubrir, definir, diseñar, desarrollar y lanzar) y se adapta a cada proyecto. La web no promete plazos.
+- El menú y el pie son iguales en todas las páginas y salen de `tools/i18n.py` (`NAV`, `FT`).
+- La revisión gratuita tiene su propio formulario corto en la home (web, nombre y email) y llega con el tema "Free website review".

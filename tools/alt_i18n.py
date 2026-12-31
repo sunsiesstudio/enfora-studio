@@ -2,6 +2,8 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'Endins, a fictional hotel: its website on a laptop and a phone': ('Endins, un hotel ficticio: su web en un portátil y en un móvil', 'Endins, un hotel fictici: el seu web en un portàtil i en un mòbil'),
+ 'Brand': ('Marca', 'Marca'), 'Website': ('Web', 'Web'), 'Booking': ('Reserva', 'Reserva'),
  'Tape measure stretched across a hotel bed made with white linen': ('Cinta métrica extendida sobre una cama de hotel hecha con sábanas blancas', 'Cinta mètrica estesa sobre un llit d’hotel fet amb llençols blancs'),
  'Open handwritten reservations ledger with a fountain pen and a brass bell': ('Libro de reservas abierto y escrito a mano, con una pluma y un timbre de latón', 'Llibre de reserves obert i escrit a mà, amb una ploma i un timbre de llautó'),
  'Brass number 7 hanging crooked from one screw on a green hotel room door': ('Número 7 de latón torcido, sujeto con un solo tornillo, en la puerta verde de una habitación', 'Número 7 de llautó tort, subjectat amb un sol cargol, a la porta verda d’una habitació'),

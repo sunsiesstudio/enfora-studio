@@ -12,9 +12,11 @@ window.enforaForm=function(f,opt){
     const n=f.elements.name,em=f.elements.email;
     em.value=em.value.trim().toLowerCase();
     const lang=(document.documentElement.lang||'en').slice(0,2);
-    const L={en:{bad:'Please check your email address.',did:d=>`Did you mean <b>${d}</b>? We've corrected it; send again if it's right.`},
-             es:{bad:'Revisa tu email, parece que no es correcto.',did:d=>`¿Querías decir <b>${d}</b>? Lo hemos corregido; vuelve a enviar si es correcto.`},
-             ca:{bad:'Revisa el teu correu, sembla que no és correcte.',did:d=>`Volies dir <b>${d}</b>? L'hem corregit; torna a enviar si és correcte.`}}[lang]||null;
+    const L={en:{web:'Please add your website, so we know what to look at.',bad:'Please check your email address.',did:d=>`Did you mean <b>${d}</b>? We've corrected it; send again if it's right.`},
+             es:{web:'Escribe la dirección de tu web, para saber qué mirar.',bad:'Revisa tu email, parece que no es correcto.',did:d=>`¿Querías decir <b>${d}</b>? Lo hemos corregido; vuelve a enviar si es correcto.`},
+             ca:{web:'Escriu l’adreça del teu web, per saber què mirar.',bad:'Revisa el teu correu, sembla que no és correcte.',did:d=>`Volies dir <b>${d}</b>? L'hem corregit; torna a enviar si és correcte.`}}[lang]||null;
+    const w=f.elements.website;
+    if(w&&w.required){w.value=w.value.trim();const bad=!/^\S+\.\S{2,}$/.test(w.value);w.setAttribute('aria-invalid',bad);if(bad){msg.hidden=true;show(err,(L||{web:T().fErr}).web,'err');w.focus();return}}
     const re=/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/;
     const TYPO={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmal.com':'gmail.com','gmail.co':'gmail.com','gmail.es':'gmail.com','gamil.com':'gmail.com','hotmial.com':'hotmail.com','hotmal.com':'hotmail.com','hotmail.co':'hotmail.com','outlok.com':'outlook.com','yahooo.com':'yahoo.com','yaho.com':'yahoo.com','icloud.co':'icloud.com','iclod.com':'icloud.com'};
     const dom=em.value.split('@')[1]||'';

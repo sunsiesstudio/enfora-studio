@@ -3,42 +3,6 @@
   "file": "book.html",
   "texts": [
     {
-      "key": "ndiscover",
-      "en": "Discover",
-      "es": "Descubre",
-      "ca": "Descobreix"
-    },
-    {
-      "key": "ndesire",
-      "en": "Desire",
-      "es": "Desea",
-      "ca": "Desitja"
-    },
-    {
-      "key": "nbook",
-      "en": "Book",
-      "es": "Reserva",
-      "ca": "Reserva"
-    },
-    {
-      "key": "nanticipate",
-      "en": "Anticipate",
-      "es": "Anticipa",
-      "ca": "Anticipa"
-    },
-    {
-      "key": "narrive",
-      "en": "Arrive",
-      "es": "Llega",
-      "ca": "Arriba"
-    },
-    {
-      "key": "nreturn",
-      "en": "Return",
-      "es": "Vuelve",
-      "ca": "Torna"
-    },
-    {
       "key": "w",
       "en": "Book",
       "es": "Reserva",
@@ -156,7 +120,7 @@
       "key": "cx2p",
       "en": "If your engine allows it, booking happens inside your website, without the feeling of leaving.",
       "es": "Si tu motor lo permite, la reserva se hace dentro de tu web, sin sensación de salir.",
-      "ca": "Si el teu motor ho permet, la reserva es fa dins del teu web, sense sensació de sortir."
+      "ca": "Si el teu motor ho permet, la reserva es fa dins del teu web, sense sensació de sortir-ne."
     },
     {
       "key": "cx3b",
@@ -166,15 +130,15 @@
     },
     {
       "key": "cx3p",
-      "en": "For larger projects we connect to your engine's API and design every step, like the Sol de Mar demo, and payments always go through a certified provider.",
-      "es": "Para proyectos más grandes nos conectamos a la API de tu motor y diseñamos cada paso, como en Sol de Mar, nuestro hotel de muestra, y los pagos siempre pasan por un proveedor certificado.",
-      "ca": "Per a projectes més grans ens connectem a l'API del teu motor i dissenyem cada pas, com a Sol de Mar, el nostre hotel de mostra, i els pagaments sempre passen per un proveïdor certificat."
+      "en": "If your provider offers an API and the project calls for it, we can design every step, like in the Sol de Mar demo. Payments always stay with a certified provider.",
+      "es": "Si tu proveedor ofrece una API y el proyecto lo pide, podemos diseñar cada paso, como en Sol de Mar, nuestro hotel de muestra. Los pagos siempre se quedan en un proveedor certificado.",
+      "ca": "Si el teu proveïdor ofereix una API i el projecte ho demana, podem dissenyar cada pas, com a Sol de Mar, el nostre hotel de mostra. Els pagaments sempre es queden en un proveïdor certificat."
     },
     {
       "key": "cx_n",
-      "en": "And we always set up measurement, so you know how many bookings come from your website.",
-      "es": "Y siempre medimos, para que sepas cuántas reservas llegan desde tu web.",
-      "ca": "I sempre mesurem, perquè sàpigues quantes reserves arriben des del teu web."
+      "en": "We can also measure how many guests go from your website to the engine. Seeing confirmed bookings depends on what your engine shares.",
+      "es": "También podemos medir cuántos huéspedes pasan de tu web al motor. Ver las reservas confirmadas depende de lo que comparta tu motor.",
+      "ca": "També podem mesurar quants hostes passen del teu web al motor. Veure les reserves confirmades depèn del que comparteixi el teu motor."
     },
     {
       "key": "cc_l",
@@ -316,9 +280,9 @@
     },
     {
       "key": "bd_p",
-      "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo; on a real website it opens your own engine (Mirai, Mews, Cloudbeds…) with dates and guests already chosen.",
-      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra; en una web real abre tu propio motor (Mirai, Mews, Cloudbeds…) con las fechas y las personas ya elegidas.",
-      "ca": "És el cercador que podem instal·lar al teu web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra; en un web real obre el teu propi motor (Mirai, Mews, Cloudbeds…) amb les dates i les persones ja triades."
+      "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo. With Mews or Cloudbeds it is prepared to open your own engine with dates and guests already chosen, and with other engines we first check what they allow.",
+      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra. Con Mews o Cloudbeds está preparado para abrir tu motor con las fechas y las personas ya elegidas, y con otros motores miramos antes qué permiten.",
+      "ca": "És el cercador que podem instal·lar al teu web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra. Amb Mews o Cloudbeds està preparat per obrir el teu motor amb les dates i les persones ja triades, i amb altres motors mirem abans què permeten."
     },
     {
       "key": "bd_n",

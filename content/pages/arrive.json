@@ -3,42 +3,6 @@
   "file": "arrive.html",
   "texts": [
     {
-      "key": "ndiscover",
-      "en": "Discover",
-      "es": "Descubre",
-      "ca": "Descobreix"
-    },
-    {
-      "key": "ndesire",
-      "en": "Desire",
-      "es": "Desea",
-      "ca": "Desitja"
-    },
-    {
-      "key": "nbook",
-      "en": "Book",
-      "es": "Reserva",
-      "ca": "Reserva"
-    },
-    {
-      "key": "nanticipate",
-      "en": "Anticipate",
-      "es": "Anticipa",
-      "ca": "Anticipa"
-    },
-    {
-      "key": "narrive",
-      "en": "Arrive",
-      "es": "Llega",
-      "ca": "Arriba"
-    },
-    {
-      "key": "nreturn",
-      "en": "Return",
-      "es": "Vuelve",
-      "ca": "Torna"
-    },
-    {
       "key": "w",
       "en": "Arrive",
       "es": "Llega",

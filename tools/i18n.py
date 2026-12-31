@@ -8,7 +8,7 @@ import glob, os, posixpath, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "es", "ca"]
-MAIN = ["index.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
+MAIN = ["index.html", "services.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
         "presence.html", "brand-experience.html", "complete-journey.html",
         "legal.html", "privacy.html"]
 NAMES = {"en": "English", "es": "Español", "ca": "Català"}
@@ -111,12 +111,69 @@ def init_script(rel, lang):
     return f'<script id="i18n-init">{js}{click}{anchor}</script>'
 
 
-FT = {"en": ("Services", "Studio", "Journal", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
-      "es": ("Servicios", "Estudio", "Journal", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
-      "ca": ("Serveis", "Estudi", "Journal", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
+FT = {"en": ("Frequently asked questions", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
+      "es": ("Preguntas frecuentes", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
+      "ca": ("Preguntes freqüents", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
+
+# One menu for the whole site (home, services, step pages, legal pages and Journal)
+NAV = {"en": ("Services", "Selected work", "How we work", "Studio", "Journal", "Free website review", "Main", "Menu"),
+       "es": ("Servicios", "Proyectos", "Cómo trabajamos", "Estudio", "Journal", "Revisión gratuita", "Principal", "Menú"),
+       "ca": ("Serveis", "Projectes", "Com treballem", "Estudi", "Journal", "Revisió gratuïta", "Principal", "Menú")}
+SERVICE_PAGES = {"services.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
+                 "presence.html", "brand-experience.html", "complete-journey.html"}
+
+def nav_links(rel, lang):
+    t = NAV[lang]
+    h = "" if rel == "index.html" else href(rel, lang, "index.html", lang)
+    cur = lambda on: ' aria-current="page"' if on else ""
+    return (f'<a href="{href(rel, lang, "services.html", lang)}"{cur(rel in SERVICE_PAGES)}>{t[0]}</a><a href="{h}#work">{t[1]}</a>'
+            f'<a href="{h}#process">{t[2]}</a><a href="{h}#studio">{t[3]}</a>'
+            f'<a href="{href(rel, lang, "blog/index.html", lang)}"{cur(rel == "blog/index.html")}>{t[4]}</a><a class="nav-cta" href="{h}#audit">{t[5]}</a>')
+
+HEADER_CSS = """<style id="eh-css">.nav-cta{display:inline-flex!important;align-items:center;min-height:40px;padding:0 20px!important;border:1px solid currentColor;border-radius:999px;opacity:1!important;white-space:nowrap;transition:background .3s,color .3s}
+.top#top nav a:not(.nav-cta){white-space:nowrap}.top#top .ln .lang{margin-left:0}
+@media(min-width:861px) and (max-width:1180px){.top#top nav{gap:18px;letter-spacing:0;font-size:11.5px}.top#top .nav-cta{padding:0 14px!important}.top#top .lang a{min-width:28px}}
+@media(max-width:860px){.top#top.open .ln a.nav-cta{font:400 12px var(--sans,"DM Mono",monospace)!important;letter-spacing:.06em;text-transform:uppercase;min-height:52px;padding:0 32px!important;margin-top:24px!important;background:var(--wine,#681E30);color:var(--cream,#F5E9DA);border-color:var(--wine,#681E30)}}
+.eh{position:fixed;inset:0 0 auto;z-index:20;background:var(--cream,#F5E9DA);color:var(--wine,#681E30)}
+.eh .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.eh .wrap>a img{height:36px;width:auto}
+.eh nav{display:flex;align-items:center;gap:28px;margin-left:auto;font:400 12px var(--sans,"DM Mono",monospace);letter-spacing:.04em;text-transform:uppercase}
+.eh nav a{color:inherit;text-decoration:none;white-space:nowrap;padding:8px 0;opacity:.78}.eh nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}.eh nav a:hover{opacity:1}
+@media(hover:hover){.eh .nav-cta:hover{background:var(--wine,#681E30);color:var(--cream,#F5E9DA)!important}}
+.eh .lang a{color:inherit;opacity:.75}.eh .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.eh .mnu{display:none;background:none;border:0;padding:0;color:inherit;width:44px;height:44px;cursor:pointer}
+@media(min-width:861px) and (max-width:1180px){.eh .wrap{gap:18px}.eh nav{gap:18px;letter-spacing:0;font-size:11.5px}.eh .nav-cta{padding:0 14px!important}.eh .lang a{min-width:28px}}
+@media(max-width:860px){.eh .wrap{justify-content:space-between}.eh .mnu{display:block}
+.eh .mnu path{transition:transform .35s ease;transform-origin:12px 12px;stroke-linecap:round}.eh.open .mnu .m1{transform:translateY(5px) rotate(45deg) scaleX(.78)}.eh.open .mnu .m2{transform:translateY(-5px) rotate(-45deg) scaleX(.78)}
+.eh:not(.open) nav,.eh:not(.open) .lang{display:none}.eh.open{bottom:0}
+.eh.open nav{position:fixed;left:0;right:0;top:80px;bottom:0;flex-direction:column;align-items:flex-start;gap:0;margin:0;padding:24px var(--pad,24px) 104px;overflow-y:auto;background:var(--cream,#F5E9DA)}
+.eh.open nav a:not(.nav-cta){font:400 40px/1.1 var(--serif,Georgia,serif);letter-spacing:0;text-transform:none;padding:7px 0;opacity:1}.eh.open nav a[aria-current]{font-style:italic;color:var(--rose,#A64C54);text-decoration:none}
+.eh.open .nav-cta{min-height:52px;padding:0 32px!important;margin-top:24px;background:var(--wine,#681E30);color:var(--cream,#F5E9DA)!important;border-color:var(--wine,#681E30)}
+.eh.open .lang{position:fixed;left:var(--pad,24px);bottom:calc(24px + env(safe-area-inset-bottom));z-index:1;gap:30px}.eh.open .lang a{font:400 26px var(--serif);text-transform:none;letter-spacing:.04em;min-width:0;padding:0}}</style>"""
+MENU_JS = """<script id="eh-js">(()=>{const t=document.querySelector('.eh');if(!t)return;const b=t.querySelector('.mnu'),set=o=>{t.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};b.addEventListener('click',()=>set(!t.classList.contains('open')));t.querySelector('nav').addEventListener('click',e=>{if(e.target.closest('a'))set(false)});addEventListener('keydown',e=>{if(e.key==='Escape'&&t.classList.contains('open')){set(false);b.focus()}});matchMedia('(min-width:861px)').addEventListener('change',()=>set(false));addEventListener('pageshow',()=>set(false))})()</script>"""
+
+HOME_NAV_RE = re.compile(r'(<span class="ln" id="ln">).*?(<div class="lang")', re.S)
+HEADER_RE = re.compile(r'<header class="(?:top|eh)">.*?</header>', re.S)
+
+def header(rel, lang):
+    t = NAV[lang]
+    up = "../" * path_for(rel, lang).count("/")
+    return (f'<header class="eh"><div class="wrap"><a href="{href(rel, lang, "index.html", lang)}" aria-label="Enfora Studio"><img src="{up}img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>'
+            f'<nav aria-label="{t[6]}">{nav_links(rel, lang)}</nav>{switcher(rel, lang)}'
+            f'<button class="mnu" type="button" aria-expanded="false" aria-label="{t[7]}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M0 7h24" stroke="currentColor" stroke-width="1.4"></path><path class="m2" d="M0 17h24" stroke="currentColor" stroke-width="1.4"></path></svg></button></div></header>')
+
+def site_header(html, rel, lang):
+    """The same menu on every page. The home keeps its own header, which changes colour as it scrolls. Idempotent."""
+    html = re.sub(r'<style id="eh-css">.*?</style>\n?', "", html, flags=re.S)
+    html = re.sub(r'<script id="eh-js">.*?</script>\n?', "", html, flags=re.S)
+    html = html.replace("</head>", HEADER_CSS + "\n</head>", 1)
+    if rel == "index.html":
+        return HOME_NAV_RE.sub(lambda m: m.group(1) + nav_links(rel, lang) + m.group(2), html, count=1)
+    html = HEADER_RE.sub(lambda m: header(rel, lang), html, count=1)
+    return html.replace("</body>", MENU_JS + "\n</body>", 1)
+
 FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
-footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto auto;gap:48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
-footer.ef .wrap>img{height:36px;width:auto;margin:0}
+footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto;gap:28px 48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
+footer.ef .wrap>img{height:36px;width:auto;margin:0}footer.ef nav.fs{grid-column:1;grid-row:2}footer.ef .lang{grid-column:2;grid-row:2;justify-self:end}
 footer.ef nav{display:flex;flex-wrap:wrap;gap:32px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
 footer.ef a{color:inherit;text-decoration:none;opacity:.85}footer.ef a:hover{opacity:1}
 footer.ef .lang{color:var(--cream,#F5E9DA);margin:0 -8px 0 0!important}footer.ef .lang a{color:var(--cream,#F5E9DA);opacity:.55;font:500 12px var(--sans,"DM Mono",monospace);letter-spacing:.12em;min-width:36px;min-height:44px;text-transform:uppercase}footer.ef .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
@@ -126,24 +183,22 @@ footer.ef .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex
 footer.ef .wrap>img{flex-basis:100%;max-width:max-content;margin-bottom:40px}
 footer.ef nav.fn{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0!important;text-transform:none;letter-spacing:0;font:400 28px/1.15 var(--serif,Georgia,serif)}
 footer.ef nav.fn a{padding:6px 0;opacity:1}
-footer.ef nav.fs{margin:40px auto 0 0;gap:24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
-footer.ef .lang{margin:40px -8px 0 0!important}
+footer.ef nav.fs{flex-basis:100%;margin:32px 0 0;gap:0 24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
+footer.ef .lang{margin:16px 0 0 -8px!important}
 footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}}
 footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}footer.ef .copy{opacity:.85}
 .top nav a:not([aria-current]){opacity:.78!important}.top .lang :is(button,a):not([aria-current]){opacity:.75!important}footer.ef .lang a:not([aria-current]){opacity:.8}[data-k="nx"]{opacity:1!important}</style>"""
 
 def footer(rel, lang):
-    t = FT[lang]
-    depth = path_for(rel, lang).count("/")
-    up = "../" * depth
-    home = href(rel, lang, "index.html", lang)
-    h = "" if rel == "index.html" else home
-    jr = href(rel, lang, "blog/index.html", lang)
+    t, n = FT[lang], NAV[lang]
+    up = "../" * path_for(rel, lang).count("/")
+    h = "" if rel == "index.html" else href(rel, lang, "index.html", lang)
+    sv = href(rel, lang, "services.html", lang)
     return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
-            f'<nav class="fn" aria-label="{t[5]}"><a href="{h}#services">{t[0]}</a><a href="{h}#work">{ {"en":"Demo projects","es":"Hoteles de muestra","ca":"Hotels de mostra"}[lang] }</a>'
-            f'<a href="{h}#studio">{t[1]}</a><a href="{jr}">{t[2]}</a><a href="{h}#contact">{t[3]}</a></nav>'
-            f'<nav class="fs" aria-label="{t[6]}"><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
-            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[4]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[7]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[8]}</a> · <a href="#" data-consent-open>{t[9]}</a></span></div></div></footer>')
+            f'<nav class="fn" aria-label="{t[3]}"><a href="{sv}">{n[0]}</a><a href="{h}#work">{n[1]}</a><a href="{h}#process">{n[2]}</a>'
+            f'<a href="{h}#studio">{n[3]}</a><a href="{href(rel, lang, "blog/index.html", lang)}">{n[4]}</a><a href="{h}#contact">{t[1]}</a></nav>'
+            f'<nav class="fs" aria-label="{t[4]}"><a href="{sv}#faq">{t[0]}</a><a href="/livingreport/">Living Report</a><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
+            f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[2]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[5]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[6]}</a> · <a href="#" data-consent-open>{t[7]}</a></span></div></div></footer>')
 
 FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S)
 
@@ -159,6 +214,7 @@ def preload_fonts(html, rel, lang):
 def finish(html, rel, lang):
     """Language switcher as links, CSS for them, <html lang>, init script. Idempotent."""
     html = LANG_ANY.sub(lambda m: '<div class="lang"' + (" " + m.group(1).strip() if m.group(1).strip() else "") + m.group(2) + ">", html)
+    html = site_header(html, rel, lang)
     html = LANG_RE.sub(lambda m: switcher(rel, lang, m.group(1)), html)
     html = FOOTER_RE.sub(lambda m: footer(rel, lang), html, count=1)
     html = re.sub(r'<style id="ef-css">.*?</style>\n?', "", html, flags=re.S)

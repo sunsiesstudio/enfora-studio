@@ -162,7 +162,7 @@ def privacy(lang):
     }[lang]
 
 
-CSS = """<style>.legal{padding:96px 0 var(--sec,96px)}@media(max-width:860px){.legal{padding-top:56px}}.legal .wrap{max-width:760px}
+CSS = """<style>.legal{padding:176px 0 var(--sec,96px)}@media(max-width:860px){.legal{padding-top:128px}}.legal .wrap{max-width:760px}
 .legal h1{font:400 clamp(44px,7vw,80px)/1 var(--serif);margin:0 0 16px;color:var(--wine)}
 .legal .upd{font:400 12px/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin:0 0 48px}
 .legal h2{font:400 28px/1.2 var(--serif);margin:48px 0 12px;color:var(--wine)}
@@ -209,14 +209,11 @@ def page(kind):
         else:
             idattr = ' id="cookies"' if i in cookies else ""
             body.append(f'<{tag}{idattr} data-k="{key}">{txt}</{tag}>')
-    dES.update({"ndiscover": "Descubre", "ndesire": "Desea", "nbook": "Reserva", "nanticipate": "Anticipa", "narrive": "Llega", "nreturn": "Vuelve"})
-    dCA.update({"ndiscover": "Descobreix", "ndesire": "Desitja", "nbook": "Reserva", "nanticipate": "Anticipa", "narrive": "Arriba", "nreturn": "Torna"})
     main = f'<main>\n<section class="legal"><div class="wrap">\n' + "\n".join(body) + "\n</div></section>\n</main>"
     tail_between = src[main_end:k]
     script = ("<script>\nconst ES=" + json.dumps(dES, ensure_ascii=False) + ";const CA=" + json.dumps(dCA, ensure_ascii=False) + ";\n"
               "const EN={};const els=[...document.querySelectorAll('[data-k]')];els.forEach(e=>EN[e.dataset.k]=e.innerHTML);\n"
               "function setLang(l){const d=l==='es'?ES:l==='ca'?CA:EN;els.forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.innerHTML=v});document.documentElement.lang=l;try{localStorage.setItem('enfora-lang',l);localStorage.setItem('soldemar-lang',l)}catch(_){}}\n"
-              "const hdr=document.querySelector('.top');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});\n"
               "</script>")
     html = head.replace("</head>", CSS + "\n</head>", 1) + main + tail_between + script + "\n</body>\n</html>\n"
     out = os.path.join(ROOT, kind + ".html")
