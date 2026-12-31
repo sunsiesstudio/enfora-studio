@@ -298,51 +298,15 @@
     },
     {
       "key": "aLead",
-      "en": "I founded Enfora after more than two years at Guestline, a hotel technology company, where I was Senior Product Designer.",
-      "es": "Fundé Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fui Senior Product Designer.",
-      "ca": "Vaig fundar Enfora després de més de dos anys a Guestline, una empresa de tecnologia hotelera, on vaig ser Senior Product Designer."
-    },
-    {
-      "key": "agl",
-      "en": "What I designed there",
-      "es": "Qué diseñé allí",
-      "ca": "Què hi vaig dissenyar"
-    },
-    {
-      "key": "ag1",
-      "en": "Direct booking engine",
-      "es": "Motor de reserva directa",
-      "ca": "Motor de reserva directa"
-    },
-    {
-      "key": "ag2",
-      "en": "Guest portal and online check-in",
-      "es": "Portal del huésped y check-in online",
-      "ca": "Portal de l’hoste i check-in en línia"
-    },
-    {
-      "key": "ag3",
-      "en": "Hotel kiosks",
-      "es": "Kioscos de autoservicio",
-      "ca": "Quioscos d’autoservei"
-    },
-    {
-      "key": "ag4",
-      "en": "EPOS management for bars and restaurants",
-      "es": "Gestión del TPV de bares y restaurantes",
-      "ca": "Gestió del TPV de bars i restaurants"
+      "en": "I founded Enfora after more than two years at Guestline, a hotel technology company, where I was Senior Product Designer and designed booking engines, guest portals and kiosks.",
+      "es": "Fundé Enfora después de más de dos años en Guestline, una empresa de tecnología hotelera, donde fui Senior Product Designer y diseñé motores de reserva, portales del huésped y kioscos.",
+      "ca": "Vaig fundar Enfora després de més de dos anys a Guestline, una empresa de tecnologia hotelera, on vaig ser Senior Product Designer i vaig dissenyar motors de reserva, portals de l’hoste i quioscos."
     },
     {
       "key": "aP1",
-      "en": "I come from graphic design and visual communication, and later moved into interaction design and digital product. So I look at a hotel’s website from both sides, whether it makes me want to go and whether the booking works.",
-      "es": "Vengo del diseño gráfico y la comunicación visual, y después pasé al diseño de interacción y al producto digital. Por eso miro la web de un hotel por los dos lados, si apetece ir y si la reserva funciona.",
-      "ca": "Vinc del disseny gràfic i la comunicació visual, i després vaig passar al disseny d’interacció i al producte digital. Per això miro el web d’un hotel pels dos costats, si ve de gust anar-hi i si la reserva funciona."
-    },
-    {
-      "key": "aP3",
-      "en": "Enfora is an independent studio that works remotely from Barcelona, and you always deal with me. I think through the brand, design and build the website, and have a support network for when a project needs it.",
-      "es": "Enfora es un estudio independiente que trabaja en remoto desde Barcelona, y hablas siempre conmigo. Pienso la marca, diseño y desarrollo la web, y cuento con una red de apoyo cuando el proyecto lo pide.",
-      "ca": "Enfora és un estudi independent que treballa en remot des de Barcelona, i sempre parles amb mi. Penso la marca, dissenyo i desenvolupo el web, i compto amb una xarxa de suport quan el projecte ho demana."
+      "en": "I come from graphic design, so I care as much about people wanting to visit your hotel as about the booking working. I work remotely from Barcelona and have a support network for when a project needs it.",
+      "es": "Vengo del diseño gráfico, y por eso cuido tanto que apetezca ir a tu hotel como que la reserva funcione. Trabajo en remoto desde Barcelona y cuento con una red de apoyo cuando el proyecto lo pide.",
+      "ca": "Vinc del disseny gràfic, i per això cuido tant que vingui de gust anar al teu hotel com que la reserva funcioni. Treballo en remot des de Barcelona i compto amb una xarxa de suport quan el projecte ho demana."
     },
     {
       "key": "audL",
@@ -493,12 +457,6 @@
       "en": "We go through your website as a guest would, up to the payment step, and send you three specific things we would improve.",
       "es": "Recorremos tu web como lo haría un huésped, hasta el paso del pago, y te mandamos tres mejoras concretas.",
       "ca": "Recorrem el teu web com ho faria un hoste, fins al pas del pagament, i t’enviem tres millores concretes."
-    },
-    {
-      "key": "aiL",
-      "en": "We look at how your hotel comes across, how it looks on a phone and how easy it is to book.",
-      "es": "Miramos la imagen que da tu hotel, cómo se ve en el móvil y lo fácil que es reservar.",
-      "ca": "Mirem la imatge que dona el teu hotel, com es veu al mòbil i que fàcil que és reservar."
     },
     {
       "key": "rvW",
