@@ -29,7 +29,7 @@ window.enforaForm=function(f,opt){
     if(f.elements._gotcha&&f.elements._gotcha.value)return;
     if(!cfg.endpoint){show(msg,T().fNC+mailLink(),'warn');return}
     const fd=new FormData(f);const helps=[...f.querySelectorAll('input[name=w][type=checkbox]:checked')].map(c=>c.nextElementSibling.textContent.trim());
-    if(helps.length){fd.delete('w');fd.append('help',helps.join(', '))}
+    if(helps.length){fd.delete('w');fd.set('help',helps.join(', '))}
     fd.append('language',document.documentElement.lang);fd.append('page',location.href);
     const label=btn.innerHTML;btn.disabled=true;btn.innerHTML=T().fSending;
     try{

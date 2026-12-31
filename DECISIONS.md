@@ -74,3 +74,5 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 - El proceso tiene cinco pasos (descubrir, definir, diseñar, desarrollar y lanzar) y se adapta a cada proyecto. La web no promete plazos.
 - El menú y el pie son iguales en todas las páginas y salen de `tools/i18n.py` (`NAV`, `FT`).
 - La revisión gratuita tiene su propio formulario corto en la home (web, nombre y email) y llega con el tema "Free website review".
+
+- 31 dic (noche): un solo formulario, el de la revisión gratuita (`#audit`; `#contact` sigue llevando ahí). La cabecera toma el color de la sección que tiene debajo (`COLOR_JS` en `tools/i18n.py`).
