@@ -179,6 +179,8 @@ footer .lang{color:var(--cream);margin-left:-8px}
 #five .panel{top:calc(var(--hd) + var(--i)*var(--tb));height:calc(100vh - var(--hd) - var(--i)*var(--tb));min-height:0;box-shadow:0 -1px 0 rgba(0,0,0,.08)}
 #five .pg{padding-top:calc(var(--tb) + var(--s4));padding-bottom:var(--s5)}
 #five .panel h3{margin-top:0}
+#five .panel .pg>h3{font-size:34px!important}@media(min-width:861px){#five .panel .pg>h3{font-size:clamp(40px,3.6vw,60px)!important}}
+#five .pg>h3::before{counter-reset:st calc(var(--i) + 1);content:counter(st,upper-roman);font-style:normal;font-size:.56em;margin-right:.6em;opacity:.75}
 #five .sh.wide{width:auto;height:min(calc(100vh - var(--hd) - 6*var(--tb) - 2*var(--s5)),calc(44vw*2/3))}
 #five .sh.wide.r43{height:min(calc(100vh - var(--hd) - 6*var(--tb) - 2*var(--s5)),calc(40vw*3/4))}
 #five .sh.tall{height:calc(100vh - var(--hd) - 6*var(--tb) - 2*var(--s5))}
