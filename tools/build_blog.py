@@ -95,6 +95,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body{max-width:calc(680px + 2*var(--pad));margin:0 auto;padding:var(--sec) var(--pad)}
 .body p{margin:0 0 1.4em;font-size:15.5px}
 .body h2{font-size:clamp(30px,3vw,42px);line-height:1.05;margin:1.8em 0 .7em}
+.body h3{font-size:clamp(22px,2vw,27px);line-height:1.15;margin:1.6em 0 .5em}.body h2+h3{margin-top:0}
 .body ul{margin:0 0 1.6em;padding:0;list-style:none}
 .body li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);font-size:15px}.body li:last-child{border-bottom:1px solid var(--line)}
 .body li::before{content:"";position:absolute;left:0;top:28px;width:12px;height:1px;background:var(--rose)}
@@ -237,7 +238,7 @@ def main():
         for p in posts + waiting:
             shown = listed(p)
             e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
-            s = head(f'{e["title"]} · Enfora {"Studio" if p["cat"] == "case" else "Journal"}', e["dek"], url, p["img"], date=p["date"] if shown else None)
+            s = head(f'{e["title"]} · Enfora {"Studio" if p["cat"] == "case" else "Journal"}', e.get("desc") or e["dek"], url, p["img"], date=p["date"] if shown else None)
             s += header(False)
             s += '<main><article><header class="ah"><div class="wrap">'
             s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l) + " · " if shown else ""}{p["read"]} {u("min",l)}</span>', "div", "meta")

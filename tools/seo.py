@@ -181,6 +181,12 @@ def page_nodes(rel, html):
         if not post["datePublished"]:  # waiting for its day in the Journal
             del post["datePublished"], post["dateModified"]
         nodes = base + [post]
+        # Questions in an article are the h3 headings that end in "?", each answered by the paragraph below
+        faq = [(q, a) for q, a in re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", html, re.S) if q.strip().endswith("?")]
+        if faq:
+            strip = lambda t: re.sub(r"<[^>]+>", "", t).strip()
+            nodes.append({"@type": "FAQPage", "@id": url + "#faq", "url": url, "inLanguage": lang, "isPartOf": {"@id": url + "#article"},
+                          "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})
         if "case-sol-de-mar" in rel:
             post["about"] = {"@id": SITE_URL + "#sol-de-mar"}
             post["genre"] = "Case study (conceptual project)"
