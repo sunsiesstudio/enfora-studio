@@ -436,9 +436,9 @@
     },
     {
       "key": "dmp",
-      "en": "We designed these three hotels so you can see how we work, so go ahead and open each website, choose dates and try the booking.",
-      "es": "Hemos diseñado estos tres hoteles para que veas cómo trabajamos, así que puedes entrar en cada web, elegir fechas y probar la reserva.",
-      "ca": "Hem dissenyat aquests tres hotels perquè vegis com treballem, així que pots entrar a cada web, triar dates i provar la reserva."
+      "en": "Open each one, choose dates and try the booking.",
+      "es": "Entra en cada una, elige fechas y prueba la reserva.",
+      "ca": "Entra a cadascuna, tria dates i prova la reserva."
     },
     {
       "key": "wl",
@@ -451,42 +451,6 @@
       "en": "A boutique hotel in Begur, on the Costa Brava, with a spa and weddings facing the sea.",
       "es": "Un hotel boutique en Begur, en la Costa Brava, con spa y bodas frente al mar.",
       "ca": "Un hotel boutique a Begur, a la Costa Brava, amb spa i casaments davant del mar."
-    },
-    {
-      "key": "ck1",
-      "en": "The challenge",
-      "es": "El reto",
-      "ca": "El repte"
-    },
-    {
-      "key": "sdf1",
-      "en": "Explaining the hotel, the spa and the weddings on one website.",
-      "es": "Explicar el hotel, el spa y las bodas en una sola web.",
-      "ca": "Explicar l’hotel, l’spa i els casaments en un sol web."
-    },
-    {
-      "key": "ck2",
-      "en": "What we designed",
-      "es": "Qué diseñamos",
-      "ca": "Què vam dissenyar"
-    },
-    {
-      "key": "sdf2",
-      "en": "A sun that is also a wave, and an identity that goes from the logo to the key sleeve.",
-      "es": "Un sol que también es una ola, y una identidad que va del logo a la funda de la llave.",
-      "ca": "Un sol que també és una ona, i una identitat que va del logo a la funda de la clau."
-    },
-    {
-      "key": "ck3",
-      "en": "The booking",
-      "es": "La reserva",
-      "ca": "La reserva"
-    },
-    {
-      "key": "sdf3",
-      "en": "It opens inside the website, with the price always in view.",
-      "es": "Se abre dentro de la web, con el precio siempre a la vista.",
-      "ca": "S’obre dins del web, amb el preu sempre a la vista."
     },
     {
       "key": "j1a",
@@ -513,24 +477,6 @@
       "ca": "Un hotel petit al costat d'un llac tranquil, amb habitacions blaves, un embarcador i casaments al jardí."
     },
     {
-      "key": "unf1",
-      "en": "Giving people reasons to go to a lake in winter too.",
-      "es": "Dar motivos para ir a un lago también en invierno.",
-      "ca": "Donar motius per anar a un llac també a l’hivern."
-    },
-    {
-      "key": "unf2",
-      "en": "A bow, speckled paper and a colour for each type of room.",
-      "es": "Un lazo, papel con motas y un color para cada tipo de habitación.",
-      "ca": "Un llaç, paper amb motes i un color per a cada tipus d’habitació."
-    },
-    {
-      "key": "unf3",
-      "en": "Four steps on the same page, and the extras are offered once the room is chosen.",
-      "es": "Cuatro pasos en la misma página, y los extras se ofrecen cuando ya hay habitación elegida.",
-      "ca": "Quatre passos a la mateixa pàgina, i els extres s’ofereixen quan ja hi ha habitació triada."
-    },
-    {
       "key": "enl",
       "en": "Fictional hotel",
       "es": "Hotel ficticio",
@@ -541,24 +487,6 @@
       "en": "A small hotel in Gràcia, Barcelona, with eight rooms, a spa under the courtyard and a cat who was there first.",
       "es": "Un hotel pequeño en Gràcia, Barcelona, con ocho habitaciones, un spa debajo del patio y un gato que llegó antes que nadie.",
       "ca": "Un hotel petit a Gràcia, Barcelona, amb vuit habitacions, un spa a sota del pati i un gat que hi era abans que ningú."
-    },
-    {
-      "key": "enf1",
-      "en": "Showing a hotel that from the street is only a green door.",
-      "es": "Enseñar un hotel que desde la calle es solo una puerta verde.",
-      "ca": "Ensenyar un hotel que des del carrer és només una porta verda."
-    },
-    {
-      "key": "enf2",
-      "en": "Eight rooms, each with its own colour and drawing, in three languages.",
-      "es": "Ocho habitaciones, cada una con su color y su dibujo, en tres idiomas.",
-      "ca": "Vuit habitacions, cadascuna amb el seu color i el seu dibuix, en tres idiomes."
-    },
-    {
-      "key": "enf3",
-      "en": "Dates, room, extras and details, with the total from the second step.",
-      "es": "Fechas, habitación, extras y datos, con el total desde el segundo paso.",
-      "ca": "Dates, habitació, extres i dades, amb el total des del segon pas."
     },
     {
       "key": "who",
