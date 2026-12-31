@@ -258,7 +258,7 @@ PAGE_META = {
  "blog/index.html": ("Journal: design, brand and AI for hotels · Enfora Studio",
    "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues."),
 }
-OG_IMG = {"index.html": "share-home.jpg", "services.html": "en-web2.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
+OG_IMG = {"index.html": "share-home.jpg", "services.html": "en-web3.jpg", "discover.html": "svc-web.jpg", "desire.html": "svc-brand-sdm.jpg", "book.html": "svc-phone.jpg",
           "anticipate.html": "svc-invite.jpg", "arrive.html": "card-table.jpg", "return.html": "mo-return.jpg", "presence.html": "svc-web.jpg",
           "brand-experience.html": "sdm-brand-board2.jpg", "complete-journey.html": "card-sdm.jpg", "blog/index.html": "card-table.jpg"}
 

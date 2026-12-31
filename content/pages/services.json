@@ -400,15 +400,15 @@
     },
     {
       "key": "oh",
-      "en": "What isn’t included by default",
-      "es": "Lo que no va incluido de entrada",
-      "ca": "El que no va inclòs d’entrada"
+      "en": "What we can add",
+      "es": "Qué podemos añadir",
+      "ca": "Què hi podem afegir"
     },
     {
       "key": "op",
-      "en": "Professional photography, copywriting, translations, hosting, domain and maintenance. If you need any of them, tell us and we’ll look at it separately in the proposal.",
-      "es": "La fotografía profesional, la redacción de textos, las traducciones, el alojamiento web, el dominio y el mantenimiento. Si necesitas algo de esto, dínoslo y lo vemos aparte en la propuesta.",
-      "ca": "La fotografia professional, la redacció de textos, les traduccions, l’allotjament web, el domini i el manteniment. Si necessites alguna d’aquestes coses, digues-nos-ho i ho mirem a part a la proposta."
+      "en": "We also do photography, copywriting and maintenance, and add them to the proposal if you need them. Translations, hosting and the domain are looked at separately.",
+      "es": "También hacemos fotografía, redacción de textos y mantenimiento, y los añadimos a la propuesta si los necesitas. Las traducciones, el alojamiento web y el dominio los vemos aparte.",
+      "ca": "També fem fotografia, redacció de textos i manteniment, i ho afegim a la proposta si ho necessites. Les traduccions, l’allotjament web i el domini els mirem a part."
     },
     {
       "key": "wh",
@@ -562,9 +562,9 @@
     },
     {
       "key": "a4",
-      "en": "They aren’t included by default. We always organise the content and set the visual direction, and if you need the texts written or new photos, we look at it in the proposal.",
-      "es": "No van incluidos de entrada. Siempre ordenamos los contenidos y marcamos la dirección visual, y si necesitas que escribamos los textos o hacer fotos nuevas, lo vemos en la propuesta.",
-      "ca": "No van inclosos d’entrada. Sempre endrecem els continguts i marquem la direcció visual, i si necessites que escrivim els textos o fer fotos noves, ho mirem a la proposta."
+      "en": "Yes, we write the texts and take the photos if you need them, and we add them to the proposal. If you already have good ones, we work with yours.",
+      "es": "Sí, escribimos los textos y hacemos las fotos si lo necesitas, y lo añadimos a la propuesta. Si ya tienes unos buenos, trabajamos con los tuyos.",
+      "ca": "Sí, escrivim els textos i fem les fotos si ho necessites, i ho afegim a la proposta. Si ja en tens de bons, treballem amb els teus."
     },
     {
       "key": "q5",
@@ -586,9 +586,9 @@
     },
     {
       "key": "a6",
-      "en": "They aren’t part of the website project. If you’d like us to look after the website once it’s live, we can add it to the proposal.",
-      "es": "No forman parte del proyecto de web. Si quieres que cuidemos la web cuando ya esté publicada, lo podemos añadir a la propuesta.",
-      "ca": "No formen part del projecte de web. Si vols que cuidem el web quan ja estigui publicat, ho podem afegir a la proposta."
+      "en": "Maintenance, yes. We can look after the website once it’s live, and we add it to the proposal if you want it. Hosting isn’t part of the project and we look at it separately.",
+      "es": "Mantenimiento sí, podemos cuidar la web cuando ya esté publicada y lo añadimos a la propuesta si lo quieres. El alojamiento no forma parte del proyecto y lo vemos aparte.",
+      "ca": "Manteniment sí, podem cuidar el web quan ja estigui publicat i ho afegim a la proposta si ho vols. L’allotjament no forma part del projecte i el mirem a part."
     },
     {
       "key": "q7",
@@ -647,7 +647,7 @@
     },
     {
       "id": "i2",
-      "src": "img/en-web2.webp",
+      "src": "img/en-web3.webp",
       "alt": "Endins, a fictional hotel: its website on a laptop and a phone"
     },
     {

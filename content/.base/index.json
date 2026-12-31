@@ -213,12 +213,6 @@
       "ca": "Què passa quan ens escrius"
     },
     {
-      "key": "prn",
-      "en": "Not every project needs all five steps, and the proposal says which ones yours includes.",
-      "es": "No todos los proyectos necesitan los cinco pasos, y en la propuesta verás cuáles incluye el tuyo.",
-      "ca": "No tots els projectes necessiten els cinc passos, i a la proposta veuràs quins inclou el teu."
-    },
-    {
       "key": "pr1t",
       "en": "Discover",
       "es": "Descubrir",
@@ -502,27 +496,9 @@
     },
     {
       "key": "aiL",
-      "en": "What we look at",
-      "es": "Qué miramos",
-      "ca": "Què mirem"
-    },
-    {
-      "key": "ai1",
-      "en": "Visual presentation and positioning",
-      "es": "Imagen y posicionamiento",
-      "ca": "Imatge i posicionament"
-    },
-    {
-      "key": "ai2",
-      "en": "Mobile experience",
-      "es": "Experiencia en el móvil",
-      "ca": "Experiència al mòbil"
-    },
-    {
-      "key": "ai3",
-      "en": "Direct booking journey",
-      "es": "Camino a la reserva directa",
-      "ca": "Camí cap a la reserva directa"
+      "en": "We look at how your hotel comes across, how it looks on a phone and how easy it is to book.",
+      "es": "Miramos la imagen que da tu hotel, cómo se ve en el móvil y lo fácil que es reservar.",
+      "ca": "Mirem la imatge que dona el teu hotel, com es veu al mòbil i que fàcil que és reservar."
     },
     {
       "key": "rvW",
@@ -547,12 +523,6 @@
       "en": "Request a website review",
       "es": "Pide tu revisión gratuita",
       "ca": "Demana la revisió gratuïta"
-    },
-    {
-      "key": "akst",
-      "en": "It’s free, it doesn’t commit you to anything and it’s a short review, not a full audit.",
-      "es": "Es gratis, no te compromete a nada y es una revisión breve, no una auditoría completa.",
-      "ca": "És gratis, no et compromet a res i és una revisió breu, no una auditoria completa."
     },
     {
       "key": "fPriv",
@@ -658,7 +628,7 @@
     },
     {
       "id": "i3",
-      "src": "img/en-web2.webp",
+      "src": "img/en-web3.webp",
       "alt": "Endins, a fictional hotel: its website on a laptop and a phone"
     },
     {

@@ -37,7 +37,7 @@ window.enforaForm=function(f,opt){
       if(!r.ok)throw new Error(r.status);
       f.querySelectorAll('input:not([type=checkbox]):not([type=hidden]),textarea').forEach(i=>i.value='');
       f.querySelectorAll('input[type=checkbox]').forEach(i=>i.checked=false);
-      show(msg,T().fOk,'ok');btn.hidden=true;opt.onDone&&opt.onDone();
+      show(msg,T().fOk,'ok');btn.hidden=true;f.classList.add('sent');msg.scrollIntoView({block:'center'});opt.onDone&&opt.onDone();
     }catch(e){show(msg,T().fFail+mailLink(),'err')}
     finally{btn.disabled=false;btn.innerHTML=label}
   });
