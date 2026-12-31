@@ -707,6 +707,54 @@
         "caveat": "El hotel todavía no ha abierto: es un proyecto previsto para diciembre de 2027. Aún no se sabe cómo lo vivirán los huéspedes."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-a-changing-world-20261231-1",
+      "from": "Investigación",
+      "received": "2026-12-31",
+      "chapter": "a-changing-world",
+      "headline": "INE: los residentes en España viajan casi igual en verano (+0,3%), pero gastan un 5,3% más",
+      "why": "Completa los datos de llegadas con el viajero de casa: el 86,6% de sus viajes se queda en España y los viajes al extranjero bajan un 1,9%. El gasto crece mucho más que los viajes.",
+      "text": "Residents of Spain made 58.4 million trips between July and September 2026, 0.3% more than a year earlier, while their spending rose 5.3% to €26.4 billion.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Arrivals are only half of the picture; the other half is the traveller who stays close to home. Residents of Spain made 58.4 million trips between July and September 2026, only 0.3% more than a year earlier, yet spent 5.3% more on them, some €26.4 billion. Of those trips, 86.6% stayed within the country, up 0.7%, while trips abroad fell by 1.9%.\n\nSource: [INE](https://ine.es/dyngs/Prensa/ETR3T26.htm), December 2026"
+      },
+      "source": {
+        "publisher": "Instituto Nacional de Estadística (INE)",
+        "title": "Encuesta de Turismo de Residentes (ETR/FAMILITUR). Tercer trimestre 2026",
+        "url": "https://ine.es/dyngs/Prensa/ETR3T26.htm",
+        "published": "2026-12-21",
+        "verified": true,
+        "note": "Nota de prensa del INE abierta: viajes, destinos, gasto y variaciones anuales comprobados.",
+        "caveat": "El INE mide todos los viajes, también las visitas a familia y los de trabajo, no solo las noches de hotel. Parte del aumento del gasto puede deberse a la subida de precios."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-beyond-the-stay-20261231-1",
+      "from": "Investigación",
+      "received": "2026-12-31",
+      "chapter": "beyond-the-stay",
+      "headline": "240 viajeros: compartir el viaje en redes no crea por sí solo apego al lugar",
+      "why": "El vínculo con el lugar va unido a haber disfrutado del viaje, no a publicarlo. Matiza la idea de que animar al huésped a compartir ya construye relación.",
+      "text": "In a survey of 240 South Korean leisure travellers, sharing a trip on social media while it was under way was linked to attachment to the place only through satisfaction with the trip itself.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "The thread may begin during the stay, though not simply by asking guests to post about it. In a study of 240 South Korean leisure travellers, all of whom had shared their latest trip on social media, sharing while away was linked to attachment to the place only through satisfaction with the trip; on its own, it showed no significant direct link. The survey was taken after the journey, so it shows an association, not a cause.\n\nSource: [Tourism and Hospitality](https://www.mdpi.com/2673-5768/7/12/417), December 2026"
+      },
+      "source": {
+        "publisher": "Tourism and Hospitality (MDPI)",
+        "title": "While the Experience Is Still Unfolding: Situational Antecedents and Outcomes of During-Trip Travel Experience Sharing",
+        "url": "https://www.mdpi.com/2673-5768/7/12/417",
+        "published": "2026-12-04",
+        "verified": true,
+        "note": "Artículo abierto: muestra, método, resultados y límites comprobados.",
+        "caveat": "Es una muestra pequeña y solo de Corea del Sur, encuestada en julio de 2025. El estudio habla de destinos, no de hoteles."
+      },
+      "status": "pending"
     }
   ]
 }
