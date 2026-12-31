@@ -382,9 +382,9 @@
     },
     {
       "key": "pr2p",
-      "en": "We tell you what we would fix first and what can wait, and you get a proposal with a price and a schedule.",
-      "es": "Te decimos qué arreglaríamos primero y qué puede esperar, y recibes una propuesta con precio y calendario.",
-      "ca": "Et diem què arreglaríem primer i què pot esperar, i reps una proposta amb preu i calendari."
+      "en": "We tell you what we would fix first and what can wait, and you get a proposal with a price.",
+      "es": "Te decimos qué arreglaríamos primero y qué puede esperar, y recibes una propuesta con precio.",
+      "ca": "Et diem què arreglaríem primer i què pot esperar, i reps una proposta amb preu."
     },
     {
       "key": "pr3t",
