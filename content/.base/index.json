@@ -460,9 +460,9 @@
     },
     {
       "key": "rvW",
-      "en": "Your hotel’s website",
-      "es": "La web de tu hotel",
-      "ca": "El web del teu hotel"
+      "en": "Your hotel’s website, if you have one",
+      "es": "La web de tu hotel, si tienes",
+      "ca": "El web del teu hotel, si en tens"
     },
     {
       "key": "fN",
@@ -475,48 +475,6 @@
       "en": "Email",
       "es": "Email",
       "ca": "Email"
-    },
-    {
-      "key": "audB",
-      "en": "Request a website review",
-      "es": "Pide tu revisión gratuita",
-      "ca": "Demana la revisió gratuïta"
-    },
-    {
-      "key": "fPriv",
-      "en": "We only use your details to reply to you. <a href=\"privacy.html\">Privacy</a>",
-      "es": "Solo usamos tus datos para contestarte. <a href=\"privacy.html\">Privacidad</a>",
-      "ca": "Només fem servir les teves dades per respondre’t. <a href=\"privacy.html\">Privacitat</a>"
-    },
-    {
-      "key": "kh",
-      "en": "Discuss your project",
-      "es": "Cuéntanos tu proyecto",
-      "ca": "Explica’ns el teu projecte"
-    },
-    {
-      "key": "kp",
-      "en": "Tell us what your hotel is like and what you would like to improve, a couple of lines is enough.",
-      "es": "Dinos cómo es tu hotel y qué te gustaría mejorar, con un par de líneas basta.",
-      "ca": "Digues-nos com és el teu hotel i què t’agradaria millorar, amb un parell de línies n’hi ha prou."
-    },
-    {
-      "key": "kst",
-      "en": "You don’t need a brief or a fixed budget.",
-      "es": "No hace falta que tengas un brief ni un presupuesto cerrado.",
-      "ca": "No cal que tinguis un brief ni un pressupost tancat."
-    },
-    {
-      "key": "fP",
-      "en": "Hotel or property",
-      "es": "Hotel o alojamiento",
-      "ca": "Hotel o allotjament"
-    },
-    {
-      "key": "fU",
-      "en": "Website (optional)",
-      "es": "Web (opcional)",
-      "ca": "Web (opcional)"
     },
     {
       "key": "fW",
@@ -562,15 +520,21 @@
     },
     {
       "key": "fM",
-      "en": "Message (optional)",
-      "es": "Mensaje (opcional)",
-      "ca": "Missatge (opcional)"
+      "en": "Anything else you’d like to tell us? (optional)",
+      "es": "¿Quieres contarnos algo más? (opcional)",
+      "ca": "Vols explicar-nos res més? (opcional)"
     },
     {
-      "key": "fS",
-      "en": "Send your message",
-      "es": "Enviar mensaje",
-      "ca": "Envia el missatge"
+      "key": "audB",
+      "en": "Request a website review",
+      "es": "Pide tu revisión gratuita",
+      "ca": "Demana la revisió gratuïta"
+    },
+    {
+      "key": "fPriv",
+      "en": "We only use your details to reply to you. Read our <a href=\"privacy.html\">privacy policy</a>.",
+      "es": "Solo usamos tus datos para contestarte. Lee nuestra <a href=\"privacy.html\">política de privacidad</a>.",
+      "ca": "Només fem servir les teves dades per respondre’t. Llegeix la nostra <a href=\"privacy.html\">política de privacitat</a>."
     }
   ],
   "images": [

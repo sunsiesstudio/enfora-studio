@@ -134,11 +134,13 @@ HEADER_CSS = """<style id="eh-css">.nav-cta{display:inline-flex!important;align-
 .top#top nav a:not(.nav-cta){white-space:nowrap}.top#top .ln .lang{margin-left:0}
 @media(min-width:861px) and (max-width:1180px){.top#top nav{gap:18px;letter-spacing:0;font-size:11.5px}.top#top .nav-cta{padding:0 14px!important}.top#top .lang a{min-width:28px}}
 @media(max-width:860px){.top#top.open .ln a.nav-cta{font:400 12px var(--sans,"DM Mono",monospace)!important;letter-spacing:.06em;text-transform:uppercase;min-height:52px;padding:0 32px!important;margin-top:24px!important;background:var(--wine,#681E30);color:var(--cream,#F5E9DA);border-color:var(--wine,#681E30)}}
-.eh{position:fixed;inset:0 0 auto;z-index:20;background:var(--cream,#F5E9DA);color:var(--wine,#681E30)}
+/* the header takes the colour of the section under it */
+.top#top{background:var(--hbg,transparent);box-shadow:none;transition:background .3s,color .3s}.eh{position:fixed;inset:0 0 auto;z-index:20;background:var(--hbg,var(--cream,#F5E9DA));color:var(--wine,#681E30);transition:background .3s,color .3s}
+.eh.dk{color:var(--cream,#F5E9DA)}.eh .lg-c,.eh.dk:not(.open) .lg-w{display:none}.eh.dk:not(.open) .lg-c{display:block}.eh.open{background:var(--cream,#F5E9DA);color:var(--wine,#681E30)}
 .eh .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.eh .wrap>a img{height:36px;width:auto}
 .eh nav{display:flex;align-items:center;gap:28px;margin-left:auto;font:400 12px var(--sans,"DM Mono",monospace);letter-spacing:.04em;text-transform:uppercase}
-.eh nav a{color:inherit;text-decoration:none;white-space:nowrap;padding:8px 0;opacity:.78}.eh nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}.eh nav a:hover{opacity:1}
-@media(hover:hover){.eh .nav-cta:hover{background:var(--wine,#681E30);color:var(--cream,#F5E9DA)!important}}
+.eh nav a{color:inherit;text-decoration:none;white-space:nowrap;padding:8px 0;opacity:.9}.eh nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}.eh nav a:hover{opacity:1}
+@media(hover:hover){.eh .nav-cta:hover{background:var(--wine,#681E30);color:var(--cream,#F5E9DA)!important}.eh.dk .nav-cta:hover,.top#top:not(.light) .nav-cta:hover{background:var(--cream,#F5E9DA);color:var(--wine,#681E30)!important}}
 .eh .lang a{color:inherit;opacity:.75}.eh .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .eh .mnu{display:none;background:none;border:0;padding:0;color:inherit;width:44px;height:44px;cursor:pointer}
 @media(min-width:861px) and (max-width:1180px){.eh .wrap{gap:18px}.eh nav{gap:18px;letter-spacing:0;font-size:11.5px}.eh .nav-cta{padding:0 14px!important}.eh .lang a{min-width:28px}}
@@ -151,21 +153,28 @@ HEADER_CSS = """<style id="eh-css">.nav-cta{display:inline-flex!important;align-
 .eh.open .lang{position:fixed;left:var(--pad,24px);bottom:calc(24px + env(safe-area-inset-bottom));z-index:1;gap:30px}.eh.open .lang a{font:400 26px var(--serif);text-transform:none;letter-spacing:.04em;min-width:0;padding:0}}</style>"""
 MENU_JS = """<script id="eh-js">(()=>{const t=document.querySelector('.eh');if(!t)return;const b=t.querySelector('.mnu'),set=o=>{t.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};b.addEventListener('click',()=>set(!t.classList.contains('open')));t.querySelector('nav').addEventListener('click',e=>{if(e.target.closest('a'))set(false)});addEventListener('keydown',e=>{if(e.key==='Escape'&&t.classList.contains('open')){set(false);b.focus()}});matchMedia('(min-width:861px)').addEventListener('change',()=>set(false));addEventListener('pageshow',()=>set(false))})()</script>"""
 
+COLOR_JS = """<script id="eh-color">(()=>{const h=document.querySelector('.eh,.top');if(!h)return;const clear=c=>!c||c==='transparent'||/^rgba\\(.*, ?0\\)$/.test(c),five=[...document.querySelectorAll('#five .pg')];
+const under=()=>{const y=h.querySelector('.wrap').offsetHeight,f=document.getElementById('five');if(f){const r=f.getBoundingClientRect();if(r.top<=y&&r.bottom>y+2){const tb=parseFloat(getComputedStyle(f).getPropertyValue('--tb'))||0;let p=five[0];five.forEach((e,i)=>{if(e.getBoundingClientRect().top<=y+(i+1)*tb+2)p=e});for(let e=p;e;e=e.parentElement){const c=getComputedStyle(e).backgroundColor;if(!clear(c))return c}}}
+for(const e of document.elementsFromPoint(innerWidth/2,y+2)){if(h.contains(e)||e.offsetWidth<innerWidth*.98||e.closest('figure,dialog,.ec'))continue;const c=getComputedStyle(e).backgroundColor;if(!clear(c))return c}return getComputedStyle(document.body).backgroundColor};
+const paint=()=>{if(h.classList.contains('open'))return;const c=under(),m=(c.match(/[\\d.]+/g)||[255,255,255]).map(Number),dk=(.299*m[0]+.587*m[1]+.114*m[2])/255<.5;h.style.setProperty('--hbg',c);h.classList.toggle('dk',dk);h.classList.toggle('light',!dk)};
+let r=0;const go=()=>{r=r||requestAnimationFrame(()=>{r=0;paint()})};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);addEventListener('load',go);document.addEventListener('click',()=>{go();setTimeout(go,600)});paint()})()</script>"""
+
 HOME_NAV_RE = re.compile(r'(<span class="ln" id="ln">).*?(<div class="lang")', re.S)
 HEADER_RE = re.compile(r'<header class="(?:top|eh)">.*?</header>', re.S)
 
 def header(rel, lang):
     t = NAV[lang]
     up = "../" * path_for(rel, lang).count("/")
-    return (f'<header class="eh"><div class="wrap"><a href="{href(rel, lang, "index.html", lang)}" aria-label="Enfora Studio"><img src="{up}img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>'
+    return (f'<header class="eh"><div class="wrap"><a href="{href(rel, lang, "index.html", lang)}" aria-label="Enfora Studio"><img class="lg-w" src="{up}img/logo.svg" alt="Enfora Studio" width="88" height="36"><img class="lg-c" src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36"></a>'
             f'<nav aria-label="{t[6]}">{nav_links(rel, lang)}</nav>{switcher(rel, lang)}'
             f'<button class="mnu" type="button" aria-expanded="false" aria-label="{t[7]}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M0 7h24" stroke="currentColor" stroke-width="1.4"></path><path class="m2" d="M0 17h24" stroke="currentColor" stroke-width="1.4"></path></svg></button></div></header>')
 
 def site_header(html, rel, lang):
     """The same menu on every page. The home keeps its own header, which changes colour as it scrolls. Idempotent."""
     html = re.sub(r'<style id="eh-css">.*?</style>\n?', "", html, flags=re.S)
-    html = re.sub(r'<script id="eh-js">.*?</script>\n?', "", html, flags=re.S)
+    html = re.sub(r'<script id="eh-(?:js|color)">.*?</script>\n?', "", html, flags=re.S)
     html = html.replace("</head>", HEADER_CSS + "\n</head>", 1)
+    html = html.replace("</body>", COLOR_JS + "\n</body>", 1)
     if rel == "index.html":
         return HOME_NAV_RE.sub(lambda m: m.group(1) + nav_links(rel, lang) + m.group(2), html, count=1)
     html = HEADER_RE.sub(lambda m: header(rel, lang), html, count=1)
@@ -196,7 +205,7 @@ def footer(rel, lang):
     sv = href(rel, lang, "services.html", lang)
     return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
             f'<nav class="fn" aria-label="{t[3]}"><a href="{sv}">{n[0]}</a><a href="{h}#work">{n[1]}</a><a href="{h}#process">{n[2]}</a>'
-            f'<a href="{h}#studio">{n[3]}</a><a href="{href(rel, lang, "blog/index.html", lang)}">{n[4]}</a><a href="{h}#contact">{t[1]}</a></nav>'
+            f'<a href="{h}#studio">{n[3]}</a><a href="{href(rel, lang, "blog/index.html", lang)}">{n[4]}</a><a href="{h}#audit">{t[1]}</a></nav>'
             f'<nav class="fs" aria-label="{t[4]}"><a href="{sv}#faq">{t[0]}</a><a href="/livingreport/">Living Report</a><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
             f'{switcher(rel, lang)}<div class="copy"><span>© 2026 Enfora Studio</span><span>{t[2]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[5]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[6]}</a> · <a href="#" data-consent-open>{t[7]}</a></span></div></div></footer>')
 

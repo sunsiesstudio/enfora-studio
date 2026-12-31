@@ -81,18 +81,6 @@
       "ca": "La clau, la carta de l’esmorzar, els cartells i la targeta de benvinguda, perquè el que van veure a la pantalla també hi sigui en arribar."
     },
     {
-      "key": "bd1",
-      "en": "More about brand",
-      "es": "Más sobre marca",
-      "ca": "Més sobre marca"
-    },
-    {
-      "key": "bd2",
-      "en": "More about pieces for the hotel",
-      "es": "Más sobre las piezas para el hotel",
-      "ca": "Més sobre les peces per a l’hotel"
-    },
-    {
       "key": "wn",
       "en": "Website",
       "es": "Web",
@@ -163,12 +151,6 @@
       "en": "Clear titles, tidy information and good speed, so Google and AI assistants understand what your hotel is like.",
       "es": "Títulos claros, información ordenada y buena velocidad, para que Google y los asistentes de IA entiendan cómo es tu hotel.",
       "ca": "Títols clars, informació endreçada i bona velocitat, perquè Google i els assistents d’IA entenguin com és el teu hotel."
-    },
-    {
-      "key": "wd1",
-      "en": "More about being found",
-      "es": "Más sobre que te encuentren",
-      "ca": "Més sobre que et trobin"
     },
     {
       "key": "kn",
@@ -247,18 +229,6 @@
       "en": "We work with your booking engine, we don’t replace it. Availability, rates and payments stay with your provider.",
       "es": "Trabajamos con tu motor de reservas, no lo sustituimos. La disponibilidad, las tarifas y los pagos siguen en tu proveedor.",
       "ca": "Treballem amb el teu motor de reserves, no el substituïm. La disponibilitat, les tarifes i els pagaments continuen al teu proveïdor."
-    },
-    {
-      "key": "kd1",
-      "en": "More about booking",
-      "es": "Más sobre la reserva",
-      "ca": "Més sobre la reserva"
-    },
-    {
-      "key": "kd2",
-      "en": "More about before arrival",
-      "es": "Más sobre antes de llegar",
-      "ca": "Més sobre abans d’arribar"
     },
     {
       "key": "ih",
