@@ -82,45 +82,15 @@
     },
     {
       "key": "vp",
-      "en": "Before, during and after the stay, your guest sees your website, your messages, the key and the breakfast card.<br>Choose a step to see&nbsp;what&nbsp;we&nbsp;design&nbsp;there.",
-      "es": "Antes, durante y después de la estancia, tu huésped ve tu web, tus mensajes, la llave y la carta del desayuno.<br>Pulsa cada paso para ver&nbsp;qué&nbsp;diseñamos&nbsp;ahí.",
-      "ca": "Abans, durant i després de l’estada, el teu hoste veu el teu web, els teus missatges, la clau i la carta de l’esmorzar.<br>Prem cada pas per veure&nbsp;què&nbsp;hi&nbsp;dissenyem."
+      "en": "Before, during and after the stay, your guest sees your website, your messages, the key and the&nbsp;breakfast&nbsp;card.",
+      "es": "Antes, durante y después de la estancia, tu huésped ve tu web, tus mensajes, la llave y la&nbsp;carta&nbsp;del&nbsp;desayuno.",
+      "ca": "Abans, durant i després de l’estada, el teu hoste veu el teu web, els teus missatges, la clau i la&nbsp;carta&nbsp;de&nbsp;l’esmorzar."
     },
     {
       "key": "s1",
       "en": "Discover",
       "es": "Descubre",
       "ca": "Descobreix"
-    },
-    {
-      "key": "s2",
-      "en": "Desire",
-      "es": "Desea",
-      "ca": "Desitja"
-    },
-    {
-      "key": "s3",
-      "en": "Book",
-      "es": "Reserva",
-      "ca": "Reserva"
-    },
-    {
-      "key": "s4",
-      "en": "Anticipate",
-      "es": "Anticipa",
-      "ca": "Anticipa"
-    },
-    {
-      "key": "s5",
-      "en": "Arrive",
-      "es": "Llega",
-      "ca": "Arriba"
-    },
-    {
-      "key": "s6",
-      "en": "Return",
-      "es": "Vuelve",
-      "ca": "Torna"
     },
     {
       "key": "g1",
@@ -153,6 +123,12 @@
       "ca": "Saber-ne més"
     },
     {
+      "key": "s2",
+      "en": "Desire",
+      "es": "Desea",
+      "ca": "Desitja"
+    },
+    {
       "key": "g2",
       "en": "With several hotels open on their phone, guests <em>choose the one that catches&nbsp;their&nbsp;eye.</em>",
       "es": "Con varios hoteles abiertos en el móvil, el&nbsp;huésped <em>elige el que le entra por&nbsp;los&nbsp;ojos.</em>",
@@ -175,6 +151,12 @@
       "en": "More about Desire",
       "es": "Saber más",
       "ca": "Saber-ne més"
+    },
+    {
+      "key": "s3",
+      "en": "Book",
+      "es": "Reserva",
+      "ca": "Reserva"
     },
     {
       "key": "g3",
@@ -201,6 +183,12 @@
       "ca": "Saber-ne més"
     },
     {
+      "key": "s4",
+      "en": "Anticipate",
+      "es": "Anticipa",
+      "ca": "Anticipa"
+    },
+    {
       "key": "g4",
       "en": "A few days before arriving, <em>guests have&nbsp;questions.</em>",
       "es": "Unos días antes de llegar, <em>el&nbsp;huésped tiene&nbsp;dudas.</em>",
@@ -225,6 +213,12 @@
       "ca": "Saber-ne més"
     },
     {
+      "key": "s5",
+      "en": "Arrive",
+      "es": "Llega",
+      "ca": "Arriba"
+    },
+    {
       "key": "g5",
       "en": "At the hotel they find the same brand as&nbsp;on&nbsp;the&nbsp;website.",
       "es": "En el hotel encuentran la misma marca que&nbsp;en&nbsp;la&nbsp;web.",
@@ -247,6 +241,12 @@
       "en": "More about Arrive",
       "es": "Saber más",
       "ca": "Saber-ne més"
+    },
+    {
+      "key": "s6",
+      "en": "Return",
+      "es": "Vuelve",
+      "ca": "Torna"
     },
     {
       "key": "g6",
