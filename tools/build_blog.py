@@ -34,7 +34,6 @@ UI = {
  "all": ("All articles", "Todos los artículos", "Tots els articles"),
  "ch": ("How does a guest <em>see your website?</em>", "¿Cómo ve tu web <em>un huésped?</em>", "Com veu el teu web <em>un hoste?</em>"),
  "cb": ("Request a free website review", "Pide tu revisión gratuita", "Demana la revisió gratuïta"),
- "nS": ("Services", "Servicios", "Serveis"), "nW": ("Demo projects", "Hoteles de muestra", "Hotels de mostra"), "nC": ("Contact", "Contacto", "Contacte"), "nA": ("Studio", "Estudio", "Estudi"), "nAud": ("Free review", "Revisión gratuita", "Revisió gratuïta"),
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
@@ -67,12 +66,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
 .lbl{display:block;font:400 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--taupe)}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.top{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.top .wrap{display:flex;align-items:center;gap:32px;height:80px;max-width:none}.top img{height:34px;width:auto}
-.top nav{display:flex;gap:24px;margin-left:auto;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}
-.top nav a{text-decoration:none;color:var(--wine);opacity:.6;padding:8px 0;white-space:nowrap}.top nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
-.lang{display:flex}.lang button{background:none;border:0;color:var(--wine);font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;opacity:.5;cursor:pointer}.lang button[aria-pressed=true]{opacity:1}
-.mnu{display:none}
+.lang{display:flex}.lang button{background:none;border:0;font:500 12px var(--sans);letter-spacing:.12em;min-width:36px;min-height:44px;cursor:pointer}
 .jh{padding:calc(80px + var(--sec)*.7) 0 var(--sec)}
 .jh h1{font-style:italic;font-size:clamp(72px,10vw,160px);line-height:.85;letter-spacing:-.03em;margin:20px 0 0}
 .jh .intro{max-width:52ch;font-size:14.5px}
@@ -100,7 +94,6 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);font-size:15px}.body li:last-child{border-bottom:1px solid var(--line)}
 .body li::before{content:"";position:absolute;left:0;top:28px;width:12px;height:1px;background:var(--rose)}
 .body dl.brief{margin:2.4em 0 0;padding:0;border-top:1px solid var(--line)}.body dl.brief>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.body dl.brief dt{font:400 13px/1.7 var(--sans);color:var(--taupe)}.body dl.brief dd{margin:0;font-size:15px;line-height:1.7}@media(max-width:700px){.body dl.brief>div{grid-template-columns:1fr;gap:2px}}.body p.tag{font:400 13px/1.6 var(--sans);color:var(--taupe);margin:0 0 1.6em}
-.top nav a{flex:0 0 auto;white-space:nowrap}
 .body b{font-weight:500;color:var(--wine)}
 .body p.src{font:400 13px/1.7 var(--sans);opacity:.85;margin-top:3em;padding-top:1.5em;border-top:1px solid var(--line)}
 .body figure.in{display:block;aspect-ratio:auto;overflow:visible;margin:2.8em 0}
@@ -108,6 +101,11 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body figure.in figcaption{margin-top:12px;font:400 12px/1.5 var(--sans);color:var(--taupe)}
 @media(min-width:900px){.body figure.in{margin:3.2em -96px}.body figure.in figcaption{padding-left:96px}}
 @media(max-width:899px){.body figure.in{margin:2.4em calc(-1*var(--pad))}.body figure.in figcaption{padding:0 var(--pad)}}
+.body .flow{list-style:none;margin:2.4em 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.body .flow li{padding:0;border:0!important;font-size:13px;line-height:1.6}.body .flow li::before{display:none}
+.body .flow img{width:100%;height:auto;border:4px solid #1d1a18;border-radius:20px}.body .flow b{display:block;margin:18px 0 6px;font:400 24px/1.1 var(--serif);color:var(--wine)}.body .flow span{display:block}
+@media(min-width:900px){.body .flow{margin:3em -96px}}@media(max-width:699px){.body .flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}.body .flow li{font-size:14px}}
+.body dl.why{margin-top:0}.body dl.why>div{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px}.body dl.why dt{font:400 22px/1.15 var(--serif);color:var(--wine)}@media(max-width:700px){.body dl.why>div{grid-template-columns:1fr;gap:8px}}
+.lr{margin:0 0 var(--sec);padding-top:32px;border-top:1px solid var(--line);font-size:14px}.lr a{color:var(--wine);text-underline-offset:4px}
 .body figure.in>a{display:block;text-decoration:none;color:inherit}
 .body figure.in figcaption a{color:var(--wine);text-underline-offset:4px;white-space:nowrap}
 .body .stage{position:relative;display:flex;justify-content:center;align-items:center;gap:clamp(10px,2.4vw,24px);padding:clamp(28px,5vw,56px) clamp(16px,4vw,48px);background:var(--ph) center/cover no-repeat;overflow:hidden}
@@ -136,20 +134,8 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 48px;border-radius:999px;background:#EFB7AE;color:var(--deep);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
-@media(min-width:861px) and (max-width:1120px){.top nav a.xl{display:none}}
 @media(max-width:860px){
- .top .wrap{gap:12px;justify-content:space-between}.top img{height:36px}
- .mnu{display:block;background:none;border:0;padding:0;color:var(--wine);width:44px;height:44px;cursor:pointer}
- .mnu path{transition:transform .35s ease;transform-origin:12px 12px;stroke-linecap:round}
- .top.open .mnu .m1{transform:translateY(5px) rotate(45deg) scaleX(.78)}.top.open .mnu .m2{transform:translateY(-5px) rotate(-45deg) scaleX(.78)}
- .top:not(.open) nav,.top:not(.open) .lang{display:none}
- .top.open{bottom:0;background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0}
- .top.open nav{position:fixed;left:0;right:0;top:80px;bottom:0;flex-direction:column;gap:0;margin:0;padding:24px var(--pad) 104px;overflow-y:auto;background:var(--cream)}
- .top.open nav a,.top.open nav a:not([aria-current]){display:block;font:400 40px/1.1 var(--serif);letter-spacing:0;text-transform:none;padding:7px 0}
- .top.open nav a[aria-current]{font-style:italic;color:var(--rose);text-decoration:none}
- .top.open .lang{position:fixed;left:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom));z-index:1;margin:0;gap:30px}
- .top.open .lang :is(a,button){font-size:26px;letter-spacing:.04em;min-width:0;padding:0}
- .lang{margin-left:auto}.jh{padding:124px 0 48px}.jh h1{margin:12px 0 0}.ah{padding-top:128px}
+ .jh{padding:124px 0 48px}.jh h1{margin:12px 0 0}.ah{padding-top:128px}
  .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
  .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}.hero-img.w img{aspect-ratio:auto;height:auto}
 }"""
@@ -171,19 +157,12 @@ def head(title, desc, url, img, extra="", date=None):
 <link href="../fonts/fonts.css" rel="stylesheet">
 {extra}<style>{CSS}</style></head><body>"""
 
-LANGBTN = '<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button></div>'
-# phones: the same menu button and full-screen menu as the home and the service pages
-MENU = """<button class="mnu" type="button" aria-expanded="false" aria-label="Menu"><svg width="24" height="24" viewbox="0 0 24 24" aria-hidden="true"><path class="m1" d="M0 7h24" stroke="currentColor" stroke-width="1.4"></path><path class="m2" d="M0 17h24" stroke="currentColor" stroke-width="1.4"></path></svg></button>"""
-MENUJS = """<script>(()=>{const t=document.querySelector('.top'),b=t.querySelector('.mnu'),set=o=>{t.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};b.addEventListener('click',()=>set(!t.classList.contains('open')));addEventListener('keydown',e=>{if(e.key==='Escape'&&t.classList.contains('open')){set(false);b.focus()}});matchMedia('(min-width:861px)').addEventListener('change',()=>set(false));addEventListener('pageshow',()=>set(false))})()</script>"""
-def header(cur):
-    a = ' aria-current="page"' if cur else ""
-    return f"""<header class="top"><div class="wrap"><a href="../index.html" aria-label="Enfora Studio, home"><img src="../img/logo.svg" alt="Enfora Studio" width="88" height="36"></a>
-<nav aria-label="Main"><a href="../index.html#ways">{multi(lambda l:u('nS',l))}</a><a href="../index.html#work">{multi(lambda l:u('nW',l))}</a><a href="../index.html#studio" class="xl">{multi(lambda l:u('nA',l))}</a><a href="index.html"{a}>{multi(lambda l:u('journal',l))}</a><a href="/livingreport/"><span>Living Report</span></a><a href="../index.html#audit" class="xl">{multi(lambda l:u('nAud',l))}</a><a href="../index.html#contact">{multi(lambda l:u('nC',l))}</a></nav>
-{LANGBTN}{MENU}</div></header>"""
+def header():
+    return '<header class="eh"></header>'  # the shared menu, written by i18n.finish()
 def foot():
     return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a></div></section>
-<footer><div class="wrap"><a href="../index.html">Enfora Studio</a>{LANGBTN}<span>© 2026 Enfora Studio · Barcelona</span></div></footer>
-{MENUJS}</body></html>"""
+<footer></footer>
+</body></html>"""
 
 def card(p):
     def inner(l):
@@ -228,9 +207,9 @@ def main():
         # index
         url = BASE + url_path("blog/index.html", lang)
         s = head(f'{u("journal", lang)} · Enfora Studio', UI_JDESC[lang], url, posts[0]["img"] if posts else "wedding-sunset.jpg")
-        s += header(True)
+        s += header()
         s += f'<main><section class="jh"><div class="wrap"><span class="lbl">Enfora Studio</span><h1>{multi(lambda l:u("journal",l))}</h1></div></section>'
-        s += ARTS + '<section class="arts"><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + "</div></div></section>"
+        s += ARTS + '<section class="arts"><div class="wrap"><div class="grid">' + "".join(card(p) for p in posts) + f'</div><p class="lr">{LR[lang]}</p></div></section>'
         s += "</main>"
         s += foot()
         write("blog/index.html", s, lang)
@@ -239,7 +218,7 @@ def main():
             shown = listed(p)
             e = p[lang]; rel = f"blog/{p['slug']}.html"; url = BASE + url_path(rel, lang)
             s = head(f'{e["title"]} · Enfora {"Studio" if p["cat"] == "case" else "Journal"}', e.get("desc") or e["dek"], url, p["img"], date=p["date"] if shown else None)
-            s += header(False)
+            s += header()
             s += '<main><article><header class="ah"><div class="wrap">'
             s += multi(lambda l: f'<span class="lbl cat">{cat(p["cat"],l)}</span><span class="lbl">{fdate(p["date"],l) + " · " if shown else ""}{p["read"]} {u("min",l)}</span>', "div", "meta")
             s += multi(lambda l: p[l]["title"], "h1") + multi(lambda l: p[l]["dek"], "p", "dek")
@@ -256,6 +235,10 @@ def main():
     open(os.path.join(ROOT, "blog", "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Enfora Journal</title><link>{BASE}blog/</link><description>Notes on design, brand and guests for extraordinary places.</description>{items}</channel></rss>')
     print(f"blog: {len(posts)} posts × {len(L)} languages")
 
+# The Living Report is a separate editorial project: one quiet line at the end of the Journal.
+LR = {"en": 'We also publish <a href="/livingreport/">The Living Report of Hospitality</a>, a long read that we keep revising.',
+      "es": 'También publicamos <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, una lectura larga en inglés que vamos revisando.',
+      "ca": 'També publiquem <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, una lectura llarga en anglès que anem revisant.'}
 UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues.",
             "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda.",
             "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament."}

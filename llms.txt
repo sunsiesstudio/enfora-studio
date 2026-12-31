@@ -8,11 +8,21 @@
 - Tagline: "Your guests choose you long before they arrive."
 - Website: https://enforastudio.com/
 
-## What Enfora does: the six moments of the guest journey
+## Services: brand, website and booking
 
-Enfora designs the six moments a guest goes through as one story. Clients can hire one moment or the whole journey.
+Everything is on one page, with what a project includes, what is optional and common questions: [services.html](https://enforastudio.com/services.html)
 
-1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), copywriting and content. [discover.html](https://enforastudio.com/discover.html)
+1. **Brand**: brand strategy, brand identity, visual direction and brand applications (key, menus, signs, welcome card).
+2. **Website**: hotel website design, UX and UI, development for phone and computer, content structure, several languages when included, SEO foundations.
+3. **Booking and guest experience**: integration with the hotel's existing booking engine, guest portals, digital check-in, messages before arrival, guest journey review.
+
+Enfora works with the hotel's existing booking engine and does not replace it: availability, rates and payments stay with the provider. The booking bar follows the official documentation of Mews and Cloudbeds and is tested with each hotel before launch.
+
+Not included by default: professional photography, copywriting, translations, hosting, domain and maintenance. They can be discussed in the proposal.
+
+## The six steps of the guest journey, in detail
+
+1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), content structure. [discover.html](https://enforastudio.com/discover.html)
 2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html](https://enforastudio.com/desire.html)
 3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html](https://enforastudio.com/book.html)
 4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html](https://enforastudio.com/anticipate.html)
@@ -26,7 +36,7 @@ Enfora designs the six moments a guest goes through as one story. Clients can hi
 - **The Complete Journey**: all six moments, for openings, renovations and repositionings. [complete-journey.html](https://enforastudio.com/complete-journey.html)
 - **Enfora Care**: flexible ongoing care after launch: website maintenance, seasonal updates, landing pages, campaigns, booking improvements, UX research, visibility and journal articles.
 
-There are no public prices; every proposal is made to measure after a first conversation. A free review is available from the home page: Enfora looks at the website and booking process the way a prospective guest would and sends three concrete opportunities to improve the experience and encourage direct bookings, by email, with no obligation. [Request a free review](https://enforastudio.com/#audit)
+There are no public prices; every proposal is made to measure after a first conversation. A free review is available from the home page: Enfora looks at the website and booking process the way a prospective guest would and sends three specific improvements, by email, with no obligation. [Request a free review](https://enforastudio.com/#audit)
 
 ## Founder
 

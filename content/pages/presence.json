@@ -3,24 +3,6 @@
   "file": "presence.html",
   "texts": [
     {
-      "key": "nw0",
-      "en": "Digital Presence",
-      "es": "Presencia digital",
-      "ca": "Presència digital"
-    },
-    {
-      "key": "nw1",
-      "en": "Brand & Digital Experience",
-      "es": "Marca y experiencia digital",
-      "ca": "Marca i experiència digital"
-    },
-    {
-      "key": "nw2",
-      "en": "The Complete Journey",
-      "es": "El viaje completo",
-      "ca": "El viatge complet"
-    },
-    {
       "key": "lbl",
       "en": "Let’s work together",
       "es": "Trabajemos juntos",
@@ -40,9 +22,9 @@
     },
     {
       "key": "in",
-      "en": "We make you a new, fast website that works well on a phone and is easy to book on, and we also write the copy and prepare it for Google and AI assistants.",
-      "es": "Te hacemos una web nueva, rápida, que funcione bien en el móvil y donde sea fácil reservar, y también escribimos los textos y la preparamos para Google y los asistentes de IA.",
-      "ca": "Et fem un web nou, ràpid, que funcioni bé al mòbil i on sigui fàcil reservar, i també n’escrivim els textos i el preparem per a Google i els assistents d’IA."
+      "en": "We make you a new, fast website that works well on a phone and is easy to book on, with the content well organised and ready for Google and AI assistants.",
+      "es": "Te hacemos una web nueva, rápida, que funcione bien en el móvil y donde sea fácil reservar, con los contenidos bien ordenados y preparada para Google y los asistentes de IA.",
+      "ca": "Et fem un web nou, ràpid, que funcioni bé al mòbil i on sigui fàcil reservar, amb els continguts ben endreçats i preparat per a Google i els assistents d’IA."
     },
     {
       "key": "mlb",
@@ -76,15 +58,15 @@
     },
     {
       "key": "i1t",
-      "en": "Copywriting and content",
-      "es": "Textos y contenido",
-      "ca": "Textos i contingut"
+      "en": "Content structure",
+      "es": "Estructura de contenidos",
+      "ca": "Estructura de continguts"
     },
     {
       "key": "i1p",
-      "en": "We write the website copy, and organise rooms, experiences and practical details the way guests look for them.",
-      "es": "Escribimos los textos de la web y ordenamos habitaciones, experiencias y detalles prácticos como los busca el huésped.",
-      "ca": "Escrivim els textos del web i ordenem habitacions, experiències i detalls pràctics com els busca l'hoste."
+      "en": "We organise rooms, experiences and practical details the way guests look for them. If you need us to write the texts, we add it to the proposal.",
+      "es": "Ordenamos habitaciones, experiencias y detalles prácticos como los busca el huésped. Si necesitas que escribamos los textos, lo añadimos a la propuesta.",
+      "ca": "Endrecem habitacions, experiències i detalls pràctics com els busca l’hoste. Si necessites que escrivim els textos, ho afegim a la proposta."
     },
     {
       "key": "i2t",
@@ -106,9 +88,9 @@
     },
     {
       "key": "i3p",
-      "en": "Connected to the booking engine you already have, with your brand at every step.",
-      "es": "Conectado al motor de reservas que ya tienes, con tu marca en cada paso.",
-      "ca": "Connectat al motor de reserves que ja tens, amb la teva marca a cada pas."
+      "en": "From your website to the booking engine you already have, with your brand as far as your provider allows.",
+      "es": "De tu web al motor de reservas que ya tienes, con tu marca hasta donde permita tu proveedor.",
+      "ca": "Del teu web al motor de reserves que ja tens, amb la teva marca fins on permeti el teu proveïdor."
     },
     {
       "key": "i4t",
@@ -118,9 +100,9 @@
     },
     {
       "key": "i4p",
-      "en": "In the languages your guests speak.",
-      "es": "Con los idiomas que hablan tus huéspedes.",
-      "ca": "Amb els idiomes que parlen els teus hostes."
+      "en": "The ones your guests speak, if your project includes them.",
+      "es": "Los que hablan tus huéspedes, si tu proyecto los incluye.",
+      "ca": "Els que parlen els teus hostes, si el teu projecte els inclou."
     },
     {
       "key": "note",
@@ -201,30 +183,6 @@
       "ca": "No sempre, primer el mirem com ho faria un hoste. Si només necessita millors textos, SEO o un camí més clar fins a la reserva, t'ho diem, i si t'està frenant, te'n proposem un de nou."
     },
     {
-      "key": "fq1",
-      "en": "Will it work with our booking engine?",
-      "es": "¿Funcionará con nuestro motor de reservas?",
-      "ca": "Funcionarà amb el nostre motor de reserves?"
-    },
-    {
-      "key": "fa1",
-      "en": "Yes, bookings stay in the engine you already use, connected to your PMS and channel manager. We connect your website to it with a direct link, by embedding the engine or, for larger projects, through its API, and if you don't have one yet, we help you choose.",
-      "es": "Sí, las reservas siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Conectamos tu web con un enlace directo, integrando el motor o, en proyectos más grandes, a través de su API, y si aún no tienes uno, te ayudamos a elegirlo.",
-      "ca": "Sí, les reserves es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. Connectem el teu web amb un enllaç directe, integrant el motor o, en projectes més grans, a través de la seva API, i si encara no en tens, t'ajudem a triar-lo."
-    },
-    {
-      "key": "fq2",
-      "en": "Can we update the website ourselves?",
-      "es": "¿Podremos actualizar la web nosotros?",
-      "ca": "Podrem actualitzar el web nosaltres?"
-    },
-    {
-      "key": "fa2",
-      "en": "Yes, we build it so you can change texts, photos and prices easily, and we show you how, though if you prefer, Enfora Care looks after it for you.",
-      "es": "Sí, la construimos para que puedas cambiar textos, fotos y precios con facilidad, y te enseñamos a hacerlo, aunque si lo prefieres, Enfora Care se encarga por ti.",
-      "ca": "Sí, el construïm perquè puguis canviar textos, fotos i preus amb facilitat, i t'ensenyem a fer-ho, tot i que si ho prefereixes, Enfora Care se n'encarrega per tu."
-    },
-    {
       "key": "fq3",
       "en": "What is GEO, and why does it matter for a hotel?",
       "es": "¿Qué es el GEO y por qué le importa a un hotel?",
@@ -235,6 +193,12 @@
       "en": "GEO is visibility in AI assistants such as ChatGPT or Gemini, which more and more guests ask where to stay. If the information on your website is clear and structured, it helps them understand your place and recommend it.",
       "es": "El GEO es la visibilidad en asistentes de IA como ChatGPT o Gemini, a los que cada vez más huéspedes preguntan dónde alojarse. Si la información de tu web es clara y está ordenada, les ayuda a entender tu lugar y recomendarlo.",
       "ca": "El GEO és la visibilitat en assistents d'IA com ChatGPT o Gemini, als quals cada vegada més hostes pregunten on allotjar-se. Si la informació del teu web és clara i està ordenada, els ajuda a entendre el teu lloc i recomanar-lo."
+    },
+    {
+      "key": "fqm",
+      "en": "All the questions",
+      "es": "Todas las preguntas",
+      "ca": "Totes les preguntes"
     },
     {
       "key": "nx",
