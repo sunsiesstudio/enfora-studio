@@ -16,7 +16,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER = {
     "name": "Martina Solés Caldés",
     "nif": "39437615K",          # NIF/DNI of the owner
-    "address": "C/ Mercancies, 16, 07300 Inca (Illes Balears)",  # postal address for legal notices
     "email": "hola@enforastudio.com",  # contact email
 }
 FORM_PROVIDER = "Formspree"   # service that receives the contact form
@@ -34,13 +33,13 @@ def mail(lang):
 
 
 def legal(lang):
-    n, nif, addr, em = OWNER["name"], v("nif", lang), v("address", lang), mail(lang)
+    n, nif, em = OWNER["name"], v("nif", lang), mail(lang)
     return {
      "en": [
       ("h1", "Legal notice"),
       ("upd", f"Last updated: {UPDATED['en']}"),
       ("h2", "Who we are"),
-      ("p", f"This website belongs to {n}, who works under the trade name Enfora Studio. NIF: {nif}. Address: {addr}. Email: {em}."),
+      ("p", f"This website belongs to {n}, who works under the trade name Enfora Studio. NIF: {nif}. Email: {em}."),
       ("p", "Enfora Studio designs brand, websites and guest experience for boutique hotels, villas, spas and wedding venues."),
       ("h2", "Use of this website"),
       ("p", "By using this website you agree to use it lawfully and not to damage it or make it harder for others to use. The information here describes our services in general terms; the scope, timing and price of each project are agreed in a written proposal."),
@@ -56,7 +55,7 @@ def legal(lang):
       ("h1", "Aviso legal"),
       ("upd", f"Última actualización: {UPDATED['es']}"),
       ("h2", "Quiénes somos"),
-      ("p", f"Esta web pertenece a {n}, que trabaja con el nombre comercial Enfora Studio. NIF: {nif}. Domicilio: {addr}. Email: {em}."),
+      ("p", f"Esta web pertenece a {n}, que trabaja con el nombre comercial Enfora Studio. NIF: {nif}. Email: {em}."),
       ("p", "Enfora Studio diseña marca, web y experiencia del huésped para hoteles boutique, villas, spas y espacios para bodas."),
       ("h2", "Uso de la web"),
       ("p", "Al usar esta web te comprometes a hacerlo de forma lícita y a no dañarla ni dificultar que otras personas la usen. La información describe nuestros servicios de forma general; el alcance, los plazos y el precio de cada proyecto se acuerdan en una propuesta por escrito."),
@@ -72,7 +71,7 @@ def legal(lang):
       ("h1", "Avís legal"),
       ("upd", f"Darrera actualització: {UPDATED['ca']}"),
       ("h2", "Qui som"),
-      ("p", f"Aquest web pertany a {n}, que treballa amb el nom comercial Enfora Studio. NIF: {nif}. Domicili: {addr}. Correu: {em}."),
+      ("p", f"Aquest web pertany a {n}, que treballa amb el nom comercial Enfora Studio. NIF: {nif}. Correu: {em}."),
       ("p", "Enfora Studio dissenya marca, web i experiència de l'hoste per a hotels boutique, vil·les, spas i espais per a casaments."),
       ("h2", "Ús del web"),
       ("p", "En fer servir aquest web et comprometes a fer-ho de manera lícita i a no malmetre'l ni dificultar que altres persones l'utilitzin. La informació descriu els nostres serveis de manera general; l'abast, els terminis i el preu de cada projecte s'acorden en una proposta per escrit."),
