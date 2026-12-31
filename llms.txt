@@ -18,7 +18,7 @@ Everything is on one page, with what a project includes, what is optional and co
 
 Enfora works with the hotel's existing booking engine and does not replace it: availability, rates and payments stay with the provider. The booking bar follows the official documentation of Mews and Cloudbeds and is tested with each hotel before launch.
 
-Not included by default: professional photography, copywriting, translations, hosting, domain and maintenance. They can be discussed in the proposal.
+Added to the proposal when needed: photography, copywriting and maintenance. Translations, hosting and domain are discussed separately.
 
 ## The six steps of the guest journey, in detail
 
