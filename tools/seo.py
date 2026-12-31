@@ -386,7 +386,6 @@ ALT = {
  "ed-door": "Wine-red door open onto a small hotel reception",
  "ed-postcard": "Handwritten postcard and a wax-sealed envelope on a white pillow",
  "ed-keys": "Wooden key board with rows of keys on wine-red leather tags",
- "ed-telephone": "Cream rotary telephone on white sheets",
  "ed-shoes": "Pair of leather shoes outside a green hotel room door",
  "ed-layouts": "Five printed page layouts for a hotel website, pinned in a row on a grey board",
  "blog-trends-suitcase": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet",
