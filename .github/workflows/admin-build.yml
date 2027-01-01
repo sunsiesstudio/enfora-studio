@@ -1,6 +1,6 @@
 # Rebuilds the site after every change saved from the admin (enforastudio.com/admin):
 # applies content/, regenerates ES/CA, the Journal and SEO, and commits the result.
-# Every morning it also checks the Journal: if a post's date has arrived and it is not listed yet, it rebuilds.
+# Every night it also checks the Journal: if a post's date has arrived and it is not listed yet, it rebuilds.
 name: Build after admin edits
 on:
   push:
@@ -10,7 +10,10 @@ on:
       - "blog/posts/**"
       - "img/uploads/**"
   schedule:
-    - cron: "17 5 * * *"  # 6:17 in Madrid in winter, 7:17 in summer
+    # GitHub can start these hours late, so there are three tries. Each one does nothing if no post is due.
+    - cron: "23 23 * * *"  # 0:23 in Madrid in winter, 1:23 in summer
+    - cron: "41 2 * * *"
+    - cron: "17 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
