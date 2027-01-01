@@ -43,7 +43,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .ah h1{font-size:clamp(44px,6vw,88px);line-height:.98;letter-spacing:-.015em;margin-bottom:28px}
 .ah .dek{font:400 clamp(21px,2vw,27px)/1.35 var(--serif);color:var(--ink);max-width:40ch}
 .hero-img{margin:0 auto;max-width:calc(var(--max) + 2*var(--pad));padding:0 var(--pad)}.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.body{max-width:calc(680px + 2*var(--pad));margin:0 auto;padding:var(--sec) var(--pad)}
+.body{max-width:calc(680px + 2*var(--pad));margin:0 auto;padding:72px var(--pad) var(--sec)}
 .body p{margin:0 0 1.4em;font-size:15.5px}
 .body h2{font-size:clamp(30px,3vw,42px);line-height:1.05;margin:1.8em 0 .7em}
 .body h3{font-size:clamp(22px,2vw,27px);line-height:1.15;margin:1.6em 0 .5em}.body h2+h3{margin-top:0}
@@ -94,7 +94,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang :is(button,a){color:var(--cream)}
 @media(max-width:860px){
- .jh{padding:124px 0 48px}.jh h1{margin:12px 0 0}.ah{padding-top:128px}
+ .jh{padding:124px 0 48px}.jh h1{margin:12px 0 0}.ah{padding-top:128px;padding-bottom:40px}.body{padding-top:40px}
  .grid,.more .grid{grid-template-columns:1fr;gap:0}.grid .card{padding:48px 0;border-top:1px solid var(--line)}.grid .card:first-child{padding-top:0;border-top:0}.grid .card:first-child{display:block}.grid .card:first-child figure{margin:0 0 24px;aspect-ratio:4/3}
  .hero-img{padding:0}.hero-img img{aspect-ratio:4/3}.hero-img.w img{aspect-ratio:auto;height:auto}
 }</style><style id="eh-css">.nav-cta{display:inline-flex!important;align-items:center;min-height:40px;padding:0 20px!important;border:1px solid currentColor;border-radius:999px;opacity:1!important;white-space:nowrap;transition:background .3s,color .3s}
@@ -169,6 +169,10 @@ footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}
 <p class="go-row"><a href="../endins/">The website</a><a href="../endins/invitacio.html">The invitation</a><a href="../endins/la-meva-estada.html">The guest portal</a><a href="../endins/a-lhabitacio.html">The room</a></p>
 <p>Want this for your hotel? This is what we do in <a href="../complete-journey.html">The Complete Journey</a>.</p></div></article></main><section class="cta cx"><div class="wrap"><div><h2>We can start <em>by looking at your website</em></h2><a class="btn" href="../#audit">Free review</a></div><img src="../img/endins-devices.webp" srcset="../img/endins-devices-900.webp 900w, ../img/endins-devices.webp 1600w" sizes="(max-width: 860px) 60vw, 54vw" width="1600" height="921" alt="" loading="lazy"></div></section>
 <footer class="ef"><div class="wrap"><img src="../img/sello-cream.svg" alt="Enfora Studio" width="71" height="72"><nav class="fn" aria-label="Footer"><a href="../#services">Services</a><a href="../#work">Selected work</a><a href="../#process">Process</a><a href="../#studio">Studio</a><a href="./">Journal</a><a href="../#audit">Contact</a></nav><nav class="fs" aria-label="Social"><a href="../#faq">Frequently asked questions</a><a href="/livingreport/">Living Report</a><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav><div class="lang" role="group" aria-label="Language"><a href="case-endins-complete-journey.html" hreflang="en" lang="en" data-hl="en" title="English" aria-current="true">EN</a><a href="../es/blog/case-endins-complete-journey.html" hreflang="es" lang="es" data-hl="es" title="Español">ES</a><a href="../ca/blog/case-endins-complete-journey.html" hreflang="ca" lang="ca" data-hl="ca" title="Català">CA</a></div><div class="copy"><span>© 2027 Enfora Studio</span><span>Barcelona · Remote</span><span class="lg"><a href="../legal.html">Legal notice</a> · <a href="../privacy.html">Privacy</a> · <a href="#" data-consent-open>Cookies</a></span></div></div></footer>
+<script id="eh-lines">(()=>{const S=/^[«“"'(¿¡]*(?:[a-zà-ÿ]{1,2}|the|and)$/i,N='\u00a0';
+document.querySelectorAll('p,li,h1,h2,h3,h4,dt,dd,summary,figcaption,blockquote').forEach(b=>{const w=document.createTreeWalker(b,4);let n,l;while(n=w.nextNode()){if(!/\S/.test(n.data)||n.parentNode.closest('script,style,svg'))continue;l=n;
+const a=n.data.split(/([ \n]+)/);let c=0;for(let i=0;i<a.length-1;i+=2){const t=a[i].split(N).pop();if(S.test(t)&&c+a[i].length<12){a[i+1]=N;c+=a[i].length+1}else c=0}n.data=a.join('')}
+if(l)l.data=l.data.replace(/(\S+)[ \n]+(\S+)\s*$/,(m,x,y)=>y.length<7&&x.length<12?x+N+y:m)})})()</script>
 <script id="eh-color">(()=>{const h=document.querySelector('.eh,.top');if(!h)return;const clear=c=>!c||c==='transparent'||/^rgba\(.*, ?0\)$/.test(c),five=[...document.querySelectorAll('#five .pg')];
 const under=()=>{const y=h.querySelector('.wrap').offsetHeight,f=document.getElementById('five');if(f){const r=f.getBoundingClientRect();if(r.top<=y&&r.bottom>y+2){const tb=parseFloat(getComputedStyle(f).getPropertyValue('--tb'))||0;let p=five[0];five.forEach((e,i)=>{if(e.getBoundingClientRect().top<=y+(i+1)*tb+2)p=e});for(let e=p;e;e=e.parentElement){const c=getComputedStyle(e).backgroundColor;if(!clear(c))return c}}}
 for(const e of document.elementsFromPoint(innerWidth/2,y+2)){if(h.contains(e)||e.offsetWidth<innerWidth*.98||e.closest('figure,dialog,.ec,.banner'))continue;const c=getComputedStyle(e).backgroundColor;if(!clear(c))return c}return getComputedStyle(document.body).backgroundColor};
