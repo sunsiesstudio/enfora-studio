@@ -16,7 +16,7 @@ Everything is on the home page, with what each service includes and common quest
 2. **Website**: hotel website design, UX and UI, development for phone and computer, content structure, several languages when included, SEO foundations.
 3. **Booking and guest experience**: integration with the hotel's existing booking engine, guest portals, digital check-in, messages before arrival, guest journey review.
 
-Enfora works with the hotel's existing booking engine and does not replace it: availability, rates and payments stay with the provider. The booking bar follows the official documentation of Mews and Cloudbeds and is tested with each hotel before launch.
+Enfora works with the hotel's existing booking engine and does not replace it: availability, rates and payments stay with the provider. It works with whichever engine the hotel already uses; what each one allows is checked before starting, and the connection is tested with each hotel before launch.
 
 Added to the proposal when needed: photography, copywriting and maintenance. Translations, hosting and domain are discussed separately.
 
