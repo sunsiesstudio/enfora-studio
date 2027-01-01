@@ -255,16 +255,88 @@
       "ca": "Fins on arriba cada connexió depèn del teu motor i del teu sistema, i ho mirem amb tu abans de&nbsp;començar."
     },
     {
+      "key": "dml",
+      "en": "Selected work",
+      "es": "Proyectos",
+      "ca": "Projectes"
+    },
+    {
+      "key": "dmh",
+      "en": "Three hotels, <em>three different websites</em>",
+      "es": "Tres hoteles, <em>tres webs distintas</em>",
+      "ca": "Tres hotels, <em>tres webs diferents</em>"
+    },
+    {
+      "key": "dmp",
+      "en": "Open each one, choose dates and try the booking.",
+      "es": "Entra en cada una, elige fechas y prueba la reserva.",
+      "ca": "Entra a cadascuna, tria dates i prova la reserva."
+    },
+    {
+      "key": "wl",
+      "en": "Concept project",
+      "es": "Proyecto conceptual",
+      "ca": "Projecte conceptual"
+    },
+    {
+      "key": "wp",
+      "en": "A boutique hotel in Begur, on the Costa Brava, with a spa and weddings facing the sea.",
+      "es": "Un hotel boutique en Begur, en la Costa Brava, con spa y bodas frente al mar.",
+      "ca": "Un hotel boutique a Begur, a la Costa Brava, amb spa i casaments davant del mar."
+    },
+    {
+      "key": "j1a",
+      "en": "Visit the website",
+      "es": "Visitar la web",
+      "ca": "Visitar el web"
+    },
+    {
+      "key": "dall",
+      "en": "See how we designed it",
+      "es": "Ver cómo lo diseñamos",
+      "ca": "Veure com el vam dissenyar"
+    },
+    {
+      "key": "ul",
+      "en": "Concept project",
+      "es": "Proyecto conceptual",
+      "ca": "Projecte conceptual"
+    },
+    {
+      "key": "up",
+      "en": "A small hotel on a quiet lake, with blue rooms, a wooden jetty and weddings on the lawn.",
+      "es": "Un hotel pequeño junto a un lago tranquilo, con habitaciones azules, un embarcadero y bodas en el jardín.",
+      "ca": "Un hotel petit al costat d'un llac tranquil, amb habitacions blaves, un embarcador i casaments al jardí."
+    },
+    {
+      "key": "enl",
+      "en": "Concept project",
+      "es": "Proyecto conceptual",
+      "ca": "Projecte conceptual"
+    },
+    {
+      "key": "enp",
+      "en": "Eight rooms in Gràcia, Barcelona, with a spa under the courtyard and a cat who was there first.",
+      "es": "Ocho habitaciones en Gràcia, Barcelona, con un spa debajo del patio y un gato que llegó antes que nadie.",
+      "ca": "Vuit habitacions a Gràcia, Barcelona, amb un spa a sota del pati i un gat que hi era abans que ningú."
+    },
+    {
+      "key": "prl",
+      "en": "How we work",
+      "es": "Cómo trabajamos",
+      "ca": "Com treballem"
+    },
+    {
       "key": "mth",
-      "en": "The guest <em>journey</em>",
-      "es": "El viaje <em>del huésped</em>",
-      "ca": "El viatge <em>de l’hoste</em>"
+      "en": "Our method, <em>the guest journey</em>",
+      "es": "Nuestro método, <em>el viaje del huésped</em>",
+      "ca": "El nostre mètode, <em>el viatge de l’hoste</em>"
     },
     {
       "key": "mtp",
-      "en": "This is how a guest lives it at Undone, one of our concept projects, from the first search to the next&nbsp;booking.",
-      "es": "Así lo vive un huésped en Undone, uno de nuestros proyectos conceptuales, de la primera búsqueda a la siguiente&nbsp;reserva.",
-      "ca": "Així el viu un hoste a Undone, un dels nostres projectes conceptuals, de la primera cerca a la següent&nbsp;reserva."
+      "en": "We follow the guest from the first search to the next booking, and design what they see at each moment. Here, at Undone, one of our concept&nbsp;projects.",
+      "es": "Seguimos al huésped de la primera búsqueda a la siguiente reserva, y diseñamos lo que ve en cada momento. Aquí, en Undone, uno de nuestros proyectos&nbsp;conceptuales.",
+      "ca": "Seguim l’hoste de la primera cerca a la següent reserva, i dissenyem el que veu a cada moment. Aquí, a Undone, un dels nostres projectes&nbsp;conceptuals."
     },
     {
       "key": "mt0t",
@@ -345,78 +417,6 @@
       "ca": "Veure cada moment"
     },
     {
-      "key": "dml",
-      "en": "Selected work",
-      "es": "Proyectos",
-      "ca": "Projectes"
-    },
-    {
-      "key": "dmh",
-      "en": "Three hotels, <em>three different websites</em>",
-      "es": "Tres hoteles, <em>tres webs distintas</em>",
-      "ca": "Tres hotels, <em>tres webs diferents</em>"
-    },
-    {
-      "key": "dmp",
-      "en": "Open each one, choose dates and try the booking.",
-      "es": "Entra en cada una, elige fechas y prueba la reserva.",
-      "ca": "Entra a cadascuna, tria dates i prova la reserva."
-    },
-    {
-      "key": "wl",
-      "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
-    },
-    {
-      "key": "wp",
-      "en": "A boutique hotel in Begur, on the Costa Brava, with a spa and weddings facing the sea.",
-      "es": "Un hotel boutique en Begur, en la Costa Brava, con spa y bodas frente al mar.",
-      "ca": "Un hotel boutique a Begur, a la Costa Brava, amb spa i casaments davant del mar."
-    },
-    {
-      "key": "j1a",
-      "en": "Visit the website",
-      "es": "Visitar la web",
-      "ca": "Visitar el web"
-    },
-    {
-      "key": "dall",
-      "en": "See how we designed it",
-      "es": "Ver cómo lo diseñamos",
-      "ca": "Veure com el vam dissenyar"
-    },
-    {
-      "key": "ul",
-      "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
-    },
-    {
-      "key": "up",
-      "en": "A small hotel on a quiet lake, with blue rooms, a wooden jetty and weddings on the lawn.",
-      "es": "Un hotel pequeño junto a un lago tranquilo, con habitaciones azules, un embarcadero y bodas en el jardín.",
-      "ca": "Un hotel petit al costat d'un llac tranquil, amb habitacions blaves, un embarcador i casaments al jardí."
-    },
-    {
-      "key": "enl",
-      "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
-    },
-    {
-      "key": "enp",
-      "en": "Eight rooms in Gràcia, Barcelona, with a spa under the courtyard and a cat who was there first.",
-      "es": "Ocho habitaciones en Gràcia, Barcelona, con un spa debajo del patio y un gato que llegó antes que nadie.",
-      "ca": "Vuit habitacions a Gràcia, Barcelona, amb un spa a sota del pati i un gat que hi era abans que ningú."
-    },
-    {
-      "key": "prl",
-      "en": "How we work",
-      "es": "Cómo trabajamos",
-      "ca": "Com treballem"
-    },
-    {
       "key": "prh",
       "en": "What happens when you write to us",
       "es": "Qué pasa cuando nos escribes",
@@ -424,9 +424,9 @@
     },
     {
       "key": "pr1t",
-      "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "en": "Meet",
+      "es": "Conocer",
+      "ca": "Conèixer"
     },
     {
       "key": "pr1p",
@@ -697,36 +697,6 @@
       "alt": "Endins booking on two phones: the calendar and the rooms"
     },
     {
-      "id": "i2",
-      "src": "img/un-desk.webp",
-      "alt": "Undone website on a laptop by the lake"
-    },
-    {
-      "id": "i6",
-      "src": "img/un-letter.webp",
-      "alt": "Undone letter, envelope tied with a cord and luggage tag"
-    },
-    {
-      "id": "i7",
-      "src": "img/un-book.webp",
-      "alt": "Undone booking on a laptop, choosing a room"
-    },
-    {
-      "id": "i8",
-      "src": "img/un-invite3.webp",
-      "alt": "Undone invitation on three phones"
-    },
-    {
-      "id": "i9",
-      "src": "img/un-pieces.webp",
-      "alt": "Undone breakfast card, room tag and wifi card on a bed"
-    },
-    {
-      "id": "i10",
-      "src": "img/un-return.webp",
-      "alt": "Undone message after the stay on two phones"
-    },
-    {
       "id": "i11",
       "src": "img/demo-undone.webp",
       "alt": ""
@@ -755,6 +725,36 @@
       "id": "i16",
       "src": "img/endins-devices.webp",
       "alt": "Endins website on a laptop and a phone"
+    },
+    {
+      "id": "i2",
+      "src": "img/un-desk.webp",
+      "alt": "Undone website on a laptop by the lake"
+    },
+    {
+      "id": "i6",
+      "src": "img/un-letter.webp",
+      "alt": "Undone letter, envelope tied with a cord and luggage tag"
+    },
+    {
+      "id": "i7",
+      "src": "img/un-book.webp",
+      "alt": "Undone booking on a laptop, choosing a room"
+    },
+    {
+      "id": "i8",
+      "src": "img/un-invite3.webp",
+      "alt": "Undone invitation on three phones"
+    },
+    {
+      "id": "i9",
+      "src": "img/un-pieces.webp",
+      "alt": "Undone breakfast card, room tag and wifi card on a bed"
+    },
+    {
+      "id": "i10",
+      "src": "img/un-return.webp",
+      "alt": "Undone message after the stay on two phones"
     },
     {
       "id": "i17",
