@@ -708,7 +708,9 @@
         "note": "Artículo abierto: reconstrucción, piezas originales, materiales y apertura. Dezeen confirma la apertura prevista.",
         "caveat": "El hotel todavía no ha abierto: es un proyecto previsto para diciembre de 2027. Aún no se sabe cómo lo vivirán los huéspedes."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2027-01-01",
+      "accepted_text": "Sometimes keeping a place means taking it apart. Above Gstaad, in Switzerland, Herzog & de Meuron is turning a sanatorium built in 1914 into the Grand Hotel Sonnenhof, due to open in December 2027. The central building was in poor condition, so it was dismantled and reconstructed in consultation with the Bernese heritage association, with original window and door surrounds repaired and reinstalled wherever possible. Two new wings combine local timber with Alpine stone, and their folding shutters are inspired by the historic farmhouses of the Saanenland.\n\nSource: [ArchDaily](https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof), December 2026"
     },
     {
       "id": "rs-a-changing-world-20261231-1",
