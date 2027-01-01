@@ -4,7 +4,7 @@ Website of Enfora Studio, an independent brand and digital experience studio for
 
 - `index.html`: home (marca, web y reserva; proyectos; cómo trabajamos; estudio; revisión gratuita)
 - `services.html`: servicios por pilar, qué incluye un proyecto, por dónde empezar y preguntas frecuentes
-- `discover.html`, `desire.html`, `book.html`, `anticipate.html`, `arrive.html`: service pages
+- `guest-journey.html`, `book.html`: service pages
 - `invite.html`: invitation demo
 - `2027/`: New Year campaign landing
 - `sol-de-mar/`: concept hotel project

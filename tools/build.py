@@ -11,12 +11,13 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 def run():
-    import build_legal, build_blog, build_i18n, seo, content, demo_content, clean_urls
+    import build_legal, build_blog, build_i18n, home_journal, seo, content, demo_content, clean_urls
     content.apply()      # edits made in the admin (content/) go into the pages first
     demo_content.apply() # same for the demo hotels (content/demos/)
     build_legal.run()
     build_blog.main()
     build_i18n.run()
+    home_journal.run()   # latest article and the Living Report on the home
     seo.run()
     clean_urls.run()     # no index.html in any link
     content.export()     # pages → content/, so the admin always shows what is live
@@ -36,6 +37,15 @@ def redirects():
                 f'<body><p><a href="{home}#services">Enfora Studio</a></p></body></html>\n')
         with open(os.path.join(ROOT, "" if lang == "en" else lang, "services.html"), "w", encoding="utf-8") as f:
             f.write(page)
+    # the six steps of the guest are one page now (1 Jan 2027); book.html stays as the page about direct booking
+    for lang in LANGS:
+        for step in ("discover", "desire", "anticipate", "arrive", "return"):
+            to = ("/" if lang == "en" else f"/{lang}/") + "guest-journey"
+            page = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>Enfora Studio</title><link rel="canonical" href="{SITE_URL.rstrip("/")}{to}.html">'
+                    f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={to}#{step}">'
+                    f'<script>location.replace("{to}"+location.search+"#{step}")</script></head><body><p><a href="{to}#{step}">Enfora Studio</a></p></body></html>\n')
+            with open(os.path.join(ROOT, "" if lang == "en" else lang, step + ".html"), "w", encoding="utf-8") as f:
+                f.write(page)
 
 if __name__ == "__main__":
     run()

@@ -255,6 +255,96 @@
       "ca": "Fins on arriba cada connexió depèn del teu motor i del teu sistema, i ho mirem amb tu abans de&nbsp;començar."
     },
     {
+      "key": "mth",
+      "en": "The guest <em>journey</em>",
+      "es": "El viaje <em>del huésped</em>",
+      "ca": "El viatge <em>de l’hoste</em>"
+    },
+    {
+      "key": "mtp",
+      "en": "This is how a guest lives it at Undone, one of our concept projects, from the first search to the next&nbsp;booking.",
+      "es": "Así lo vive un huésped en Undone, uno de nuestros proyectos conceptuales, de la primera búsqueda a la siguiente&nbsp;reserva.",
+      "ca": "Així el viu un hoste a Undone, un dels nostres projectes conceptuals, de la primera cerca a la següent&nbsp;reserva."
+    },
+    {
+      "key": "mt0t",
+      "en": "Discover",
+      "es": "Descubre",
+      "ca": "Descobreix"
+    },
+    {
+      "key": "mt0p",
+      "en": "They look for a hotel on the lake and, at a glance, see the house and can choose&nbsp;dates.",
+      "es": "Busca un hotel junto al lago y, de un vistazo, ve la casa y puede elegir&nbsp;fechas.",
+      "ca": "Busca un hotel vora el llac i, d’un cop d’ull, veu la casa i pot triar&nbsp;dates."
+    },
+    {
+      "key": "mt1t",
+      "en": "Desire",
+      "es": "Desea",
+      "ca": "Desitja"
+    },
+    {
+      "key": "mt1p",
+      "en": "The bow, the colours and the photos help them remember which hotel&nbsp;it&nbsp;was.",
+      "es": "El lazo, los colores y las fotos hacen que se acuerde de qué hotel&nbsp;era.",
+      "ca": "El llaç, els colors i les fotos fan que recordi quin hotel&nbsp;era."
+    },
+    {
+      "key": "mt2t",
+      "en": "Book",
+      "es": "Reserva",
+      "ca": "Reserva"
+    },
+    {
+      "key": "mt2p",
+      "en": "They choose a room and see the total at every&nbsp;step.",
+      "es": "Elige la habitación y ve el total en cada&nbsp;paso.",
+      "ca": "Tria l’habitació i veu el total a cada&nbsp;pas."
+    },
+    {
+      "key": "mt3t",
+      "en": "Anticipate",
+      "es": "Anticipa",
+      "ca": "Anticipa"
+    },
+    {
+      "key": "mt3p",
+      "en": "They untie a bow on their phone and find their dates and what to do each&nbsp;day.",
+      "es": "Desata un lazo en el móvil y encuentra sus fechas y qué hacer cada&nbsp;día.",
+      "ca": "Deslliga un llaç al mòbil i troba les seves dates i què fer cada&nbsp;dia."
+    },
+    {
+      "key": "mt4t",
+      "en": "Arrive",
+      "es": "Llega",
+      "ca": "Arriba"
+    },
+    {
+      "key": "mt4p",
+      "en": "Breakfast, the room and the wifi carry the same bow they saw on the&nbsp;website.",
+      "es": "El desayuno, la habitación y el wifi llevan el mismo lazo que vio en la&nbsp;web.",
+      "ca": "L’esmorzar, l’habitació i el wifi porten el mateix llaç que va veure al&nbsp;web."
+    },
+    {
+      "key": "mt5t",
+      "en": "Return",
+      "es": "Vuelve",
+      "ca": "Torna"
+    },
+    {
+      "key": "mt5p",
+      "en": "They get a thank-you message and an invitation to come back to their&nbsp;room.",
+      "es": "Recibe un mensaje de gracias y una invitación para volver a su&nbsp;habitación.",
+      "ca": "Rep un missatge de gràcies i una invitació per tornar a la seva&nbsp;habitació."
+    },
+    {
+      "key": "mgo",
+      "en": "See each moment",
+      "es": "Ver cada momento",
+      "ca": "Veure cada moment"
+    },
+    {
       "key": "dml",
       "en": "Selected work",
       "es": "Proyectos",
@@ -607,6 +697,36 @@
       "alt": "Endins booking on two phones: the calendar and the rooms"
     },
     {
+      "id": "i2",
+      "src": "img/un-desk.webp",
+      "alt": "Undone website on a laptop by the lake"
+    },
+    {
+      "id": "i6",
+      "src": "img/un-letter.webp",
+      "alt": "Undone letter, envelope tied with a cord and luggage tag"
+    },
+    {
+      "id": "i7",
+      "src": "img/un-book.webp",
+      "alt": "Undone booking on a laptop, choosing a room"
+    },
+    {
+      "id": "i8",
+      "src": "img/un-invite3.webp",
+      "alt": "Undone invitation on three phones"
+    },
+    {
+      "id": "i9",
+      "src": "img/un-pieces.webp",
+      "alt": "Undone breakfast card, room tag and wifi card on a bed"
+    },
+    {
+      "id": "i10",
+      "src": "img/un-return.webp",
+      "alt": "Undone message after the stay on two phones"
+    },
+    {
       "id": "i11",
       "src": "img/demo-undone.webp",
       "alt": ""
@@ -640,6 +760,16 @@
       "id": "i17",
       "src": "img/martina-soles-5.webp",
       "alt": "Martina Solés, founder of Enfora Studio"
+    },
+    {
+      "id": "i18",
+      "src": "img/ed-seven-800.webp",
+      "alt": "Brass number 7 hanging crooked from one screw on a green hotel room door"
+    },
+    {
+      "id": "i19",
+      "src": "img/lb-bell-800.webp",
+      "alt": ""
     }
   ]
 }

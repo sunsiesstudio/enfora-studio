@@ -1,6 +1,6 @@
 """Shared helpers for the static EN / ES / CA versions of the site.
 
-English lives at the root (index.html, discover.html, blog/…), Spanish under es/ and Catalan under ca/,
+English lives at the root (index.html, guest-journey.html, blog/…), Spanish under es/ and Catalan under ca/,
 with the same file names. Only the pages in localized() get language versions; everything else
 (img/, js/, the Sol de Mar demo, invite.html, llms.txt…) stays at the root and is shared.
 """
@@ -8,7 +8,7 @@ import glob, os, posixpath, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "es", "ca"]
-MAIN = ["index.html", "discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
+MAIN = ["index.html", "guest-journey.html", "book.html",
         "presence.html", "brand-experience.html", "complete-journey.html",
         "legal.html", "privacy.html"]
 NAMES = {"en": "English", "es": "Español", "ca": "Català"}
@@ -119,7 +119,7 @@ FT = {"en": ("Frequently asked questions", "Contact", "Barcelona · Working remo
 NAV = {"en": ("Services", "Selected work", "How we work", "Studio", "Journal", "Free website review", "Main", "Menu"),
        "es": ("Servicios", "Proyectos", "Cómo trabajamos", "Estudio", "Journal", "Revisión gratuita", "Principal", "Menú"),
        "ca": ("Serveis", "Projectes", "Com treballem", "Estudi", "Journal", "Revisió gratuïta", "Principal", "Menú")}
-SERVICE_PAGES = {"discover.html", "desire.html", "book.html", "anticipate.html", "arrive.html", "return.html",
+SERVICE_PAGES = {"guest-journey.html", "book.html",
                  "presence.html", "brand-experience.html", "complete-journey.html"}
 
 def nav_links(rel, lang):
@@ -187,35 +187,25 @@ footer.ef nav{display:flex;flex-wrap:wrap;gap:32px;font-size:12px;text-transform
 footer.ef a{color:inherit;text-decoration:none;opacity:.85}footer.ef a:hover{opacity:1}
 footer.ef .lang{color:var(--cream,#F5E9DA);margin:0 -8px 0 0!important}footer.ef .lang a{color:var(--cream,#F5E9DA);opacity:.55;font:500 12px var(--sans,"DM Mono",monospace);letter-spacing:.12em;min-width:36px;min-height:44px;text-transform:uppercase}footer.ef .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 footer.ef nav a{text-transform:inherit;letter-spacing:inherit;font:inherit}
-footer.ef nav.fj{grid-column:1/-1;gap:12px 28px;text-transform:none;letter-spacing:0;align-items:baseline}footer.ef .fj span{font:italic 400 20px/1.2 var(--serif,Georgia,serif);margin-right:8px}
 footer.ef .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(245,233,218,.18);padding-top:24px;margin:0;font-size:13px;opacity:.7}
 @media(max-width:860px){footer.ef .wrap{display:flex!important;flex-wrap:wrap;align-items:center;gap:0!important}
 footer.ef .wrap>img{flex-basis:100%;max-width:max-content;margin-bottom:40px}
 footer.ef nav.fn{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0!important;text-transform:none;letter-spacing:0;font:400 28px/1.15 var(--serif,Georgia,serif)}
 footer.ef nav.fn a{padding:6px 0;opacity:1}
 footer.ef nav.fs{flex-basis:100%;margin:32px 0 0;gap:0 24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
-footer.ef nav.fj{flex-basis:100%;margin-top:24px;display:grid;grid-template-columns:repeat(3,max-content);gap:0 28px!important}footer.ef .fj span{grid-column:1/-1;margin:0 0 4px}footer.ef nav.fj a{padding:8px 0}
 footer.ef .lang{margin:16px 0 0 -8px!important}
 footer.ef .copy{flex-basis:100%;margin-top:24px;flex-direction:column;gap:4px!important;font-size:12px}}
 footer.ef .copy a{opacity:1;text-decoration:underline;text-underline-offset:4px}footer.ef .copy{opacity:.85}
 .top nav a:not([aria-current]){opacity:.78!important}.top .lang :is(button,a):not([aria-current]){opacity:.75!important}footer.ef .lang a:not([aria-current]){opacity:.8}[data-k="nx"]{opacity:1!important}</style>"""
 
-# the six steps of the guest keep their own pages; the footer is the way in from any page
-STEPS = ["discover", "desire", "book", "anticipate", "arrive", "return"]
-JOURNEY = {"en": ("Your guest’s journey", "Discover", "Desire", "Book", "Anticipate", "Arrive", "Return"),
-           "es": ("El viaje de tu huésped", "Descubre", "Desea", "Reserva", "Anticipa", "Llega", "Vuelve"),
-           "ca": ("El viatge del teu hoste", "Descobreix", "Desitja", "Reserva", "Anticipa", "Arriba", "Torna")}
-
 def footer(rel, lang):
     t, n = FT[lang], NAV[lang]
-    journey = "".join(f'<a href="{href(rel, lang, s + ".html", lang)}">{x}</a>' for s, x in zip(STEPS, JOURNEY[lang][1:]))
     up = "../" * path_for(rel, lang).count("/")
     h = "" if rel == "index.html" else href(rel, lang, "index.html", lang)
     return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
             f'<nav class="fn" aria-label="{t[3]}"><a href="{h}#services">{n[0]}</a><a href="{h}#work">{n[1]}</a><a href="{h}#process">{n[2]}</a>'
             f'<a href="{h}#studio">{n[3]}</a><a href="{href(rel, lang, "blog/index.html", lang)}">{n[4]}</a><a href="{h}#audit">{t[1]}</a></nav>'
             f'<nav class="fs" aria-label="{t[4]}"><a href="{h}#faq">{t[0]}</a><a href="/livingreport/">Living Report</a><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
-            f'<nav class="fj" aria-label="{JOURNEY[lang][0]}"><span aria-hidden="true">{JOURNEY[lang][0]}</span>{journey}</nav>'
             f'{switcher(rel, lang)}<div class="copy"><span>© 2027 Enfora Studio</span><span>{t[2]}</span><span class="lg"><a href="{href(rel, lang, 'legal.html', lang)}">{t[5]}</a> · <a href="{href(rel, lang, 'privacy.html', lang)}">{t[6]}</a> · <a href="#" data-consent-open>{t[7]}</a></span></div></div></footer>')
 
 FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S)

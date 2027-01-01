@@ -188,7 +188,7 @@ def with_edits(kind, en, es, ca):
 
 
 def page(kind):
-    src = open(os.path.join(ROOT, "discover.html"), encoding="utf-8").read()
+    src = open(os.path.join(ROOT, "guest-journey.html"), encoding="utf-8").read()
     head_end = src.find("<main>")
     main_end = src.find("</main>") + 7
     k = src.find("<script>\nconst ES=")
