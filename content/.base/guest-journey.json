@@ -166,15 +166,15 @@
     },
     {
       "key": "ch",
-      "en": "We can start by <em>looking at your website</em>",
+      "en": "We can start <em>by looking at your website</em>",
       "es": "Podemos empezar <em>por mirar tu web</em>",
       "ca": "Podem començar <em>mirant el teu web</em>"
     },
     {
       "key": "cb",
-      "en": "Request a free website review",
-      "es": "Pide tu revisión gratuita",
-      "ca": "Demana la revisió gratuïta"
+      "en": "Free review",
+      "es": "Revisión gratuita",
+      "ca": "Revisió gratuïta"
     }
   ],
   "images": [
