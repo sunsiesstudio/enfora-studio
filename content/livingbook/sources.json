@@ -190,6 +190,16 @@
       "status": "verified",
       "published": null,
       "accessed": "2027-01-01"
+    },
+    {
+      "id": "wallpaper-the-best-new-luxury",
+      "publisher": "Wallpaper*",
+      "title": "The best new luxury hotels opening in December 2026",
+      "url": "https://www.wallpaper.com/travel/hotels/best-new-hotels",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-11-26",
+      "accessed": "2027-01-01"
     }
   ]
 }
