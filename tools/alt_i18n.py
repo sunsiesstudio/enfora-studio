@@ -2,6 +2,7 @@
 Keyed by the English text. tools/seo.py applies them to the es/ and ca/ pages."""
 
 ALT_TR = {
+ 'January 2027 calendar for hoteliers, with handwritten notes, flags on the public holidays, a key, a suitcase and a brass bell': ('Calendario de enero de 2027 para hoteleros, con notas a mano, banderas en los festivos, una llave, una maleta y un timbre de latón', 'Calendari de gener de 2027 per a hotelers, amb notes a mà, banderes als festius, una clau, una maleta i un timbre de llautó'),
  'Endins, a fictional hotel: its website on a laptop and a phone': ('Endins, un hotel ficticio: su web en un portátil y en un móvil', 'Endins, un hotel fictici: el seu web en un portàtil i en un mòbil'),
  'Brand': ('Marca', 'Marca'), 'Website': ('Web', 'Web'), 'Booking': ('Reserva', 'Reserva'),
  'Tape measure stretched across a hotel bed made with white linen': ('Cinta métrica extendida sobre una cama de hotel hecha con sábanas blancas', 'Cinta mètrica estesa sobre un llit d’hotel fet amb llençols blancs'),

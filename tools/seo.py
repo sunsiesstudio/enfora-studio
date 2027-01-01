@@ -342,6 +342,7 @@ ALT = {
  "ed-search": "Phone on an unfolded map, searching Google for a hotel near the sea, next to a pair of sunglasses",
  "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
  "ed-tiles": "Patterned hydraulic tile floor in dark red, cream and blue",
+ "calendar-2027-01": "January 2027 calendar for hoteliers, with handwritten notes, flags on the public holidays, a key, a suitcase and a brass bell",
  "ed-seven": "Brass number 7 hanging crooked from one screw on a green hotel room door",
  "ed-ledger": "Open handwritten reservations ledger with a fountain pen and a brass bell",
  "ed-tape": "Tape measure stretched across a hotel bed made with white linen",
