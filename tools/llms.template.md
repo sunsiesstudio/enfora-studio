@@ -18,7 +18,7 @@ Everything is on the home page, with what each service includes and common quest
 
 Enfora works with the hotel's existing booking engine and does not replace it: availability, rates and payments stay with the provider. It works with whichever engine the hotel already uses; what each one allows is checked before starting, and the connection is tested with each hotel before launch.
 
-Added to the proposal when needed: photography, copywriting and maintenance. Translations, hosting and domain are discussed separately.
+Added to the proposal when needed: photography, copywriting and maintenance.
 
 ## The six steps of the guest journey, in detail
 
