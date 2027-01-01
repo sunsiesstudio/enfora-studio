@@ -174,7 +174,7 @@ def page_nodes(rel, html):
         # Questions in an article are the h3 headings that end in "?", each answered by the paragraph below
         faq = [(q, a) for q, a in re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", html, re.S) if q.strip().endswith("?")]
         if faq:
-            strip = lambda t: re.sub(r"<[^>]+>", "", t).strip()
+            strip = lambda t: re.sub(r"<[^>]+>", "", t).replace("&amp;", "&").strip()
             nodes.append({"@type": "FAQPage", "@id": url + "#faq", "url": url, "inLanguage": lang, "isPartOf": {"@id": url + "#article"},
                           "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faq]})
         if "case-sol-de-mar" in rel:
@@ -343,6 +343,10 @@ ALT = {
  "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
  "ed-tiles": "Patterned hydraulic tile floor in dark red, cream and blue",
  "calendar-2027-01": "January 2027 calendar for hoteliers, with handwritten notes, flags on the public holidays, a key, a suitcase and a brass bell",
+ "cal-badge": "Trade fair badge on a green lanyard, a ticket and a brass lamp on a wooden desk",
+ "cal-baubles": "Open box of red and gold Christmas baubles on a hotel carpet",
+ "cal-loungers": "Four folded green striped sun loungers and a closed parasol, stored against a white wall",
+ "cal-hanger": "Cream door hanger on the brass doorknob of a wine-red hotel room door",
  "ed-seven": "Brass number 7 hanging crooked from one screw on a green hotel room door",
  "ed-ledger": "Open handwritten reservations ledger with a fountain pen and a brass bell",
  "ed-tape": "Tape measure stretched across a hotel bed made with white linen",
