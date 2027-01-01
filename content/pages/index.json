@@ -751,22 +751,47 @@
       "alt": "Undone message after the stay on two phones"
     },
     {
+      "id": "i18",
+      "src": "img/step-1.webp",
+      "alt": ""
+    },
+    {
+      "id": "i19",
+      "src": "img/step-2.webp",
+      "alt": ""
+    },
+    {
+      "id": "i20",
+      "src": "img/step-3.webp",
+      "alt": ""
+    },
+    {
+      "id": "i21",
+      "src": "img/step-4.webp",
+      "alt": ""
+    },
+    {
+      "id": "i22",
+      "src": "img/step-5.webp",
+      "alt": ""
+    },
+    {
       "id": "i17",
       "src": "img/martina-soles-5.webp",
       "alt": "Martina Solés, founder of Enfora Studio"
     },
     {
-      "id": "i18",
+      "id": "i23",
       "src": "img/ed-seven-800.webp",
       "alt": "Brass number 7 hanging crooked from one screw on a green hotel room door"
     },
     {
-      "id": "i19",
+      "id": "i24",
       "src": "img/blog-trends-suitcase-800.webp",
       "alt": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet"
     },
     {
-      "id": "i20",
+      "id": "i25",
       "src": "img/lb-tray-800.webp",
       "alt": ""
     }
