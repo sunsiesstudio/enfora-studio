@@ -343,7 +343,7 @@ ALT = {
  "share-home": "Hands with a coffee and a phone about to book a room, on crumpled cream linen",
  "ed-tiles": "Patterned hydraulic tile floor in dark red, cream and blue",
  "calendar-2027-01": "January 2027 calendar for hoteliers, with handwritten notes, flags on the public holidays, a key, a suitcase and a brass bell",
- "cal-badge": "Trade fair badge with the photo and name of Martina Solés, from Enfora Studio, next to a ticket and a brass lamp",
+ "cal-badge": "Trade fair badge with the photo and name of Martina Solés, from Enfora Studio, next to a Barcelona to Madrid train ticket and a brass lamp",
  "cal-baubles": "Open box of red and gold Christmas baubles on a hotel carpet",
  "cal-loungers": "Four folded green striped sun loungers and a closed parasol, stored against a white wall",
  "cal-hanger": "Cream door hanger on the brass doorknob of a wine-red hotel room door",
