@@ -9,18 +9,6 @@ T = {"en": ("The latest from the <em>Journal</em>", "All articles"),
 # The report is in English, so its banner is too, in every language (Martina, 1 Jan 2027)
 REPORT = ("The Living Report of", "Hospitality", "An ever-evolving exploration of the art of&nbsp;welcoming.", "Read the report")
 
-# The free wallpaper of the month, in English in every language (Martina, 1 Jan 2027). For a new month: put its four files
-# in calendar/ (<month>.webp, <month>-800.webp, enfora-<name>-phone.png, enfora-<name>-computer.png) and change these two.
-CAL_MONTH, CAL_NAME = "2027-01", "January 2027"
-
-def calendar():
-    c, f = f"/calendar/{CAL_MONTH}", "/calendar/enfora-" + CAL_NAME.lower().replace(" ", "-")
-    # the phone picture opens in the browser, so it can be saved to Photos; the other one downloads
-    return (f'<div class="cal" id="calendar" lang="en"><div class="tx"><h3>The hotelier calendar</h3>'
-            f'<p>{CAL_NAME}, a free wallpaper with public holidays across Europe, trade fairs and a few things to get&nbsp;done.</p></div>'
-            f'<img src="{c}-800.webp" srcset="{c}-800.webp 800w, {c}.webp 1400w" sizes="(max-width: 860px) 92vw, 50vw" width="1400" height="1130" alt="{CAL_NAME} calendar with handwritten notes, flags on the public holidays and small hotel objects: a key, a bell, a suitcase" loading="lazy">'
-            f'<div class="bs"><a href="{f}-phone.png" target="_blank" rel="noopener">For your phone</a><a href="{f}-computer.png" download>For your computer</a></div></div>')
-
 def latest():
     today = os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
     posts = [json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "blog", "posts", "*.json"))]
@@ -41,7 +29,6 @@ def block(posts, lang):
     if posts:
         s += (f'<ul class="jn" style="--n:{min(len(posts), 3)}" tabindex="0" aria-labelledby="readT">' + "".join(card(p, lang, up) for p in posts) + "</ul>"
               f'<div class="go"><a href="{href("index.html", lang, "blog/index.html", lang)}">{t[1]}</a></div>')
-    s += calendar()
     # the look of the report's own cover: its yellow, its photo and its type, everything on one left edge
     s += (f'<a class="lrb" href="/livingreport/" lang="en"><div class="tx"><h3><span>{REPORT[0]}</span> {REPORT[1]}</h3><p>{REPORT[2]}</p></div>'
           f'<img src="{up}img/lb-tray-800.webp" srcset="{up}img/lb-tray-800.webp 800w, {up}img/lb-tray.webp 864w" sizes="(max-width: 860px) 80vw, 45vw" width="864" height="1152" alt="" loading="lazy"><span class="b">{REPORT[3]}</span></a>')
