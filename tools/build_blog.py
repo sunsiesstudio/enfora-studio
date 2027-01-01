@@ -113,6 +113,7 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body .stage img{position:relative;aspect-ratio:auto!important;box-shadow:0 26px 44px -18px rgba(20,8,6,.7)}
 .body .stage.phs img{width:min(30%,190px)!important;aspect-ratio:780/1688!important;object-fit:cover;object-position:top;border:3px solid #1d1a18;border-radius:16px}
 .body .stage.win img{width:88%!important;border-radius:6px}
+.body .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(6px,1.2vw,14px)}.body figure.in .duo img{aspect-ratio:4/5}
 .body figure.in>a:hover .stage img{transform:translateY(-3px)}.body .stage img{transition:transform .4s}
 .body .pal{display:grid;grid-template-columns:repeat(6,1fr);margin:2em 0}
 .body .pal div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font:400 11px/1.4 var(--sans)}
@@ -132,6 +133,8 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .cta{background:var(--wine);color:var(--cream);padding:var(--sec) 0;text-align:center}
 .cta h2{color:var(--cream);font-size:clamp(44px,6vw,96px);line-height:.95;margin-bottom:40px}.cta h2 em{color:#EFB7AE}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 48px;border-radius:999px;background:#EFB7AE;color:var(--deep);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.cx{background:var(--blush,#EFB7AE);color:var(--wine);text-align:left;padding:clamp(64px,7vw,104px) 0}.cx .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,4vw,64px);align-items:center}.cx h2,.cx h2 em{color:var(--wine)}.cx h2{font-size:clamp(44px,5vw,76px)}.cx .btn{background:var(--wine);color:var(--cream)}.cx img{width:100%;height:auto}
+@media(max-width:860px){.cx{padding:40px 0;overflow:hidden}.cx .wrap{grid-template-columns:minmax(0,1fr) 46%;gap:14px;padding-right:0}.cx h2{font-size:clamp(23px,6.4vw,34px);line-height:1.08;margin-bottom:16px}.cx .btn{min-height:44px;padding:0 16px;font-size:11px;letter-spacing:.04em;white-space:nowrap}.cx img{width:122%;max-width:none;margin-left:-4%}}
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
 @media(max-width:860px){
@@ -159,8 +162,18 @@ def head(title, desc, url, img, extra="", date=None):
 
 def header():
     return '<header class="eh"></header>'  # the shared menu, written by i18n.finish()
-def foot():
-    return f"""<section class="cta"><div class="wrap"><h2>{multi(lambda l:u('ch',l))}</h2><a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a></div></section>
+# Case studies whose closing call is a wide banner with the hotel's own screens
+SCREENS = {"case-endins": "endins-devices"}
+def foot(slug="", lang="en"):
+    dev = next((v for k, v in SCREENS.items() if slug.startswith(k)), None)
+    title = f"<h2>{multi(lambda l:u('ch',l))}</h2>"
+    if dev:
+        from build_i18n import localize_images
+        img = f'<img src="../img/{dev}.webp" srcset="../img/{dev}-900.webp 900w, ../img/{dev}.webp 1600w" sizes="54vw" width="1600" height="921" alt="" loading="lazy">'
+        cls, inner = "cta cx", f'<div>{title}<a class="btn" href="../index.html#audit">{PROMO[lang][1]}</a></div>{img if lang == "en" else localize_images(img, lang)}'
+    else:
+        cls, inner = "cta", f"""{title}<a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a>"""
+    return f"""<section class="{cls}"><div class="wrap">{inner}</div></section>
 <footer></footer>
 </body></html>"""
 
@@ -227,7 +240,7 @@ def main():
             others = [q for q in posts if q is not p and p["cat"] != "case"][:3]
             if others:
                 s += f'<section class="more"><div class="wrap"><span class="lbl">{multi(lambda l:u("more",l))}</span><div class="grid">' + "".join(card(q) for q in others) + f'</div><a class="all" href="index.html">{multi(lambda l:u("all",l))} →</a></div></section>'
-            s += "</main>" + foot()
+            s += "</main>" + foot(p["slug"], lang)
             write(rel, s, lang)
     CUR = "en"
     # feed (English)
