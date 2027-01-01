@@ -230,6 +230,16 @@
       "status": "verified",
       "published": "2026-12-23",
       "accessed": "2027-01-01"
+    },
+    {
+      "id": "archdaily-herzog-de-meuron",
+      "publisher": "ArchDaily",
+      "title": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
+      "url": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-08",
+      "accessed": "2027-01-01"
     }
   ]
 }
