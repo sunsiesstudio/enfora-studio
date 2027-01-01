@@ -508,9 +508,9 @@
     },
     {
       "key": "audP",
-      "en": "We go through your website as a guest would, up to the payment step, and send you three specific things we would improve.",
-      "es": "Recorremos tu web como lo haría un huésped, hasta el paso del pago, y te mandamos tres mejoras concretas.",
-      "ca": "Recorrem el teu web com ho faria un hoste, fins al pas del pagament, i t’enviem tres millores concretes."
+      "en": "We go through your website as a guest would and send you three specific things we would improve.",
+      "es": "Recorremos tu web como lo haría un huésped y te mandamos tres mejoras concretas.",
+      "ca": "Recorrem el teu web com ho faria un hoste i t’enviem tres millores concretes."
     },
     {
       "key": "rvW",
