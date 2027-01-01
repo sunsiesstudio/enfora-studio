@@ -682,7 +682,9 @@
         "note": "Artículo completo abierto: muestra, relación entre confianza y datos, y consejos a hoteles. La fecha es la de aceptación.",
         "caveat": "Los participantes cobraron un dólar por responder en internet y nadie comprobó que hubieran usado estas herramientas. El estudio muestra una relación, no una causa."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2027-01-01",
+      "accepted_text": "Once a hotel offers an assistant of its own, trust also becomes a question of data. In a survey of 423 adults in the United States who said they had used generative AI in hotels, published in December 2026, those who trusted the tools more also felt their data was safer and saw less security risk. The authors advise hotels to explain what is collected and how long it is kept, and to let guests review or delete their conversations.\n\nSource: [Journal of Global Hospitality and Tourism](https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1075&context=jght), December 2026"
     },
     {
       "id": "rs-architecture-and-sense-of-place-20261230-1",
