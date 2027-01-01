@@ -11,7 +11,7 @@
       "id": "opening",
       "type": "text",
       "dropcap": true,
-      "text": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.\n\nThis chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does *not* happen. Quieter tools will need another kind of proof, and few of the hotel leaders asked so far are gathering it. In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all.\n\nSource: [Hospitality Net](https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference), December 2026",
+      "text": "For a decade, hotels added technology the way a nervous host adds conversation: more screens, more apps, more messages, each one announcing itself. The guest was asked to download, register, confirm, rate. Every feature was visible because visibility was how it proved its worth.\n\nThis chapter argues the opposite. The technology that matters most to a stay is increasingly the technology a guest never notices: the room that is ready because the arrival time was understood, the question answered before it became a worry, the key that simply works. Its success is measured in what does *not* happen. Quieter tools will need another kind of proof, and few of the hotel leaders asked so far are gathering it. In the Fall 2026 State of Hotel AI survey of 107 hotel company leaders, 63% said they use AI regularly in their work, yet only 14% track defined performance indicators before and after a deployment, and 35% do not measure return on investment at all.\n\nSource: [Hospitality Net](https://www.hospitalitynet.org/opinion/4135776/your-hotel-has-ai-is-it-making-a-difference), December 2026\n\nMany businesses in the trade have not reached that point. Eurostat's 2026 survey of companies with ten or more employees found that 32.5% of those in the European Union used at least one AI technology. Among the companies that used none, 14.8% had considered it; in accommodation and food service the share was 11.1%, one of the lowest of any sector.\n\nSource: [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises), December 2026",
       "margin_label": "Note",
       "margin_text": "We use *invisible* in the design sense: present, working, and not asking for attention. It does not mean hidden from the guest's consent or knowledge."
     },
@@ -159,7 +159,8 @@
       "ids": [
         "hotel-technology-news-research-58-of-hotel",
         "hospitality-net-your-hotel-has-ai",
-        "global-hotel-alliance-global-hotel-alliance-reve"
+        "global-hotel-alliance-global-hotel-alliance-reve",
+        "eurostat-use-of-artificial-intelligence"
       ]
     }
   ]
