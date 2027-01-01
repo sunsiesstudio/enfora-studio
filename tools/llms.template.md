@@ -22,12 +22,12 @@ Added to the proposal when needed: photography, copywriting and maintenance. Tra
 
 ## The six steps of the guest journey, in detail
 
-1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), content structure. [discover.html]({SITE}discover.html)
-2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [desire.html]({SITE}desire.html)
+1. **Discover** (website and visibility): website design and build, SEO, GEO (visibility in AI assistants such as ChatGPT, Gemini and Perplexity), content structure. [guest-journey.html#discover]({SITE}guest-journey.html#discover)
+2. **Desire** (brand): brand strategy, visual identity, storytelling and art direction. [guest-journey.html#desire]({SITE}guest-journey.html#desire)
 3. **Book** (direct booking): booking journey design, booking engine integration and conversion, so booking direct is as easy as on an online travel agency. [book.html]({SITE}book.html)
-4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [anticipate.html]({SITE}anticipate.html)
-5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [arrive.html]({SITE}arrive.html)
-6. **Return** (after the stay): thank-you messages, review requests at the right time, offers for returning guests who book direct, and a few emails a year. [return.html]({SITE}return.html)
+4. **Anticipate** (before arrival): pre-arrival emails, personal digital invitations, guest guides, extras and a guest portal to change dates, add experiences and check in online. [guest-journey.html#anticipate]({SITE}guest-journey.html#anticipate)
+5. **Arrive** (in the room): welcome cards, key sleeves, stationery, signage and amenities that continue the story that began on screen. [guest-journey.html#arrive]({SITE}guest-journey.html#arrive)
+6. **Return** (after the stay): thank-you messages, review requests at the right time, offers for returning guests who book direct, and a few emails a year. [guest-journey.html#return]({SITE}guest-journey.html#return)
 
 ## Ways to work together
 

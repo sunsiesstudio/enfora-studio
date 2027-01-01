@@ -1,12 +1,12 @@
 {
-  "title": "Reservar",
+  "title": "Reserva directa",
   "file": "book.html",
   "texts": [
     {
       "key": "w",
-      "en": "Book",
-      "es": "Reserva",
-      "ca": "Reserva"
+      "en": "Direct booking",
+      "es": "Reserva directa",
+      "ca": "Reserva directa"
     },
     {
       "key": "g",
@@ -19,72 +19,6 @@
       "en": "With a direct booking you pay no commission to an OTA and you have the guest’s contact details, so we check every step, from choosing the room to paying, and remove what isn’t needed, with the booking engine you&nbsp;already&nbsp;have.",
       "es": "Con una reserva directa no pagas comisión a una OTA y tienes el contacto del huésped, así que revisamos cada paso, desde elegir la habitación hasta pagar, y quitamos lo que sobra, con el motor de reservas que&nbsp;ya&nbsp;tienes.",
       "ca": "Amb una reserva directa no pagues comissió a una OTA i tens el contacte de l’hoste, així que revisem cada pas, des de triar l’habitació fins a pagar, i traiem el que sobra, amb el motor de reserves que&nbsp;ja&nbsp;tens."
-    },
-    {
-      "key": "h_inc",
-      "en": "What it includes",
-      "es": "Qué incluye",
-      "ca": "Què inclou"
-    },
-    {
-      "key": "i0t",
-      "en": "Booking journey",
-      "es": "Recorrido de reserva",
-      "ca": "Recorregut de reserva"
-    },
-    {
-      "key": "i0p",
-      "en": "From choosing dates to the confirmation, with your brand at every step.",
-      "es": "Desde elegir fechas hasta la confirmación, con tu marca en cada paso.",
-      "ca": "Des de triar dates fins a la confirmació, amb la teva marca a cada pas."
-    },
-    {
-      "key": "i1t",
-      "en": "Booking engine integration",
-      "es": "Integración con el motor de reservas",
-      "ca": "Integració amb el motor de reserves"
-    },
-    {
-      "key": "i1p",
-      "en": "Connected to the engine you already use, or help choosing one.",
-      "es": "Conectado al motor que ya usas, o ayuda para elegir uno.",
-      "ca": "Connectat al motor que ja fas servir, o ajuda per triar-ne un."
-    },
-    {
-      "key": "i2t",
-      "en": "Reasons to book direct",
-      "es": "Motivos para reservar directo",
-      "ca": "Motius per reservar directe"
-    },
-    {
-      "key": "i2p",
-      "en": "The advantages of booking with you, explained while the guest is deciding.",
-      "es": "Las ventajas de reservar contigo, explicadas cuando el huésped está decidiendo.",
-      "ca": "Els avantatges de reservar amb tu, explicats quan l’hoste està decidint."
-    },
-    {
-      "key": "i3t",
-      "en": "Conversion review",
-      "es": "Revisión de conversión",
-      "ca": "Revisió de conversió"
-    },
-    {
-      "key": "i3p",
-      "en": "We look at the step where guests leave and what we would change first.",
-      "es": "Miramos en qué paso se van los huéspedes y qué cambiaríamos primero.",
-      "ca": "Mirem en quin pas marxen els hostes i què canviaríem primer."
-    },
-    {
-      "key": "i4t",
-      "en": "Testing and improvements",
-      "es": "Pruebas y mejoras",
-      "ca": "Proves i millores"
-    },
-    {
-      "key": "i4p",
-      "en": "We look at how guests use your website and booking, test them on real phones and computers and fix what doesn’t work.",
-      "es": "Miramos cómo usan los huéspedes tu web y tu reserva, las probamos en móviles y ordenadores reales y corregimos lo que falla.",
-      "ca": "Mirem com fan servir els hostes el teu web i la teva reserva, ho provem en mòbils i ordinadors reals i corregim el que falla."
     },
     {
       "key": "h_cx",
@@ -291,90 +225,6 @@
       "ca": "Sol de Mar és un projecte conceptual: no es fa cap reserva real."
     },
     {
-      "key": "sdm_lbl",
-      "en": "Demo projects",
-      "es": "Hoteles de muestra",
-      "ca": "Hotels de mostra"
-    },
-    {
-      "key": "sdm_h",
-      "en": "One moment, <em>three hotels</em>",
-      "es": "Un mismo momento, <em>tres hoteles</em>",
-      "ca": "Un mateix moment, <em>tres hotels</em>"
-    },
-    {
-      "key": "sdm_t0",
-      "en": "Eight rooms, and the dog can come too.",
-      "es": "Ocho habitaciones, y el perro también puede venir.",
-      "ca": "Vuit habitacions, i el gos també pot venir."
-    },
-    {
-      "key": "sdm_act",
-      "en": "Try the booking",
-      "es": "Probar la reserva",
-      "ca": "Provar la reserva"
-    },
-    {
-      "key": "sdm_rd",
-      "en": "How we did it",
-      "es": "Cómo lo hemos hecho",
-      "ca": "Com ho hem fet"
-    },
-    {
-      "key": "sdm_t1",
-      "en": "The stay and the total stay next to you at every step.",
-      "es": "La estancia y el total te acompañan en cada paso.",
-      "ca": "L’estada i el total t’acompanyen a cada pas."
-    },
-    {
-      "key": "sdm_t2",
-      "en": "The suite, dinner and spa in a single booking.",
-      "es": "La suite, la cena y el spa en una sola reserva.",
-      "ca": "La suite, el sopar i l’spa en una sola reserva."
-    },
-    {
-      "key": "sdm_ch",
-      "en": "What changes for the hotel",
-      "es": "Qué cambia para el hotel",
-      "ca": "Què canvia per a l'hotel"
-    },
-    {
-      "key": "sdm_c0",
-      "en": "Booking direct is as easy as on an OTA",
-      "es": "Reservar directo es tan fácil como en una OTA",
-      "ca": "Reservar directe és tan fàcil com en una OTA"
-    },
-    {
-      "key": "sdm_c1",
-      "en": "Price and extras are always in view, with no surprises at the end",
-      "es": "Precio y extras siempre a la vista, sin sorpresas al final",
-      "ca": "Preu i extres sempre a la vista, sense sorpreses al final"
-    },
-    {
-      "key": "sdm_c2",
-      "en": "Fewer commissions, and the guest's details stay with the hotel",
-      "es": "Menos comisiones, y los datos del huésped se quedan en el hotel",
-      "ca": "Menys comissions, i les dades de l'hoste es queden a l'hotel"
-    },
-    {
-      "key": "sdm_cc",
-      "en": "These are fictional hotels, not real clients.",
-      "es": "Son hoteles ficticios, no clientes reales.",
-      "ca": "Són hotels ficticis, no clients reals."
-    },
-    {
-      "key": "nx",
-      "en": "Next moment",
-      "es": "Siguiente momento",
-      "ca": "Següent moment"
-    },
-    {
-      "key": "nxw",
-      "en": "Anticipate",
-      "es": "Anticipa",
-      "ca": "Anticipa"
-    },
-    {
       "key": "ch",
       "en": "We can start by <em>looking at your website</em>",
       "es": "Podemos empezar <em>por mirar tu web</em>",
@@ -392,26 +242,6 @@
       "id": "i1",
       "src": "img/mo-book2.webp",
       "alt": "Endins booking on two phones: the calendar and the rooms"
-    },
-    {
-      "id": "i2",
-      "src": "img/en-book.webp",
-      "alt": "Endins booking on a laptop, choosing a room"
-    },
-    {
-      "id": "i3",
-      "src": "img/un-book.webp",
-      "alt": "Undone booking on a laptop, choosing a room"
-    },
-    {
-      "id": "i4",
-      "src": "img/mk-book-d.webp",
-      "alt": "Sol de Mar booking, choosing a suite"
-    },
-    {
-      "id": "i5",
-      "src": "img/mo-anticipate3.webp",
-      "alt": "Endins invitation on two phones: the green door to open, and what is waiting inside"
     }
   ]
 }

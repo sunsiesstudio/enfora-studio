@@ -17,12 +17,8 @@ from i18n import ROOT
 
 PAGES = {
     "index.html": "Home",
-    "discover.html": "Descubrir",
-    "desire.html": "Desear",
-    "book.html": "Reservar",
-    "anticipate.html": "Anticipar",
-    "arrive.html": "Llegar",
-    "return.html": "Volver",
+    "guest-journey.html": "El viaje del huésped",
+    "book.html": "Reserva directa",
     "presence.html": "Presencia digital",
     "brand-experience.html": "Marca y experiencia digital",
     "complete-journey.html": "El viaje completo",
