@@ -39,9 +39,9 @@ UI = {
 def u(k, l): return UI[k][L.index(l)]
 # Banner that closes an article (posts with "promo": true): one line, one button, our work.
 PROMO = {
- "en": ("Websites and brands for boutique hotels", "Free review"),
- "es": ("Webs y marcas para hoteles boutique", "Revisión gratuita"),
- "ca": ("Webs i marques per a hotels boutique", "Revisió gratuïta"),
+ "en": ("We can start <em>by looking at your website</em>", "Free review"),
+ "es": ("Podemos empezar <em>por mirar tu web</em>", "Revisión gratuita"),
+ "ca": ("Podem començar <em>mirant el teu web</em>", "Revisió gratuïta"),
 }
 def promo(l):
     t, c = PROMO[l]
