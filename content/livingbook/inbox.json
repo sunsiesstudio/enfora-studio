@@ -755,6 +755,54 @@
         "caveat": "Es una muestra pequeña y solo de Corea del Sur, encuestada en julio de 2025. El estudio habla de destinos, no de hoteles."
       },
       "status": "pending"
+    },
+    {
+      "id": "rs-invisible-technology-20270101-1",
+      "from": "Investigación",
+      "received": "2027-01-01",
+      "chapter": "invisible-technology",
+      "headline": "Eurostat: solo el 11,1% de hoteles y restaurantes sin IA se ha planteado usarla",
+      "why": "El 32,5% de las empresas de la UE ya usa IA en 2026, pero entre las que no, alojamiento y restauración está casi a la cola en planteárselo. Da contexto oficial al capítulo.",
+      "text": "Eurostat found that in 2026 only 11.1% of EU accommodation and food service businesses not using AI had considered it, against 14.8% of non-users across all sectors.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Many businesses in the trade have not reached that point. Eurostat's 2026 survey of companies with ten or more employees found that 32.5% of those in the European Union used at least one AI technology. Among the companies that used none, 14.8% had considered it; in accommodation and food service the share was 11.1%, one of the lowest of any sector.\n\nSource: [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises), December 2026"
+      },
+      "source": {
+        "publisher": "Eurostat",
+        "title": "Use of artificial intelligence in enterprises",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
+        "published": null,
+        "verified": true,
+        "note": "Página oficial abierta: cifras de 2026 y a quién se preguntó. Solo indica el mes, diciembre de 2026.",
+        "caveat": "El dato junta hoteles con restaurantes y deja fuera a las empresas de menos de diez empleados. El 11,1% se refiere solo a las que todavía no usan IA."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-architecture-and-sense-of-place-20270101-1",
+      "from": "Investigación",
+      "received": "2027-01-01",
+      "chapter": "architecture-and-sense-of-place",
+      "headline": "Ciudad de México: dos casas de principios del siglo XX, un hotel de 22 habitaciones",
+      "why": "Una casa reúne la vida social y la otra queda para el descanso. Muestra cómo los edificios que ya existían pueden ordenar la estancia, no solo decorarla.",
+      "text": "In Mexico City's Roma Norte, Sara y Julieta sets 22 rooms in two restored early-1900s residences, one used as the social hub and the other for relaxation.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "Existing buildings can also give a stay its order. In Mexico City's Roma Norte, Sara y Julieta occupies two restored residences from the early 1900s, with 22 rooms between them. One house is the social hub and the other is for relaxation. The restoration, by HOST Architecture & Design, draws on the houses' heritage and on Mexican craftsmanship.\n\nSource: [Wallpaper*](https://www.wallpaper.com/travel/hotels/best-new-hotels), November 2026"
+      },
+      "source": {
+        "publisher": "Wallpaper*",
+        "title": "The best new luxury hotels opening in December 2026",
+        "url": "https://www.wallpaper.com/travel/hotels/best-new-hotels",
+        "published": "2026-11-26",
+        "verified": true,
+        "note": "Artículo abierto: casas, usos, habitaciones y estudio. La fecha es la de su última actualización.",
+        "caveat": "Es una selección de aperturas de una revista, no una visita ni un estudio. La revista lo incluye en diciembre, pero no confirma que ya esté abierto."
+      },
+      "status": "pending"
     }
   ]
 }
