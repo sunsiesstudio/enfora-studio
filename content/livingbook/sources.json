@@ -180,6 +180,16 @@
       "status": "verified",
       "published": "2026-12-24",
       "accessed": "2026-12-27"
+    },
+    {
+      "id": "eurostat-use-of-artificial-intelligence",
+      "publisher": "Eurostat",
+      "title": "Use of artificial intelligence in enterprises",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
+      "type": "report",
+      "status": "verified",
+      "published": null,
+      "accessed": "2027-01-01"
     }
   ]
 }
