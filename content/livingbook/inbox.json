@@ -778,7 +778,9 @@
         "note": "Página oficial abierta: cifras de 2026 y a quién se preguntó. Solo indica el mes, diciembre de 2026.",
         "caveat": "El dato junta hoteles con restaurantes y deja fuera a las empresas de menos de diez empleados. El 11,1% se refiere solo a las que todavía no usan IA."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2027-01-01",
+      "accepted_text": "Many businesses in the trade have not reached that point. Eurostat's 2026 survey of companies with ten or more employees found that 32.5% of those in the European Union used at least one AI technology. Among the companies that used none, 14.8% had considered it; in accommodation and food service the share was 11.1%, one of the lowest of any sector.\n\nSource: [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises), December 2026"
     },
     {
       "id": "rs-architecture-and-sense-of-place-20270101-1",
