@@ -30,20 +30,29 @@
     el.textContent = d === 0 ? "Revised today" : d === 1 ? "Revised yesterday" : "Revised " + d + " days ago";
   });
 
-  // Show what changed in this revision
-  // (delegated, because in book view the button lives inside a page that is rebuilt)
-  document.addEventListener("click", function (ev) {
-    var cmp = ev.target.closest && ev.target.closest("[data-compare]");
-    if (!cmp) return;
-    var on = !document.body.classList.contains("show-changes");
-    document.querySelectorAll("[data-compare]").forEach(function (b) { b.setAttribute("aria-pressed", String(on)); });
+  // …/#changes, linked from the chapter's history, marks what changed in the text; the line at the top hides it again
+  var line = document.querySelector(".revline");
+  function marks(on) {
     document.body.classList.toggle("show-changes", on);
-    document.dispatchEvent(new CustomEvent("lb:changes", { detail: on }));
-    if (on && !document.body.classList.contains("bookmode")) {
-      var first = document.querySelector(".chg");
-      if (first) first.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    if (line) {
+      line.classList.toggle("on", on);
+      line.querySelector(".rl-go").textContent = on ? "Hide changes" : "What changed";
     }
+  }
+  function fromHash() {
+    if (location.hash !== "#changes") return;
+    marks(true);
+    var first = document.querySelector(".chg");
+    if (first) first.scrollIntoView({ block: "start" });
+  }
+  if (line) line.addEventListener("click", function (ev) {
+    if (!line.classList.contains("on")) return;
+    ev.preventDefault();
+    marks(false);
+    history.replaceState(null, "", location.pathname + location.search);
   });
+  addEventListener("hashchange", fromHash);
+  addEventListener("load", fromHash);
 
   // Read as it was: open the report on any date
   var form = document.querySelector("[data-timemachine]");

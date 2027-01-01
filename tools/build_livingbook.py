@@ -442,22 +442,11 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
            + f' (until {fmt(was[-1]["until"], True)})</p>') if was else ""
     k = closed(c, day)
     kn = (f'<p class="closed-note"><strong>This chapter was closed on {fmt(k["date"])}.</strong> {e(k.get("note", ""))}</p>') if k else ""
-    all_revs = revs[c["slug"]]
-    latest = all_revs[-1]
-    vers = ""
-    for x in reversed(all_revs):
-        href = f'{BASE}{c["slug"]}/' if x is latest else f'{BASE}as-of/{x["date"]}/{c["slug"]}/'
-        cur = ' aria-current="page"' if x is r else ""
-        vers += (f'<li><a href="{href}"{cur}><span class="v-n">Revision {x["_n"]}</span>'
-                 f'<time datetime="{x["date"]}">{fmt(x["date"])}</time><span class="v-s">{e(x["summary"])}</span></a></li>')
-    compare = ""
-    if r.get("_prev") and r.get("changes"):
-        compare = (f'<button type="button" class="cmp" aria-pressed="false" data-compare>'
-                   f'Show what changed since {fmt(r["_prev"]["date"], True)}</button>')
+    # one line in the chapter; the whole history lives on its own page (history_page)
+    revline = (f'<a class="revline" href="{BASE}{c["slug"]}/history/"><span>{"Updated" if r["_n"] > 1 else "Published"} '
+               f'<time datetime="{r["date"]}">{fmt(r["date"], True)}</time></span><span class="rl-go">What changed</span></a>')
     # photographs are presentation: the chapter's plate in book.json wins over the one a revision was written with
     hero = c.get("image") or r.get("hero")
-    stage = ('<p class="stage">This chapter is being written. Its argument will grow as evidence arrives.</p>'
-             if r.get("stage") == "in-progress" else "")
     pager = '<nav class="pager" aria-label="Chapters">'
     pager += (f'<a class="pg-p" href="{base}{prv["slug"]}/"><span class="lbl">Chapter {prv["n"]}</span>{e(title_at(prv, day))}</a>' if prv else "<span></span>")
     pager += (f'<a class="pg-n" href="{base}{nxt["slug"]}/"><span class="lbl">Chapter {nxt["n"]}</span>{e(title_at(nxt, day))}</a>' if nxt else
@@ -478,14 +467,11 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
   <figure class="op-i">{img(hero["src"], hero.get("src_small"), hero["width"], hero["height"], hero["alt"], "(max-width: 900px) 100vw, 50vw", eager=True)}</figure>
   <span class="stamp op-stamp"><span>Last revised</span><time datetime="{r["date"]}">{fmt(r["date"], True)}</time></span>
  </header>
- <section class="revnote" aria-label="Revision note">
-  <p class="rv-h"><span class="lbl">Revision {r["_n"]} of {len(all_revs)}</span> <time datetime="{r["date"]}">{fmt(r["date"])}</time></p>
-  <p class="rv-s">{e(r["summary"])}</p>
-  <div class="rv-a">{compare}
-   <details class="versions"><summary>View as it was</summary><ol>{vers}</ol></details></div>
+ <section class="revnote" aria-label="Last update">
+  {revline}
  </section>
  <article class="reading" aria-label="{e(t_now)}">
-  {kn}{stage}
+  {kn}
   {render_blocks(r, sources)}
  </article>
  {pager}
@@ -495,6 +481,39 @@ def chapter_page(book, c, r, revs, sources, editions, day=None):
     title = f'{t_now} · {book["title"]}' + (f" · as of {fmt(day)}" if day else "")
     return page(head(book, title, r.get("dek") or c["dek"], url, hero["src"], noindex=bool(day)), body,
                 {"editions": editions, "born": book["born"], "day": day, "chapter": c["slug"]})
+
+
+def history_page(book, c, items, sources, editions):
+    """Every revision of one chapter: what changed, how it read then, and the changes marked in the text."""
+    here = f'{BASE}{c["slug"]}/'
+    rows = ""
+    for x in reversed(items):
+        last = x is items[-1]
+        links = ""
+        if at(items, x["date"]) is x:  # with two revisions on one day, only the last one has a page of its own
+            url = here if last else f'{BASE}as-of/{x["date"]}/{c["slug"]}/'
+            if x.get("_prev") and 'class="chg' in render_blocks(x, sources):
+                links += f'<a href="{url}#changes">See the changes marked in the text</a>'
+            links += f'<a href="{url}">{"Read the chapter" if last else "Read it as it was"}</a>'
+        rows += (f'<li class="rg"><div class="rg-d"><time datetime="{x["date"]}">{fmt(x["date"])}</time></div>'
+                 f'<div class="hs"><span class="rg-k">{"First edition" if x["_n"] == 1 else "Revision " + str(x["_n"])}</span>'
+                 f'<p>{e(x["summary"])}</p>{links and "<div class=hs-l>" + links + "</div>"}</div></li>')
+    stage = ('<p class="ar-d">This chapter is being written. Its argument will grow as evidence arrives.</p>'
+             if items[-1].get("stage") == "in-progress" else "")
+    body = f"""{demo_strip(book)}
+{topbar(book, BASE, False)}
+<main id="main" class="archive">
+ <header class="ar-h">
+  <p class="lbl"><a href="{here}">Chapter {c["n"]} · {e(title_at(c))}</a></p>
+  <h1>What changed</h1>
+  {stage}
+ </header>
+ <section class="register" aria-label="Revisions of this chapter"><ol>{rows}</ol></section>
+</main>
+{footer(book, BASE)}"""
+    return page(head(book, f'What changed · {title_at(c)} · {book["title"]}', f'Every revision of the chapter {title_at(c)}, and how it read at the time.',
+                     SITE_URL.rstrip("/") + here + "history/"), body,
+                {"editions": editions, "born": book["born"], "day": None, "chapter": c["slug"]})
 
 
 def archive_page(book, revs, editions):
@@ -574,7 +593,8 @@ def run(check=False):
     for c in book["chapters"]:
         if revs[c["slug"]]:
             write(f'{c["slug"]}/index.html', chapter_page(book, c, revs[c["slug"]][-1], revs, sources, editions))
-            urls.append(f'{BASE}{c["slug"]}/')
+            write(f'{c["slug"]}/history/index.html', history_page(book, c, revs[c["slug"]], sources, editions))
+            urls += [f'{BASE}{c["slug"]}/', f'{BASE}{c["slug"]}/history/']
     write("archive/index.html", archive_page(book, revs, editions))
     urls.append(BASE + "archive/")
     for d in editions[:-1]:
