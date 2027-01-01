@@ -17,7 +17,6 @@ from i18n import ROOT
 
 PAGES = {
     "index.html": "Home",
-    "services.html": "Servicios",
     "discover.html": "Descubrir",
     "desire.html": "Desear",
     "book.html": "Reservar",

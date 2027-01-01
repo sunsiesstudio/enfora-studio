@@ -10,7 +10,7 @@
 
 ## Services: brand, website and booking
 
-Everything is on one page, with what a project includes, what is optional and common questions: [services.html]({SITE}services.html)
+Everything is on the home page, with what each service includes and common questions: [{SITE}]({SITE}#services)
 
 1. **Brand**: brand strategy, brand identity, visual direction and brand applications (key, menus, signs, welcome card).
 2. **Website**: hotel website design, UX and UI, development for phone and computer, content structure, several languages when included, SEO foundations.

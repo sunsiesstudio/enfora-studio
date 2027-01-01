@@ -63,16 +63,58 @@
       "ca": "Definim què fa diferent el teu hotel i li donem una identitat pròpia, perquè no s’assembli a cap altre i s’entengui per què val&nbsp;el&nbsp;que&nbsp;val."
     },
     {
-      "key": "zbs",
-      "en": "Brand strategy · Brand identity · Visual direction · Brand applications",
-      "es": "Estrategia de marca · Identidad · Dirección visual · Aplicaciones de marca",
-      "ca": "Estratègia de marca · Identitat · Direcció visual · Aplicacions de marca"
+      "key": "svq",
+      "en": "What’s included",
+      "es": "Qué incluye",
+      "ca": "Què inclou"
     },
     {
-      "key": "zbl",
-      "en": "Explore brand services",
-      "es": "Ver servicios de marca",
-      "ca": "Veure serveis de marca"
+      "key": "sb0t",
+      "en": "Brand strategy",
+      "es": "Estrategia de marca",
+      "ca": "Estratègia de marca"
+    },
+    {
+      "key": "sb0p",
+      "en": "We decide who the hotel is for and what it does better than the ones nearby, so your price is easier to explain.",
+      "es": "Decidimos para quién es el hotel y qué hace mejor que los de al lado, así cuesta menos explicar tu precio.",
+      "ca": "Decidim per a qui és l’hotel i què fa millor que els del costat, així costa menys explicar el teu preu."
+    },
+    {
+      "key": "sb1t",
+      "en": "Brand identity",
+      "es": "Identidad de marca",
+      "ca": "Identitat de marca"
+    },
+    {
+      "key": "sb1p",
+      "en": "Logo, colour, typography and tone of voice, with clear rules so your team can use them without asking.",
+      "es": "Logo, color, tipografía y tono, con unas reglas claras para que tu equipo los use sin tener que preguntar.",
+      "ca": "Logo, color, tipografia i to, amb unes regles clares perquè el teu equip els faci servir sense haver de preguntar."
+    },
+    {
+      "key": "sb2t",
+      "en": "Visual direction",
+      "es": "Dirección visual",
+      "ca": "Direcció visual"
+    },
+    {
+      "key": "sb2p",
+      "en": "Guidelines for photos and videos, so they all look like the same hotel, whoever takes them.",
+      "es": "Pautas para las fotos y los vídeos, para que parezcan siempre del mismo hotel, los haga quien los haga.",
+      "ca": "Pautes per a les fotos i els vídeos, perquè semblin sempre del mateix hotel, els faci qui els faci."
+    },
+    {
+      "key": "sb3t",
+      "en": "Brand applications",
+      "es": "Aplicaciones de marca",
+      "ca": "Aplicacions de marca"
+    },
+    {
+      "key": "sb3p",
+      "en": "The key, the breakfast menu, the signs and the welcome card, so what guests saw on screen is also there when they arrive.",
+      "es": "La llave, la carta del desayuno, los carteles y la tarjeta de bienvenida, para que lo que vieron en la pantalla esté también al llegar.",
+      "ca": "La clau, la carta de l’esmorzar, els cartells i la targeta de benvinguda, perquè el que van veure a la pantalla també hi sigui en arribar."
     },
     {
       "key": "zwn",
@@ -93,16 +135,64 @@
       "ca": "El dissenyem pensant primer en el mòbil, amb tot allà on l’hoste ho busca, i el preparem perquè et trobin a Google&nbsp;i&nbsp;ChatGPT."
     },
     {
-      "key": "zws",
-      "en": "Design and development · Phone and computer · Several languages · SEO foundations · Content structure",
-      "es": "Diseño y desarrollo · Móvil y ordenador · Varios idiomas · Base de SEO · Estructura de contenidos",
-      "ca": "Disseny i desenvolupament · Mòbil i ordinador · Diversos idiomes · Base de SEO · Estructura de continguts"
+      "key": "sw0t",
+      "en": "Website design",
+      "es": "Diseño web",
+      "ca": "Disseny web"
     },
     {
-      "key": "zwl",
-      "en": "Explore website services",
-      "es": "Ver servicios de web",
-      "ca": "Veure serveis de web"
+      "key": "sw0p",
+      "en": "Every page helps guests decide, with the photo that matters, the detail they were looking for and the way to book always close.",
+      "es": "Cada página ayuda a decidir, con la foto que importa, el dato que buscaban y la reserva siempre cerca.",
+      "ca": "Cada pàgina ajuda a decidir, amb la foto que importa, la dada que buscaven i la reserva sempre a prop."
+    },
+    {
+      "key": "sw1t",
+      "en": "Development for phone and computer",
+      "es": "Desarrollo para móvil y ordenador",
+      "ca": "Desenvolupament per a mòbil i ordinador"
+    },
+    {
+      "key": "sw1p",
+      "en": "A fast website that works well on a phone, which is where many guests see your hotel for the first time.",
+      "es": "Una web rápida y que funcione bien en el móvil, que es donde muchos huéspedes ven tu hotel por primera vez.",
+      "ca": "Un web ràpid i que funcioni bé al mòbil, que és on molts hostes veuen el teu hotel per primera vegada."
+    },
+    {
+      "key": "sw2t",
+      "en": "Content structure",
+      "es": "Estructura de contenidos",
+      "ca": "Estructura de continguts"
+    },
+    {
+      "key": "sw2p",
+      "en": "Rooms, location, breakfast, parking and dogs, all where people look for them, so reception gets fewer questions.",
+      "es": "Habitaciones, ubicación, desayuno, aparcamiento y perros, donde la gente los busca, para que a recepción lleguen menos preguntas.",
+      "ca": "Habitacions, ubicació, esmorzar, aparcament i gossos, on la gent els busca, perquè a recepció arribin menys preguntes."
+    },
+    {
+      "key": "sw3t",
+      "en": "Several languages",
+      "es": "Varios idiomas",
+      "ca": "Diversos idiomes"
+    },
+    {
+      "key": "sw3p",
+      "en": "The website in the languages your guests speak, each with its own pages, so Google can show the right one.",
+      "es": "La web en los idiomas de tus huéspedes, cada uno con sus páginas, para que Google pueda enseñar la que toca.",
+      "ca": "El web en els idiomes dels teus hostes, cadascun amb les seves pàgines, perquè Google pugui ensenyar la que toca."
+    },
+    {
+      "key": "sw4t",
+      "en": "SEO foundations",
+      "es": "Base de SEO",
+      "ca": "Base de SEO"
+    },
+    {
+      "key": "sw4p",
+      "en": "Clear titles, tidy information and good speed, so Google and ChatGPT understand what your hotel is like.",
+      "es": "Títulos claros, información ordenada y buena velocidad, para que Google y ChatGPT entiendan cómo es tu hotel.",
+      "ca": "Títols clars, informació endreçada i bona velocitat, perquè Google i ChatGPT entenguin com és el teu hotel."
     },
     {
       "key": "zkn",
@@ -123,16 +213,52 @@
       "ca": "Connectem el teu web amb el motor de reserves que ja fas servir, sense passos de més, i amb cada reserva directa t’estalvies la comissió de l’OTA i et quedes amb el contacte&nbsp;de&nbsp;l’hoste."
     },
     {
-      "key": "zks",
-      "en": "Booking engine integration · Guest portal · Digital check-in · Messages before arrival",
-      "es": "Integración con tu motor de reservas · Portal del huésped · Check-in digital · Mensajes antes de llegar",
-      "ca": "Integració amb el teu motor de reserves · Portal de l’hoste · Check-in digital · Missatges abans d’arribar"
+      "key": "sk0t",
+      "en": "Booking engine integration",
+      "es": "Integración con tu motor de reservas",
+      "ca": "Integració amb el teu motor de reserves"
     },
     {
-      "key": "zkl",
-      "en": "Explore booking services",
-      "es": "Ver servicios de reserva",
-      "ca": "Veure serveis de reserva"
+      "key": "sk0p",
+      "en": "Guests choose dates on your website and go on to your engine. How far we can take it depends on what your provider allows, and we check that first.",
+      "es": "El huésped elige fechas en tu web y continúa en tu motor. Hasta dónde se puede llegar depende de lo que permita tu proveedor, y eso lo miramos antes.",
+      "ca": "L’hoste tria dates al teu web i continua al teu motor. Fins on es pot arribar depèn del que permeti el teu proveïdor, i això ho mirem abans."
+    },
+    {
+      "key": "sk1t",
+      "en": "Mews and Cloudbeds",
+      "es": "Mews y Cloudbeds",
+      "ca": "Mews i Cloudbeds"
+    },
+    {
+      "key": "sk1p",
+      "en": "If you use one of them, guests can reach the engine with their dates and number of people already filled in. We follow their official documentation and test it with your hotel before launch.",
+      "es": "Si usas uno de los dos, el huésped puede llegar al motor con las fechas y las personas ya puestas. Seguimos su documentación oficial y lo probamos con tu hotel antes de publicar.",
+      "ca": "Si fas servir un dels dos, l’hoste pot arribar al motor amb les dates i les persones ja posades. Seguim la seva documentació oficial i ho provem amb el teu hotel abans de publicar."
+    },
+    {
+      "key": "sk2t",
+      "en": "Guest portal and digital check-in",
+      "es": "Portal del huésped y check-in digital",
+      "ca": "Portal de l’hoste i check-in digital"
+    },
+    {
+      "key": "sk2p",
+      "en": "One page with their booking, how to get there and what they can add to the stay. Connecting it to your system depends on the system.",
+      "es": "Una página con su reserva, cómo llegar y qué pueden añadir a la estancia. Conectarla con tu sistema depende de cuál sea.",
+      "ca": "Una pàgina amb la seva reserva, com arribar-hi i què poden afegir a l’estada. Connectar-la amb el teu sistema depèn de quin sigui."
+    },
+    {
+      "key": "sk3t",
+      "en": "Messages before arrival",
+      "es": "Mensajes antes de llegar",
+      "ca": "Missatges abans d’arribar"
+    },
+    {
+      "key": "sk3p",
+      "en": "Where to park, when the room is ready and where to have dinner, before they have to call and ask.",
+      "es": "Dónde aparcar, a qué hora está la habitación y dónde cenar, antes de que tengan que llamar para preguntarlo.",
+      "ca": "On aparcar, a quina hora hi ha l’habitació i on sopar, abans que hagin de trucar per preguntar-ho."
     },
     {
       "key": "dml",
@@ -273,12 +399,6 @@
       "ca": "El provem en mòbil i ordinador, comprovem que es pot reservar, el publiquem i t’ensenyem a actualitzar-lo."
     },
     {
-      "key": "prgo",
-      "en": "What’s included in a project",
-      "es": "Qué incluye un proyecto",
-      "ca": "Què inclou un projecte"
-    },
-    {
       "key": "who",
       "en": "Martina Solés · Founder",
       "es": "Martina Solés · Fundadora",
@@ -307,6 +427,72 @@
       "en": "I studied graphic design and did a master’s in advanced interaction, so I care as much about people wanting to visit your hotel as about the booking working. I work remotely from Barcelona and have a support network for when a&nbsp;project&nbsp;needs&nbsp;it.",
       "es": "Estudié diseño gráfico y un máster en interacción avanzada, y por eso cuido tanto que apetezca ir a tu hotel como que la reserva funcione. Trabajo en remoto desde Barcelona y cuento con una red de apoyo cuando el proyecto lo pide.",
       "ca": "Vaig estudiar disseny gràfic i un màster en interacció avançada, i per això cuido tant que vingui de gust anar al teu hotel com que la reserva funcioni. Treballo en remot des de Barcelona i compto amb una xarxa de suport quan el&nbsp;projecte&nbsp;ho&nbsp;demana."
+    },
+    {
+      "key": "fqh",
+      "en": "Frequently asked questions",
+      "es": "Preguntas frecuentes",
+      "ca": "Preguntes freqüents"
+    },
+    {
+      "key": "fq0",
+      "en": "What does my hotel need?",
+      "es": "¿Qué necesita mi hotel?",
+      "ca": "Què necessita el meu hotel?"
+    },
+    {
+      "key": "fa0",
+      "en": "If the website feels dated, <a href=\"presence.html\">a new website</a>. If you find it hard to explain why it’s worth what it’s worth, <a href=\"brand-experience.html\">the brand and the website</a>. And if you are opening a hotel, <a href=\"complete-journey.html\">the complete journey</a>, from the brand to the room stationery.",
+      "es": "Si la web se ha quedado antigua, <a href=\"presence.html\">una web nueva</a>. Si te cuesta explicar por qué vale lo que vale, <a href=\"brand-experience.html\">la marca y la web</a>. Y si abres un hotel, <a href=\"complete-journey.html\">el viaje completo</a>, de la marca a la papelería de la habitación.",
+      "ca": "Si el web s’ha quedat antic, <a href=\"presence.html\">un web nou</a>. Si et costa explicar per què val el que val, <a href=\"brand-experience.html\">la marca i el web</a>. I si obres un hotel, <a href=\"complete-journey.html\">el viatge complet</a>, de la marca a la papereria de l’habitació."
+    },
+    {
+      "key": "fq1",
+      "en": "What does a website project include?",
+      "es": "¿Qué incluye un proyecto de web?",
+      "ca": "Què inclou un projecte de web?"
+    },
+    {
+      "key": "fa1",
+      "en": "The structure and contents, the design for phone and computer, the build, the SEO foundations, the connection with your booking engine, the testing and the launch. We also show you how to change texts and photos, and the proposal has the exact list for your hotel.",
+      "es": "La estructura y los contenidos, el diseño para móvil y ordenador, el desarrollo, la base de SEO, la conexión con tu motor de reservas, las pruebas y el lanzamiento. También te enseñamos a cambiar textos y fotos, y en la propuesta verás la lista exacta para tu hotel.",
+      "ca": "L’estructura i els continguts, el disseny per a mòbil i ordinador, el desenvolupament, la base de SEO, la connexió amb el teu motor de reserves, les proves i el llançament. També t’ensenyem a canviar textos i fotos, i a la proposta veuràs la llista exacta per al teu hotel."
+    },
+    {
+      "key": "fq2",
+      "en": "Do I have to change my booking engine?",
+      "es": "¿Tengo que cambiar de motor de reservas?",
+      "ca": "He de canviar de motor de reserves?"
+    },
+    {
+      "key": "fa2",
+      "en": "No. We connect the website to the one you already have, and availability, rates and payments stay there.",
+      "es": "No. Conectamos la web con el que ya tienes, y la disponibilidad, las tarifas y los pagos siguen allí.",
+      "ca": "No. Connectem el web amb el que ja tens, i la disponibilitat, les tarifes i els pagaments continuen allà."
+    },
+    {
+      "key": "fq3",
+      "en": "Do you also do texts, photos and maintenance?",
+      "es": "¿Hacéis también los textos, las fotos y el mantenimiento?",
+      "ca": "Feu també els textos, les fotos i el manteniment?"
+    },
+    {
+      "key": "fa3",
+      "en": "Yes, we add them to the proposal if you need them, and if you already have good texts and photos we work with yours. We look at translations, hosting and the domain separately.",
+      "es": "Sí, los añadimos a la propuesta si los necesitas, y si ya tienes buenos textos y fotos trabajamos con los tuyos. Las traducciones, el alojamiento web y el dominio los vemos aparte.",
+      "ca": "Sí, els afegim a la proposta si els necessites, i si ja tens bons textos i fotos treballem amb els teus. Les traduccions, l’allotjament web i el domini els mirem a part."
+    },
+    {
+      "key": "fq4",
+      "en": "How much does a project cost?",
+      "es": "¿Cuánto cuesta un proyecto?",
+      "ca": "Quant costa un projecte?"
+    },
+    {
+      "key": "fa4",
+      "en": "It depends on what it includes. The proposal sets out the price and how it is paid, and we don’t start until you approve it.",
+      "es": "Depende de lo que incluya. En la propuesta verás el precio y cómo se paga, y no empezamos hasta que la apruebas.",
+      "ca": "Depèn del que inclogui. A la proposta veuràs el preu i com es paga, i no comencem fins que l’aproves."
     },
     {
       "key": "audL",
