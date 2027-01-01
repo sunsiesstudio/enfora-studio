@@ -37,16 +37,12 @@ UI = {
  "home": ("Enfora Studio", "Enfora Studio", "Enfora Studio"),
 }
 def u(k, l): return UI[k][L.index(l)]
-# Banner that closes an article (posts with "promo": true): one line, one button, our work.
+# Banner that closes every Journal page: one line, one button, our work.
 PROMO = {
  "en": ("We can start <em>by looking at your website</em>", "Free review"),
  "es": ("Podemos empezar <em>por mirar tu web</em>", "Revisión gratuita"),
  "ca": ("Podem començar <em>mirant el teu web</em>", "Revisió gratuïta"),
 }
-def promo(l):
-    t, c = PROMO[l]
-    return (f'<a class="banner" href="../index.html#audit"><span class="bt"><span class="bh">{t}</span><span class="bb">{c}</span></span>'
-            f'<img src="../img/undone-devices.webp" srcset="../img/undone-devices-900.webp 900w, ../img/undone-devices.webp 1600w" sizes="(max-width: 900px) 100vw, 480px" alt="" loading="lazy"></a>')
 def cat(c, l): return CAT.get(c, (c, c, c))[L.index(l)]
 def fdate(d, l):
     y, m, dd = map(int, d.split("-"))
@@ -126,19 +122,14 @@ em{font-style:italic}p{margin:0;text-wrap:pretty}img{display:block;max-width:100
 .body .dl a{display:block;text-decoration:none;color:var(--wine)}.body .dl .pv{display:flex;align-items:center;justify-content:center;aspect-ratio:1;min-height:0;padding:8%;background:#EAD9C4}
 .body .dl img{height:auto;box-shadow:0 0 0 3px #1d1a18}.body .dl .ph img{width:43%;border-radius:10px}.body .dl .pc .pv{flex-direction:column}.body .dl .pc img{width:90%;border-radius:3px 3px 0 0}.body .dl .pc .pv::after{content:"";width:108%;height:6px;margin-top:3px;background:linear-gradient(#d9d5d0,#a9a39d);border-radius:0 0 8px 8px}
 .body .dl .lb{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;border:1px solid var(--wine);border-radius:999px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase}@media(hover:hover){.body .dl a:hover .lb{background:var(--wine);color:var(--cream)}}
-.body .banner{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:32px;margin:3.2em -96px 0;padding:48px 40px 48px 56px;background:#EFB7AE;color:var(--wine);text-decoration:none}
-.body .bh{display:block;font:400 clamp(32px,3vw,42px)/1.05 var(--serif);text-wrap:balance}
-.body .bb{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:28px;padding:0 32px;border-radius:999px;background:var(--wine);color:var(--cream);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
-.body .banner img{width:100%;height:auto}@media(hover:hover){.body .banner:hover .bb{background:var(--deep)}}
-@media(max-width:899px){.body .banner{grid-template-columns:minmax(0,1fr) 46%;gap:14px;margin:2.4em calc(-1*var(--pad)) 0;padding:28px 0 28px var(--pad);overflow:hidden}.body .bh{font-size:clamp(23px,6.4vw,34px)}.body .bb{min-height:44px;margin-top:16px;padding:0 16px;font-size:11px;letter-spacing:.04em}.body .banner img{width:122%;max-width:none;margin-left:-4%}}
 .more{background:#EFE1CF;padding:var(--sec) 0}.more>.wrap>.lbl{margin-bottom:48px}
 .more .grid{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:48px}.more .grid .card:first-child{display:block;grid-column:auto}.more .grid .card:first-child figure{aspect-ratio:4/3;margin:0 0 24px}.more .grid .card:first-child h2,.more .card h2{font-size:clamp(26px,2.2vw,32px)}
-.all{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
+.all{display:inline-flex;align-items:center;gap:.7em;min-height:44px;padding:0 22px;border:1px solid currentColor;border-radius:999px;text-decoration:none;margin-top:56px;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--wine)}
 .cta{background:var(--wine);color:var(--cream);padding:var(--sec) 0;text-align:center}
 .cta h2{color:var(--cream);font-size:clamp(44px,6vw,96px);line-height:.95;margin-bottom:40px}.cta h2 em{color:#EFB7AE}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 48px;border-radius:999px;background:#EFB7AE;color:var(--deep);font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
 .cx{background:var(--blush,#EFB7AE);color:var(--wine);text-align:left;padding:clamp(64px,7vw,104px) 0}.cx .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,4vw,64px);align-items:center}.cx h2,.cx h2 em{color:var(--wine)}.cx h2{font-size:clamp(44px,5vw,76px)}.cx .btn{background:var(--wine);color:var(--cream)}.cx img{width:100%;height:auto}
-@media(max-width:860px){.cx{padding:40px 0;overflow:hidden}.cx .wrap{grid-template-columns:minmax(0,1fr) 46%;gap:14px;padding-right:0}.cx h2{font-size:clamp(23px,6.4vw,34px);line-height:1.08;margin-bottom:16px}.cx .btn{min-height:44px;padding:0 16px;font-size:11px;letter-spacing:.04em;white-space:nowrap}.cx img{width:122%;max-width:none;margin-left:-4%}}
+@media(max-width:860px){.cx{padding:40px 0;overflow:hidden}.cx .wrap{grid-template-columns:max(152px,42vw) minmax(0,1fr);gap:6px;padding-right:8px}.cx h2{font-size:clamp(23px,6.4vw,34px);line-height:1.08;margin-bottom:16px}.cx .btn{min-height:44px;padding:0 16px;font-size:11px;letter-spacing:.04em;white-space:nowrap}.cx h2 em{display:block}.cx img{width:100%}}
 footer{background:var(--deep);color:var(--cream);padding:40px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{text-transform:uppercase;letter-spacing:.06em}footer .lang button{color:var(--cream)}
 @media(max-width:860px){
@@ -166,18 +157,13 @@ def head(title, desc, url, img, extra="", date=None):
 
 def header():
     return '<header class="eh"></header>'  # the shared menu, written by i18n.finish()
-# Case studies whose closing call is a wide banner with the hotel's own screens
-SCREENS = {"case-endins": "endins-devices"}
+# The screens in the closing banner: the case study's own hotel, Undone everywhere else
+SCREENS = {"case-endins": "endins-devices", "urban-spa-endins": "endins-devices"}
 def foot(slug="", lang="en"):
-    dev = next((v for k, v in SCREENS.items() if slug.startswith(k)), None)
-    title = f"<h2>{multi(lambda l:u('ch',l))}</h2>"
-    if dev:
-        from build_i18n import localize_images
-        img = f'<img src="../img/{dev}.webp" srcset="../img/{dev}-900.webp 900w, ../img/{dev}.webp 1600w" sizes="54vw" width="1600" height="921" alt="" loading="lazy">'
-        cls, inner = "cta cx", f'<div>{title}<a class="btn" href="../index.html#audit">{PROMO[lang][1]}</a></div>{img if lang == "en" else localize_images(img, lang)}'
-    else:
-        cls, inner = "cta", f"""{title}<a class="btn" href="../index.html#audit">{multi(lambda l:u('cb',l))}</a>"""
-    return f"""<section class="{cls}"><div class="wrap">{inner}</div></section>
+    dev = next((v for k, v in SCREENS.items() if slug.startswith(k)), "undone-devices")
+    title, button = PROMO[lang]
+    img = f'<img src="../img/{dev}.webp" srcset="../img/{dev}-900.webp 900w, ../img/{dev}.webp 1600w" sizes="(max-width: 860px) 60vw, 54vw" width="1600" height="921" alt="" loading="lazy">'
+    return f"""<section class="cta cx"><div class="wrap"><div><h2>{title}</h2><a class="btn" href="../index.html#audit">{button}</a></div>{img if lang == "en" else localize_images(img, lang)}</div></section>
 <footer></footer>
 </body></html>"""
 
@@ -206,7 +192,6 @@ def main():
     posts = [p for p in posts if not p.get("draft")]  # drafts from the admin stay hidden
     for p in posts:  # bodies may be HTML or Markdown (written in the admin); Markdown leaves HTML untouched
         for l in L:
-            if p.get("promo"): p[l]["body"] += "\n" + promo(l)
             p[l]["body"] = markdown.markdown(p[l]["body"], extensions=["md_in_html"]).replace("<strong>", "<b>").replace("</strong>", "</b>")
             if p["img"].startswith("/"): p["img"] = p["img"].lstrip("/")
             if p["img"].startswith("img/"): p["img"] = p["img"][4:]

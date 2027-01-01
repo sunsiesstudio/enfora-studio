@@ -111,14 +111,14 @@ def init_script(rel, lang):
     return f'<script id="i18n-init">{js}{click}{anchor}</script>'
 
 
-FT = {"en": ("Frequently asked questions", "Contact", "Barcelona · Working remotely", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
-      "es": ("Preguntas frecuentes", "Contacto", "Barcelona · Trabajamos en remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
-      "ca": ("Preguntes freqüents", "Contacte", "Barcelona · Treballem en remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
+FT = {"en": ("Frequently asked questions", "Contact", "Barcelona · Remote", "Footer", "Social", "Legal notice", "Privacy", "Cookies"),
+      "es": ("Preguntas frecuentes", "Contacto", "Barcelona · Remoto", "Pie de página", "Redes", "Aviso legal", "Privacidad", "Cookies"),
+      "ca": ("Preguntes freqüents", "Contacte", "Barcelona · Remot", "Peu de pàgina", "Xarxes", "Avís legal", "Privacitat", "Galetes")}
 
 # One menu for the whole site (home, services, step pages, legal pages and Journal)
-NAV = {"en": ("Services", "Selected work", "How we work", "Studio", "Journal", "Free website review", "Main", "Menu"),
-       "es": ("Servicios", "Proyectos", "Cómo trabajamos", "Estudio", "Journal", "Revisión gratuita", "Principal", "Menú"),
-       "ca": ("Serveis", "Projectes", "Com treballem", "Estudi", "Journal", "Revisió gratuïta", "Principal", "Menú")}
+NAV = {"en": ("Services", "Selected work", "Process", "Studio", "Journal", "Free website review", "Main", "Menu"),
+       "es": ("Servicios", "Proyectos", "Proceso", "Estudio", "Journal", "Revisión gratuita", "Principal", "Menú"),
+       "ca": ("Serveis", "Projectes", "Procés", "Estudi", "Journal", "Revisió gratuïta", "Principal", "Menú")}
 SERVICE_PAGES = {"guest-journey.html", "book.html",
                  "presence.html", "brand-experience.html", "complete-journey.html"}
 
