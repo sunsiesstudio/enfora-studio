@@ -56,7 +56,7 @@
     {
       "id": "assistants",
       "type": "text",
-      "text": "The stay starts with a search, and more of that search now goes through an AI assistant. In a survey of 9,000 members of its loyalty programme, published in November 2026, Global Hotel Alliance found that 81% expect to use AI tools such as ChatGPT, Gemini or Claude for their trips in 2027. Their trust has limits: 37% trust AI to recommend the right hotel, and only 4% would let it book travel for them.\n\nSource: [Global Hotel Alliance](https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special), November 2026\n\nAn assistant may suggest the hotel, but very few of these travellers would let it make the booking, so what a hotel says about itself has to be clear to the assistant that reads it and to the guest who decides."
+      "text": "The stay starts with a search, and more of that search now goes through an AI assistant. In a survey of 9,000 members of its loyalty programme, published in November 2026, Global Hotel Alliance found that 81% expect to use AI tools such as ChatGPT, Gemini or Claude for their trips in 2027. Their trust has limits: 37% trust AI to recommend the right hotel, and only 4% would let it book travel for them.\n\nSource: [Global Hotel Alliance](https://www.hospitalitynet.org/news/4135544/global-hotel-alliance-reveals-the-new-traveller-mindset-in-2027-travel-for-happiness-ai-for-inspiration-loyalty-for-benefits-and-hotels-that-make-every-trip-special), November 2026\n\nAn assistant may suggest the hotel, but very few of these travellers would let it make the booking, so what a hotel says about itself has to be clear to the assistant that reads it and to the guest who decides.\n\nOnce a hotel offers an assistant of its own, trust also becomes a question of data. In a survey of 423 adults in the United States who said they had used generative AI in hotels, published in December 2026, those who trusted the tools more also felt their data was safer and saw less security risk. The authors advise hotels to explain what is collected and how long it is kept, and to let guests review or delete their conversations.\n\nSource: [Journal of Global Hospitality and Tourism](https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1075&context=jght), December 2026"
     },
     {
       "id": "compare",
@@ -160,7 +160,8 @@
         "hotel-technology-news-research-58-of-hotel",
         "hospitality-net-your-hotel-has-ai",
         "global-hotel-alliance-global-hotel-alliance-reve",
-        "eurostat-use-of-artificial-intelligence"
+        "eurostat-use-of-artificial-intelligence",
+        "journal-of-global-hospitality-and-tourism-unders"
       ]
     }
   ]
