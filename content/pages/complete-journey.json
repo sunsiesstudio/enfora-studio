@@ -22,9 +22,9 @@
     },
     {
       "key": "in",
-      "en": "We take care of the brand, the website, the booking, the guest messages and the room stationery, and because we design it all together, it fits from the start.",
-      "es": "Nos encargamos de la marca, la web, la reserva, los mensajes al huésped y la papelería de la habitación. Al diseñarlo todo junto, encaja desde el principio.",
-      "ca": "Ens encarreguem de la marca, el web, la reserva, els missatges a l’hoste i la papereria de l’habitació. Com que ho dissenyem tot junt, encaixa des del principi."
+      "en": "We take care of the brand, the website, the booking, the messages to your guests and the room stationery, and because we design it all together, it fits from the start.",
+      "es": "Nos encargamos de la marca, la web, la reserva, los mensajes a tu huésped y la papelería de la habitación. Al diseñarlo todo junto, encaja desde el principio.",
+      "ca": "Ens encarreguem de la marca, el web, la reserva, els missatges al teu hoste i la papereria de l’habitació. Com que ho dissenyem tot junt, encaixa des del principi."
     },
     {
       "key": "mlb",
@@ -76,9 +76,9 @@
     },
     {
       "key": "i2p",
-      "en": "A booking path with your brand, and a portal where guests manage their stay themselves, with fewer emails and calls for your team.",
-      "es": "Un camino de reserva con tu marca y un portal donde el huésped gestiona su estancia solo, con menos emails y llamadas para tu equipo.",
-      "ca": "Un camí de reserva amb la teva marca i un portal on l'hoste gestiona la seva estada sol, amb menys emails i trucades per al teu equip."
+      "en": "A booking path with your brand, and a portal where your guests manage their stay themselves, with fewer emails and calls for your team.",
+      "es": "Un camino de reserva con tu marca y un portal donde tu huésped gestiona su estancia solo, con menos emails y llamadas para tu equipo.",
+      "ca": "Un camí de reserva amb la teva marca i un portal on el teu hoste gestiona la seva estada sol, amb menys emails i trucades per al teu equip."
     },
     {
       "key": "i3t",
@@ -184,9 +184,9 @@
     },
     {
       "key": "mp4",
-      "en": "What guests find in the room.",
-      "es": "Lo que el huésped encuentra en la habitación.",
-      "ca": "El que l'hoste troba a l'habitació."
+      "en": "What your guests find in the room.",
+      "es": "Lo que tu huésped encuentra en la habitación.",
+      "ca": "El que el teu hoste troba a l'habitació."
     },
     {
       "key": "mm5",

@@ -34,9 +34,9 @@
     },
     {
       "key": "mo",
-      "en": "When guests search for you, and when they book.",
-      "es": "Cuando el huésped te busca y cuando reserva.",
-      "ca": "Quan l'hoste et busca i quan reserva."
+      "en": "When your guests search for you, and when they book.",
+      "es": "Cuando tu huésped te busca y cuando reserva.",
+      "ca": "Quan el teu hoste et busca i quan reserva."
     },
     {
       "key": "h_inc",
@@ -64,9 +64,9 @@
     },
     {
       "key": "i1p",
-      "en": "We organise rooms, experiences and practical details the way guests look for them. If you need us to write the texts, we add it to the proposal.",
-      "es": "Ordenamos habitaciones, experiencias y detalles prácticos como los busca el huésped. Si necesitas que escribamos los textos, lo añadimos a la propuesta.",
-      "ca": "Endrecem habitacions, experiències i detalls pràctics com els busca l’hoste. Si necessites que escrivim els textos, ho afegim a la proposta."
+      "en": "We organise rooms, experiences and practical details the way your guests look for them. If you need us to write the texts, we add it to the proposal.",
+      "es": "Ordenamos habitaciones, experiencias y detalles prácticos como los busca tu huésped. Si necesitas que escribamos los textos, lo añadimos a la propuesta.",
+      "ca": "Endrecem habitacions, experiències i detalls pràctics com els busca el teu hoste. Si necessites que escrivim els textos, ho afegim a la proposta."
     },
     {
       "key": "i2t",
@@ -184,9 +184,9 @@
     },
     {
       "key": "fq3",
-      "en": "What is GEO, and why does it matter for a hotel?",
-      "es": "¿Qué es el GEO y por qué le importa a un hotel?",
-      "ca": "Què és el GEO i per què li importa a un hotel?"
+      "en": "What is GEO, and why does it matter for your hotel?",
+      "es": "¿Qué es el GEO y por qué le importa a tu hotel?",
+      "ca": "Què és el GEO i per què li importa al teu hotel?"
     },
     {
       "key": "fa3",
