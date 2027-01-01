@@ -232,7 +232,7 @@ iframe{{display:block;width:100%;height:760px;border:0;background:#ECE2D2}}
 code{{font-size:13px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;line-height:2.2}}
 </style></head><body><main>
 <h1>Emails del huésped, <em>con la marca del hotel.</em></h1>
-<p>Tres emails para el momento Anticipar: la confirmación, siete días antes y el día de llegada. Son plantillas HTML seguras para email (tablas, estilos en línea, ancho de 600 px) y se pegan en el motor o el PMS del hotel, que es quien las envía. Aquí van con la marca de Sol de Mar, un proyecto conceptual.</p>
+<p>Tres emails para el momento Anticipar: la confirmación, siete días antes y el día de llegada. Son plantillas HTML seguras para email (tablas, estilos en línea, ancho de 600 px) y se pegan en el motor o el PMS del hotel, que es quien las envía. Aquí van con la marca de Sol de Mar, un proyecto de muestra.</p>
 <div class="tabs">{tabs}</div>
 <div class="grid">{cards}</div>
 <h2 style="font-weight:400;margin-top:56px">Campos</h2>

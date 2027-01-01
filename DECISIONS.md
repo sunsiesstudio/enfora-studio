@@ -27,7 +27,7 @@ Registro de lo ya decidido, para no volver a plantearlo. Lo interno (precios, m�
 
 ## Portfolio
 
-- **12 dic 2026** · Sol de Mar es el proyecto conceptual principal y siempre se identifica como concepto.
+- **12 dic 2026** · Sol de Mar es el proyecto de muestra principal y siempre se identifica como concepto.
 - **12 dic 2026** · Demos de spa y bodas solo después de las primeras reuniones, y en versión de una página.
 
 ## Captación
