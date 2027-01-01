@@ -275,8 +275,8 @@
     {
       "key": "wl",
       "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
+      "es": "Proyecto de muestra",
+      "ca": "Projecte de mostra"
     },
     {
       "key": "wp",
@@ -299,8 +299,8 @@
     {
       "key": "ul",
       "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
+      "es": "Proyecto de muestra",
+      "ca": "Projecte de mostra"
     },
     {
       "key": "up",
@@ -311,8 +311,8 @@
     {
       "key": "enl",
       "en": "Concept project",
-      "es": "Proyecto conceptual",
-      "ca": "Projecte conceptual"
+      "es": "Proyecto de muestra",
+      "ca": "Projecte de mostra"
     },
     {
       "key": "enp",
@@ -335,8 +335,8 @@
     {
       "key": "pr1t",
       "en": "Meet",
-      "es": "Conocer",
-      "ca": "Conèixer"
+      "es": "Conocemos",
+      "ca": "Coneixem"
     },
     {
       "key": "pr1p",
@@ -347,8 +347,8 @@
     {
       "key": "pr2t",
       "en": "Define",
-      "es": "Definir",
-      "ca": "Definir"
+      "es": "Definimos",
+      "ca": "Definim"
     },
     {
       "key": "pr2p",
@@ -359,20 +359,20 @@
     {
       "key": "pr3t",
       "en": "Design",
-      "es": "Diseñar",
-      "ca": "Dissenyar"
+      "es": "Diseñamos",
+      "ca": "Dissenyem"
     },
     {
       "key": "pr3p",
       "en": "We design the brand and website in parts, with your approval.",
-      "es": "Diseñamos la marca y la web por partes, con tu visto bueno.",
-      "ca": "Dissenyem la marca i el web per parts, amb el teu vistiplau."
+      "es": "Trabajamos la marca y la web por partes, con tu visto bueno.",
+      "ca": "Treballem la marca i el web per parts, amb el teu vistiplau."
     },
     {
       "key": "pr4t",
       "en": "Build",
-      "es": "Desarrollar",
-      "ca": "Desenvolupar"
+      "es": "Desarrollamos",
+      "ca": "Desenvolupem"
     },
     {
       "key": "pr4p",
@@ -383,8 +383,8 @@
     {
       "key": "pr5t",
       "en": "Launch",
-      "es": "Lanzar",
-      "ca": "Llançar"
+      "es": "Lanzamos",
+      "ca": "Llancem"
     },
     {
       "key": "pr5p",

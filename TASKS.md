@@ -49,7 +49,7 @@ Fuente de referencia de las tareas para lanzar Enfora y conseguir los primeros c
 | WEB-02 | Versión en inglés, castellano y catalán | P1 | Completada | Claude | | | 12 dic | Selector EN/ES/CA en home, servicios y 2027 |
 | WEB-03 | Una página por servicio con mockups (Discover, Desire, Book, Anticipate, Arrive) | P1 | Completada | Claude | | | 12 dic | 5 páginas enlazadas desde la home |
 | WEB-04 | Demo interactiva de la invitación en la home | P1 | Completada | Claude | | | 12 dic | Invitación tipo historia dentro del móvil |
-| WEB-05 | Proyecto conceptual Sol de Mar en la home, marcado como concepto | P1 | Completada | Claude | | | 12 dic | Sección con mockup real y enlace |
+| WEB-05 | Proyecto de muestra Sol de Mar en la home, marcado como concepto | P1 | Completada | Claude | | | 12 dic | Sección con mockup real y enlace |
 | WEB-06 | Landing de campaña 2027 con CTA de auditoría | P1 | Completada | Claude | | | 12 dic | `/2027` publicada y enlazada desde la home |
 | WEB-07 | Datos estructurados, `llms.txt` y `robots.txt` para buscadores y asistentes de IA | P1 | Completada | Claude | | | 12 dic | Presentes en el repo |
 | WEB-08 | Comprar dominio y conectarlo a GitHub Pages | P1 | Pendiente | Martina (compra) · Claude (configuración) | | 1 | 16 dic | La web carga en el dominio con HTTPS |
@@ -145,7 +145,7 @@ Sin Pinterest, TikTok ni publicidad en esta fase. El blog (Journal) vive en la w
 | Objetivo | Estado |
 |---|---|
 | Web de Enfora publicada | Completada (falta dominio) |
-| Proyecto conceptual excepcional | Completada |
+| Proyecto de muestra excepcional | Completada |
 | Invitación digital funcional | Completada |
 | 30-40 prospectos identificados | Pendiente |
 | 15 conversaciones comerciales | Pendiente |

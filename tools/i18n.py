@@ -182,14 +182,14 @@ def site_header(html, rel, lang):
 
 FOOTER_CSS = """<style id="ef-css">footer.ef{position:relative;z-index:2;background:var(--deep,#4A1422);color:var(--cream,#F5E9DA);padding:80px 0 48px;font:400 12px/1.6 var(--sans,"DM Mono",monospace)}
 footer.ef .wrap{display:grid!important;grid-template-columns:1fr auto;gap:28px 48px!important;align-items:center;justify-content:normal;max-width:calc(var(--max,1200px) + 2*var(--pad,24px));margin:0 auto;padding:0 var(--pad,24px)}
-footer.ef .wrap>img{height:36px;width:auto;margin:0}footer.ef nav.fs{grid-column:1;grid-row:2}footer.ef .lang{grid-column:2;grid-row:2;justify-self:end}
+footer.ef .wrap>img{height:72px;width:auto;margin:0 0 0 -7px}footer.ef nav.fs{grid-column:1;grid-row:2}footer.ef .lang{grid-column:2;grid-row:2;justify-self:end}
 footer.ef nav{display:flex;flex-wrap:wrap;gap:32px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
 footer.ef a{color:inherit;text-decoration:none;opacity:.85}footer.ef a:hover{opacity:1}
 footer.ef .lang{color:var(--cream,#F5E9DA);margin:0 -8px 0 0!important}footer.ef .lang a{color:var(--cream,#F5E9DA);opacity:.55;font:500 12px var(--sans,"DM Mono",monospace);letter-spacing:.12em;min-width:36px;min-height:44px;text-transform:uppercase}footer.ef .lang a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 footer.ef nav a{text-transform:inherit;letter-spacing:inherit;font:inherit}
 footer.ef .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(245,233,218,.18);padding-top:24px;margin:0;font-size:13px;opacity:.7}
 @media(max-width:860px){footer.ef .wrap{display:flex!important;flex-wrap:wrap;align-items:center;gap:0!important}
-footer.ef .wrap>img{flex-basis:100%;max-width:max-content;margin-bottom:40px}
+footer.ef .wrap>img{height:84px;margin:0 50% 40px -8px}
 footer.ef nav.fn{flex-basis:100%;flex-direction:column;align-items:flex-start;gap:0!important;text-transform:none;letter-spacing:0;font:400 28px/1.15 var(--serif,Georgia,serif)}
 footer.ef nav.fn a{padding:6px 0;opacity:1}
 footer.ef nav.fs{flex-basis:100%;margin:32px 0 0;gap:0 24px!important;font-size:12px}footer.ef nav.fs a{padding:12px 0}
@@ -202,7 +202,7 @@ def footer(rel, lang):
     t, n = FT[lang], NAV[lang]
     up = "../" * path_for(rel, lang).count("/")
     h = "" if rel == "index.html" else href(rel, lang, "index.html", lang)
-    return (f'<footer class="ef"><div class="wrap"><img src="{up}img/logo-cream.svg" alt="Enfora Studio" width="88" height="36">'
+    return (f'<footer class="ef"><div class="wrap"><img src="{up}img/sello-cream.svg" alt="Enfora Studio" width="71" height="72">'
             f'<nav class="fn" aria-label="{t[3]}"><a href="{h}#services">{n[0]}</a><a href="{h}#work">{n[1]}</a><a href="{h}#process">{n[2]}</a>'
             f'<a href="{h}#studio">{n[3]}</a><a href="{href(rel, lang, "blog/index.html", lang)}">{n[4]}</a><a href="{h}#audit">{t[1]}</a></nav>'
             f'<nav class="fs" aria-label="{t[4]}"><a href="{h}#faq">{t[0]}</a><a href="/livingreport/">Living Report</a><a href="https://www.instagram.com/enforastudio/">Instagram</a><a href="https://www.linkedin.com/in/martinasoles/">LinkedIn</a></nav>'
