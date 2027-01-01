@@ -220,6 +220,16 @@
       "status": "verified",
       "published": "2026-12-04",
       "accessed": "2027-01-01"
+    },
+    {
+      "id": "journal-of-global-hospitality-and-tourism-unders",
+      "publisher": "Journal of Global Hospitality and Tourism",
+      "title": "Understanding Hotel Guests' Acceptance of Generative AI: The Roles of Trust, Perceived Data Safety, and Perceived Security Risk",
+      "url": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1075&context=jght",
+      "type": "report",
+      "status": "verified",
+      "published": "2026-12-23",
+      "accessed": "2027-01-01"
     }
   ]
 }
