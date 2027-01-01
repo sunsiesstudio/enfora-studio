@@ -16,9 +16,9 @@
     },
     {
       "key": "in",
-      "en": "With a direct booking you pay no commission to an OTA and you have the guest’s contact details, so we check every step, from choosing the room to paying, and remove what isn’t needed, with the booking engine you&nbsp;already&nbsp;have.",
-      "es": "Con una reserva directa no pagas comisión a una OTA y tienes el contacto del huésped. Por eso revisamos cada paso, desde elegir la habitación hasta pagar. Quitamos lo que sobra con el motor de reservas que&nbsp;ya&nbsp;tienes.",
-      "ca": "Amb una reserva directa no pagues comissió a una OTA i tens el contacte de l’hoste. Per això revisem cada pas, des de triar l’habitació fins a pagar. Traiem el que sobra amb el motor de reserves que&nbsp;ja&nbsp;tens."
+      "en": "With a direct booking you pay no commission to an OTA and you have your guest’s contact details, so we check every step, from choosing the room to paying, and remove what isn’t needed, with the booking engine you&nbsp;already&nbsp;have.",
+      "es": "Con una reserva directa, no pagas comisión a una OTA y tienes el contacto de tu huésped. Por eso revisamos cada paso, desde elegir la habitación hasta pagar. Quitamos lo que sobra con el motor de reservas que&nbsp;ya&nbsp;tienes.",
+      "ca": "Amb una reserva directa, no pagues comissió a una OTA i tens el contacte del teu hoste. Per això revisem cada pas, des de triar l’habitació fins a pagar. Traiem el que sobra amb el motor de reserves que&nbsp;ja&nbsp;tens."
     },
     {
       "key": "h_cx",
@@ -40,9 +40,9 @@
     },
     {
       "key": "cx1p",
-      "en": "A booking bar on your website sends guests to your engine with dates and room already chosen, and we style the engine with your brand.",
-      "es": "Un buscador en tu web lleva al huésped a tu motor con las fechas y la habitación ya elegidas. También vestimos el motor con tu marca.",
-      "ca": "Un cercador al teu web porta l'hoste al teu motor amb les dates i l'habitació ja triades. També vestim el motor amb la teva marca."
+      "en": "A booking bar on your website sends your guests to your engine with dates and room already chosen, and we style the engine with your brand.",
+      "es": "Un buscador en tu web lleva a tu huésped a tu motor con las fechas y la habitación ya elegidas. También vestimos el motor con tu marca.",
+      "ca": "Un cercador al teu web porta el teu hoste al teu motor amb les dates i l'habitació ja triades. També vestim el motor amb la teva marca."
     },
     {
       "key": "cx2b",
