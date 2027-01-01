@@ -7,7 +7,7 @@ T = {"en": ("The latest from the <em>Journal</em>", "All articles"),
      "es": ("Lo último del <em>Journal</em>", "Todos los artículos"),
      "ca": ("L’últim del <em>Journal</em>", "Tots els articles")}
 # The report is in English, so its banner is too, in every language (Martina, 1 Jan 2027)
-REPORT = ("The Living Report of Hospitality", "An ever-evolving exploration of the art of&nbsp;welcoming.", "Read the report")
+REPORT = ("The Living Report of", "Hospitality", "An ever-evolving exploration of the art of&nbsp;welcoming.", "Read the report")
 
 def latest():
     today = os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
@@ -29,7 +29,9 @@ def block(posts, lang):
     if posts:
         s += (f'<ul class="jn" style="--n:{min(len(posts), 3)}" tabindex="0" aria-labelledby="readT">' + "".join(card(p, lang, up) for p in posts) + "</ul>"
               f'<div class="go"><a href="{href("index.html", lang, "blog/index.html", lang)}">{t[1]}</a></div>')
-    s += (f'<a class="lrb" href="/livingreport/" lang="en"><img src="{up}img/lb-bell-800.webp" width="600" height="800" alt="" loading="lazy"><div class="tx"><h3>{REPORT[0]}</h3><p>{REPORT[1]}</p></div><span class="b">{REPORT[2]}</span></a>')
+    # the look of the report's own cover: its yellow, its photo and its type, everything on one left edge
+    s += (f'<a class="lrb" href="/livingreport/" lang="en"><div class="tx"><h3><span>{REPORT[0]}</span> {REPORT[1]}</h3><p>{REPORT[2]}</p></div>'
+          f'<img src="{up}img/lb-tray-800.webp" srcset="{up}img/lb-tray-800.webp 800w, {up}img/lb-tray.webp 864w" sizes="(max-width: 860px) 80vw, 45vw" width="864" height="1152" alt="" loading="lazy"><span class="b">{REPORT[3]}</span></a>')
     return s + "</div></section>"
 
 def run():

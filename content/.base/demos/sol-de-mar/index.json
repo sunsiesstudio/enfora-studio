@@ -72,8 +72,8 @@
     {
       "key": "iBig",
       "en": "An old summer house among the pines, opened to the sea <em>and to a few guests at a time.</em>",
-      "es": "Una antigua casa de veraneo entre pinos, abierta al mar <em>y a pocos huéspedes a la vez.</em>",
-      "ca": "Una antiga casa d'estiueig entre pins, oberta al mar <em>i a pocs hostes alhora.</em>"
+      "es": "Una antigua casa de veraneo entre pinos, abierta al mar <em>y con pocos huéspedes a la vez.</em>",
+      "ca": "Una antiga casa d'estiueig entre pins, oberta al mar <em>i amb pocs hostes alhora.</em>"
     },
     {
       "key": "mLine",
@@ -372,8 +372,8 @@
     {
       "key": "arrP",
       "en": "A printed card picks up the words of the invitation, and the key sleeve brings the invitation back as a guide for the stay.",
-      "es": "Una tarjeta impresa retoma las palabras de la invitación, y la funda de la llave vuelve a abrirla como guía de la estancia.",
-      "ca": "Una targeta impresa recupera les paraules de la invitació, i la funda de la clau la torna a obrir com a guia de l'estada."
+      "es": "Una tarjeta impresa retoma las palabras de la invitación. La funda de la llave vuelve a abrirla como guía de la estancia.",
+      "ca": "Una targeta impresa recupera les paraules de la invitació. La funda de la clau la torna a obrir com a guia de l'estada."
     },
     {
       "key": "cap1",

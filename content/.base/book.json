@@ -17,8 +17,8 @@
     {
       "key": "in",
       "en": "With a direct booking you pay no commission to an OTA and you have the guest’s contact details, so we check every step, from choosing the room to paying, and remove what isn’t needed, with the booking engine you&nbsp;already&nbsp;have.",
-      "es": "Con una reserva directa no pagas comisión a una OTA y tienes el contacto del huésped, así que revisamos cada paso, desde elegir la habitación hasta pagar, y quitamos lo que sobra, con el motor de reservas que&nbsp;ya&nbsp;tienes.",
-      "ca": "Amb una reserva directa no pagues comissió a una OTA i tens el contacte de l’hoste, així que revisem cada pas, des de triar l’habitació fins a pagar, i traiem el que sobra, amb el motor de reserves que&nbsp;ja&nbsp;tens."
+      "es": "Con una reserva directa no pagas comisión a una OTA y tienes el contacto del huésped. Por eso revisamos cada paso, desde elegir la habitación hasta pagar. Quitamos lo que sobra con el motor de reservas que&nbsp;ya&nbsp;tienes.",
+      "ca": "Amb una reserva directa no pagues comissió a una OTA i tens el contacte de l’hoste. Per això revisem cada pas, des de triar l’habitació fins a pagar. Traiem el que sobra amb el motor de reserves que&nbsp;ja&nbsp;tens."
     },
     {
       "key": "h_cx",
@@ -29,8 +29,8 @@
     {
       "key": "cx_i",
       "en": "We don’t replace your booking engine or build one of our own: bookings, availability and payments stay in the engine you already use, connected to your PMS and channel manager. What we design is the way there, and we check first what your provider supports.",
-      "es": "No sustituimos tu motor de reservas ni desarrollamos uno propio: las reservas, la disponibilidad y los pagos siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Lo que diseñamos es el camino hasta ahí, y comprobamos antes qué permite tu proveedor.",
-      "ca": "No substituïm el teu motor de reserves ni en desenvolupem un de propi: les reserves, la disponibilitat i els pagaments es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. El que dissenyem és el camí fins allà, i abans comprovem què permet el teu proveïdor."
+      "es": "No sustituimos tu motor de reservas ni desarrollamos uno propio: las reservas, la disponibilidad y los pagos siguen en el motor que ya usas, conectado a tu PMS y a tu channel manager. Lo que diseñamos es el camino hasta ahí. Antes comprobamos qué permite tu proveedor.",
+      "ca": "No substituïm el teu motor de reserves ni en desenvolupem un de propi: les reserves, la disponibilitat i els pagaments es queden al motor que ja fas servir, connectat al teu PMS i al teu channel manager. El que dissenyem és el camí fins allà. Abans comprovem què permet el teu proveïdor."
     },
     {
       "key": "cx1b",
@@ -41,8 +41,8 @@
     {
       "key": "cx1p",
       "en": "A booking bar on your website sends guests to your engine with dates and room already chosen, and we style the engine with your brand.",
-      "es": "Un buscador en tu web lleva al huésped a tu motor con las fechas y la habitación ya elegidas, y vestimos el motor con tu marca.",
-      "ca": "Un cercador al teu web porta l'hoste al teu motor amb les dates i l'habitació ja triades, i vestim el motor amb la teva marca."
+      "es": "Un buscador en tu web lleva al huésped a tu motor con las fechas y la habitación ya elegidas. También vestimos el motor con tu marca.",
+      "ca": "Un cercador al teu web porta l'hoste al teu motor amb les dates i l'habitació ja triades. També vestim el motor amb la teva marca."
     },
     {
       "key": "cx2b",
@@ -179,8 +179,8 @@
     {
       "key": "cc_n2",
       "en": "This is an illustrative estimate, not a promise, and it assumes a 17% OTA commission and 4% for the booking engine and payments.",
-      "es": "Es una estimación orientativa, no una promesa, y supone una comisión OTA del 17 % y un 4 % para el motor de reservas y los pagos.",
-      "ca": "És una estimació orientativa, no una promesa, i suposa una comissió OTA del 17 % i un 4 % per al motor de reserves i els pagaments."
+      "es": "Es una estimación orientativa, no una promesa. Supone una comisión OTA del 17 % y un 4 % para el motor de reservas y los pagos.",
+      "ca": "És una estimació orientativa, no una promesa. Suposa una comissió OTA del 17 % i un 4 % per al motor de reserves i els pagaments."
     },
     {
       "key": "cc_ty",
@@ -215,8 +215,8 @@
     {
       "key": "bd_p",
       "en": "This is the booking bar we can install on your website. Here it opens the Sol de Mar demo. With Mews or Cloudbeds it is prepared to open your own engine with dates and guests already chosen, and with other engines we first check what they allow.",
-      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra. Con Mews o Cloudbeds está preparado para abrir tu motor con las fechas y las personas ya elegidas, y con otros motores miramos antes qué permiten.",
-      "ca": "És el cercador que podem instal·lar al teu web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra. Amb Mews o Cloudbeds està preparat per obrir el teu motor amb les dates i les persones ja triades, i amb altres motors mirem abans què permeten."
+      "es": "Es el buscador que podemos instalar en tu web. Aquí abre la reserva de Sol de Mar, nuestro hotel de muestra. Con Mews o Cloudbeds está preparado para abrir tu motor con las fechas y las personas ya elegidas. Con otros motores, miramos antes qué permiten.",
+      "ca": "És el cercador que podem instal·lar al teu web. Aquí obre la reserva de Sol de Mar, el nostre hotel de mostra. Amb Mews o Cloudbeds està preparat per obrir el teu motor amb les dates i les persones ja triades. Amb altres motors, mirem abans què permeten."
     },
     {
       "key": "bd_n",

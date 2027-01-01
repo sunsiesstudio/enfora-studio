@@ -17,8 +17,8 @@
     {
       "key": "hSub",
       "en": "We design brands and websites for independent hotels, and we make guests choose you and book directly with&nbsp;you.",
-      "es": "Diseñamos marcas y webs para hoteles independientes, y hacemos que el huésped te elija y reserve directamente&nbsp;contigo.",
-      "ca": "Dissenyem marques i webs per a hotels independents, i fem que l’hoste et triï i reservi directament amb&nbsp;tu."
+      "es": "Diseñamos marcas y webs para hoteles independientes y hacemos que el huésped te elija y reserve directamente&nbsp;contigo.",
+      "ca": "Dissenyem marques i webs per a hotels independents i fem que l’hoste et triï i reservi directament amb&nbsp;tu."
     },
     {
       "key": "cta",
@@ -41,8 +41,8 @@
     {
       "key": "vp",
       "en": "Many small hotels are better in person than on their website, and guests who don’t know them yet end up choosing another&nbsp;one.",
-      "es": "Muchos hoteles pequeños son mejores en persona que en su web, y el huésped que aún no los conoce acaba eligiendo&nbsp;otro.",
-      "ca": "Molts hotels petits són millors en persona que al seu web, i l’hoste que encara no els coneix acaba triant-ne un&nbsp;altre."
+      "es": "Muchos hoteles pequeños son mejores en persona que en su web y el huésped que aún no los conoce acaba eligiendo&nbsp;otro.",
+      "ca": "Molts hotels petits són millors en persona que al seu web i l’hoste que encara no els coneix acaba triant-ne un&nbsp;altre."
     },
     {
       "key": "zbn",
@@ -131,8 +131,8 @@
     {
       "key": "zwo",
       "en": "We design it for the phone first, with everything where guests look for it, and we prepare it so they find you on Google and&nbsp;ChatGPT.",
-      "es": "La diseñamos pensando primero en el móvil, con todo donde el huésped lo busca, y la preparamos para que te encuentren en Google y&nbsp;ChatGPT.",
-      "ca": "El dissenyem pensant primer en el mòbil, amb tot allà on l’hoste ho busca, i el preparem perquè et trobin a Google i&nbsp;ChatGPT."
+      "es": "La diseñamos pensando primero en el móvil, con todo donde el huésped lo busca. La preparamos para que te encuentren en Google y&nbsp;ChatGPT.",
+      "ca": "El dissenyem pensant primer en el mòbil, amb tot allà on l’hoste ho busca. El preparem perquè et trobin a Google i&nbsp;ChatGPT."
     },
     {
       "key": "sw0t",
@@ -209,8 +209,8 @@
     {
       "key": "zko",
       "en": "We connect your website to the booking engine you already use, with no extra steps, and with every direct booking you save the OTA commission and keep the guest’s contact&nbsp;details.",
-      "es": "Conectamos tu web con el motor de reservas que ya usas, sin pasos de más, y con cada reserva directa te ahorras la comisión de la OTA y te quedas con el contacto del&nbsp;huésped.",
-      "ca": "Connectem el teu web amb el motor de reserves que ja fas servir, sense passos de més, i amb cada reserva directa t’estalvies la comissió de l’OTA i et quedes amb el contacte de&nbsp;l’hoste."
+      "es": "Conectamos tu web directamente con el motor de reservas que ya usas, sin pasos adicionales. Con cada reserva directa, te ahorras la comisión de la OTA y te quedas con el contacto del&nbsp;huésped.",
+      "ca": "Connectem el teu web directament amb el motor de reserves que ja fas servir, sense passos addicionals. Amb cada reserva directa, t’estalvies la comissió de l’OTA i et quedes amb el contacte de&nbsp;l’hoste."
     },
     {
       "key": "sk0t",
@@ -251,98 +251,8 @@
     {
       "key": "skn",
       "en": "How far each connection goes depends on your booking engine and your system, and we check it with you before we&nbsp;start.",
-      "es": "Hasta dónde llega cada conexión depende de tu motor y de tu sistema, y lo miramos contigo antes de&nbsp;empezar.",
-      "ca": "Fins on arriba cada connexió depèn del teu motor i del teu sistema, i ho mirem amb tu abans de&nbsp;començar."
-    },
-    {
-      "key": "mth",
-      "en": "The guest <em>journey</em>",
-      "es": "El viaje <em>del huésped</em>",
-      "ca": "El viatge <em>de l’hoste</em>"
-    },
-    {
-      "key": "mtp",
-      "en": "This is how a guest lives it at Undone, one of our concept projects, from the first search to the next&nbsp;booking.",
-      "es": "Así lo vive un huésped en Undone, uno de nuestros proyectos conceptuales, de la primera búsqueda a la siguiente&nbsp;reserva.",
-      "ca": "Així el viu un hoste a Undone, un dels nostres projectes conceptuals, de la primera cerca a la següent&nbsp;reserva."
-    },
-    {
-      "key": "mt0t",
-      "en": "Discover",
-      "es": "Descubre",
-      "ca": "Descobreix"
-    },
-    {
-      "key": "mt0p",
-      "en": "They look for a hotel on the lake and, at a glance, see the house and can choose&nbsp;dates.",
-      "es": "Busca un hotel junto al lago y, de un vistazo, ve la casa y puede elegir&nbsp;fechas.",
-      "ca": "Busca un hotel vora el llac i, d’un cop d’ull, veu la casa i pot triar&nbsp;dates."
-    },
-    {
-      "key": "mt1t",
-      "en": "Desire",
-      "es": "Desea",
-      "ca": "Desitja"
-    },
-    {
-      "key": "mt1p",
-      "en": "The bow, the colours and the photos help them remember which hotel&nbsp;it&nbsp;was.",
-      "es": "El lazo, los colores y las fotos hacen que se acuerde de qué hotel&nbsp;era.",
-      "ca": "El llaç, els colors i les fotos fan que recordi quin hotel&nbsp;era."
-    },
-    {
-      "key": "mt2t",
-      "en": "Book",
-      "es": "Reserva",
-      "ca": "Reserva"
-    },
-    {
-      "key": "mt2p",
-      "en": "They choose a room and see the total at every&nbsp;step.",
-      "es": "Elige la habitación y ve el total en cada&nbsp;paso.",
-      "ca": "Tria l’habitació i veu el total a cada&nbsp;pas."
-    },
-    {
-      "key": "mt3t",
-      "en": "Anticipate",
-      "es": "Anticipa",
-      "ca": "Anticipa"
-    },
-    {
-      "key": "mt3p",
-      "en": "They untie a bow on their phone and find their dates and what to do each&nbsp;day.",
-      "es": "Desata un lazo en el móvil y encuentra sus fechas y qué hacer cada&nbsp;día.",
-      "ca": "Deslliga un llaç al mòbil i troba les seves dates i què fer cada&nbsp;dia."
-    },
-    {
-      "key": "mt4t",
-      "en": "Arrive",
-      "es": "Llega",
-      "ca": "Arriba"
-    },
-    {
-      "key": "mt4p",
-      "en": "Breakfast, the room and the wifi carry the same bow they saw on the&nbsp;website.",
-      "es": "El desayuno, la habitación y el wifi llevan el mismo lazo que vio en la&nbsp;web.",
-      "ca": "L’esmorzar, l’habitació i el wifi porten el mateix llaç que va veure al&nbsp;web."
-    },
-    {
-      "key": "mt5t",
-      "en": "Return",
-      "es": "Vuelve",
-      "ca": "Torna"
-    },
-    {
-      "key": "mt5p",
-      "en": "They get a thank-you message and an invitation to come back to their&nbsp;room.",
-      "es": "Recibe un mensaje de gracias y una invitación para volver a su&nbsp;habitación.",
-      "ca": "Rep un missatge de gràcies i una invitació per tornar a la seva&nbsp;habitació."
-    },
-    {
-      "key": "mgo",
-      "en": "See each moment",
-      "es": "Ver cada momento",
-      "ca": "Veure cada moment"
+      "es": "Hasta dónde llega cada conexión depende de tu motor y de tu sistema. Lo miramos contigo antes de&nbsp;empezar.",
+      "ca": "Fins on arriba cada connexió depèn del teu motor i del teu sistema. Ho mirem amb tu abans de&nbsp;començar."
     },
     {
       "key": "dml",
@@ -417,6 +327,90 @@
       "ca": "Com treballem"
     },
     {
+      "key": "mth",
+      "en": "Our method, <em>the guest journey</em>",
+      "es": "Nuestro método, <em>el viaje del huésped</em>",
+      "ca": "El nostre mètode, <em>el viatge de l’hoste</em>"
+    },
+    {
+      "key": "mtp",
+      "en": "We follow the guest from the first search to the next booking, and design what they see at each moment. Here, at Undone, one of our concept&nbsp;projects.",
+      "es": "Seguimos al huésped de la primera búsqueda a la siguiente reserva y diseñamos lo que ve en cada momento. Aquí, en Undone, uno de nuestros proyectos&nbsp;conceptuales.",
+      "ca": "Seguim l’hoste de la primera cerca a la següent reserva i dissenyem el que veu a cada moment. Aquí, a Undone, un dels nostres projectes&nbsp;conceptuals."
+    },
+    {
+      "key": "mt0t",
+      "en": "Discover",
+      "es": "Descubre",
+      "ca": "Descobreix"
+    },
+    {
+      "key": "mt0p",
+      "en": "They look for a hotel on the lake and, at a glance, see the house and can choose&nbsp;dates.",
+      "es": "Busca un hotel junto al lago y, de un vistazo, ve la casa y puede elegir&nbsp;fechas.",
+      "ca": "Busca un hotel vora el llac i, d’un cop d’ull, veu la casa i pot triar&nbsp;dates."
+    },
+    {
+      "key": "mt1t",
+      "en": "Desire",
+      "es": "Desea",
+      "ca": "Desitja"
+    },
+    {
+      "key": "mt1p",
+      "en": "The bow, the colours and the photos help them remember which hotel&nbsp;it&nbsp;was.",
+      "es": "El lazo, los colores y las fotos hacen que se acuerde de qué hotel&nbsp;era.",
+      "ca": "El llaç, els colors i les fotos fan que recordi quin hotel&nbsp;era."
+    },
+    {
+      "key": "mt2t",
+      "en": "Book",
+      "es": "Reserva",
+      "ca": "Reserva"
+    },
+    {
+      "key": "mt2p",
+      "en": "They choose a room and see the total at every&nbsp;step.",
+      "es": "Elige la habitación y ve el total en cada&nbsp;paso.",
+      "ca": "Tria l’habitació i veu el total a cada&nbsp;pas."
+    },
+    {
+      "key": "mt3t",
+      "en": "Anticipate",
+      "es": "Anticipa",
+      "ca": "Anticipa"
+    },
+    {
+      "key": "mt3p",
+      "en": "They untie a bow on their phone and find their dates and what to do each&nbsp;day.",
+      "es": "Desata un lazo en el móvil y encuentra sus fechas y qué hacer cada&nbsp;día.",
+      "ca": "Deslliga un llaç al mòbil i troba les seves dates i què fer cada&nbsp;dia."
+    },
+    {
+      "key": "mt4t",
+      "en": "Arrive",
+      "es": "Llega",
+      "ca": "Arriba"
+    },
+    {
+      "key": "mt4p",
+      "en": "Breakfast, the room and the wifi carry the same bow they saw on the&nbsp;website.",
+      "es": "El desayuno, la habitación y el wifi llevan el mismo lazo que vio en la&nbsp;web.",
+      "ca": "L’esmorzar, l’habitació i el wifi porten el mateix llaç que va veure al&nbsp;web."
+    },
+    {
+      "key": "mt5t",
+      "en": "Return",
+      "es": "Vuelve",
+      "ca": "Torna"
+    },
+    {
+      "key": "mt5p",
+      "en": "They get a thank-you message and an invitation to come back to their&nbsp;room.",
+      "es": "Recibe un mensaje de gracias y una invitación para volver a su&nbsp;habitación.",
+      "ca": "Rep un missatge de gràcies i una invitació per tornar a la seva&nbsp;habitació."
+    },
+    {
       "key": "prh",
       "en": "What happens when you write to us",
       "es": "Qué pasa cuando nos escribes",
@@ -424,15 +418,15 @@
     },
     {
       "key": "pr1t",
-      "en": "Discover",
-      "es": "Descubrir",
-      "ca": "Descobrir"
+      "en": "Meet",
+      "es": "Conocer",
+      "ca": "Conèixer"
     },
     {
       "key": "pr1p",
       "en": "We talk about the hotel, who comes and what you need, and we go through your website as a guest would.",
-      "es": "Hablamos del hotel, de quién viene y de qué necesitas, y recorremos tu web como lo haría un huésped.",
-      "ca": "Parlem de l’hotel, de qui ve i de què necessites, i recorrem el teu web com ho faria un hoste."
+      "es": "Hablamos del hotel, de quién viene y de qué necesitas. Después recorremos tu web como lo haría un huésped.",
+      "ca": "Parlem de l’hotel, de qui ve i de què necessites. Després recorrem el teu web com ho faria un hoste."
     },
     {
       "key": "pr2t",
@@ -455,8 +449,8 @@
     {
       "key": "pr3p",
       "en": "We design the identity and the website in parts, and don’t move on until you approve each one.",
-      "es": "Diseñamos la identidad y la web por partes, y no pasamos a la siguiente hasta que nos das el visto bueno.",
-      "ca": "Dissenyem la identitat i el web per parts, i no passem a la següent fins que ens dones el vistiplau."
+      "es": "Diseñamos la identidad y la web por partes y no pasamos a la siguiente hasta que nos das el visto bueno.",
+      "ca": "Dissenyem la identitat i el web per parts i no passem a la següent fins que ens dones el vistiplau."
     },
     {
       "key": "pr4t",
@@ -509,8 +503,8 @@
     {
       "key": "aP1",
       "en": "I studied graphic design and did a master’s in advanced interaction, so I care as much about people wanting to visit your hotel as about the booking working. I work remotely from Barcelona and have a support network for when a project needs&nbsp;it.",
-      "es": "Estudié diseño gráfico y un máster en interacción avanzada, y por eso cuido tanto que apetezca ir a tu hotel como que la reserva funcione. Trabajo en remoto desde Barcelona y cuento con una red de apoyo cuando el proyecto lo&nbsp;pide.",
-      "ca": "Vaig estudiar disseny gràfic i un màster en interacció avançada, i per això cuido tant que vingui de gust anar al teu hotel com que la reserva funcioni. Treballo en remot des de Barcelona i compto amb una xarxa de suport quan el projecte ho&nbsp;demana."
+      "es": "Estudié diseño gráfico y un máster en interacción avanzada. Por eso cuido tanto que apetezca ir a tu hotel como que la reserva funcione. Trabajo en remoto desde Barcelona y cuento con una red de apoyo cuando el proyecto lo&nbsp;pide.",
+      "ca": "Vaig estudiar disseny gràfic i un màster en interacció avançada. Per això cuido tant que vingui de gust anar al teu hotel com que la reserva funcioni. Treballo en remot des de Barcelona i compto amb una xarxa de suport quan el projecte ho&nbsp;demana."
     },
     {
       "key": "fqh",
@@ -539,8 +533,8 @@
     {
       "key": "fa1",
       "en": "The structure and contents, the design for phone and computer, the build, the SEO foundations, the connection with your booking engine, the testing and the launch. We also show you how to change texts and photos, and the proposal has the exact list for your hotel.",
-      "es": "La estructura y los contenidos, el diseño para móvil y ordenador, el desarrollo, la base de SEO, la conexión con tu motor de reservas, las pruebas y el lanzamiento. También te enseñamos a cambiar textos y fotos, y en la propuesta verás la lista exacta para tu hotel.",
-      "ca": "L’estructura i els continguts, el disseny per a mòbil i ordinador, el desenvolupament, la base de SEO, la connexió amb el teu motor de reserves, les proves i el llançament. També t’ensenyem a canviar textos i fotos, i a la proposta veuràs la llista exacta per al teu hotel."
+      "es": "La estructura y los contenidos, el diseño para móvil y ordenador, el desarrollo, la base de SEO, la conexión con tu motor de reservas, las pruebas y el lanzamiento. También te enseñamos a cambiar textos y fotos. En la propuesta verás la lista exacta para tu hotel.",
+      "ca": "L’estructura i els continguts, el disseny per a mòbil i ordinador, el desenvolupament, la base de SEO, la connexió amb el teu motor de reserves, les proves i el llançament. També t’ensenyem a canviar textos i fotos. A la proposta veuràs la llista exacta per al teu hotel."
     },
     {
       "key": "fq2",
@@ -551,8 +545,8 @@
     {
       "key": "fa2",
       "en": "No. We connect the website to the one you already have, and availability, rates and payments stay there.",
-      "es": "No. Conectamos la web con el que ya tienes, y la disponibilidad, las tarifas y los pagos siguen allí.",
-      "ca": "No. Connectem el web amb el que ja tens, i la disponibilitat, les tarifes i els pagaments continuen allà."
+      "es": "No. Conectamos la web con el que ya tienes. La disponibilidad, las tarifas y los pagos siguen allí.",
+      "ca": "No. Connectem el web amb el que ja tens. La disponibilitat, les tarifes i els pagaments continuen allà."
     },
     {
       "key": "fq3",
@@ -562,9 +556,9 @@
     },
     {
       "key": "fa3",
-      "en": "Yes, we add them to the proposal if you need them, and if you already have good texts and photos we work with yours. We look at translations, hosting and the domain separately.",
-      "es": "Sí, los añadimos a la propuesta si los necesitas, y si ya tienes buenos textos y fotos trabajamos con los tuyos. Las traducciones, el alojamiento web y el dominio los vemos aparte.",
-      "ca": "Sí, els afegim a la proposta si els necessites, i si ja tens bons textos i fotos treballem amb els teus. Les traduccions, l’allotjament web i el domini els mirem a part."
+      "en": "Yes, we add them to the proposal if you need them, and if you already have good texts and photos we work with yours.",
+      "es": "Sí, los añadimos a la propuesta si los necesitas. Si ya tienes buenos textos y fotos, trabajamos con los tuyos.",
+      "ca": "Sí, els afegim a la proposta si els necessites. Si ja tens bons textos i fotos, treballem amb els teus."
     },
     {
       "key": "fq4",
@@ -575,8 +569,8 @@
     {
       "key": "fa4",
       "en": "It depends on what it includes. The proposal sets out the price and how it is paid, and we don’t start until you approve it.",
-      "es": "Depende de lo que incluya. En la propuesta verás el precio y cómo se paga, y no empezamos hasta que la apruebas.",
-      "ca": "Depèn del que inclogui. A la proposta veuràs el preu i com es paga, i no comencem fins que l’aproves."
+      "es": "Depende de lo que incluya. En la propuesta verás el precio y cómo se paga. No empezamos hasta que la apruebas.",
+      "ca": "Depèn del que inclogui. A la proposta veuràs el preu i com es paga. No comencem fins que l’aproves."
     },
     {
       "key": "audL",
@@ -697,36 +691,6 @@
       "alt": "Endins booking on two phones: the calendar and the rooms"
     },
     {
-      "id": "i2",
-      "src": "img/un-desk.webp",
-      "alt": "Undone website on a laptop by the lake"
-    },
-    {
-      "id": "i6",
-      "src": "img/un-letter.webp",
-      "alt": "Undone letter, envelope tied with a cord and luggage tag"
-    },
-    {
-      "id": "i7",
-      "src": "img/un-book.webp",
-      "alt": "Undone booking on a laptop, choosing a room"
-    },
-    {
-      "id": "i8",
-      "src": "img/un-invite3.webp",
-      "alt": "Undone invitation on three phones"
-    },
-    {
-      "id": "i9",
-      "src": "img/un-pieces.webp",
-      "alt": "Undone breakfast card, room tag and wifi card on a bed"
-    },
-    {
-      "id": "i10",
-      "src": "img/un-return.webp",
-      "alt": "Undone message after the stay on two phones"
-    },
-    {
       "id": "i11",
       "src": "img/demo-undone.webp",
       "alt": ""
@@ -757,23 +721,78 @@
       "alt": "Endins website on a laptop and a phone"
     },
     {
+      "id": "i2",
+      "src": "img/un-desk.webp",
+      "alt": "Undone website on a laptop by the lake"
+    },
+    {
+      "id": "i6",
+      "src": "img/un-letter.webp",
+      "alt": "Undone letter, envelope tied with a cord and luggage tag"
+    },
+    {
+      "id": "i7",
+      "src": "img/un-book.webp",
+      "alt": "Undone booking on a laptop, choosing a room"
+    },
+    {
+      "id": "i8",
+      "src": "img/un-invite3.webp",
+      "alt": "Undone invitation on three phones"
+    },
+    {
+      "id": "i9",
+      "src": "img/un-pieces.webp",
+      "alt": "Undone breakfast card, room tag and wifi card on a bed"
+    },
+    {
+      "id": "i10",
+      "src": "img/un-return.webp",
+      "alt": "Undone message after the stay on two phones"
+    },
+    {
+      "id": "i18",
+      "src": "img/step-1.webp",
+      "alt": ""
+    },
+    {
+      "id": "i19",
+      "src": "img/step-2.webp",
+      "alt": ""
+    },
+    {
+      "id": "i20",
+      "src": "img/step-3.webp",
+      "alt": ""
+    },
+    {
+      "id": "i21",
+      "src": "img/step-4.webp",
+      "alt": ""
+    },
+    {
+      "id": "i22",
+      "src": "img/step-5.webp",
+      "alt": ""
+    },
+    {
       "id": "i17",
       "src": "img/martina-soles-5.webp",
       "alt": "Martina Solés, founder of Enfora Studio"
     },
     {
-      "id": "i18",
+      "id": "i23",
       "src": "img/ed-seven-800.webp",
       "alt": "Brass number 7 hanging crooked from one screw on a green hotel room door"
     },
     {
-      "id": "i19",
+      "id": "i24",
       "src": "img/blog-trends-suitcase-800.webp",
       "alt": "Wine-red suitcase with a 2027 tag on a patterned hotel carpet"
     },
     {
-      "id": "i20",
-      "src": "img/lb-bell-800.webp",
+      "id": "i25",
+      "src": "img/lb-tray-800.webp",
       "alt": ""
     }
   ]

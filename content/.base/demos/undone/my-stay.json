@@ -174,8 +174,8 @@
     {
       "key": "u29",
       "en": "Choose a time, or skip it today.",
-      "es": "Elige una hora, o sáltatelo hoy.",
-      "ca": "Tria una hora, o salta-t’ho avui."
+      "es": "Elige una hora o sáltatelo hoy.",
+      "ca": "Tria una hora o salta-t’ho avui."
     },
     {
       "key": "u30",
@@ -234,8 +234,8 @@
     {
       "key": "u39",
       "en": "It takes a minute, and your key will be ready at the desk.",
-      "es": "Es un minuto, y la llave te esperará en recepción.",
-      "ca": "És un minut, i la clau t’esperarà a recepció."
+      "es": "Es un minuto y la llave te esperará en recepción.",
+      "ca": "És un minut i la clau t’esperarà a recepció."
     },
     {
       "key": "u40",
@@ -270,8 +270,8 @@
     {
       "key": "u45",
       "en": "By 11 am, or 2 pm with late check-out",
-      "es": "Hasta las 11 h, o las 14 h con salida tardía",
-      "ca": "Fins a les 11 h, o les 14 h amb sortida tardana"
+      "es": "Hasta las 11 h o las 14 h con salida tardía",
+      "ca": "Fins a les 11 h o les 14 h amb sortida tardana"
     },
     {
       "key": "u46",

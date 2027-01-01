@@ -237,8 +237,8 @@ def main():
 
 # The Living Report is a separate editorial project: one quiet line at the end of the Journal.
 LR = {"en": 'Every day we follow what is changing in hotels, and we write about it in <a href="/livingreport/">The Living Report of Hospitality</a>.',
-      "es": 'Cada día seguimos lo que cambia en los hoteles, y lo contamos en <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, en inglés.',
-      "ca": 'Cada dia seguim el que canvia als hotels, i ho expliquem a <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, en anglès.'}
+      "es": 'Cada día seguimos lo que cambia en los hoteles y lo contamos en <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, en inglés.',
+      "ca": 'Cada dia seguim el que canvia als hotels i ho expliquem a <a href="/livingreport/" lang="en">The Living Report of Hospitality</a>, en anglès.'}
 UI_JDESC = {"en": "Notes on UX/UI, brand, SEO, GEO and AI for boutique hotels, villas, spas and wedding venues.",
             "es": "Notas sobre UX/UI, marca, SEO, GEO e IA para hoteles boutique, villas, spas y espacios de boda.",
             "ca": "Notes sobre UX/UI, marca, SEO, GEO i IA per a hotels boutique, vil·les, spas i espais de casament."}

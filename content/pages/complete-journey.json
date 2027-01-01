@@ -23,8 +23,8 @@
     {
       "key": "in",
       "en": "We take care of the brand, the website, the booking, the guest messages and the room stationery, and because we design it all together, it fits from the start.",
-      "es": "Nos encargamos de la marca, la web, la reserva, los mensajes al huésped y la papelería de la habitación, y al diseñarlo todo junto, encaja desde el principio.",
-      "ca": "Ens encarreguem de la marca, el web, la reserva, els missatges a l’hoste i la papereria de l’habitació, i com que ho dissenyem tot junt, encaixa des del principi."
+      "es": "Nos encargamos de la marca, la web, la reserva, los mensajes al huésped y la papelería de la habitación. Al diseñarlo todo junto, encaja desde el principio.",
+      "ca": "Ens encarreguem de la marca, el web, la reserva, els missatges a l’hoste i la papereria de l’habitació. Com que ho dissenyem tot junt, encaixa des del principi."
     },
     {
       "key": "mlb",
@@ -77,8 +77,8 @@
     {
       "key": "i2p",
       "en": "A booking path with your brand, and a portal where guests manage their stay themselves, with fewer emails and calls for your team.",
-      "es": "Un camino de reserva con tu marca, y un portal donde el huésped gestiona su estancia solo, con menos emails y llamadas para tu equipo.",
-      "ca": "Un camí de reserva amb la teva marca, i un portal on l'hoste gestiona la seva estada sol, amb menys emails i trucades per al teu equip."
+      "es": "Un camino de reserva con tu marca y un portal donde el huésped gestiona su estancia solo, con menos emails y llamadas para tu equipo.",
+      "ca": "Un camí de reserva amb la teva marca i un portal on l'hoste gestiona la seva estada sol, amb menys emails i trucades per al teu equip."
     },
     {
       "key": "i3t",
@@ -119,8 +119,8 @@
     {
       "key": "note",
       "en": "Don't need it all? You can hire us for just one of these, or for a project made to measure.",
-      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes, o pedirnos un proyecto a medida.",
-      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts, o demanar-nos un projecte a mida."
+      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes o pedirnos un proyecto a medida.",
+      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts o demanar-nos un projecte a mida."
     },
     {
       "key": "h_mom",
@@ -137,8 +137,8 @@
     {
       "key": "mp0",
       "en": "Your website, and being found.",
-      "es": "Tu web, y que te encuentren.",
-      "ca": "El teu web, i que et trobin."
+      "es": "Tu web y que te encuentren.",
+      "ca": "El teu web i que et trobin."
     },
     {
       "key": "mm1",

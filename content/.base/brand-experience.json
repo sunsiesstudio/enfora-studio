@@ -107,8 +107,8 @@
     {
       "key": "note",
       "en": "Don't need it all? You can hire us for just one of these, or for a project made to measure.",
-      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes, o pedirnos un proyecto a medida.",
-      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts, o demanar-nos un projecte a mida."
+      "es": "¿No lo necesitas todo? Puedes contratar solo una de estas partes o pedirnos un proyecto a medida.",
+      "ca": "No ho necessites tot? Pots contractar només una d'aquestes parts o demanar-nos un projecte a mida."
     },
     {
       "key": "h_mom",
@@ -125,8 +125,8 @@
     {
       "key": "mp0",
       "en": "Your website, and being found.",
-      "es": "Tu web, y que te encuentren.",
-      "ca": "El teu web, i que et trobin."
+      "es": "Tu web y que te encuentren.",
+      "ca": "El teu web i que et trobin."
     },
     {
       "key": "mm1",
@@ -203,8 +203,8 @@
     {
       "key": "fa0",
       "en": "A brand is more than a logo, it is what makes a guest choose you before comparing prices. Sometimes we refine what you have and sometimes it needs a new direction, and we decide that together once we understand the place.",
-      "es": "Una marca es más que un logo, es lo que hace que un huésped te elija antes de comparar precios. A veces afinamos lo que tienes y a veces hace falta una dirección nueva, y eso lo decidimos juntos cuando entendemos el lugar.",
-      "ca": "Una marca és més que un logo, és el que fa que un hoste et triï abans de comparar preus. De vegades afinem el que tens i de vegades cal una direcció nova, i això ho decidim junts quan entenem el lloc."
+      "es": "Una marca es más que un logo, es lo que hace que un huésped te elija antes de comparar precios. A veces afinamos lo que tienes y a veces hace falta una dirección nueva. Lo decidimos juntos cuando entendemos el lugar.",
+      "ca": "Una marca és més que un logo, és el que fa que un hoste et triï abans de comparar preus. De vegades afinem el que tens i de vegades cal una direcció nova. Ho decidim junts quan entenem el lloc."
     },
     {
       "key": "fq1",
@@ -227,8 +227,8 @@
     {
       "key": "fa2",
       "en": "If it still works, we carry the new brand into it, and if it doesn't, we redesign it as part of the project.",
-      "es": "Si todavía funciona, llevamos la nueva marca a ella, y si no, la rediseñamos como parte del proyecto.",
-      "ca": "Si encara funciona, hi portem la nova marca, i si no, el redissenyem com a part del projecte."
+      "es": "Si todavía funciona, llevamos la nueva marca a ella. Si no, la rediseñamos como parte del proyecto.",
+      "ca": "Si encara funciona, hi portem la nova marca. Si no, el redissenyem com a part del projecte."
     },
     {
       "key": "nx",

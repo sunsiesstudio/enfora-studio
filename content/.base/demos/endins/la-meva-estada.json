@@ -245,8 +245,8 @@
     },
     {
       "key": "e41",
-      "ca": "Tria una hora, o salta-t’ho avui.",
-      "es": "Elige una hora, o sáltatelo hoy.",
+      "ca": "Tria una hora o salta-t’ho avui.",
+      "es": "Elige una hora o sáltatelo hoy.",
       "en": "Choose a time, or skip it today."
     },
     {
@@ -335,8 +335,8 @@
     },
     {
       "key": "e56",
-      "ca": "És un minut, i la clau t’esperarà a l’entrada.",
-      "es": "Es un minuto, y la llave te esperará en la entrada.",
+      "ca": "És un minut i la clau t’esperarà a l’entrada.",
+      "es": "Es un minuto y la llave te esperará en la entrada.",
       "en": "It takes a minute, and your key will be waiting in the hall."
     },
     {
@@ -389,8 +389,8 @@
     },
     {
       "key": "e65",
-      "ca": "Fins a les 11 h, o les 14 h amb l’extra",
-      "es": "Hasta las 11 h, o las 14 h con el extra",
+      "ca": "Fins a les 11 h o les 14 h amb l’extra",
+      "es": "Hasta las 11 h o las 14 h con el extra",
       "en": "By 11 am, or 2 pm with the extra"
     },
     {
