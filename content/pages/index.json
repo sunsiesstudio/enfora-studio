@@ -340,9 +340,9 @@
     },
     {
       "key": "pr1p",
-      "en": "We talk about the hotel, who comes and what you need, and we go through your website as a guest would.",
-      "es": "Hablamos del hotel, de quién viene y de qué necesitas. Después recorremos tu web como lo haría un huésped.",
-      "ca": "Parlem de l’hotel, de qui ve i de què necessites. Després recorrem el teu web com ho faria un hoste."
+      "en": "We talk about your hotel, your guests and what you need.",
+      "es": "Hablamos del hotel, de tus huéspedes y de lo que necesitas.",
+      "ca": "Parlem de l’hotel, dels teus hostes i de què necessites."
     },
     {
       "key": "pr2t",
@@ -352,9 +352,9 @@
     },
     {
       "key": "pr2p",
-      "en": "We decide with you what your hotel needs to say, how it will look and how the website is organised, before drawing anything.",
-      "es": "Decidimos contigo qué tiene que contar tu hotel, qué aspecto tendrá y cómo se ordena la web, antes de dibujar nada.",
-      "ca": "Decidim amb tu què ha d’explicar el teu hotel, quin aspecte tindrà i com s’ordena el web, abans de dibuixar res."
+      "en": "We decide with you what to say and how your brand should look.",
+      "es": "Decidimos contigo qué contar y qué aspecto tendrá tu marca.",
+      "ca": "Decidim amb tu què explicar i quin aspecte tindrà la teva marca."
     },
     {
       "key": "pr3t",
@@ -364,9 +364,9 @@
     },
     {
       "key": "pr3p",
-      "en": "We design the identity and the website in parts, and don’t move on until you approve each one.",
-      "es": "Diseñamos la identidad y la web por partes y no pasamos a la siguiente hasta que nos das el visto bueno.",
-      "ca": "Dissenyem la identitat i el web per parts i no passem a la següent fins que ens dones el vistiplau."
+      "en": "We design the brand and website in parts, with your approval.",
+      "es": "Diseñamos la marca y la web por partes, con tu visto bueno.",
+      "ca": "Dissenyem la marca i el web per parts, amb el teu vistiplau."
     },
     {
       "key": "pr4t",
@@ -376,9 +376,9 @@
     },
     {
       "key": "pr4p",
-      "en": "We build the website and connect it to what you already use, starting with your booking engine.",
-      "es": "Construimos la web y la conectamos con lo que ya usas, empezando por tu motor de reservas.",
-      "ca": "Construïm el web i el connectem amb el que ja fas servir, començant pel teu motor de reserves."
+      "en": "We build the website and connect it to your booking engine.",
+      "es": "Construimos la web y la conectamos a tu motor de reservas.",
+      "ca": "Construïm el web i el connectem al teu motor de reserves."
     },
     {
       "key": "pr5t",
@@ -388,9 +388,9 @@
     },
     {
       "key": "pr5p",
-      "en": "We test it on phones and computers, check that booking works, publish it and show you how to update it.",
-      "es": "La probamos en móvil y ordenador, comprobamos que se puede reservar, la publicamos y te enseñamos a actualizarla.",
-      "ca": "El provem en mòbil i ordinador, comprovem que es pot reservar, el publiquem i t’ensenyem a actualitzar-lo."
+      "en": "We test everything, publish it and show you how to update it.",
+      "es": "Lo probamos todo, publicamos la web y te enseñamos a usarla.",
+      "ca": "Ho provem tot, publiquem el web i t’ensenyem a fer-lo servir."
     },
     {
       "key": "mth",
