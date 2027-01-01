@@ -3,9 +3,11 @@ Runs on every build, after the three languages are written, so a new article sho
 import datetime, glob, html, json, os, re
 from i18n import LANGS, ROOT, href, path_for
 
-T = {"en": ("The latest from the <em>Journal</em>", "All articles", "Every day we follow what is changing in hotels and write about it here.", "Read the report"),
-     "es": ("Lo último del <em>Journal</em>", "Todos los artículos", "Cada día seguimos lo que cambia en los hoteles y lo contamos aquí, en&nbsp;inglés.", "Leer el informe"),
-     "ca": ("L’últim del <em>Journal</em>", "Tots els articles", "Cada dia seguim el que canvia als hotels i ho expliquem aquí, en&nbsp;anglès.", "Llegir l’informe")}
+T = {"en": ("The latest from the <em>Journal</em>", "All articles"),
+     "es": ("Lo último del <em>Journal</em>", "Todos los artículos"),
+     "ca": ("L’últim del <em>Journal</em>", "Tots els articles")}
+# The report is in English, so its banner is too, in every language (Martina, 1 Jan 2027)
+REPORT = ("The Living Report of Hospitality", "An ever-evolving exploration of the art of&nbsp;welcoming.", "Read the report")
 
 def latest():
     today = os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
@@ -27,7 +29,7 @@ def block(posts, lang):
     if posts:
         s += (f'<ul class="jn" style="--n:{min(len(posts), 3)}" tabindex="0" aria-labelledby="readT">' + "".join(card(p, lang, up) for p in posts) + "</ul>"
               f'<div class="go"><a href="{href("index.html", lang, "blog/index.html", lang)}">{t[1]}</a></div>')
-    s += (f'<a class="lrb" href="/livingreport/"><img src="{up}img/lb-bell-800.webp" width="600" height="800" alt="" loading="lazy"><div class="tx"><h3 lang="en">The Living Report of Hospitality</h3><p>{t[2]}</p></div><span class="b">{t[3]}</span></a>')
+    s += (f'<a class="lrb" href="/livingreport/" lang="en"><img src="{up}img/lb-bell-800.webp" width="600" height="800" alt="" loading="lazy"><div class="tx"><h3>{REPORT[0]}</h3><p>{REPORT[1]}</p></div><span class="b">{REPORT[2]}</span></a>')
     return s + "</div></section>"
 
 def run():
