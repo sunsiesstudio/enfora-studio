@@ -22,6 +22,20 @@ def run():
     content.export()     # pages → content/, so the admin always shows what is live
     demo_content.export()
     content.theme()      # colours, fonts and sizes from content/theme.json
+    redirects()
+
+def redirects():
+    """services.html became part of the home (1 Jan 2027): old links still arrive at the right place."""
+    from i18n import LANGS, ROOT
+    from seo import SITE_URL
+    for lang in LANGS:
+        home = "/" if lang == "en" else f"/{lang}/"
+        page = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>Enfora Studio</title><link rel="canonical" href="{SITE_URL.rstrip("/")}{home}">'
+                f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={home}#services">'
+                f'<script>location.replace("{home}"+location.search+(/^#(faq|included|ways)$/.test(location.hash)?"#faq":"#services"))</script></head>'
+                f'<body><p><a href="{home}#services">Enfora Studio</a></p></body></html>\n')
+        with open(os.path.join(ROOT, "" if lang == "en" else lang, "services.html"), "w", encoding="utf-8") as f:
+            f.write(page)
 
 if __name__ == "__main__":
     run()
