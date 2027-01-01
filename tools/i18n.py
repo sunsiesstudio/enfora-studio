@@ -159,6 +159,13 @@ for(const e of document.elementsFromPoint(innerWidth/2,y+2)){if(h.contains(e)||e
 const paint=()=>{if(h.classList.contains('open'))return;const c=under(),m=(c.match(/[\\d.]+/g)||[255,255,255]).map(Number),dk=(.299*m[0]+.587*m[1]+.114*m[2])/255<.5;h.style.setProperty('--hbg',c);h.classList.toggle('dk',dk);h.classList.toggle('light',!dk)};
 let r=0;const go=()=>{r=r||requestAnimationFrame(()=>{r=0;paint()})};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);addEventListener('load',go);document.addEventListener('click',()=>{go();setTimeout(go,600)});paint()})()</script>"""
 
+# A short word ("el", "y", "de", "the") never stays alone at the end of a line: it goes down with the next word.
+# Runs in the page, so the texts in content/ stay as they were written.
+LINES_JS = """<script id="eh-lines">(()=>{const S=/^[«“"'(¿¡]*(?:[a-zà-ÿ]{1,2}|the|and)$/i,N='\\u00a0';
+document.querySelectorAll('p,li,h1,h2,h3,h4,dt,dd,summary,figcaption,blockquote').forEach(b=>{const w=document.createTreeWalker(b,4);let n,l;while(n=w.nextNode()){if(!/\\S/.test(n.data)||n.parentNode.closest('script,style,svg'))continue;l=n;
+const a=n.data.split(/([ \\n]+)/);let c=0;for(let i=0;i<a.length-1;i+=2){const t=a[i].split(N).pop();if(S.test(t)&&c+a[i].length<12){a[i+1]=N;c+=a[i].length+1}else c=0}n.data=a.join('')}
+if(l)l.data=l.data.replace(/(\\S+)[ \\n]+(\\S+)\\s*$/,(m,x,y)=>y.length<7&&x.length<12?x+N+y:m)})})()</script>"""
+
 HOME_NAV_RE = re.compile(r'(<span class="ln" id="ln">).*?(<div class="lang")', re.S)
 HEADER_RE = re.compile(r'<header class="(?:top|eh)">.*?</header>', re.S)
 
@@ -172,9 +179,9 @@ def header(rel, lang):
 def site_header(html, rel, lang):
     """The same menu on every page. The home keeps its own header, which changes colour as it scrolls. Idempotent."""
     html = re.sub(r'<style id="eh-css">.*?</style>\n?', "", html, flags=re.S)
-    html = re.sub(r'<script id="eh-(?:js|color)">.*?</script>\n?', "", html, flags=re.S)
+    html = re.sub(r'<script id="eh-(?:js|color|lines)">.*?</script>\n?', "", html, flags=re.S)
     html = html.replace("</head>", HEADER_CSS + "\n</head>", 1)
-    html = html.replace("</body>", COLOR_JS + "\n</body>", 1)
+    html = html.replace("</body>", LINES_JS + "\n" + COLOR_JS + "\n</body>", 1)
     if rel == "index.html":
         return HOME_NAV_RE.sub(lambda m: m.group(1) + nav_links(rel, lang) + m.group(2), html, count=1)
     html = HEADER_RE.sub(lambda m: header(rel, lang), html, count=1)
