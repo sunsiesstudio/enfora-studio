@@ -514,21 +514,21 @@
     },
     {
       "key": "rvW",
-      "en": "Your hotel’s website, if you have one",
-      "es": "La web de tu hotel, si tienes",
-      "ca": "El web del teu hotel, si en tens"
+      "en": "Your hotel’s website",
+      "es": "La web de tu hotel",
+      "ca": "El web del teu hotel"
     },
     {
       "key": "fN",
-      "en": "Name",
-      "es": "Nombre",
-      "ca": "Nom"
+      "en": "Your name",
+      "es": "Tu nombre",
+      "ca": "El teu nom"
     },
     {
       "key": "fE",
-      "en": "Email",
-      "es": "Email",
-      "ca": "Email"
+      "en": "Your email",
+      "es": "Tu email",
+      "ca": "El teu email"
     },
     {
       "key": "fW",
