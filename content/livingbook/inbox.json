@@ -730,7 +730,9 @@
         "note": "Nota de prensa del INE abierta: viajes, destinos, gasto y variaciones anuales comprobados.",
         "caveat": "El INE mide todos los viajes, también las visitas a familia y los de trabajo, no solo las noches de hotel. Parte del aumento del gasto puede deberse a la subida de precios."
       },
-      "status": "pending"
+      "status": "accepted",
+      "decided": "2027-01-01",
+      "accepted_text": "Arrivals are only half of the picture; the other half is the traveller who stays close to home. Residents of Spain made 58.4 million trips between July and September 2026, only 0.3% more than a year earlier, yet spent 5.3% more on them, some €26.4 billion. Of those trips, 86.6% stayed within the country, up 0.7%, while trips abroad fell by 1.9%.\n\nSource: [INE](https://ine.es/dyngs/Prensa/ETR3T26.htm), December 2026"
     },
     {
       "id": "rs-beyond-the-stay-20261231-1",
