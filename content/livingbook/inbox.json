@@ -815,6 +815,54 @@
       "status": "accepted",
       "decided": "2027-01-01",
       "accepted_text": "Existing buildings can also give a stay its order. In Mexico City's Roma Norte, Sara y Julieta occupies two restored residences from the early 1900s, with 22 rooms between them. One house is the social hub and the other is for relaxation. The restoration, by HOST Architecture & Design, draws on the houses' heritage and on Mexican craftsmanship.\n\nSource: [Wallpaper*](https://www.wallpaper.com/travel/hotels/best-new-hotels), November 2026"
+    },
+    {
+      "id": "rs-a-changing-world-20270102-1",
+      "from": "Investigación",
+      "received": "2027-01-02",
+      "chapter": "a-changing-world",
+      "headline": "INE Portugal: las noches en alojamientos turísticos caen un 3,2% en noviembre",
+      "why": "Portugal se enfría en noviembre, aunque suma un 1,4% más de noches en los once primeros meses. Pone a prueba la idea de que la temporada media gana peso en el sur de Europa.",
+      "text": "Overnight stays in Portugal's tourist accommodation fell 3.2% in November 2026 compared with a year earlier, to 4.9 million, though the first eleven months were still up 1.4%, according to the national statistics office.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "The quieter months do not fill themselves. In Portugal, the national statistics office counted 4.9 million overnight stays in tourist accommodation in November 2026, 3.2% fewer than a year earlier, with stays by visitors from the United Kingdom down 9.2%. The year as a whole still held: from January to November, overnight stays reached 78.8 million, up 1.4%.\n\nSource: [Observador, citing INE Portugal](https://observador.pt/2026/12/30/hospedes-em-alojamento-turistico-sobem-17-ate-novembro-para-3105-milhoes/), December 2026"
+      },
+      "source": {
+        "publisher": "Observador (Agência Lusa)",
+        "title": "Hóspedes em alojamento turístico sobem 1,7% até novembro para 31,05 milhões",
+        "url": "https://observador.pt/2026/12/30/hospedes-em-alojamento-turistico-sobem-17-ate-novembro-para-3105-milhoes/",
+        "published": "2026-12-30",
+        "verified": true,
+        "note": "Noticia abierta: coinciden las cifras. Diário de Notícias da las mismas de noviembre. La nota del INE no se pudo abrir.",
+        "caveat": "Las cifras son del INE de Portugal, pero las hemos leído en la prensa. Es un solo mes y no basta para hablar de un cambio de tendencia."
+      },
+      "status": "pending"
+    },
+    {
+      "id": "rs-beyond-the-stay-20270102-1",
+      "from": "Investigación",
+      "received": "2027-01-02",
+      "chapter": "beyond-the-stay",
+      "headline": "Booking.com ya no envía el teléfono del huésped a los programas de gestión de los hoteles",
+      "why": "Desde el 28 de septiembre de 2026, el hotel tiene que buscar cada número a mano en Booking.com. Afecta al capítulo porque complica mantener el contacto con quien reserva en una plataforma.",
+      "text": "Since 28 September 2026, Booking.com's reservation feed to hotel software no longer includes guests' phone numbers, anywhere in the world; hotels can still look them up one at a time on the platform.",
+      "place": {
+        "block": "opening",
+        "before": "",
+        "after": "The thread can also be cut before the guest arrives. Since 28 September 2026, Booking.com's reservation feed to hotel software has no longer included guests' phone numbers, anywhere in the world. The company calls it a security measure, and a hotel can still look up a number, one at a time, on the platform itself. For most of these guests, the usual route before arrival is now the platform's own messaging and a masked email address.\n\nSource: [Hospitality Net](https://www.hospitalitynet.org/opinion/4135920/bookingcom-cut-guest-phone-numbers-its-top-genius-members-book-over-half-its-room-nights), December 2026"
+      },
+      "source": {
+        "publisher": "Hospitality Net",
+        "title": "Booking.com Cut Guest Phone Numbers. Its Top Genius Members Book Over Half Its Room Nights",
+        "url": "https://www.hospitalitynet.org/opinion/4135920/bookingcom-cut-guest-phone-numbers-its-top-genius-members-book-over-half-its-room-nights",
+        "published": "2026-12-08",
+        "verified": true,
+        "note": "Artículo abierto. Mews y Smoobu, dos programas de gestión, confirman el cambio. Falta ver el aviso de Booking.com.",
+        "caveat": "El cambio es de septiembre, aunque el artículo es de diciembre. Lo firma un consultor de hoteles independientes y es un texto de opinión."
+      },
+      "status": "pending"
     }
   ]
 }
